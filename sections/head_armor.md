@@ -221,7 +221,7 @@ English: Cow Skull
 
 English: +2 Thorns. Your basic attack is Push Attack.
 
-简体中文: 【尖刺】+2。你的普通攻击变成【推顶攻击】。
+简体中文: 【尖刺】+2。你的普通攻击变成【冲撞攻击】。
 
 
 ----
@@ -424,7 +424,7 @@ English: Fragile. Gain Psychosis when this breaks.
 
 English: Head Cheese
 
-简体中文: 猪头肉冻
+简体中文: 脑袋奶酪
 
 
 `ARMOR_HEADCHEESE_DESC`

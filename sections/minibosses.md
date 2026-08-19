@@ -494,7 +494,7 @@ English: Loves kitties! Especially {buddyname}!
 
 English: Zodiac
 
-简体中文: 黄道十二宫杀手
+简体中文: 黄道十二宫
 
 
 `ENEMY_ZODIAC_DESC`

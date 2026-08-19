@@ -99,14 +99,14 @@ English: Lightning Paws
 
 English: Your basic attack deals +2 Electric Damage and has a 15% chance to Stun.
 
-简体中文: 你普通攻击的电击伤害+2，同时有15%的几率施加【眩晕】。
+简体中文: 你普通攻击的电系伤害+2，同时有15%的几率施加【眩晕】。
 
 
 `PASSIVE_LIGHTNINGPAWS2_DESC`
 
 English: Your basic attack deals +4 Electric Damage and has a 40% chance to Stun.
 
-简体中文: 你普通攻击的电击伤害+4，同时有40%的几率施加【眩晕】。
+简体中文: 你普通攻击的电系伤害+4，同时有40%的几率施加【眩晕】。
 
 
 ----

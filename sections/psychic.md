@@ -848,7 +848,7 @@ English: Inflict Freeze 1, Blind 2, and Confusion 2 on a unit within your line o
 
 English: Pass
 
-简体中文: 过
+简体中文: 给
 
 
 `ABILITY_PASS_DESC`

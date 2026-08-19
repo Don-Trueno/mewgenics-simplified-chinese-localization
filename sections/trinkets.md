@@ -1888,7 +1888,7 @@ English: Use: Vaporize yourself and deal 50 damage to adjacent units.
 
 English: Skill Split
 
-简体中文: 技能分裂
+简体中文: 技能分解
 
 
 `ITEM_SKILLSPLIT_DESC`
@@ -2001,7 +2001,7 @@ English: Soy Milk
 
 English: Your basic attack cannot deal more than 1 damage.You can attack 2 extra times each turn.
 
-简体中文: 你的基础攻击单次伤害不会超过1。你每个回合可以额外攻击2次。
+简体中文: 你的普通攻击单次伤害不会超过1。你每个回合可以额外攻击2次。
 
 
 ----
@@ -2211,7 +2211,7 @@ English: Use: Conjure a random, single-use spell as a bonus ability.
 
 English: Technology
 
-简体中文: 技术
+简体中文: 科技
 
 
 `ITEM_TECHNOLOGY_DESC`

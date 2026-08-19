@@ -415,7 +415,7 @@ English: When you kill a unit, if you don't have a weapon, gain a Bone Club.Bonu
 
 English: Dual Wield
 
-简体中文: 双持
+简体中文: 武器双持
 
 
 `PASSIVE_DUALWIELD_DESC`

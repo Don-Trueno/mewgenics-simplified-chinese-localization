@@ -20,7 +20,7 @@ English: Also...
 
 English: [m:winking]Get harder in seconds with... STEVEN!
 
-简体中文: [m:winking]几秒变硬，全靠……史蒂文！
+简体中文: [m:winking]几秒变硬……核，就看……史蒂文！
 
 
 `NPC_STEVEN_UNPROMPTED_A_2`

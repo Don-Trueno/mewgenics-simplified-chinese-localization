@@ -2244,7 +2244,7 @@ English: Butch Tutorial
 
 English: Butch blocks your path!Should you use brawn [img:str]or brains [img:int] to get past him?Check your statsto see the odds of success!
 
-简体中文: 布奇拦在了你勉强！你是该用蛮力[img:str]硬闯，还是用脑子[img:int]想办法过去？先看一眼自己的属性，心里有点数再下手！
+简体中文: 布奇拦在了你面前！你是该用蛮力[img:str]硬闯，还是用脑子[img:int]想办法过去？先看一眼自己的属性，心里有点数再下手！
 
 
 ----

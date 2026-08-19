@@ -1621,7 +1621,7 @@ English: Meat Cleaver
 
 English: Use: A melee attack with Cleave that deals damage equal to half the target's current HP.Bosses take 1/6th of their current HP in damage instead.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：近身攻击，带狠剁，造成的伤害等于目标当前生命的一半。头目受到的伤害改为自身当前生命的1/6。[s:.7]（每场战斗可以用1次）[/s]
+简体中文: 使用：近身攻击，带狠剁，造成的伤害等于目标当前生命的一半。 如果目标是头目，则伤害改为目标当前生命的1/6。 [s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2088,7 +2088,7 @@ English: Use: Jump to a tile and damage units you land on.
 
 English: Les Toxin
 
-简体中文: Les Toxin
+简体中文: 毒愫
 
 
 `ITEM_POISONVIAL_DESC`
@@ -2658,7 +2658,7 @@ English: Use: Spawn a Stacy.[s:.7](Usable once per battle.)[/s]
 
 English: Staff of Flame
 
-简体中文: 火焰法杖
+简体中文: 烈焰法杖
 
 
 `ITEM_STAFFOFFLAME_DESC`
@@ -3017,14 +3017,14 @@ English: Use: Gain +1 Damage for the rest of the battle.
 
 English: Zodiac's Six Shooter
 
-简体中文: 黄道十二宫杀手的六发左轮
+简体中文: 黄道十二宫的六发左轮
 
 
 `ITEM_ZODIACSSIXSHOOTER_DESC`
 
 English: Use: Fire a shot anywhere within your line of sight.Automatically use this whenever an enemy ends movement within your line of sight.Reloads at the end of each battle.
 
-简体中文: 使用：向你视线之内任意位置开枪。如果敌人停在你的视线之内，自动使用这个攻击。每场战斗结束时冷却结束。
+简体中文: 使用：向你视线之内任意位置开枪。如果敌人停在你的视线之内，自动使用这个攻击。每场战斗结束时填弹。
 
 
 ----

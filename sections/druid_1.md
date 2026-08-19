@@ -275,14 +275,14 @@ English: Like a Fish
 
 English: Water tiles don't slow you down.Gain +1 Holy Shield at the end of the turn if you're wet and have no Holy Shield.Familiars you spawn also have this passive.
 
-简体中文: 你在水格移动不会【迟缓】。如果你身上潮湿而且没有圣盾，那么回合结束时圣盾+1。你召唤的跟班也拥有这个被动。
+简体中文: 你在水格移动不会额外消耗移动次数。如果你身上潮湿而且没有圣盾，那么回合结束时圣盾+1。你召唤的跟班也拥有这个被动。
 
 
 `PASSIVE_LIKEAFISH2_DESC`
 
 English: Water tiles don't slow you down.Gain +1 Holy Shield at the end of the turn if you're wet and have no Holy Shield.  Gain +1 Health Regeneration.Familiars you spawn also have this passive.
 
-简体中文: 你在水格移动不会【迟缓】。如果你身上潮湿而且没有圣盾，那么回合结束时圣盾+1。生命自然恢复+1。你召唤的跟班也拥有这个被动。
+简体中文: 你在水格移动不会额外消耗移动次数。如果你身上潮湿而且没有圣盾，那么回合结束时圣盾+1。生命自然恢复+1。你召唤的跟班也拥有这个被动。
 
 
 ----

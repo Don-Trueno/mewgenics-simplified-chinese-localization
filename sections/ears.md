@@ -116,7 +116,7 @@ English: An extra food pickup will spawn in each battle.
 
 English: 5% chance to Petrify on damage and when hit.
 
-简体中文: 受到伤害或被击中时，有5%的几率令对方【石化】。
+简体中文: 造成伤害或被击中时，有5%的几率令对方【石化】。
 
 
 `MUTATION_EARS_329_DESC`

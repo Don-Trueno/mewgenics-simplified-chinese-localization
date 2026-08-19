@@ -569,7 +569,7 @@ English: The Man in the Moon
 
 English: They will crawl on their bellies and eat dust!
 
-简体中文: 他们将用肚子行走，终身吃土！
+简体中文: 他们必用肚子行走，终身吃土！
 
 
 `BOSS_MOONHEAD_QUOTE_2`

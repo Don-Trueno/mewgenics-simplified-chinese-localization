@@ -436,7 +436,7 @@ English: Jesters have some more tricks up their sleeves!
 
 English: Fighters can now learn "Dual Wield"!
 
-简体中文: 战士可以学“双持”了！
+简体中文: 战士可以学“武器双持”了！
 
 
 ----

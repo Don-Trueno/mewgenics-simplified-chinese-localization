@@ -209,14 +209,14 @@ English: Lightning Rod
 
 English: You have Electric immunity and are conductive.Electric damage you deal is increased by 1. Gain 1 Tech when you are hit with electric damage.
 
-简体中文: 你免疫电击，但是可以导电。你造成的电击伤害+1。你被电系伤害命中时，获得1点【科技】。
+简体中文: 你免疫电击，但是可以导电。你造成的电系伤害+1。你被电系伤害命中时，获得1点【科技】。
 
 
 `PASSIVE_LIGHTNINGROD2_DESC`
 
 English: You have Electric immunity and are conductive.Electric damage you deal is increased by 2. Gain 1 Tech and become Energized when you are hit with electric damage.
 
-简体中文: 你免疫电击，但是可以导电。你造成的电击伤害+2。你被电系伤害命中时，获得1点【科技】，同时【活力迸发】。
+简体中文: 你免疫电击，但是可以导电。你造成的电系伤害+2。你被电系伤害命中时，获得1点【科技】，同时【活力迸发】。
 
 
 ----
@@ -451,14 +451,14 @@ English: Conductor
 
 English: Electric damage you deal is increased by 2 for each piece of metal armor you have equipped.If you are wearing metal, your weapon deals electric damage.
 
-简体中文: 你每装备了1件金属防具，你造成的电击伤害就+2。如果你装备了金属防具，那么你的武器会造成电系伤害。
+简体中文: 你每装备了1件金属防具，你造成的电系伤害就+2。如果你装备了金属防具，那么你的武器会造成电系伤害。
 
 
 `PASSIVE_CONDUCTOR2_DESC`
 
 English: Electric damage you deal is increased by 2 for each piece of metal armor you have equipped. You have +2 Mana Regeneration for each piece of metal armor.If you are wearing metal, your weapon deals electric damage.
 
-简体中文: 你每装备了1件金属防具，你造成的电击伤害就+2。你每装备了1件金属防具，魔能自然恢复就+2。如果你装备了金属防具，那么你的武器会造成电系伤害。
+简体中文: 你每装备了1件金属防具，你造成的电系伤害就+2。你每装备了1件金属防具，魔能自然恢复就+2。如果你装备了金属防具，那么你的武器会造成电系伤害。
 
 
 ----

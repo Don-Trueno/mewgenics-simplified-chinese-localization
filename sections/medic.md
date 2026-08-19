@@ -77,7 +77,7 @@ English: Open Wounds
 
 English: A spell that deals more damage the less health the target unit has.[s:.7](based on their health percent)[/s]
 
-简体中文: 目标单位生命越少，这个法术的伤害越高。[s:.7]（取决于目标的生命百分比）[/s]
+简体中文: 目标单位生命剩得越少，这个法术的伤害越高。[s:.7]（取决于目标的生命百分比）[/s]
 
 
 `ABILITY_OPENWOUNDS2_DESC`
@@ -422,7 +422,7 @@ English: Put a bounty on a unit. When that unit dies, it becomes meat and its ki
 
 English: Friend or Foe
 
-简体中文: 敌友要分清
+简体中文: 敌我分明
 
 
 `ABIITY_FRIENDORFOE_DESC`
@@ -480,7 +480,7 @@ English: Heal allies and damage enemies in an area. This spell has half effect o
 
 English: Heal allies and damage enemies in an area. This spell has half effect outside its center.[s:.7](This spell costs less.)[/s]
 
-简体中文: 在1片区域治疗友方、伤害敌人。距离区域的中心越远，效果就越弱。[s:.7]（这个法咒耗费减少）[/s]
+简体中文: 在1片区域治疗友方、伤害敌人。区域中心之外的位置效果减半。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -539,14 +539,14 @@ English: Benediction
 
 English: Heal EVERYTHING for 2 HP.
 
-简体中文: 令全场恢复2点生命或耐久。
+简体中文: 令全场恢复2点生命。
 
 
 `ABILITY_BENEDICTION2_DESC`
 
 English: Heal EVERYTHING for 2 HP.[s:.7](This spell costs less.)[/s]
 
-简体中文: 令全场恢复2点生命或耐久。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 令全场恢复2点生命。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -671,7 +671,7 @@ English: Wrath of God
 
 English: Deal holy damage and inflict Blind to everything except for a safe circle around you. This vaporizes units it kills.
 
-简体中文: 对你周围的单位造成神圣伤害，而且令他们【瞎眼】，安全圈内的单位除外。这个法术击杀的单位会汽化。
+简体中文: 对全场单位造成神圣伤害，而且令他们【瞎眼】，你周围安全圈内的单位除外。这个法术击杀的单位会汽化。
 
 
 `ABILITY_WRATHOFGOD2_DESC`

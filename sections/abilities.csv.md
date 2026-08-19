@@ -1896,7 +1896,7 @@ English: Gain 10 random stat ups, then transform this spell into a random upgrad
 
 English: Itch
 
-简体中文: 痒
+简体中文: 抓痒
 
 
 `ABILITY_ITCH_DESC`

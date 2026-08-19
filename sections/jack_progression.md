@@ -328,7 +328,7 @@ English: [m:veryangry]NO NONA!I'M NOT DOING THAT!STOP YELLING!
 
 English: [m:default]Heh, Nona's being silly...I don't do that stuff anymore.
 
-简体中文: [m:default]嗐，阿婆又犯糊涂了……我早就不那样了。
+简体中文: [m:default]唉，阿婆又犯糊涂了……我早就不那样了。
 
 
 `NPC_JACK_JACK_SHOPUPGRADE3_3`
@@ -377,7 +377,7 @@ English: [m:angry]And for her to [m:veryangry]STOP YELLING!!!!
 
 English: [m:default]Heh, Nona you so crazy!
 
-简体中文: [m:default]嗐，阿婆你是疯了吧？！
+简体中文: [m:default]唉，阿婆你是疯了吧？！
 
 
 `NPC_JACK_JACK_SHOPUPGRADE3_10`

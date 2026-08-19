@@ -544,7 +544,7 @@ English: You are in range to attack the enemy, and you should already know how t
 
 English: [m:happy]Good job! You landed the shot!
 
-简体中文: [m:happy]打得好！射中啦！
+简体中文: [m:happy]打得好！打中啦！
 
 
 `NPC_POPUP_RANGED_ATTACK_TOMTOM_2`
@@ -1399,7 +1399,7 @@ English: [m:pointleft]Also look!A stray cat has come to your house looking for l
 
 English: [m:questioning]You should totes take {him} inside, right?
 
-简体中文: [m:questioning]你肯定应该把{him}抱进去吧？
+简体中文: [m:questioning]你肯定应该会把{him}抱进去吧？
 
 
 ----

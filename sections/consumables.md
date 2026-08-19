@@ -349,7 +349,7 @@ English: Use: Permanently turn into a Jester.
 
 English: Joker Card
 
-简体中文: 鬼牌
+简体中文: 小丑牌
 
 
 `ITEM_JOKERCARD_DESC`

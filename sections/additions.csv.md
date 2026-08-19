@@ -1111,7 +1111,7 @@ English: Are you sure you want to skip the tutorial?
 
 English: Are you sure you want to quit mid-fight? You will have to redo the fight
 
-简体中文: 确定要在战斗期间退出吗？中途退出的话，这一场下次要重新打。
+简体中文: 确定要在战斗期间退出吗？中途退出的话，这一场下次要重新打
 
 
 ----
@@ -1119,7 +1119,7 @@ English: Are you sure you want to quit mid-fight? You will have to redo the figh
 
 English: Are you sure you want to quit mid-fight? You will have to redo the fight
 
-简体中文: 确定要在战斗期间退出吗？中途退出的话，这一场下次要重新打。
+简体中文: 确定要在战斗期间退出吗？中途退出的话，这一场下次要重新打
 
 
 ----
@@ -1127,7 +1127,7 @@ English: Are you sure you want to quit mid-fight? You will have to redo the figh
 
 English: Are you sure you want to quit mid-event? You will have to redo the event
 
-简体中文: 确定要在事件期间退出吗？中途退出的话，这个事件下次要重新开始。
+简体中文: 确定要在事件期间退出吗？中途退出的话，这个事件下次要重新开始
 
 
 ----

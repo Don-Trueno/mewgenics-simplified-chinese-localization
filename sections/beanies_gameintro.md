@@ -158,7 +158,7 @@ English: [m:veryhappy]We could really shake things up!
 
 English: [m:happy]Hell, with enough cats I bet we could reverse time!Maybe even make dying impossible!?
 
-简体中文: [m:happy]嗐，只要猫够多，我们肯定连时间都能倒转！甚至说不定消灭死亡？！
+简体中文: [m:happy]嗐，只要猫够多，我们肯定连时间都能倒转！甚至说不定能消灭死亡？！
 
 
 `NPC_BEANIES_INTRO_24`

@@ -3965,7 +3965,7 @@ English: You are immune to Charm, Madness, Fear and Confusion.
 
 English: Mystic Eye
 
-简体中文: 神秘之眼
+简体中文: 神秘的眼
 
 
 `ARMOR_MYSTICEYE_DESC`
@@ -5139,7 +5139,7 @@ English: When you break an item, spawn 3 random pickups.
 
 English: Scrapper's Mask
 
-简体中文: 破烂王面具
+简体中文: 破烂王面罩
 
 
 `ARMOR_SCRAPPERSMASK_DESC`
