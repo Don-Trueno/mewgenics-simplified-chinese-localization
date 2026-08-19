@@ -1432,59 +1432,11 @@ English: format2|{Catname's}
 
 
 ----
-`TEAMNAME_ADJECTIVE_MISC2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`TEAMNAME_ADJECTIVE_MISC2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`TEAMNAME_ADJECTIVE_MISC2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `TEAMNAME_ADJECTIVE_MISC3`
 
 English: format2|{Catname} and the
 
 简体中文: format2|{Catname}​跟
-
-
-----
-`TEAMNAME_ADJECTIVE_MISC3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`TEAMNAME_ADJECTIVE_MISC3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`TEAMNAME_ADJECTIVE_MISC3_N`
-
-English: —
-
-简体中文: —
 
 
 ----

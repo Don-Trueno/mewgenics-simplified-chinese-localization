@@ -37,26 +37,12 @@ English: Bling
 简体中文: 大金链子
 
 
-`ARMOR_BLING_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_BLUBBER_NAME`
 
 English: Blubber
 
 简体中文: 肥油
-
-
-`ARMOR_BLUBBER_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -157,13 +143,6 @@ English: Cinder Block
 简体中文: 煤渣砖
 
 
-`ARMOR_CINDERBLOCK_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_COFFINARMOR_NAME`
 
@@ -200,13 +179,6 @@ English: Spawn Charmed Dips randomly when you move over tiles.While downed, spaw
 English: Crucifix
 
 简体中文: 十字​架
-
-
-`ARMOR_CRUCIFIX_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -457,13 +429,6 @@ English: Lion Mane
 简体中文: 狮鬃
 
 
-`ARMOR_LIONMANE_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_LOSTSOUL_NAME`
 
@@ -485,13 +450,6 @@ English: The first time you are downed each battle, revive to full HP.
 English: Lucky Toe
 
 简体中文: 幸​运脚​趾
-
-
-`ARMOR_LUCKYTOE_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -757,13 +715,6 @@ English: Scapular
 简体中文: 肩衣
 
 
-`ARMOR_SCAPULAR_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_SCARF_NAME`
 
@@ -1024,13 +975,6 @@ English: +1 Health Regen.Become wet at the start of your turn.
 English: White Rabbit Paw
 
 简体中文: 白兔​的​脚
-
-
-`ARMOR_WHITERABBITPAW_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

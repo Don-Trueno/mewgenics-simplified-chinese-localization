@@ -202,14 +202,6 @@ English: [m:happy]No money, huh? Isn't capitalism grand?
 
 
 ----
-`NPC_TRACY_HIDE_TEXT_1`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_TRACY_TRACY_FOODBONUS1_1`
 
 English: Well I wanted a cat and you gave me a cat, so I feel I should give you something in return. How about 10 free food?

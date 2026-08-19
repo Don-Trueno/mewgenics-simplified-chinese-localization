@@ -346,11 +346,3 @@ English: [m:happy]Nice purchase, buddy!
 English: Aw, I'd let you borrow some cash, but I'm all out myself...
 
 简体中文: 唉，​我​也​想​借​你，​可​我​自己​都​没​钱​了​……
-
-
-----
-`NPC_TRACY_SHOP_HIDE_TEXT_1`
-
-English: —
-
-简体中文: —

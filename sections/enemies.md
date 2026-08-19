@@ -67,13 +67,6 @@ English: Meat Minion
 简体中文: 肉仆​从
 
 
-`ENEMY_MEATMINION_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_DIP_NAME`
 
@@ -270,26 +263,12 @@ English: Mad Lad
 简体中文: 疯​小子
 
 
-`ENEMY_MADLAD_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_GASSER_NAME`
 
 English: Gasser
 
 简体中文: 喷气怪
-
-
-`ENEMY_GASSER_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -300,26 +279,12 @@ English: Rager
 简体中文: 暴怒怪
 
 
-`ENEMY_RAGER_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_CUTTER_NAME`
 
 English: Cutter
 
 简体中文: 切割怪
-
-
-`ENEMY_CUTTER_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1640,13 +1605,6 @@ English: Fires explosive rockets that hit a random tile in an area.Will Fear uni
 English: Poison Frog
 
 简体中文: 毒蛙
-
-
-`ENEMY_POISONFROG_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

@@ -127,13 +127,6 @@ English: Grass Tile
 简体中文: 草方格
 
 
-`TILE_GRASSTILE_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `TILE_TALLGRASSTILE_NAME`
 
@@ -245,13 +238,6 @@ English: Stops Knockback. Moving through this tile costs 2 movement.
 English: Packed Snow Tile
 
 简体中文: 积雪​方格
-
-
-`TILE_PACKEDSNOWTILE_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

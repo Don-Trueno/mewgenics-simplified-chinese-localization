@@ -346,13 +346,6 @@ English: D'Claude
 简体中文: 屈朱阿
 
 
-`ENEMY_DCLAUDE_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_WHITERABBIT_NAME`
 
@@ -494,30 +487,6 @@ English: Lenny
 English: Loves kitties! Especially {buddyname}!
 
 简体中文: 超爱​小​猫！​尤其是​{buddyname}​！
-
-
-----
-`ENEMY_LENNY_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ENEMY_LENNY_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ENEMY_LENNY_DESC_N`
-
-English: —
-
-简体中文: —
 
 
 ----

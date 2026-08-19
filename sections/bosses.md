@@ -37,13 +37,6 @@ English: Rat Pile
 简体中文: 鼠堆
 
 
-`ENEMY_RATPILE_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_DUSTDEVIL_NAME`
 
@@ -67,26 +60,12 @@ English: Wizard
 简体中文: 巫师
 
 
-`ENEMY_WIZARD_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_GEMINICATS_NAME`
 
 English: Gemini Cats
 
 简体中文: 双子​猫
-
-
-`ENEMY_GEMINICATS_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -97,26 +76,12 @@ English: Ornstein
 简体中文: 奥恩斯坦
 
 
-`ENEMY_ORNSTEIN_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_SMOUGH_NAME`
 
 English: Smough
 
 简体中文: 斯摩
-
-
-`ENEMY_SMOUGH_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -127,13 +92,6 @@ English: Ultra Smough
 简体中文: 究极斯摩
 
 
-`ENEMY_ULTRASMOUGH_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_ULTRAORNSTEIN_NAME`
 
@@ -142,26 +100,12 @@ English: Ultra Ornstein
 简体中文: 究极​奥恩斯坦
 
 
-`ENEMY_ULTRAORNSTEIN_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_WALLOFCATS_NAME`
 
 English: Wall of Cats
 
 简体中文: 猫墙
-
-
-`ENEMY_WALLOFCATS_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -502,13 +446,6 @@ English: The Mother
 简体中文: 母亲
 
 
-`ENEMY_MOTHERSPIKE_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_THECREATOR_NAME`
 
@@ -530,30 +467,6 @@ English: Nosce te Ipsum!
 English: Good {Catname}
 
 简体中文: 善良​的​{Catname}
-
-
-----
-`ENEMY_CREATORCLONE_NAME_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ENEMY_CREATORCLONE_NAME_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ENEMY_CREATORCLONE_NAME_N`
-
-English: —
-
-简体中文: —
 
 
 ----

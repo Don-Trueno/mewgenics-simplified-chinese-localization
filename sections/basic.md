@@ -397,30 +397,6 @@ English: {he} go
 
 
 ----
-`ABILITY_MOVE_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_MOVE_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_MOVE_DESC_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `ABILITY_JUMP_NAME`
 
 English: Jump
@@ -433,30 +409,6 @@ English: Jump
 English: {he} jump
 
 简体中文: {he}​跳
-
-
-----
-`ABILITY_JUMP_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_JUMP_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_JUMP_DESC_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -475,30 +427,6 @@ English: {he} teleport
 
 
 ----
-`ABILITY_TELEPORT_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_TELEPORT_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_TELEPORT_DESC_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `ABILITY_DIG_NAME`
 
 English: Dig
@@ -511,30 +439,6 @@ English: Dig
 English: {he} dig
 
 简体中文: {he}​挖​地
-
-
-----
-`ABILITY_DIG_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_DIG_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_DIG_DESC_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -553,30 +457,6 @@ English: {he} teleport
 
 
 ----
-`ABILITY_SHADOWSTEP_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_SHADOWSTEP_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_SHADOWSTEP_DESC_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `ABILITY_SWAP_NAME`
 
 English: Swap
@@ -589,30 +469,6 @@ English: Swap
 English: {he} swap
 
 简体中文: {he}​交换​位​置
-
-
-----
-`ABILITY_SWAP_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_SWAP_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_SWAP_DESC_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -631,30 +487,6 @@ English: {he} go
 
 
 ----
-`ABILITY_SWIMMERMOVE_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_SWIMMERMOVE_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_SWIMMERMOVE_DESC_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `ABILITY_TRAMPLEMOVE_NAME`
 
 English: Move
@@ -667,30 +499,6 @@ English: Move
 English: {he} go
 
 简体中文: {he}​走
-
-
-----
-`ABILITY_TRAMPLEMOVE_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_TRAMPLEMOVE_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_TRAMPLEMOVE_DESC_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -709,30 +517,6 @@ English: {he} go
 
 
 ----
-`ABILITY_MOVEONETILE_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_MOVEONETILE_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_MOVEONETILE_DESC_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `ABILITY_MAXTELEPORT_NAME`
 
 English: Teleport
@@ -748,30 +532,6 @@ English: {he} teleport
 
 
 ----
-`ABILITY_MAXTELEPORT_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_MAXTELEPORT_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_MAXTELEPORT_DESC_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `ABILITY_FLOAT_NAME`
 
 English: Move
@@ -784,30 +544,6 @@ English: Move
 English: {he} go
 
 简体中文: {he}​走
-
-
-----
-`ABILITY_FLOAT_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_FLOAT_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ABILITY_FLOAT_DESC_N`
-
-English: —
-
-简体中文: —
 
 
 ----

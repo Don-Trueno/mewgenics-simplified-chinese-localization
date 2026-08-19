@@ -112,31 +112,6 @@ English: [m:shocked]Uhhwhat's wrong with {Catname}?!
 简体中文: [m:shocked]​呃，{Catname}​有​什么​不​好​吗？！
 
 
-----
-`NPC_BEANIES_INTRO_16_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_BEANIES_INTRO_16_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_BEANIES_INTRO_16_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_BEANIES_INTRO_17`
 
 English: [m:bored]Wow, ok I didn't expect you to pass on the best of the bunch!
@@ -200,31 +175,6 @@ English: [m:winking]Don't worry,I'll be sure to harvest some from {Catname's} el
 简体中文: [m:winking]​放心，火化​{he's}​不​需要​会​中国​的​那​种​功夫，​只是​可能​要​多​花​一些​时间。
 
 
-----
-`NPC_BEANIES_INTRO_25_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_BEANIES_INTRO_25_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_BEANIES_INTRO_25_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_BEANIES_INTRO_26`
 
 English: [m:happy][s:1.3]Now go, my child![/s]

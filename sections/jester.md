@@ -7,20 +7,6 @@ English: Super Luck
 简体中文: 超级​幸运
 
 
-`PASSIVE_SUPERLUCK_DESC`
-
-English: —
-
-简体中文: —
-
-
-`PASSIVE_SUPERLUCK2_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `PASSIVE_GOOFBALL_NAME`
 

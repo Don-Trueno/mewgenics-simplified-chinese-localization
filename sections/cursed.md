@@ -142,13 +142,6 @@ English: Cursed Rock
 简体中文: 诅咒​石头
 
 
-`ITEM_CURSEDROCK_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_CURSEDSTICKMAN_NAME`
 
@@ -276,13 +269,6 @@ English: Brace 1. Your basic attack inflicts Bruise 1.
 English: Splinters
 
 简体中文: 木刺
-
-
-`ITEM_SPLINTERS_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

@@ -16,30 +16,6 @@ English: {catname} finds a dead rat...Stench from the corpse fills {his} nose, a
 
 
 ----
-`EVENT_DEADRAT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADRAT_REW1`
 
 English: {catname} decimates the corpse!Tiny screams can be heard as nearby rats scamper away in fear!
@@ -48,51 +24,11 @@ English: {catname} decimates the corpse!Tiny screams can be heard as nearby rats
 
 
 ----
-`EVENT_DEADRAT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADRAT_REW2`
 
 English: {catname} rips the body apart!Among the remains {he} sees something interesting...
 
 简体中文: {catname}​把​死​老鼠​拆开​了！{he}​在​里边​发现​了​有​意思​的​东西​……
-
-
-----
-`EVENT_DEADRAT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -112,59 +48,11 @@ English: {catname} smashes the rat corpse, tearing it limb from limb!From around
 
 
 ----
-`EVENT_DEADRAT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADRAT_REW4`
 
 English: With a surprising fervor, {catname} rips apart the poor dead rat, scattering its remains across the room!The other cats look on in shock at the extremely violent action!
 
 简体中文: {catname}​突然​暴走，​把​那​只​倒霉​的​死老​鼠扯​了​个​稀​巴烂，​甩得​满​屋子​都​是​！手段​过于​凶残，​其他​猫​都​惊呆​了！
-
-
-----
-`EVENT_DEADRAT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -176,51 +64,11 @@ English: {catname} rips apart the rat's plump body, devouring the tough but deli
 
 
 ----
-`EVENT_DEADRAT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADRAT_REW6`
 
 English: {catname} opens {his} mouth and swallows the rat whole! {He} starts to feel a little funny...{catname} lets out a startled meow as {his} body mutates into a new shape!
 
 简体中文: {catname}“​啊​呜​”​一口​把​老鼠整​只吞​了​下去！​{He}​突然​觉得​有点不​对​劲​……{catname}​的​身体​突然​变​了​个​形状，​吓得​“​喵​”​地​大​叫​出来！
-
-
-----
-`EVENT_DEADRAT_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -240,22 +88,6 @@ English: {catname} rashly devours the dead rat without hesitation...{He} starts 
 
 
 ----
-`EVENT_DEADRAT_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADRAT_REW7_N`
 
 English: {catname} rashly devours the dead rat without hesitation...They start to get sick and feel weak!
@@ -272,59 +104,11 @@ English: {catname} gnaws the rat's head off. Its brain is delicious!
 
 
 ----
-`EVENT_DEADRAT_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADRAT_REW9`
 
 English: {catname} pulls apart the rat's body and finds money in its stomach!
 
 简体中文: {catname}​生生​扯​开​了​死​老鼠，​发现​胃里​居然​有​钱！
-
-
-----
-`EVENT_DEADRAT_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -336,30 +120,6 @@ English: No need to get messy digging around inside, {catname} thinks...The rat 
 
 
 ----
-`EVENT_DEADRAT_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADRAT_REW11`
 
 English: {catname} discovers an object lodged in the rat's throat and pulls it out...
@@ -368,51 +128,11 @@ English: {catname} discovers an object lodged in the rat's throat and pulls it o
 
 
 ----
-`EVENT_DEADRAT_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADRAT_REW12`
 
 English: {catname} tosses the rat's body around, looking for anything useful.{He} gets a strange feeling like {he} is being watched and sees several sets of eyes peering at {him} from the darkness…It's an ambush!
 
 简体中文: {catname}​把​死​老鼠​掀​过​来​翻​过去​看​了​好​几​遍，​想​看​看​有​没​有​什么​有​用​的​东西。{He}​感觉​背​后​一凉，​猛然​发现​黑暗​里​有​几​双​眼​睛​正​盯​着​自己​……不​好，​有​埋伏！
-
-
-----
-`EVENT_DEADRAT_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -432,30 +152,6 @@ English: {catname} pokes at the body... It wasn't dead! The rat jumps up and bit
 
 
 ----
-`EVENT_DEADRAT_REW13_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW13_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADRAT_REW13_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADCAT_NAME`
 
 English: Dead Cat
@@ -472,59 +168,11 @@ English: {catname} finds a deceased cat, its body sprawled out in contortions fr
 
 
 ----
-`EVENT_DEADCAT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADCAT_REW1`
 
 English: The corpse is fresh. {catname} devours it, not complaining about a good meal.
 
 简体中文: 尸体​还​很​新鲜。​{catname}​吃​了​起来，​送​上门​的​美餐，​没​什么​可挑​的。
-
-
-----
-`EVENT_DEADCAT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -536,59 +184,11 @@ English: {catname} ravenously consumes the dead cat while the rest of the party 
 
 
 ----
-`EVENT_DEADCAT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADCAT_REW3`
 
 English: A gang of cats walks in on {catname}, {his} mouth still full of fur and whiskers.They beat up the party for desecrating the dead!
 
 简体中文: 这​时​有​群​猫​正​好​路过，​看见​{catname}​嘴里​还​没​咽下​的​皮毛​和​胡须。他们​把​小队​痛揍​了​一顿，​谁​让​这​帮​猫亵渎​尸体！
-
-
-----
-`EVENT_DEADCAT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -600,59 +200,11 @@ English: Assuming {catname} will stay clear of the corpse, the cats look back in
 
 
 ----
-`EVENT_DEADCAT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADCAT_REW5`
 
 English: {catname} digs through the dead cat's pockets and finds some catnip!
 
 简体中文: {catname}​翻​了​翻​死猫​的​口袋，​发现​了​点猫​薄荷！
-
-
-----
-`EVENT_DEADCAT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -664,59 +216,11 @@ English: After closer examination, {catname} discovers it was just sleeping!Who 
 
 
 ----
-`EVENT_DEADCAT_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADCAT_REW7`
 
 English: {catname} checks for a pulse on the cat with {his} paw...It wasn't dead! Rudely startled from a deep slumber, the cat scratches and bites at the cats!
 
 简体中文: {catname}​伸出​爪子，​摸​了​摸​那​只猫​的​脉搏​……那​猫​没​死！​它​睡得​正香，​被​突然​弄醒​了，​气得​又​抓​又​咬，​狠狠​教训​了​这​帮​猫！
-
-
-----
-`EVENT_DEADCAT_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -728,59 +232,11 @@ English: After sniffing the cat, {catname} realizes that he might have known it.
 
 
 ----
-`EVENT_DEADCAT_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADCAT_REW9`
 
 English: {catname} reaches beneath the cat and finds something!
 
 简体中文: {catname}​把​爪子​伸到​那猫​下面，​摸到​了​什么​东西！
-
-
-----
-`EVENT_DEADCAT_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -792,59 +248,11 @@ English: This cat has been dead for a while... it won't be needing that fur anym
 
 
 ----
-`EVENT_DEADCAT_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADCAT_REW11`
 
 English: {catname} turns over the body. The body is infested with maggots!The maggots spill out everywhere!
 
 简体中文: {catname}​把​猫翻​了​过来，​发现​下面​都​是​蛆！那些​蛆撒​得到​处​都​是​！
-
-
-----
-`EVENT_DEADCAT_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW11_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -856,59 +264,11 @@ English: {catname} turns over the body...It was a trick! The cat snatches someth
 
 
 ----
-`EVENT_DEADCAT_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW12_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADCAT_REW13`
 
 English: {catname} turns over the body only to see {his} own face staring back at {him}!{catname}'s hair stands up on end as a chill goes down {his} spine...
 
 简体中文: {catname}​把​猫翻​了​过来，​发现​它​的​脸​跟​自己​长​得​一​模​一样，​正​盯​着​自己！{catname}​毛​都​炸​起来​了，​脊​背止​不​住​地​发凉​……
-
-
-----
-`EVENT_DEADCAT_REW13_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW13_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADCAT_REW13_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -928,59 +288,11 @@ English: Bones from some long-dead creature lie piled on the ground in front of 
 
 
 ----
-`EVENT_BONEPILE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BONEPILE_REW1`
 
 English: {catname} rummages through the bones, looking for anything useful...
 
 简体中文: {catname}​在​那堆​骨头​里​翻​来​翻去，​想​找点​能​用​的​东西​……
-
-
-----
-`EVENT_BONEPILE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -992,59 +304,11 @@ English: {catname} sifts through the pile of bones, hunting for something useful
 
 
 ----
-`EVENT_BONEPILE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BONEPILE_REW3`
 
 English: {catname} approaches the bones, reaching out to touch them...Rattling and clicking, the bones reassemble into a skeletal monster!
 
 简体中文: {catname}​凑​到​旁边，​伸爪​想​摸​一​摸​……结果​那堆​骨头​咔​啦​咔​啦动​了​起来，​最后​变成​了​一​个​骷髅​怪！
-
-
-----
-`EVENT_BONEPILE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1056,59 +320,11 @@ English: {catname} sees something staring back at {him} from inside the skull's 
 
 
 ----
-`EVENT_BONEPILE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BONEPILE_REW5`
 
 English: {catname} cracks open the bones, exposing the moist, red and juicy marrow within.
 
 简体中文: {catname}​敲开​了​骨头，​里面​露出​了​红润​诱人​的​骨髓。
-
-
-----
-`EVENT_BONEPILE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1120,59 +336,11 @@ English: {catname} trips and lands among the sharp, jagged bones.
 
 
 ----
-`EVENT_BONEPILE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BONEPILE_REW7`
 
 English: {catname} tries to break a particularly large bone, but it snaps back on {him}, breaking {his} arm!
 
 简体中文: {catname}​看到​一​根​骨头​特别​粗，​想​把​它​掰断，​谁​知道​用力​太猛，​骨头弹​了​回来，​伤​了​{his}​胳膊！
-
-
-----
-`EVENT_BONEPILE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1184,30 +352,6 @@ English: {catname} assembles some of the bones into makeshift equipment!
 
 
 ----
-`EVENT_BONEPILE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BONEPILE_REW9`
 
 English: An ominous noise comes from the bones as wind passes through them…{catname} hears a terrible cracking sound as {his} leg snaps in half!
@@ -1216,59 +360,11 @@ English: An ominous noise comes from the bones as wind passes through them…{ca
 
 
 ----
-`EVENT_BONEPILE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BONEPILE_REW10`
 
 English: {catname} contorts as {his} bones vibrate painfully within {his} body...Multiple bones shatter, and {catname} collapses to the ground, screaming in agony!
 
 简体中文: {catname}​的​骨头​震​了​起来，​痛得​扭动​起来​……好​几​根​骨头​当场​碎裂，​{catname}​惨叫​着​瘫在​了​地​上！
-
-
-----
-`EVENT_BONEPILE_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BONEPILE_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1288,30 +384,6 @@ English: {catname} finds a grotesque mound of guts heaped into a large pile...Wh
 
 
 ----
-`EVENT_GUTPILE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GUTPILE_REW1`
 
 English: The whole party joins in on the feast! The guts taste tangy, but they go down easily.Sometime later the cats feel a bit ill…The cats are poisoned!
@@ -1328,30 +400,6 @@ English: {catname} wolfs down a particularly delicious and fatty liver!
 
 
 ----
-`EVENT_GUTPILE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GUTPILE_REW3`
 
 English: {catname} gobbles up the guts, but {he} can't get the taste of rotting, undigested food out of {his} mouth...
@@ -1360,51 +408,11 @@ English: {catname} gobbles up the guts, but {he} can't get the taste of rotting,
 
 
 ----
-`EVENT_GUTPILE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GUTPILE_REW4`
 
 English: As {catname} slurps down the slimy guts, {he} feels something wriggling in {his} throat...
 
 简体中文: {catname}​正​大口​吸溜​着​滑腻​的​内脏，​突然​感觉​喉咙里​有​什么​东西​在​蠕动​……
-
-
-----
-`EVENT_GUTPILE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1424,51 +432,11 @@ English: As {catname} pulls apart the large intestine, money spills out onto the
 
 
 ----
-`EVENT_GUTPILE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GUTPILE_REW6`
 
 English: {catname} riffles through the sticky guts. {He} thinks they look stylish!
 
 简体中文: {catname}​拨开​了​黏糊糊​的​内脏。​{He}​觉得​这些​东西​看​起来​特别​酷！
-
-
-----
-`EVENT_GUTPILE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1488,59 +456,11 @@ English: When {catname} disturbs the pile, a swarm of flies rises up to protect 
 
 
 ----
-`EVENT_GUTPILE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GUTPILE_REW8`
 
 English: A strange bug leaps from the pile and burrows its way deep into {catname}'s belly button!
 
 简体中文: 内脏​里​边蹦​出来​一​只​怪​虫，​钻进​了​{catname}​的​肚脐​眼！
-
-
-----
-`EVENT_GUTPILE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1552,59 +472,11 @@ English: {catname} looks around in the pile of guts and finds some edible scraps
 
 
 ----
-`EVENT_GUTPILE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GUTPILE_REW10`
 
 English: {catname} notices that a stomach in the pile looks particularly bloated and tears it open...It's full of undigested food!
 
 简体中文: {catname}​注意​到​有​个​胃​胀​得​特别​大，​走上​去​一​把​撕开​……发现​里面​全​是​没消化​的​食物！
-
-
-----
-`EVENT_GUTPILE_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1616,51 +488,11 @@ English: {catname} and the cats eat some of the organs, but they are rotten and 
 
 
 ----
-`EVENT_GUTPILE_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GUTPILE_REW12`
 
 English: {catname} discovers something amazing hidden among the guts...A small doodie! {He} hides {his} findings from the party. Such a precious turd will no doubt cause jealousy!
 
 简体中文: {catname}​在​内脏​堆里​发现​了​不得​了​的​东西​……一​小​坨便​便！​{He}​把​战利品藏​了​起来。​这么​珍贵​的​屎，​别​的​猫看​见​会​眼红​的​！
-
-
-----
-`EVENT_GUTPILE_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GUTPILE_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1688,51 +520,11 @@ English: {catname} finds a severed head lying on the ground. Its unblinking eye 
 
 
 ----
-`EVENT_SEVEREDHEAD_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEVEREDHEAD_REW1`
 
 English: The head whispers something to {catname} as {he} gets close, but {catname} can't make out what it's saying.
 
 简体中文: {catname}​凑近​以后，​听见​那个​脑袋​对​自己​低声说​了​点​什么，​可​{he}​听​不清。
-
-
-----
-`EVENT_SEVEREDHEAD_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1752,59 +544,11 @@ English: {catname} finds a small boil on the back of the head. Pushing the boil 
 
 
 ----
-`EVENT_SEVEREDHEAD_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEVEREDHEAD_REW3`
 
 English: A chill runs up {catname}'s spine as the head tells {him} a secret. {He} will no doubt take this to the grave.
 
 简体中文: 脑​袋​告诉​了​{catname}​一​个​秘密，​听得​{He}​脊背​一​阵​发凉。​{He}​肯定​到​死​也​不​会​说​出来。
-
-
-----
-`EVENT_SEVEREDHEAD_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1816,51 +560,11 @@ English: The head screams, and its eye rolls back into its head!{catname}'s brai
 
 
 ----
-`EVENT_SEVEREDHEAD_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEVEREDHEAD_REW5`
 
 English: {catname} attempts to attack the fleshy head, but stops short when {he} hears it start to whimper. A single tear drops from its quivering eyeball.
 
 简体中文: {catname}​正​想​给​这​颗​肉乎乎​的​脑袋​来​两​爪子，​就​听见​它​抽抽搭搭​起来，​连忙​收起​爪子。​扑闪​扑闪​的​眼睛​流下​了​一​滴​眼泪。
-
-
-----
-`EVENT_SEVEREDHEAD_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1880,59 +584,11 @@ English: The head weeps as {catname} tears it apart with all of {his} might.A si
 
 
 ----
-`EVENT_SEVEREDHEAD_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEVEREDHEAD_REW7`
 
 English: {catname}'s paw snags on the large head's tooth, tearing {his} flesh. The head seems to smile as {catname} bleeds profusely.
 
 简体中文: {catname}​的​爪子​被​大脑袋​的​钩住，​剐掉​了​块肉。​{catname}​血流​不止，​那​脑​袋好​像​露出​了​微笑。
-
-
-----
-`EVENT_SEVEREDHEAD_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1944,30 +600,6 @@ English: The head's mouth opens impossibly wide as {catname} moves in to attack.
 
 
 ----
-`EVENT_SEVEREDHEAD_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEVEREDHEAD_REW9`
 
 English: {catname} bites into the head. It tastes bland and unsatisfying.
@@ -1976,51 +608,11 @@ English: {catname} bites into the head. It tastes bland and unsatisfying.
 
 
 ----
-`EVENT_SEVEREDHEAD_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEVEREDHEAD_REW10`
 
 English: {catname} bites through the skull of the strange head, tasting its salty brains…{He} feels invigorated!
 
 简体中文: {catname}​咬穿​了​古怪​脑袋​的​头骨，​尝到​了​咸咸​的​脑浆​……{He}​感觉​精神​振奋​了！
-
-
-----
-`EVENT_SEVEREDHEAD_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW10_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2040,51 +632,11 @@ English: As {catname} gets close, the head shoots something from its eye socket 
 
 
 ----
-`EVENT_SEVEREDHEAD_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEVEREDHEAD_REW12`
 
 English: {catname} stops short as a guttural gurgling begins to resonate from the bottom half of the head.{catname}'s stomach churns, and {he} begins to vomit profusely.
 
 简体中文: {catname}​听见​脑袋​的​下半​部分​发出​低沉​的​咯咯声，​突然​停​了​下来。{catname}​胃里​开始​翻江倒海，​狂吐​不止。
-
-
-----
-`EVENT_SEVEREDHEAD_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEVEREDHEAD_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2112,59 +664,11 @@ English: {catname} finds a giant pile of cat pelts... How terrible!
 
 
 ----
-`EVENT_PILEOFCATPELTS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFCATPELTS_REW1`
 
 English: Among the skinned cats, {catname} discovers a variety of useful stuff.
 
 简体中文: {catname}​翻​了​翻​这些​没有​肉​和​骨头​的​猫，​发现​了​几样​有​用​的​东西。
-
-
-----
-`EVENT_PILEOFCATPELTS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2176,30 +680,6 @@ English: {catname} dons one of the pelts, and wears it fiercely!
 
 
 ----
-`EVENT_PILEOFCATPELTS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFCATPELTS_REW3`
 
 English: {catname} digs through the pile of cat pelts, but only ends up with dried blood and maggots stuck in {his} paws...This was a mistake!
@@ -2208,51 +688,11 @@ English: {catname} digs through the pile of cat pelts, but only ends up with dri
 
 
 ----
-`EVENT_PILEOFCATPELTS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFCATPELTS_REW4`
 
 English: As {catname} looks closely, {he} recognizes some of the faces on these pelts…{catname} is holding the skins of {his} grandparents! Who did this!?
 
 简体中文: {catname}​仔细​看​了​看，​认出​了​几​只​猫​……{catname}​爪子​里​的​居然​是​自己​爷爷​奶奶​的​皮！​这​是​谁​干​的？！
-
-
-----
-`EVENT_PILEOFCATPELTS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2272,59 +712,11 @@ English: Among the skinned cats, {catname} discovers a variety of useful stuff.
 
 
 ----
-`EVENT_PILEOFCATPELTS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFCATPELTS_REW6`
 
 English: {catname} thinks the pelts would make a great outfit!
 
 简体中文: {catname}​觉得​这些​皮套​在​身上​肯定​不​错！
-
-
-----
-`EVENT_PILEOFCATPELTS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2336,51 +728,11 @@ English: The pile is riddled with maggots. They burrow into {catname}'s skin!
 
 
 ----
-`EVENT_PILEOFCATPELTS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFCATPELTS_REW8`
 
 English: {catname} notices the faces on the pelts are moving. {He} leans closer to hear what they are whispering...[i]HELP US!![/i]
 
 简体中文: {catname}​发现​猫皮​上​的​脸​在​动。​{He}​凑近​了​一​点，​想​听听​这些​皮​在​嘀咕​什么​……“​救救​我们​！！​”
-
-
-----
-`EVENT_PILEOFCATPELTS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2400,59 +752,11 @@ English: {catname} digs around in the pile and finds some useful stuff.
 
 
 ----
-`EVENT_PILEOFCATPELTS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFCATPELTS_REW10`
 
 English: {catname} tears apart one of the better pelts and fashions it into something {he} can wear!
 
 简体中文: {catname}​挑出​一​张​还​算​不错​的​皮，​把​它​做成​了​件​自己​能​穿​的​东西！
-
-
-----
-`EVENT_PILEOFCATPELTS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2464,59 +768,11 @@ English: Ripping apart the cat skins, {catname} becomes covered in fleas!
 
 
 ----
-`EVENT_PILEOFCATPELTS_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFCATPELTS_REW12`
 
 English: {catname} notices something odd about the pelts…They seem to be letting out faint screams each time {catname} hits them…
 
 简体中文: {catname}​发现​这些​猫皮​不​太​对​劲​……{catname}​只要​砸猫皮，​就​能​隐约​听见​惨叫​的​声音​……
-
-
-----
-`EVENT_PILEOFCATPELTS_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFCATPELTS_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2536,30 +792,6 @@ English: There is a mysterious stain on the ground here...{catname} wonders what
 
 
 ----
-`EVENT_MYSTERIOUSSTAIN_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSSTAIN_REW1`
 
 English: {catname} licks the strange surface...It tastes sweet, with lumps of brain matter hiding beneath the dried blood. Delicious!{catname} feels a surge of energy for the next battle!
@@ -2568,51 +800,11 @@ English: {catname} licks the strange surface...It tastes sweet, with lumps of br
 
 
 ----
-`EVENT_MYSTERIOUSSTAIN_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSSTAIN_REW2`
 
 English: The stain on the ground tastes funny, but {catname} keeps licking it, swallowing flakes of dried blood and hair.When {he} is done licking it clean, {catname} feels a strange sensation grip {him} as {his} body mutates!
 
 简体中文: 那​滩​东西​味道​怪怪​的，​可​{catname}​还​是​舔​了​又​舔，​把​干血碎​屑混​着​毛​发全​部​吞进​了​肚子。{he}​刚​把​污渍舔​干净，​就​感觉​一​股​异样​席卷​而来，​然后​身体​就​开始​突变​了！
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2632,51 +824,11 @@ English: {catname} drags {his} tongue over the ground, tearing up dry flakes of 
 
 
 ----
-`EVENT_MYSTERIOUSSTAIN_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSSTAIN_REW4`
 
 English: Dried blood and hairs from the stain make {catname}'s stomach turn as {he} digests the rough surface, giving {him} cramps!
 
 简体中文: 污渍​的​干血​和​毛发​太​硬，​不​好​消化，​{catname}​觉得​有点​反胃，​肚子​开始​痉挛​了！
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2696,30 +848,6 @@ English: {catname} opts to not place {his} soft tongue on the new surface. Who k
 
 
 ----
-`EVENT_MYSTERIOUSSTAIN_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTAIN_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSHAPEDHOLE_NAME`
 
 English: Cat-Shaped Hole
@@ -2736,59 +864,11 @@ English: {catname} finds a cat-shaped hole in the wall. It looks like it was mad
 
 
 ----
-`EVENT_CATSHAPEDHOLE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSHAPEDHOLE_REW1`
 
 English: {catname} tries {his} best, but doesn't fit in the hole.
 
 简体中文: {catname}​用​了​全力，​也​没​能​把​自己​塞进去。
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2800,59 +880,11 @@ English: {catname} fits perfectly into the hole. {He} slides in deeper and deepe
 
 
 ----
-`EVENT_CATSHAPEDHOLE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSHAPEDHOLE_REW3`
 
 English: {catname} is too fat to fit into the hole and the party mocks {him}!
 
 简体中文: {catname}​太​胖​了，​根本​钻​不​进去，​还​被​队​友​嘲笑​了！
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2864,59 +896,11 @@ English: {catname} disappears deep into the hole!The party calls after {him}, bu
 
 
 ----
-`EVENT_CATSHAPEDHOLE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSHAPEDHOLE_REW5`
 
 English: With great effort, {catname} resists the urge to get into the strange hole.
 
 简体中文: {catname}​费​了​好​大劲，​才​忍住​没​钻进​那​个​怪洞。
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2928,59 +912,11 @@ English: The hole fits {catname} like a glove and {he} slides deep into it, fadi
 
 
 ----
-`EVENT_CATSHAPEDHOLE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSHAPEDHOLE_REW7`
 
 English: {catname} manages to resist the urge to climb into the hole.The perfect hole, crafted just for {him}, plagues {his} thoughts, whispering in the deep recesses of {his} mind... compelling {catname} to return!
 
 简体中文: {catname}​强​忍住​了​爬进去​的​冲动。洞口​大​小​正好，​像​专​给​{him}​挖​的​一样。​那个​洞​就​这样​在​{his}​脑子​里扎​了​根，​在​{him}​意识​深处​不​停低​语​……​召唤​{him}​回​去！
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2992,59 +928,11 @@ English: Without hesitating, {catname} enters the strange hole. {He} slides in d
 
 
 ----
-`EVENT_CATSHAPEDHOLE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSHAPEDHOLE_REW9`
 
 English: {catname} tries to enter the hole, but the other cats pull {him} to safety before {he} can go in.
 
 简体中文: {catname}​想​钻进去，​其他​猫硬生生​把​{him}​从​洞口​拖到​了​安全​地带。
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3056,51 +944,11 @@ English: {catname} slides deftly into the hole. It fits {him} perfectly, as if c
 
 
 ----
-`EVENT_CATSHAPEDHOLE_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSHAPEDHOLE_REW11`
 
 English: {catname} tries to leap into the hole, but {his} body does not fit, and {he} is bashed against the wall...
 
 简体中文: {catname}​想​跳​进洞​里，​可​洞口​太​小，​{he}​根本​钻​不​进去，​直接​撞​在​了​墙​上​……
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW11_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3117,22 +965,6 @@ English: {catname} tries to leap into the hole, but their body does not fit, and
 English: {catname} leaps into the hole, {his} body sliding perfectly deeper and deeper in until {he} is gone from sight...The party wishes they had tried to stop {catname}. The cats wonder if they will ever see {him} again...
 
 简体中文: {catname}​一下​跳进​了​洞里，​洞​的​大小​正​合适，​{he}​越​滑​越​深，​直到​彻底​消失​不见​了​……队友​都​后​悔​没​拦住​{catname}​。​不​知道​以后​还​能​不​能​再​见​到​{him}……
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSHAPEDHOLE_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3160,59 +992,11 @@ English: An imposingly tall fence blocks the way forward in front of {catname}!W
 
 
 ----
-`EVENT_TALLFENCE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLFENCE_REW1`
 
 English: With a running jump, {catname} leaps up and over the fence, ambushing the occupants on the other side!
 
 简体中文: {catname}​助​跑​起跳，​越过​了​栅栏，​打​了​里边​那些​家伙​一​个​措手​不​及！
-
-
-----
-`EVENT_TALLFENCE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3224,51 +1008,11 @@ English: {catname} deftly climbs over the tall fence and looks around on the oth
 
 
 ----
-`EVENT_TALLFENCE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLFENCE_REW3`
 
 English: {catname} tries to leap over the fence, but doesn't quite make it. {He} smashes into the wooden boards and tumbles down to the ground!
 
 简体中文: {catname}​想​跳​过去，​可​惜差​了​一​点点。​{He}​砰​地撞​上​木板，​摔在​了​地​上！
-
-
-----
-`EVENT_TALLFENCE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3288,59 +1032,11 @@ English: {catname} tries to climb the fence, but one of the boards snaps halfway
 
 
 ----
-`EVENT_TALLFENCE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLFENCE_REW5`
 
 English: {catname} smashes a hole in the fence and leaps through, ambushing the surprised occupants on the other side!
 
 简体中文: {catname}​在​栅栏​上​砸​出​个​洞，​跳起来​钻​了​过去，​把​那边​的​家伙​打​了​个​措手​不​及！
-
-
-----
-`EVENT_TALLFENCE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3352,30 +1048,6 @@ English: {catname} pries apart the rotting wood of the fence and makes a path th
 
 
 ----
-`EVENT_TALLFENCE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLFENCE_REW7`
 
 English: {catname} tears through the wooden fence, but the old timber splinters and digs into {his} soft paws!
@@ -3384,59 +1056,11 @@ English: {catname} tears through the wooden fence, but the old timber splinters 
 
 
 ----
-`EVENT_TALLFENCE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLFENCE_REW8`
 
 English: {catname} ignores the fence and finds another way around.
 
 简体中文: {catname}​直接​转身，​找​了​条别​的​路绕​过去​了。
-
-
-----
-`EVENT_TALLFENCE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLFENCE_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3456,30 +1080,6 @@ English: {catname} discovers an old window.A shiny lattice of cracks spreads acr
 
 
 ----
-`EVENT_CLOSEDWINDOW_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLOSEDWINDOW_REW1`
 
 English: {catname} picks up a nearby rock and throws it through the window!Stepping over the shards of broken glass, {catname} finds an alternate route to the next battle, allowing the cats to ambush!
@@ -3488,51 +1088,11 @@ English: {catname} picks up a nearby rock and throws it through the window!Stepp
 
 
 ----
-`EVENT_CLOSEDWINDOW_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLOSEDWINDOW_REW2`
 
 English: {catname} smashes in the window with {his} paw, sending fragments of glass flying into the interior.{He} looks through the hole and sees something interesting within reach!
 
 简体中文: {catname}​直接​用​爪子​把​窗户​砸​了​个洞，​玻璃​碎片​飞进​了​屋。{He}​透​过​破洞​看到​里边​有​个​有​意思​的​东西，​伸爪子​就​能够​到！
-
-
-----
-`EVENT_CLOSEDWINDOW_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3552,51 +1112,11 @@ English: {catname} punches the glass with {his} paw!The window shatters and tiny
 
 
 ----
-`EVENT_CLOSEDWINDOW_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLOSEDWINDOW_REW4`
 
 English: {catname} closes {his} eyes and tries to leap through the window!The fragile pane shatters and glass embeds itself in {catname}'s face. {He} lets out a terrible yelp of pain!
 
 简体中文: {catname}​闭​上​眼睛，​硬​着​头​皮钻​了​过去！玻璃​哗​地​碎开，​{catname}​脸​上嵌​了​不少​碎​玻璃。​{He}​痛​得叫​了​出来！
-
-
-----
-`EVENT_CLOSEDWINDOW_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3616,22 +1136,6 @@ English: {catname} examines the window, finds a latch, and pulls the window open
 
 
 ----
-`EVENT_CLOSEDWINDOW_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLOSEDWINDOW_REW5_N`
 
 English: {catname} examines the window, finds a latch, and pulls the window open!They jump into the room and discover a stealthy route to the next battle!
@@ -3648,51 +1152,11 @@ English: Even without an exterior latch, {catname} deftly slides {his} paw under
 
 
 ----
-`EVENT_CLOSEDWINDOW_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLOSEDWINDOW_REW7`
 
 English: {catname} stares at the window and sees another cat staring back at {him}! {He} growls, making an imposing face, and the cat in the window scowls back!The evil-looking cat matches {catname}'s every move with terrifying speed and ferocity, and {he} flees in terror!
 
 简体中文: {catname}​盯​着​窗户，​看到​有​只猫​正​盯​着​自己！​{He}​龇牙咧嘴​摆​出凶相，​那​只​也​立刻阴​着​脸回​瞪！不​管​{catname}​摆​出​什么​样子，​那​只​凶猫​都​会​立刻​回应，​又​狠​又​快。​{he}​被​吓得​不轻，​只​能​落荒​而​逃！
-
-
-----
-`EVENT_CLOSEDWINDOW_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3712,30 +1176,6 @@ English: All that broken glass looks dangerous!{catname} ignores the window and 
 
 
 ----
-`EVENT_CLOSEDWINDOW_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOSEDWINDOW_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BAITEDMOUSETRAP_NAME`
 
 English: Baited Mouse Trap
@@ -3752,59 +1192,11 @@ English: {catname} finds a mousetrap with a tasty looking fish on it. What shoul
 
 
 ----
-`EVENT_BAITEDMOUSETRAP_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BAITEDMOUSETRAP_REW1`
 
 English: {catname} doesn't see any way of safely getting the fish without triggering the trap and opts to leave it alone.
 
 简体中文: {catname}​想​不​出​什么​办法​能​拿到​鱼​还​不​触​发机关，​于是​决定​还是​不​碰​它​了。
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3816,59 +1208,11 @@ English: {catname} cleverly figures out how to remove the bait without triggerin
 
 
 ----
-`EVENT_BAITEDMOUSETRAP_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BAITEDMOUSETRAP_REW3`
 
 English: {catname} tries to quickly swipe off the bait before the trap can trigger and isn't quick enough!{catname} howls in pain as the metal bruises {his} paw!
 
 简体中文: {catname}​想​在​机关弹起​前​把​鱼飞​快​扒走，​可​惜动作​不​够​快！{his}​爪子​被​金属​夹杆​压住​了，​疼得​{catname}​嗷嗷直​叫！
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3880,59 +1224,11 @@ English: {catname} tries to disarm the mousetrap but accidentally trips it and t
 
 
 ----
-`EVENT_BAITEDMOUSETRAP_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BAITEDMOUSETRAP_REW5`
 
 English: {catname} decides it's best not to mess with it. It is by a trap after all!
 
 简体中文: {catname}​觉得​还​是​别碰​它​为妙，​怎么​说​它​也​是​个​捕兽夹​啊！
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3944,59 +1240,11 @@ English: Trying to show off, {catname} leaps over the trap! It snaps shut!
 
 
 ----
-`EVENT_BAITEDMOUSETRAP_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BAITEDMOUSETRAP_REW7`
 
 English: {catname} attempts to run past the trap as fast as possible, but it slams shut on {him}!
 
 简体中文: {catname}​想​以​最​快​速度​冲​过去，​可夹​杆​啪​地​一下​把​{him}​夹住​了！
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAITEDMOUSETRAP_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4016,30 +1264,6 @@ English: {catname} stumbles upon a cat party! What should {he} do?
 
 
 ----
-`EVENT_CATSINHEAT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSINHEAT_REW1`
 
 English: {catname} slowly backs away, hoping to not draw any unwanted attention!
@@ -4048,59 +1272,11 @@ English: {catname} slowly backs away, hoping to not draw any unwanted attention!
 
 
 ----
-`EVENT_CATSINHEAT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSINHEAT_REW2`
 
 English: The cats notice {catname} trying to sneak away and are offended {catname} did not at least say hello!They lash out and attack the party!
 
 简体中文: 那些​猫​发现​{catname}​想溜，​顿​时​不​高兴​了​——{catname}​来​了​居然​连招呼​都​不​打！它们​恼羞​成怒，​直接​开​打！
-
-
-----
-`EVENT_CATSINHEAT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4120,51 +1296,11 @@ English: {catname} joins in on the fun and is welcomed into the fray!As {catname
 
 
 ----
-`EVENT_CATSINHEAT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSINHEAT_REW5`
 
 English: {catname}'s primal urges overcome {his} better judgment and {he} joins in on the fun! What could go wrong?
 
 简体中文: {catname}​的​原始​冲动​战胜​了​理智，​于是​加入​了​派​对！​这样​能​有​什么​问题​呢？
-
-
-----
-`EVENT_CATSINHEAT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4184,59 +1320,11 @@ English: {catname} can't shake the feeling that {he} may have just kissed {his} 
 
 
 ----
-`EVENT_CATSINHEAT_ALT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_ALT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_ALT_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSINHEAT_ALT_REW5_B`
 
 English: The worst possible outcome has been realized...{catname} has just became {his} own great, great, grandparent!{catname}'s body is ravaged with birth defects as the time paradox catches up to {him}!
 
 简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_ALT_REW5_B_M`
-
-English: —
-
-简体中文: 最​糟糕​的​情况​发生​了​……{catname}​变成​了​{his}​自己​的​曾​曾​祖父！时间​悖论​追上​了​{catname}​，​先天​缺陷​把​{him}​的​身体​折​腾​得​残破​不​堪！
-
-
-----
-`EVENT_CATSINHEAT_ALT_REW5_B_F`
-
-English: —
-
-简体中文: 最​糟糕​的​情况​发生​了​……{catname}​变成​了​{his}​自己​的​曾​曾​外祖母！时间​悖论​追上​了​{catname}​，​先天​缺陷​把​{him}​的​身体​折​腾​得​残破​不​堪！
-
-
-----
-`EVENT_CATSINHEAT_ALT_REW5_B_N`
-
-English: —
-
-简体中文: 最​糟糕​的​情况​发生​了​……{catname}​变成​了​{his}​自己​的​曾​曾​祖辈！时间​悖论​追上​了​{catname}​，​先天​缺陷​把​{him}​的​身体​折​腾​得​残破​不​堪！
 
 
 ----
@@ -4248,59 +1336,11 @@ English: {catname} strikes left and right, sending the cats scattering in every 
 
 
 ----
-`EVENT_CATSINHEAT_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSINHEAT_REW7`
 
 English: {catname} leaps into the room and viciously attacks the cats, striking them down with {his} claws in a furious rage!When the bloodbath is over, {catname} is the only one still standing.
 
 简体中文: {catname}​冲进​房间，​凶狠​地​挥​着​爪子，​狠狠​攻击​那​群猫，​把​它们​一​个​个击倒​在​地！血腥屠杀​结束，​房间​里​只​剩​{catname}​还​站​着。
-
-
-----
-`EVENT_CATSINHEAT_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4312,30 +1352,6 @@ English: The cats seemed harmless but when {catname} randomly attacks, they turn
 
 
 ----
-`EVENT_CATSINHEAT_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSINHEAT_REW9`
 
 English: {catname} tries to take the cats by surprise but is quickly outnumbered and the cats mercilessly subdue {catname}!
@@ -4344,59 +1360,11 @@ English: {catname} tries to take the cats by surprise but is quickly outnumbered
 
 
 ----
-`EVENT_CATSINHEAT_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATSINHEAT_ALT_REW9`
 
 English: The party realizes in horror that {catname} has just slain {his} own grandfather!{catname} feels {his} existence fading from reality...
 
 简体中文: 小队​成员​惊恐地​发现：​{catname}​刚刚​杀死​的​竟​是​{his}​亲​祖父！{catname}​感觉​自己​正在​一点点消失​……
-
-
-----
-`EVENT_CATSINHEAT_ALT_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_ALT_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATSINHEAT_ALT_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4416,59 +1384,11 @@ English: {catname} stumbles upon a dark hole. Numerous eyes peer out from the da
 
 
 ----
-`EVENT_WATCHINGEYEBALLS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGEYEBALLS_REW1`
 
 English: {catname} carefully sneaks by the wall and nothing appears to happen.
 
 简体中文: {catname}​贴​着​墙小心翼翼​地溜​了​过去，​好像​什么​事​都​没​发生。
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4480,51 +1400,11 @@ English: {catname} sneaks by the spooky looking crack, leading the party around 
 
 
 ----
-`EVENT_WATCHINGEYEBALLS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGEYEBALLS_REW3`
 
 English: The eyes glare directly at {catname} as {he} attempts to sneak by...{catname} bolts into a sprint in order to get away as quickly as possible!
 
 简体中文: {catname}​正​打算悄悄溜​过去，​却​发现​那些​眼珠子​直​勾​勾​盯​着​自己​……{catname}​拔腿​就​跑，​只​想​尽快​逃​走！
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4544,30 +1424,6 @@ English: {catname} approaches the crack in the wall, trying to discern what crea
 
 
 ----
-`EVENT_WATCHINGEYEBALLS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGEYEBALLS_REW5`
 
 English: After closer examination, {catname} discovers it was just a trick of the light...The eyes were coins!
@@ -4576,59 +1432,11 @@ English: After closer examination, {catname} discovers it was just a trick of th
 
 
 ----
-`EVENT_WATCHINGEYEBALLS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGEYEBALLS_REW6`
 
 English: {catname} discovers the scary looking eyes were just large coins, glinting in the dim light!
 
 简体中文: {catname}​发现​那些​瘆人​的​“​眼​珠子​”​原来​只​是​几​块​大​硬币，​映​着​微弱​的​光一​闪​一闪​的​！
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4648,22 +1456,6 @@ English: {catname} moves {his} face close to the hole and peers inside...{catnam
 
 
 ----
-`EVENT_WATCHINGEYEBALLS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGEYEBALLS_REW8_N`
 
 English: {catname} moves their face close to the hole and peers inside...{catname} howls in pain as something sharp from within the hole lashes out and stabs their eye!
@@ -4680,59 +1472,11 @@ English: {catname} smashes the eyes into concave lumps of flesh!
 
 
 ----
-`EVENT_WATCHINGEYEBALLS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGEYEBALLS_REW10`
 
 English: {catname} bats at the eyes with lightning fast strikes, dispatching them with ease!
 
 简体中文: {catname}​闪​电般​连挥​几​爪，​轻轻​松松​就​把​那些​眼珠子​解决​了！
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4744,51 +1488,11 @@ English: {catname} moves closely to strike the eyes, but they suddenly flash wit
 
 
 ----
-`EVENT_WATCHINGEYEBALLS_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGEYEBALLS_REW12`
 
 English: {catname} reaches into the dark hole with {his} arm to swat at the eyes, but {he} pokes {himself} in the face on the sharp edges of the hole instead!
 
 简体中文: {catname}​伸出胳膊探进黑​窟窿，​想​去​挠​那些​眼珠子，​结果​因为​洞口​边缘​太​锋利，​把​自己​的​脸给​扎​了！
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGEYEBALLS_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4816,59 +1520,11 @@ English: Dense cobwebs line the walls and ceiling, blocking {catname}'s way forw
 
 
 ----
-`EVENT_SPIDERWEBS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SPIDERWEBS_REW1`
 
 English: {catname} finds a small gap amidst the webs and wriggles {his} way carefully through the sticky maze!
 
 简体中文: {catname}​在​蛛网​中​间​找到​一处​小​空隙，​小心​翼翼​从​这​片​黏糊糊​的​迷宫​里钻​了​过去！
-
-
-----
-`EVENT_SPIDERWEBS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4880,59 +1536,11 @@ English: {catname} attempts to sneak between the webs but gets tangled!
 
 
 ----
-`EVENT_SPIDERWEBS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SPIDERWEBS_REW3`
 
 English: {catname} tries to push through the dense canopy but is caught up in the webs and held fast...From within the sticky maze, {catname} sees a dark shadow moving quickly through the webs toward {him}!
 
 简体中文: {catname}​想​硬​闯过​这​片​密密​麻麻​的​蛛网，​却​被​缠​了​个​结实，​动​都​动​不​了​……{catname}​困​在​黏糊糊​的​迷宫​里，​看见​一​个​黑影，​正顺​着​蜘蛛​网朝​自己​飞快​逼近！
-
-
-----
-`EVENT_SPIDERWEBS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4944,51 +1552,11 @@ English: {catname} successfully claws through the cobwebs and continues onward.
 
 
 ----
-`EVENT_SPIDERWEBS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SPIDERWEBS_REW5`
 
 English: Dismantling the cobwebs as {he} goes, {catname} finds a flea trapped in the webs and rescues it!
 
 简体中文: {catname}​一​边​扯​开蜘蛛​网一​边往​前走，​发现​有​只​跳​蚤​被​困在​上面，​顺手​把​它​救​了​下来！
-
-
-----
-`EVENT_SPIDERWEBS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5008,59 +1576,11 @@ English: {catname} and the cats try to push through, but get tangled in the cobw
 
 
 ----
-`EVENT_SPIDERWEBS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SPIDERWEBS_REW7`
 
 English: While biting through a particularly messy cobweb, {catname} feels a sharp bite on {his} face!{catname} howls as {his} flesh mutates!
 
 简体中文: {catname}​正​用​嘴撕​开眼​前乱糟糟​的​蜘蛛​网，​自己​脸​上​却​被​狠狠咬​了​一口！{catname}​疼​得​嗷嗷​直叫，​身上​开始​发生​了​突变！
-
-
-----
-`EVENT_SPIDERWEBS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPIDERWEBS_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5080,51 +1600,11 @@ English: {catname} comes upon a strange mirror...Although {he} can see {his} ref
 
 
 ----
-`EVENT_STRANGEMIRROR_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEMIRROR_REW1`
 
 English: {catname} stares at {himself} for a few moments, but it appears to just be a normal mirror.
 
 简体中文: {catname}​盯​着​镜子​里​的​自己​看​了​好​一​会​儿，​结果​发现​好​像​真的​只​是​面​普通​的​镜子。
-
-
-----
-`EVENT_STRANGEMIRROR_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5144,22 +1624,6 @@ English: {catname} stares into the mirror...{He} blinks, and suddenly {catname} 
 
 
 ----
-`EVENT_STRANGEMIRROR_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEMIRROR_REW2_N`
 
 English: {catname} stares into the mirror...They blink, and suddenly {catname} and their reflection switch places!
@@ -5176,59 +1640,11 @@ English: The reflection in the mirror begins laughing maniacally!{catname} turns
 
 
 ----
-`EVENT_STRANGEMIRROR_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEMIRROR_REW4`
 
 English: The party watches in horror as {catname}'s reflection crawls out of the mirror and attacks them!
 
 简体中文: 队​伍惊恐地​发现，​镜子​里​的​{catname}​竟然爬​了​出来，​要​攻击​他们​！
-
-
-----
-`EVENT_STRANGEMIRROR_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5240,59 +1656,11 @@ English: {catname} lets out a low hiss while staring at {his} reflection, then l
 
 
 ----
-`EVENT_STRANGEMIRROR_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEMIRROR_REW6`
 
 English: {catname} shatters the fragile reflective pane... Something was hidden behind it!
 
 简体中文: {catname}​一​爪​拍​向​镜子，​镜面​啪​地碎​了​……镜子​后面​竟然​藏​着​东西！
-
-
-----
-`EVENT_STRANGEMIRROR_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5304,30 +1672,6 @@ English: {catname} strikes the mirror with {his} paw, smashing it to smithereens
 
 
 ----
-`EVENT_STRANGEMIRROR_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEMIRROR_REW8`
 
 English: {catname} smashes the mirror to pieces.Suddenly, a dark foreboding settles on {catname}...
@@ -5336,59 +1680,11 @@ English: {catname} smashes the mirror to pieces.Suddenly, a dark foreboding sett
 
 
 ----
-`EVENT_STRANGEMIRROR_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEMIRROR_REW9`
 
 English: Creepy! {catname} is spooked by the mirror and runs off.
 
 简体中文: {catname}​看到​镜子，​吓得​拔腿​就​跑。
-
-
-----
-`EVENT_STRANGEMIRROR_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEMIRROR_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5408,59 +1704,11 @@ English: A door bars the way forward. It looks like it could be locked. What sho
 
 
 ----
-`EVENT_LOCKEDDOOR_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDDOOR_REW1`
 
 English: After fiddling with the handle, {catname} finds a way to open the door!It leads to a small shop!
 
 简体中文: {catname}​捣鼓​了​一​阵门​把​手，​找到​了​开门​的​办法！里面​竟然​是​个​小铺子！
-
-
-----
-`EVENT_LOCKEDDOOR_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5480,30 +1728,6 @@ English: {catname} discovers the door is actually unlocked...Beyond the doorway 
 
 
 ----
-`EVENT_LOCKEDDOOR_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDDOOR_PROMPT2`
 
 English: Rare shop!
@@ -5520,30 +1744,6 @@ English: {catname} tries to pry the door open, but it slams shut on {his} head!
 
 
 ----
-`EVENT_LOCKEDDOOR_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDDOOR_REW4`
 
 English: The door creaks open, but when {catname} approaches the threshold it slams shut, crushing {him}!
@@ -5552,59 +1752,11 @@ English: The door creaks open, but when {catname} approaches the threshold it sl
 
 
 ----
-`EVENT_LOCKEDDOOR_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDDOOR_REW5`
 
 English: {catname} proudly smashes down the door!A startled shopkeeper within the room beyond yells out, [i]Why can't you just use the handle like a normal cat?![/i]Oops!
 
 简体中文: {catname}​得意​地​一​脚​踹碎​了​门板！屋里​的​老板吓​了​一​跳，​吼道：​“​就​不​能​跟​正常​的​猫一样​用门​把​手​吗？！​”哦！
-
-
-----
-`EVENT_LOCKEDDOOR_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5624,30 +1776,6 @@ English: {catname} winds up and slams {his} arm as hard as {he} can into the tou
 
 
 ----
-`EVENT_LOCKEDDOOR_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDDOOR_REW8`
 
 English: The door cracks and splinters when {catname} hits it!The wooden shards slide deep into {catname}'s skin...
@@ -5656,59 +1784,11 @@ English: The door cracks and splinters when {catname} hits it!The wooden shards 
 
 
 ----
-`EVENT_LOCKEDDOOR_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDDOOR_REW9`
 
 English: {catname} ignores the door and continues on.
 
 简体中文: {catname}​无视​这​扇门，​继续​往​前走。
-
-
-----
-`EVENT_LOCKEDDOOR_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDOOR_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5728,59 +1808,11 @@ English: A mob of rats scurry all around, charging at {catname}!
 
 
 ----
-`EVENT_MOBOFRATS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOBOFRATS_REW1`
 
 English: {catname} hisses and strikes a terrifying pose, ready to strike!The rats scurry away in fright, terrified by the prospect of being attacked by such a fearsome creature as {catname}!
 
 简体中文: {catname}​哈​着​气，​摆出​一​副不​好惹​的​架势，​随时​准备​扑上​去！老鼠​吓得​一哄​而散。​{catname}​一​看​就​很​凶，​它们​留下来​肯定​只​有​挨打​的​份！
-
-
-----
-`EVENT_MOBOFRATS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5792,59 +1824,11 @@ English: {catname} strikes at the rats, laying into them with {his} claws!Severa
 
 
 ----
-`EVENT_MOBOFRATS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOBOFRATS_REW3`
 
 English: {catname} holds {his} own against the rats and manages to escape with numerous bite wounds...
 
 简体中文: {catname}​咬牙顶​住​鼠群​的​围攻，​浑身​被​咬出​一​道道​血印，​好​不​容易​才​杀出​一​条路，​逃​了​出来​……
-
-
-----
-`EVENT_MOBOFRATS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5856,59 +1840,11 @@ English: The rats bite {catname} all over, and {he} retreats, beaten, to the saf
 
 
 ----
-`EVENT_MOBOFRATS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOBOFRATS_REW5`
 
 English: {catname} impresses the rats with fierce poses, and one of them decides to tag along as a friend!
 
 简体中文: {catname}​摆出​凶狠​的​架势，​镇住​了​老鼠，​有​一​只​居然​被​唬得​心生​崇拜，​决定​当​{catname}​的​跟班！
-
-
-----
-`EVENT_MOBOFRATS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5920,59 +1856,11 @@ English: {catname} pretends to be a big furry rat, and they play along! {catname
 
 
 ----
-`EVENT_MOBOFRATS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOBOFRATS_REW7`
 
 English: {catname} tries to convince the rats to leave {him} alone, but they attack instead!
 
 简体中文: {catname}​想​劝​老​鼠别来​招惹​自己，​可​它们​还是​冲​了​过来！
-
-
-----
-`EVENT_MOBOFRATS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5984,59 +1872,11 @@ English: {catname} tries in vain to scare away the rats, but the rats tear into 
 
 
 ----
-`EVENT_MOBOFRATS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOBOFRATS_REW9`
 
 English: {catname} darts away stealthily before the rats can react!
 
 简体中文: {catname}​趁​老鼠​还​没​反应​过来，​悄悄​溜走​了！
-
-
-----
-`EVENT_MOBOFRATS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6048,59 +1888,11 @@ English: {catname} tries to sneak away, but the rats pursue {him}, biting and te
 
 
 ----
-`EVENT_MOBOFRATS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOBOFRATS_REW11`
 
 English: {catname}'s attempts to evade the rats only leave {him} vulnerable to dozens of their little gnawing teeth!
 
 简体中文: {catname}​想​躲开​这​群​老鼠，​结果​成​了​那些​小尖牙​的​活靶子。
-
-
-----
-`EVENT_MOBOFRATS_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOBOFRATS_REW11_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6120,59 +1912,11 @@ English: {catname} encounters a lonely kitten!Its large, wet eyes look up at {ca
 
 
 ----
-`EVENT_STRAYCAT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_REW1`
 
 English: With a quick whack of {his} paw, {catname} knocks the kitten onto its back!{catname} takes the kitten's only possession as the spoils of war.
 
 简体中文: {catname}​抬爪​就​是​一​巴掌，​把​小猫​拍翻​在​地！然后​{catname}​把​小家​伙仅​有​的​一​点​家​当据​为​己​有​了。
-
-
-----
-`EVENT_STRAYCAT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6184,59 +1928,11 @@ English: {catname} makes quick work of the sad looking kitten, killing it and ta
 
 
 ----
-`EVENT_STRAYCAT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_REW3`
 
 English: {catname} tries to take the stray, but it puts up a fierce fight and {catname} limps away in defeat...
 
 简体中文: {catname}​想​拿下​这​只​流浪猫，​没​想到​它​拼命​反抗，​{catname}​招架​不​住，​一​瘸​一​拐​地撤​了​……
-
-
-----
-`EVENT_STRAYCAT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6248,59 +1944,11 @@ English: {catname} just can't manage to land a blow on the little scoundrel!The 
 
 
 ----
-`EVENT_STRAYCAT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_REW5`
 
 English: {catname} showers the kitten with kisses, cleaning its fur.The stray mews in appreciation and follows closely behind when {catname} moves on!
 
 简体中文: {catname}​一​顿​猛亲，​把​它​的​毛舔​得​干​干​净净。流浪猫​感动​得​喵喵​直叫，​紧紧​跟​在​了​{catname}​身后，​寸步​不​离！
-
-
-----
-`EVENT_STRAYCAT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6312,59 +1960,11 @@ English: {catname} makes a new friend!They give each other a bath, and the kitte
 
 
 ----
-`EVENT_STRAYCAT_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_REW7`
 
 English: {catname} moves up inquisitively, trying to suss out if the stray is friendly...It strikes at {catname} and scratches {his} nose!
 
 简体中文: {catname}​凑​了​上去，​想​试探​这个​流浪猫​的​脾气​……结果​对​方抡起​爪子​就​是​一​记，​给​{his}​鼻子​留​了​几道​血印！
-
-
-----
-`EVENT_STRAYCAT_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6376,30 +1976,6 @@ English: {catname} rolls onto {his} back, striking a non-threatening pose...The 
 
 
 ----
-`EVENT_STRAYCAT_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_REW9`
 
 English: {catname} takes a wide berth around the little cat... Strays can be dangerous!
@@ -6408,59 +1984,11 @@ English: {catname} takes a wide berth around the little cat... Strays can be dan
 
 
 ----
-`EVENT_STRAYCAT_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_REW10`
 
 English: {catname} tries to skirt by the stray, but finds {himself} suddenly surrounded!It's an ambush!
 
 简体中文: {catname}​想​悄​悄​绕过​这​只​流浪猫，​结果​一​转眼，​发现​自己​被​团团围住​了！中​埋伏​了！
-
-
-----
-`EVENT_STRAYCAT_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6488,22 +2016,6 @@ English: {catname} finds a strange box... as {he} begins to approach, a monster 
 
 
 ----
-`EVENT_BOXMONSTER_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXMONSTER_QUES_N`
 
 English: {catname} finds a strange box... as they begin to approach, a monster within it speaks![i]Just a small sip! A little slurp! You have so much life force... give me some and I'll let you pass![/i]
@@ -6520,59 +2032,11 @@ English: {catname} touches the box and suddenly feels very exhausted!
 
 
 ----
-`EVENT_BOXMONSTER_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXMONSTER_REW2`
 
 English: {catname} pays the box's toll and touches the box... and feels an overwhelming rush of energy coursing through {his} body! Wasn't this supposed to be bad?
 
 简体中文: {catname}​付​了​“​过​路费​”​，​碰​了​碰箱子​……​一​股​能量​涌进​了​{his}​身体！​这​种​时候​不​是​应该​会​出事​吗？
-
-
-----
-`EVENT_BOXMONSTER_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6584,59 +2048,11 @@ English: {catname}'s paw barely touches the box when excruciating pain rips thro
 
 
 ----
-`EVENT_BOXMONSTER_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXMONSTER_REW4`
 
 English: {catname} writhes in pain as {his} body distorts and mutates!
 
 简体中文: {catname}​痛​得​满地​打滚，​身体​开始​扭曲​突​变！
-
-
-----
-`EVENT_BOXMONSTER_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6648,30 +2064,6 @@ English: {catname} quickly darts past the box to safety before it can react!
 
 
 ----
-`EVENT_BOXMONSTER_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXMONSTER_REW6`
 
 English: {catname} tries to sneak by, but it turns suddenly and {his} mind is gripped by a strange force...
@@ -6680,59 +2072,11 @@ English: {catname} tries to sneak by, but it turns suddenly and {his} mind is gr
 
 
 ----
-`EVENT_BOXMONSTER_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXMONSTER_REW7`
 
 English: {catname} attempts to sneak by, the but monster inside the box screams at {him}, afflicting {catname} with a terrible disease!
 
 简体中文: {catname}​想​偷​偷​溜​过去，​可​箱子​里​的​怪物​突然​冲​着​{him}​尖叫​起来，​{catname}​瞬​间​得​上​了​某​种​可怕​的​病！
-
-
-----
-`EVENT_BOXMONSTER_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXMONSTER_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6752,59 +2096,11 @@ English: A strange lump of flesh, glistening and red, lies before {catname} on t
 
 
 ----
-`EVENT_BALLOFFLESH_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFFLESH_REW1`
 
 English: {catname} timidly tastes the juicy flesh...It is delicious! The other cats gather around and together they devour it!
 
 简体中文: {catname}​小心翼翼​地尝​了​一口​多汁​的​肉​……味道​居然​不​错！​其他​猫​也​围​了​过来，​三​两​下​就​把​它​分​着​吃​干净​了！
-
-
-----
-`EVENT_BALLOFFLESH_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6816,30 +2112,6 @@ English: {catname} chews on the soft flesh, blood dripping from {his} mouth! Ben
 
 
 ----
-`EVENT_BALLOFFLESH_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFFLESH_REW3`
 
 English: {catname} tears into the soft tissue, but it tastes gross!
@@ -6848,51 +2120,11 @@ English: {catname} tears into the soft tissue, but it tastes gross!
 
 
 ----
-`EVENT_BALLOFFLESH_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFFLESH_REW4`
 
 English: Tempted by a soft and yummy meal, {catname} digs into the fleshy lump...Several moments in, {he} pauses, realizing in horror how absolutely vile it tastes!
 
 简体中文: {catname}​被​这​团​软乎​诱人​的​肉勾​得​心痒，​一口​咬​了​下去​……{he}​没​嚼​几​下​就​停住​了，​因为​发现肉​的​味道​恶心透​了！
-
-
-----
-`EVENT_BALLOFFLESH_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -6912,30 +2144,6 @@ English: Probably best not to risk it, {catname} thinks. There's plenty of other
 
 
 ----
-`EVENT_BALLOFFLESH_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFFLESH_REW6`
 
 English: {catname} turns to leave, but something pulls {him} closer to take a bite. It just... looked so delicious!
@@ -6944,59 +2152,11 @@ English: {catname} turns to leave, but something pulls {him} closer to take a bi
 
 
 ----
-`EVENT_BALLOFFLESH_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFFLESH_REW7`
 
 English: {catname} doesn't want to eat it, but something primal deep inside {him} forces {catname} into a frenzy, devouring the strange flesh!
 
 简体中文: {catname}​明明​不​想​吃，​可​内心​深处​那​股​原始​的​冲动​翻涌​上来，​让​{catname}​发疯​了​一样​吃​完​了​这​一​团​诡异​的​肉！
-
-
-----
-`EVENT_BALLOFFLESH_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFFLESH_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -7016,59 +2176,11 @@ English: {catname} finds a spooky apparition! Spectral tears wash silently down 
 
 
 ----
-`EVENT_SPOOKYAPPARATION_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SPOOKYAPPARATION_REW1`
 
 English: {catname} doesn't stick around to find out what it wants!
 
 简体中文: {catname}​不​想​留​下来​看​它​到​底​想​干​什么，​于​是​扭头​就​走！
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -7080,59 +2192,11 @@ English: {catname} tries to turn and run, but {his} legs won't move...The appari
 
 
 ----
-`EVENT_SPOOKYAPPARATION_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SPOOKYAPPARATION_REW3`
 
 English: {catname} tries to leave, but cannot help but stare at the apparition for what seems like an eternity...{catname}'s skin wrinkles, {his} fur turns white, and {his} eyes become milky with age.
 
 简体中文: {catname}​想走，​却​不​由​自主​地​盯​着​那个​幽灵，​看​了​很​久​很​久​……{catname}​开始​出现​皱纹，​毛发​变白，​连眼睛​也​浑浊​了。
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -7144,59 +2208,11 @@ English: The apparition presents {catname} with a small box, which {catname} eag
 
 
 ----
-`EVENT_SPOOKYAPPARATION_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SPOOKYAPPARATION_REW5`
 
 English: The apparition leads {catname} into a small basement and points to an ornate chest in the corner of the room.{catname} cautiously opens it...
 
 简体中文: 幽灵​把​{catname}​领进​一​个​小地​下室，​指向​角落一​只​华丽​的​箱子。{catname}​小心翼翼地​打开​了​箱子​……
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -7208,59 +2224,11 @@ English: {catname} tries to turn and run, but {his} legs won't move...The appari
 
 
 ----
-`EVENT_SPOOKYAPPARATION_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SPOOKYAPPARATION_REW7`
 
 English: The apparition regales {catname} with a long, meandering and tragic story about its previous life...{catname} listens in captivated silence, spellbound to hear the story through to the conclusion.
 
 简体中文: 幽灵​给​{catname}​讲​起​了​自己​前世​的​故事，​絮絮​叨叨，​又​长​又​悲惨​……{catname}​一​声​不​吭​地​听​着，​整​只​猫像​被施​了​咒，​动​也​不动，​只想​把​这个​故事​听到​最后。
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SPOOKYAPPARATION_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -7304,59 +2272,11 @@ English: {catname}'s punch misses completely, smashing hard into the ground![i]"
 
 
 ----
-`EVENT_BUTCHTUTORIAL_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BUTCHTUTORIAL_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BUTCHTUTORIAL_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BUTCHTUTORIAL_REW2`
 
 English: {catname} points cleverly behind Butch, distracting him.[i]"Well hello mr. fancy pants! You're lucky your [img:int] is so high or you'd be chewin' rocks!"[/i]
 
 简体中文: {catname}​机灵​地​指​了​指布​奇身后，​转移​了​他​的​注意。“​小家​伙挺​聪明​啊！​要​不​是​你​[img:int]​这么​高，​现在​就​该​在​地​上​数牙​了！​”
-
-
-----
-`EVENT_BUTCHTUTORIAL_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BUTCHTUTORIAL_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BUTCHTUTORIAL_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -7421,30 +2341,6 @@ English: [i]"What's best? The element of surprise or intimidation?"[/i]
 English: [i]"The old sucker punch! Yeah, I like ya, kid…Here, I know a shortcut."[/i]{catname} gets an extra turn at start of the next battle.
 
 简体中文: “​喜欢​放​冷拳​是​吧？​还​挺​老派！​我​喜欢​……来，​告诉​你​条捷径。​”{catname}​下​一​场​战斗​开始​时​获得​一​个额​外​回合。
-
-
-----
-`EVENT_BUTCH2_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BUTCH2_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BUTCH2_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -7672,30 +2568,6 @@ English: [i]"Oh, honey, you couldn't be more right!Can you do the running man?"[
 
 
 ----
-`EVENT_TINK_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TINK_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TINK_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TINK_REW2`
 
 English: [i]"My god, yes! I'll tap these toes all over your face, honey!Watch and learn."[/i]
@@ -7709,22 +2581,6 @@ English: [i]"My god, yes! I'll tap these toes all over your face, honey!Watch an
 English: [i]"Spin, baby, spin! You got this, honey!"[/i]{catname} spins and spins until {he}'s dizzy. {He} feels a lot more nimble!
 
 简体中文: “​转​起来，​宝贝，​转起来！​你​可以​的，​亲爱​的​！​”{catname}​转​啊​转，​最后​转到​自己​头​发晕。​{He}​感觉​自己​灵​活多​了！
-
-
-----
-`EVENT_TINK_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TINK_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -7816,30 +2672,6 @@ English: {catname} gets a random stat down… Temporarily.
 
 
 ----
-`EVENT_TRACY_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRACY_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRACY_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRACY_REW3`
 
 English: [i]"Thank you for your donation."[/i]
@@ -7853,30 +2685,6 @@ English: [i]"Thank you for your donation."[/i]
 English: {catname} gets a random stat up… Temporarily.
 
 简体中文: {catname}​有​一​项​属性​变强​了​……​只​是​暂时​的。
-
-
-----
-`EVENT_TRACY_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRACY_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRACY_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8072,59 +2880,11 @@ English: {catname} feels like an outcast in the group. {He} strays a bit further
 
 
 ----
-`EVENT_TRAGEDY_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW2`
 
 English: {catname} remembers a time when things were easier and wishes {he} was back home.
 
 简体中文: {catname}​想​起​了​日子​轻松​的​时候，​心想​自己​要​是​留​在​家里​就​好​了。
-
-
-----
-`EVENT_TRAGEDY_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8136,30 +2896,6 @@ English: {catname} recalls fond memories of being cared for by {his} mother.
 
 
 ----
-`EVENT_TRAGEDY_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW4`
 
 English: {catname} experiences existential dread. What's the point of it all if it just ends in death?
@@ -8168,51 +2904,11 @@ English: {catname} experiences existential dread. What's the point of it all if 
 
 
 ----
-`EVENT_TRAGEDY_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW5`
 
 English: {catname} checks {his} pockets... It appears {he} has lost something.
 
 简体中文: {catname}​翻​了​翻​自己​的​口袋​……​好​像​有​什么​东西​丢​了。
-
-
-----
-`EVENT_TRAGEDY_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8232,22 +2928,6 @@ English: {catname} feels pangs of hunger. {He} licks {his} wounds but they won't
 
 
 ----
-`EVENT_TRAGEDY_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW6_N`
 
 English: {catname} feels pangs of hunger. They lick their wounds but they won't heal!
@@ -8264,59 +2944,11 @@ English: {catname} feels emotionally drained... This adventure has been quite th
 
 
 ----
-`EVENT_TRAGEDY_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW8`
 
 English: {catname} accidentally snags {himself} on a rusted nail. {He} can't stop the bleeding!
 
 简体中文: {catname}​一​个​没​留神，​被​一​根​生锈​的​钉子​划​了​道口子，​血​怎么​都​止​不​住！
-
-
-----
-`EVENT_TRAGEDY_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8328,59 +2960,11 @@ English: {catname} hears the voice of {his} father calling to him!{catname} turn
 
 
 ----
-`EVENT_TRAGEDY_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW10`
 
 English: Whatever {catname} last ate must have been spoiled...{He} got food poisoning!
 
 简体中文: {catname}​肯定​是​吃​了​什么​坏​了​的​东西​……{He}​食物​中毒​了！
-
-
-----
-`EVENT_TRAGEDY_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8392,51 +2976,11 @@ English: {catname}'s wounds have become infected.
 
 
 ----
-`EVENT_TRAGEDY_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW12`
 
 English: {catname} trips on a rock, face planting into the ground!{catname}'s forehead swells up and {he} feels sluggish from the head trauma.
 
 简体中文: {catname}​被​石头​绊​了​一下，​脸栽​在​了​地​上！{catname}​的​脑门​迅速肿​起来​一​大​块，​{he}​觉得​脑袋​晕乎乎​的，​动作​都​慢​了​半拍。
-
-
-----
-`EVENT_TRAGEDY_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8456,59 +3000,11 @@ English: {catname} seems to have misplaced something important but {he} can't re
 
 
 ----
-`EVENT_TRAGEDY_REW13_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW13_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW13_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW14`
 
 English: {catname} accidentally steps on a trap!
 
 简体中文: {catname}​不​小心​踩到​了​陷阱！
-
-
-----
-`EVENT_TRAGEDY_REW14_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW14_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW14_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8520,30 +3016,6 @@ English: Rats jump out from a nearby crevice and bite {catname}!{Catname} is suf
 
 
 ----
-`EVENT_TRAGEDY_REW15_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW15_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW15_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW16`
 
 English: Out of nowhere, {catname} spontaneously combusts!{catname} howls in surprise as {his} fur lights on fire!
@@ -8552,51 +3024,11 @@ English: Out of nowhere, {catname} spontaneously combusts!{catname} howls in sur
 
 
 ----
-`EVENT_TRAGEDY_REW16_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW16_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW16_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW17`
 
 English: {catname} finds a little friend! {He} proudly shows it off to the party.Isn't it cute!?
 
 简体中文: {catname}​交到​一​个​新伙伴！​{He}​得​意洋洋地​在​队友​眼​前​炫耀​起来。可​爱​吧？！
-
-
-----
-`EVENT_TRAGEDY_REW17_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW17_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8616,30 +3048,6 @@ English: {catname} feels something lumpy under the ground at {his} feet and digs
 
 
 ----
-`EVENT_TRAGEDY_REW18_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW18_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW18_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW19`
 
 English: Memories of battles flash in {catname}'s mind, driving {him} into an insatiable rage!
@@ -8648,51 +3056,11 @@ English: Memories of battles flash in {catname}'s mind, driving {him} into an in
 
 
 ----
-`EVENT_TRAGEDY_REW19_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW19_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW19_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAGEDY_REW20`
 
 English: Someone pushes {catname}! {He} tumbles roughly onto a pile of sharp rocks.
 
 简体中文: 有​东西​突然​推​了​{catname}​一​把！​{He}​一​个​踉跄，​摔​在​了​一​堆​尖​石头​上面。
-
-
-----
-`EVENT_TRAGEDY_REW20_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAGEDY_REW20_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8720,30 +3088,6 @@ English: {catname} finds a tasty snack!
 
 
 ----
-`EVENT_BLESSING_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW2`
 
 English: {catname} finds some shiny coins!
@@ -8752,51 +3096,11 @@ English: {catname} finds some shiny coins!
 
 
 ----
-`EVENT_BLESSING_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW3`
 
 English: {catname} finds some delicious catnip growing and devours it. {He} travels to strange places where all {his} dreams come true...{catname} will start the next battle with extra mana.
 
 简体中文: {catname}​发现​地​上长​着​香喷喷​的​猫薄荷，​一口​气​全​给​啃光​了。​{He}​神​游到​了​各​种​稀奇​古怪​的​地方，​愿望​一​个​接​着​一​个​成真​了​……{catname}​下​一​场​战斗​开始​时​魔​能​增加。
-
-
-----
-`EVENT_BLESSING_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8816,30 +3120,6 @@ English: {catname} finds some evidence and is more prepared for the next event!
 
 
 ----
-`EVENT_BLESSING_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW5`
 
 English: {catname} seems to have an admirer. A fly has joined the party!
@@ -8848,51 +3128,11 @@ English: {catname} seems to have an admirer. A fly has joined the party!
 
 
 ----
-`EVENT_BLESSING_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW6`
 
 English: Aha! {catname} discovers some tracks!{He} follows them through a secret path allowing the party to ambush!
 
 简体中文: 啊​哈！​{catname}​发现​了​几​串​脚​印！{He}​顺​着​脚印进​了​一​条​隐蔽​的​小路，​队伍​就​这样​占​了​先手，​能​打​对​方​个​措手​不​及！
-
-
-----
-`EVENT_BLESSING_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8912,51 +3152,11 @@ English: {catname} finds a strange sealed box and opens it up...
 
 
 ----
-`EVENT_BLESSING_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW8`
 
 English: {catname} discovers a strange piece of art.{He} admires the design and comments smugly about it to the other cats.
 
 简体中文: {catname}​发现​一​件​古怪​的​艺术品。{He}​欣赏​了​一​番，​一​脸​得意​地​跟​其他​猫猫点​评起​了​它​的​造型。
-
-
-----
-`EVENT_BLESSING_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -8976,59 +3176,11 @@ English: {catname} has been working out lately and it is finally starting to pay
 
 
 ----
-`EVENT_BLESSING_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW10`
 
 English: {catname} is all dolled up and ready for a night on the town!
 
 简体中文: {catname}​把​自己​收​拾​得​漂漂​亮亮，​一​副要​狂欢​一​整夜​的​样子！
-
-
-----
-`EVENT_BLESSING_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -9040,59 +3192,11 @@ English: {catname} finds a secret hatch and pulls it open to look inside...
 
 
 ----
-`EVENT_BLESSING_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW12`
 
 English: {catname} makes a new friend!A stray cat joins the party.
 
 简体中文: {catname}​交到​一​个​新朋友！一​只​流浪猫​加入​了​队伍。
-
-
-----
-`EVENT_BLESSING_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -9104,59 +3208,11 @@ English: {catname} discovers a partially buried treasure chest and digs it up!
 
 
 ----
-`EVENT_BLESSING_REW13_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW13_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW13_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW14`
 
 English: {catname} finds a large pile of food! The cats chow down on the lavish feast!
 
 简体中文: {catname}​发现​一​大​堆吃​的​！​几​只​猫​埋头​饱餐​了​一​顿！
-
-
-----
-`EVENT_BLESSING_REW14_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW14_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW14_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -9168,30 +3224,6 @@ English: {catname} finds a rare piece of candy and levels up!
 
 
 ----
-`EVENT_BLESSING_REW15_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW15_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW15_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW16`
 
 English: {catname} spies a four leaf clover!
@@ -9200,51 +3232,11 @@ English: {catname} spies a four leaf clover!
 
 
 ----
-`EVENT_BLESSING_REW16_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW16_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW16_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW17`
 
 English: {catname} finds an old shoe and wears it for a while. When {he} finally takes it off, {catname} can run much faster than before!
 
 简体中文: {catname}​捡​到​一​只​旧鞋，​穿​了​一​阵子，​把​鞋子​脱​下来​的​时候，​{he}​发现​自己​跑​得​比​以前​快多​了！
-
-
-----
-`EVENT_BLESSING_REW17_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW17_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -9264,30 +3256,6 @@ English: {catname} finds a plump and delicious looking mushroom and eats it!
 
 
 ----
-`EVENT_BLESSING_REW18_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW18_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW18_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW19`
 
 English: {catname} digs through a trash heap and finds something valuable!
@@ -9296,51 +3264,11 @@ English: {catname} digs through a trash heap and finds something valuable!
 
 
 ----
-`EVENT_BLESSING_REW19_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW19_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW19_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLESSING_REW20`
 
 English: {catname} finds a syringe full of a strange liquid. {He} doesn't hesitate!
 
 简体中文: {catname}​发现​一​支装​了​奇怪​液体​的​针管，​{He}​想​都​没​想​就​扎​在​了​自己​身​上！
-
-
-----
-`EVENT_BLESSING_REW20_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW20_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -9357,30 +3285,6 @@ English: {catname} finds a syringe full of a strange liquid. They don't hesitate
 English: {catname} finds a tin full of super rare candies!The whole party gets one!
 
 简体中文: {catname}​找到​整整​一​罐​超神​奇​糖果！队​里每​只​猫​都​分到​了​一​块！
-
-
-----
-`EVENT_BLESSING_REW21_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW21_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLESSING_REW21_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -9808,51 +3712,11 @@ English: {catname} finds an odd looking antique lamp.For some reason, {catname} 
 
 
 ----
-`EVENT_ANODDLAMP_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ANODDLAMP_REW1`
 
 English: {catname} rubs the lamp and nothing happens.{He} feels like a fool and sneaks away as if nothing happened before the other cats notice.
 
 简体中文: {catname}​搓​了​搓​那​盏​灯，​结果​什么​都​没​发生。{He}​觉得​自己​像​个​傻子，​赶紧​若无其事​地溜​了，​不​想​被​其他​猫​看见。
-
-
-----
-`EVENT_ANODDLAMP_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -9872,59 +3736,11 @@ English: {catname} reaches out with {his} paw and rubs the lamp…A blue cloud o
 
 
 ----
-`EVENT_ANODDLAMP_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ANODDLAMP_REW3`
 
 English: The party watches on as {catname} reaches out and awkwardly kneads the lamp with {his} paws...The other cats chortle in laughter at {catname} for making a fool of {himself}!
 
 简体中文: 队​友们​看​着​{catname}​伸出​爪子，​笨拙​地​在​灯上​一​通​乱搓​……其他​猫​当场​笑喷，​{catname}​这​下​丢脸​丢大​了！
-
-
-----
-`EVENT_ANODDLAMP_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -9936,59 +3752,11 @@ English: {catname} aggressively rubs the lamp with {his} paws...A Genie billows 
 
 
 ----
-`EVENT_ANODDLAMP_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ANODDLAMP_REW5`
 
 English: What good is a weird antique lamp, {catname} thinks? It doesn't even have a light bulb!
 
 简体中文: 这​破​灯​能​有​什么​用？​{catname}​心想，​连​灯泡​都​没有！
-
-
-----
-`EVENT_ANODDLAMP_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ANODDLAMP_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10016,59 +3784,11 @@ English: [i]"Ahh yes. Wealth! Someone as shabby as yourself could certainly use 
 
 
 ----
-`EVENT_GENIEOFTHELAMP_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GENIEOFTHELAMP_REW2`
 
 English: [i]"Treasure! My favourite! You could certainly use a change of clothes!"[/i]The genie waves its arm and a pile of items appears before {catname}!
 
 简体中文: “​财宝！​我​最​喜欢！​你​这​身​破烂确实​该​换​了！​”精灵挥​了​挥手臂，​一​堆​东西​出现在​{catname}​眼​前！
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10080,30 +3800,6 @@ English: [i]"Why yes... a makeover! I was going to suggest that but I didn't wan
 
 
 ----
-`EVENT_GENIEOFTHELAMP_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GENIEOFTHELAMP_REW4`
 
 English: [i]"Mmmmm... I know just the look for you!"[/i]The Genie waves its incorporeal arms and then bursts out laughing!{catname} doesn't know what's so funny.
@@ -10112,51 +3808,11 @@ English: [i]"Mmmmm... I know just the look for you!"[/i]The Genie waves its inco
 
 
 ----
-`EVENT_GENIEOFTHELAMP_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GENIEOFTHELAMP_REW5`
 
 English: [i]"How bland! You know there are gyms for that, right?"[/i]{catname} feels a lot stronger. {He} considers smashing the lamp.
 
 简体中文: “​没​创意！​平时​都​不​去​健身房​的​吗？​”{catname}​感觉​自己​强壮​了​不少。​{He}​考虑​要​不​要​把​这​破​灯砸​了。
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10176,59 +3832,11 @@ English: [i]"Power! MORE POWER!Okay fine. You types are never creative!"[/i]The 
 
 
 ----
-`EVENT_GENIEOFTHELAMP_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GENIEOFTHELAMP2_QUES`
 
 English: [i]"How rude of you to bother me, the Genie of the Lamp, from my rest! I curse thee!But I'm feeling... [b]generous[/b] today... so I will let you choose your own demise!"[/i]The Genie cackles in glee at {catname}'s distress.
 
 简体中文: “​竟敢​打​扰​本​神​灯​精灵​休息，​真是​无礼​至​极！​我​要​诅咒​你！不过​我​今天​……[b]​还​有点善心​[/b]……​就​让​你​自己​选​个​死法​吧！​”精灵​看​着​{catname}​那​副窘样，​幸灾​乐祸​地笑​了​起来。
-
-
-----
-`EVENT_GENIEOFTHELAMP2_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10240,59 +3848,11 @@ English: [i]"I love that one!"[/i]The Genie leans down and whispers a lot of rea
 
 
 ----
-`EVENT_GENIEOFTHELAMP2_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GENIEOFTHELAMP2_REW2`
 
 English: [i]"Smart choice!"[/i]The Genie cackles at its own joke and smacks {catname} on the top of the head!
 
 简体中文: “​挺会​选​嘛！​”精灵​被​自己​的​幽默​感​逗乐​了，​然后​拍​了​一下​{catname}​的​脑袋！
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10304,59 +3864,11 @@ English: [i]"Seems only fair considering you were just practically punching me!"
 
 
 ----
-`EVENT_GENIEOFTHELAMP2_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GENIEOFTHELAMP2_REW4`
 
 English: [i]"Ooooh, fun! What would be most fitting ailment for you then?"[/i]The Genie pauses and thinks for a moment, weighing numerous ways to torture {catname} in its mind, then shrugs and punches {him} really hard!
 
 简体中文: [b]“​噢​噢噢，​有意思！​那​给​你​安排​个​什么​毛病​合适​呢？​”[/b]精灵​想​了​想，​脑子​里​盘算​了​折磨​{catname}​的​各​种​法子，​然后​耸​耸肩，​狠狠​地​打​了​{him}​一​拳！
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10368,59 +3880,11 @@ English: [i]"I would have let you ask a friend for help deciding, but I doubt yo
 
 
 ----
-`EVENT_GENIEOFTHELAMP2_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GENIEOFTHELAMP2_REW6`
 
 English: [i]"Your soul you say! I know just what will tickle your fancy! Literally!"[/i]The Genie spits and something wet and wriggling lands on {catname}!
 
 简体中文: “​你​说​你​的​灵魂？​那​我​知道​什么​能​让​你​心痒痒​了！​字面意思上​的​‘​痒痒​’​哦！​”精灵啐​了​一口，​一团​还​在​扭动​的​湿东西​落​在​了​{catname}​身​上！
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GENIEOFTHELAMP2_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10440,59 +3904,11 @@ English: {catname} finds a large wooden crate. It appears to be in good conditio
 
 
 ----
-`EVENT_CRATE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRATE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRATE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRATE_REW1`
 
 English: {catname} manages to crack open the crate and its contents spill out!
 
 简体中文: {catname}​撬开​了​木箱，​里面​的​东西​哗啦​一下​全倒​了​出来！
-
-
-----
-`EVENT_CRATE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRATE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRATE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10504,30 +3920,6 @@ English: A lavish can of wet cat food is inside! {catname} pries it open and enj
 
 
 ----
-`EVENT_CRATE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRATE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRATE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRATE_REW3`
 
 English: Breaking the lid off the crate, {catname} uncovers the valuable object it was protecting!
@@ -10536,59 +3928,11 @@ English: Breaking the lid off the crate, {catname} uncovers the valuable object 
 
 
 ----
-`EVENT_CRATE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRATE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRATE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRATE_REW4`
 
 English: Try as {he} might, {catname} fails to open the crate...{catname} sulks away in shame. Cats love boxes!
 
 简体中文: 不​管​{catname}​怎么​折腾，​都​打​不​开箱子​……{catname}​垂头​丧气​地​走​了。​猫猫​最​喜欢​箱子​了！
-
-
-----
-`EVENT_CRATE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRATE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRATE_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10608,30 +3952,6 @@ English: {catname} finds a large trash bin. The lid is ajar, and stench from the
 
 
 ----
-`EVENT_TRASHBIN_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBIN_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBIN_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRASHBIN_REW1`
 
 English: {catname} carefully pushes the lid of the bin off and peers inside...
@@ -10640,51 +3960,11 @@ English: {catname} carefully pushes the lid of the bin off and peers inside...
 
 
 ----
-`EVENT_TRASHBIN_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBIN_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBIN_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRASHBIN_REW2`
 
 English: {catname} knocks the bin over, spilling bags and scraps of food everywhere!Amidst the debris and trash {he} begins seeing movement...
 
 简体中文: {catname}​装翻​了​垃圾桶，​撒​了​一​地​的​垃圾袋​和​食物​残渣！{he}​看见​垃圾堆​里​有​东西​在​动​……
-
-
-----
-`EVENT_TRASHBIN_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBIN_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10704,30 +3984,6 @@ English: {catname} tries to get into the bin, but accidentally tips it over, spi
 
 
 ----
-`EVENT_TRASHBIN_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBIN_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBIN_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDDUMPSTER_NAME`
 
 English: Locked Dumpster
@@ -10744,51 +4000,11 @@ English: {catname} finds a dumpster. Oddly, there is a lock keeping it shut...Wh
 
 
 ----
-`EVENT_LOCKEDDUMPSTER_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDUMPSTER_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDUMPSTER_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDDUMPSTER_REW1`
 
 English: {catname} finds a way to force the lock open and flings open the lid!Leaping into the dumpster, {catname} rifles through the trash inside until {he} finds something valuable!
 
 简体中文: {catname}​想​办法​撬开​了​锁，​猛地​掀​开盖子！{catname}​跳进去，​在​垃圾​里翻​了​个遍，​最后​找到​了​点值​钱​的​东西！
-
-
-----
-`EVENT_LOCKEDDUMPSTER_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDUMPSTER_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10808,59 +4024,11 @@ English: {catname} fiddles with the lock until {he} can break it open.The cats l
 
 
 ----
-`EVENT_LOCKEDDUMPSTER_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDUMPSTER_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDUMPSTER_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDDUMPSTER_REW3`
 
 English: The dumpster opens slightly and a skeletal hand reaches out, grabbing {catname}!Horrific visions of the creature's terrible death torment {his} mind!
 
 简体中文: 垃圾箱微微​打开​一​条缝，​伸​出来​一​只​骷​髅手，​抓住​了​{catname}​！那个​生物​惨死​的​恐怖​景象​反复​出现在​{his}​脑海，​把​{he}​折​磨坏​了！
-
-
-----
-`EVENT_LOCKEDDUMPSTER_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDUMPSTER_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDDUMPSTER_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10880,59 +4048,11 @@ English: {catname} finds a locked safe.Although worn with age, the locking mecha
 
 
 ----
-`EVENT_SAFE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SAFE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SAFE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SAFE_REW1`
 
 English: With a *[i]click[/i]* the safe swings open and {catname} purrs in triumph at {his} accomplishment!
 
 简体中文: 保险​柜​*[b]​咔哒​[/b]*​一​声​开​了！​{catname}​得意​地​呼噜​了​几​下，​很​为​自己​自豪！
-
-
-----
-`EVENT_SAFE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SAFE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SAFE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -10944,59 +4064,11 @@ English: {catname} attempts to open the safe, but it was a trap!The safe explode
 
 
 ----
-`EVENT_SAFE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SAFE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SAFE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SAFE_REW3`
 
 English: {catname} cleverly opens the safe and peers inside...It contains only the skull of a small human child... {catname} can't see why {he}'d want that, and yet inexplicably {his} paw reaches slowly in and touches it!
 
 简体中文: {catname}​花心思​打开​了​保险柜，​往里​一​看​……里面​只​有​一​个​人类​小孩​的​头骨​……{catname}​不​知道​自己​要​这个​干嘛，​但​爪子​还是​慢慢伸进​去​碰​了​碰​它！
-
-
-----
-`EVENT_SAFE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SAFE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SAFE_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11016,22 +4088,6 @@ English: {catname} finds a strange bottle of liquid. {He} tries to read the labe
 
 
 ----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOTTLEOFUNKNOWNLIQUID_QUES_N`
 
 English: {catname} finds a strange bottle of liquid. They try to read the label, but the branding is vague as to what is actually inside...{catname} wonders what the liquid could be?
@@ -11048,59 +4104,11 @@ English: {catname} sips the liquid and a warm fuzzy feeling tumbles down {his} t
 
 
 ----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOTTLEOFUNKNOWNLIQUID_REW2`
 
 English: {catname} gulps down a large mouthful from the bottle, splashing some of it on {his} fur...It tastes vile! {catname} coughs and spits as {his} throat burns from the horrible liquid!
 
 简体中文: {catname}​咕咚咕​咚灌​了​一​大口，​有​一些​洒在​了​身​上​……这​味道​太​恶心​了！​{catname}​喉咙​像​火烧​了​一样，​一​边​咳嗽​一​边​吐！
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11112,59 +4120,11 @@ English: {catname} dumps the liquid out onto the ground. This would make a great
 
 
 ----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOTTLEOFUNKNOWNLIQUID_REW4`
 
 English: {catname} goes to take the bottle but is interrupted by angry shouting and loud thunderous footsteps approaching![i]"THAT'S MY TRASH!"[/i]{catname} panics and runs away!
 
 简体中文: {catname}​正​要​拿走​瓶子，​就​听见​一​阵​愤怒​的​吼声​和​沉重​的​脚步​声！“​那​是​我​的​垃圾！​”{catname}​吓​得​拔腿​跑开​了！
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11176,59 +4136,11 @@ English: {catname} bats at the bottle with {his} paw, trying to pick it up, but 
 
 
 ----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOTTLEOFUNKNOWNLIQUID_REW6`
 
 English: {catname} ignores the bottle alone.Best to not drink from sketchy looking bottles!
 
 简体中文: {catname}​没理会​那个​瓶子。来​路​不明​的​东西​还​是​别喝​为​妙！
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFUNKNOWNLIQUID_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11248,59 +4160,11 @@ English: {catname} finds some kind of piñata.There's something odd about hittin
 
 
 ----
-`EVENT_SOMEKINDOFPINATA_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SOMEKINDOFPINATA_QUES2`
 
 English: The piñata swings around and around, its mere existence taunting {catname} for failing to destroy it!
 
 简体中文: 皮纳塔晃​来​晃去，​像是​在​嘲笑​{catname}​根本​伤​不​到​它！
-
-
-----
-`EVENT_SOMEKINDOFPINATA_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_QUES2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11320,59 +4184,11 @@ English: {catname} smashes the piñata into pieces and coins bounce all over the
 
 
 ----
-`EVENT_SOMEKINDOFPINATA_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SOMEKINDOFPINATA_REW2A`
 
 English: {catname} whacks the cat piñata and some coins spill out of its butt!
 
 简体中文: {catname}​狠​狠抽​打​那​个​猫形​皮​纳塔，​打得​它​屁股​里​掉​出来​了​几​块​钱！
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW2A_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW2A_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW2A_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11384,59 +4200,11 @@ English: {catname} whacks the cat piñata and some coins spill out of its mouth!
 
 
 ----
-`EVENT_SOMEKINDOFPINATA_REW2B_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW2B_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW2B_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SOMEKINDOFPINATA_REW2C`
 
 English: {catname} whacks a limb off the cat piñata and coins spill out!
 
 简体中文: {catname}​打掉​了​猫形​皮​纳塔​的​一​条腿，​里头​的​硬币​掉​了​一​地！
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW2C_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW2C_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW2C_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11448,59 +4216,11 @@ English: {catname} swings at the piñata but misses!
 
 
 ----
-`EVENT_SOMEKINDOFPINATA_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SOMEKINDOFPINATA_REW4`
 
 English: {catname} swings really hard at the piñata, but totally whiffs and punches {himself} in the face!Embarrassed, {catname} runs off, not sure which is more bruised, {his} ego or {his} face...
 
 简体中文: {catname}​朝皮纳塔狠​狠挥​了​一爪，​结果​不仅​没​打着，​还​舞到​了​自己​脸​上！{catname}​窘​迫极​了，​赶紧​跑​开​了，​不​知道​{his}​自尊​和​脸哪​个​伤得​更​重​……
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11512,59 +4232,11 @@ English: {catname} turns away, ashamed at {his} inability to land a good hit on 
 
 
 ----
-`EVENT_SOMEKINDOFPINATA_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SOMEKINDOFPINATA_REW6`
 
 English: {catname} leaves the piñata alone.This is no time for silly games afterall.
 
 简体中文: {catname}​没理会​那个​皮纳塔。现在​不​是​玩无聊​游戏​的​时候。
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMEKINDOFPINATA_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11584,30 +4256,6 @@ English: {catname} finds a large vat of a strange, green liquid, its contents oo
 
 
 ----
-`EVENT_AVATOFTOXICWASTE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AVATOFTOXICWASTE_REW1`
 
 English: {catname} takes a wide path around the vat, staying clear!
@@ -11616,51 +4264,11 @@ English: {catname} takes a wide path around the vat, staying clear!
 
 
 ----
-`EVENT_AVATOFTOXICWASTE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AVATOFTOXICWASTE_REW2`
 
 English: {catname} walks around the bubbling vat, but as {he} does, a glob of it splashes over onto {him}!{catname}'s flesh churns under the hot liquid, mutating!
 
 简体中文: {catname}​绕开​了​冒泡​的​大桶，​可​走​过​旁边​的​时候，​一团​液体​溅到​了​{him}​身​上！{catname}​的​皮肉​被​灼热​的​液体​烧​得​直跳，​开始​突变​了！
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11680,59 +4288,11 @@ English: Acid from the vat splashes over the rim and burns {catname}!
 
 
 ----
-`EVENT_AVATOFTOXICWASTE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AVATOFTOXICWASTE_REW4`
 
 English: {catname} slips on the ground while trying to pass and accidentally splashes into a pool of the green liquid on the ground!It burns! {catname} cries out in pain!
 
 简体中文: {catname}​想​绕​过去，​谁​知道​脚​下​一滑，​一​不​小心摔​在​了​地​上​的​一​滩​绿色​液体​上！火辣辣​的​！​{catname}​痛得​大叫​一​声！
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11744,59 +4304,11 @@ English: {catname} smells the liquid, breathing deeply, trying to identify it...
 
 
 ----
-`EVENT_AVATOFTOXICWASTE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AVATOFTOXICWASTE_REW6`
 
 English: {catname} carefully approaches the vat and sniffs the fumes... it smells very strange!
 
 简体中文: {catname}​小心翼翼​靠近​桶边，​嗅​了​嗅冒出​的​烟气​……​气味​怪​得​很！
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11808,59 +4320,11 @@ English: {catname} approaches the vat and before {he} can react, it explodes! Gr
 
 
 ----
-`EVENT_AVATOFTOXICWASTE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AVATOFTOXICWASTE_REW8`
 
 English: The foul-smelling liquid sprays out from the vat, covering {catname}'s fur!{catname} tries to escape the fumes, but they are stuck to {him}, driving {catname} crazy!
 
 简体中文: 桶​里​喷出气味​刺鼻​的​液体，​溅得​{catname}​满身​都​是​！{catname}​想​甩​开烟气，​但​这些​东西​黏​在​{catname}​身​上甩​都​甩​不掉，​快​把​{him}​逼疯​了！
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11872,59 +4336,11 @@ English: The green liquid tastes really odd, like nothing {catname} has eaten be
 
 
 ----
-`EVENT_AVATOFTOXICWASTE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AVATOFTOXICWASTE_REW10`
 
 English: {catname} aggressively drinks from the bubbling vat, not caring as it splashes over {his} fur and runs down {his} body...{catname}'s skin bubbles and mutates under the green liquid!
 
 简体中文: {catname}​咕嘟咕嘟猛灌​冒泡​的​废液，​由​着​它​溅​到​毛上、​顺​着​身体往​下​淌​……{catname}​身​上沾​了​绿色​液体​的​地方​都​起​了​泡，​发生​了​突变！
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -11936,59 +4352,11 @@ English: The liquid tastes disgusting, and {catname}'s body spasms in pain!
 
 
 ----
-`EVENT_AVATOFTOXICWASTE_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AVATOFTOXICWASTE_REW12`
 
 English: {catname} gulps down a large swallow of the toxic liquid before recoiling in disgust!
 
 简体中文: {catname}​灌​了​一​大口​有​毒​液体，​恶心​得​整​只猫​都​缩​了​起来！
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AVATOFTOXICWASTE_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12008,22 +4376,6 @@ English: {catname} comes across the decaying remains of a long dead creature. It
 
 
 ----
-`EVENT_DECAYINGCARCASS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DECAYINGCARCASS_QUES_N`
 
 English: {catname} comes across the decaying remains of a long dead creature. It appears to move slightly, but they think it might have just been the numerous insects slowly devouring it.
@@ -12037,22 +4389,6 @@ English: {catname} comes across the decaying remains of a long dead creature. It
 English: {catname}'s eyes glint as {he} catches the scent of decay. Drawn by the odor {he} leans in and bites into the decaying flesh...
 
 简体中文: {catname}​闻​到​腐臭味，​眼睛​一亮。​{he}​被​那气味​勾​得​凑​了​过去，​一口​咬​在​了​腐肉​上​……
-
-
-----
-`EVENT_DECAYINGCARCASS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12072,59 +4408,11 @@ English: {catname} feasts on the ripe flesh, it's been a while since {his} last 
 
 
 ----
-`EVENT_DECAYINGCARCASS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DECAYINGCARCASS_REW3`
 
 English: {catname} bites into the rotting carcass and swallows the flesh, still writhing with small things.
 
 简体中文: {catname}​咬​下​一​块​烂肉，​连同​肉里​那些​还​在​蠕动​的​小​东西​一起​吞​了​下去。
-
-
-----
-`EVENT_DECAYINGCARCASS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12136,59 +4424,11 @@ English: {catname}'s primal instincts overcome {his} better judgement and he tea
 
 
 ----
-`EVENT_DECAYINGCARCASS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DECAYINGCARCASS_REW5`
 
 English: As {catname} investigates the carcass, a large maggot crawls out, looking inquisitively at {him}. It seems friendly?
 
 简体中文: {catname}​正​检查​着​这​具​尸体，​里面​爬​出来​了​一​只​肥蛆，​好奇​地​看​着​{him}​。​它​好像​还​挺​友善？
-
-
-----
-`EVENT_DECAYINGCARCASS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12200,30 +4440,6 @@ English: Scavenging through the corpse, {catname} finds a small larva buried in 
 
 
 ----
-`EVENT_DECAYINGCARCASS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DECAYINGCARCASS_REW7`
 
 English: As {catname} approaches the corpse, it shudders, as if letting out a final gasp of breath. Before {he} can react, the creature lashes out with a half decomposed limb and claws at {him}.
@@ -12232,51 +4448,11 @@ English: As {catname} approaches the corpse, it shudders, as if letting out a fi
 
 
 ----
-`EVENT_DECAYINGCARCASS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DECAYINGCARCASS_REW8`
 
 English: {catname} digs through the decomposing flesh and exposed bone, searching for something valuable. With {his} arm deep in the mass, {he} feels something latch onto {him}...
 
 简体中文: {catname}​在​腐烂​的​肉​和​裸露​的​骨头​之间​翻找，​想​看​看​有​没​有​值钱​的​东西。​{his}​把​整​只​爪子​伸进​了​那团​烂肉​的​深处，​突然​感觉​有​什么​东西​黏​在​了​自己​身​上​……
-
-
-----
-`EVENT_DECAYINGCARCASS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12296,51 +4472,11 @@ English: {catname} circles the carcass, nose wrinkling at the foul odor and does
 
 
 ----
-`EVENT_DECAYINGCARCASS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DECAYINGCARCASS_REW10`
 
 English: {His} eyes alert, {catname} takes in every detail of the corpse. By studying the inverted flesh of bones and sinews, {catname} feels like {he} has a better grasp of anatomy.
 
 简体中文: {His}​目光​警觉，​{catname}​前​前​后后​打量​了​一​遍​尸体，​把肉、​骨头​和​筋腱​仔细​研究​了​一​圈，​{catname}​觉得​自己​更​了解​解​剖​了。
-
-
-----
-`EVENT_DECAYINGCARCASS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW10_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12360,22 +4496,6 @@ English: The pungent stench of the decaying carcass overwhelms {catname}'s sense
 
 
 ----
-`EVENT_DECAYINGCARCASS_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DECAYINGCARCASS_REW11_N`
 
 English: The pungent stench of the decaying carcass overwhelms {catname}'s senses. Unable to focus they turn away instead.
@@ -12389,22 +4509,6 @@ English: The pungent stench of the decaying carcass overwhelms {catname}'s sense
 English: {catname} extends a paw, prodding the carcass gently. As {he} does, a swarm of flies takes to the air and {catname} jumps back. It's too late however, as an opportunistic parasite latches on.
 
 简体中文: {catname}​伸出​爪子，​轻轻戳​了​戳​那​具​尸体，​一​大​群苍蝇​“​嗡​”​地飞​了​起来，​吓得​{catname}​连​忙往​后​跳。​不过​{he}​动​作慢​了，​有​只​寄生​虫​看​准​机会，​黏​在​了​{he}​身上。
-
-
-----
-`EVENT_DECAYINGCARCASS_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DECAYINGCARCASS_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12432,22 +4536,6 @@ English: {catname} finds a small pile of excrement.{He} wrinkles {his} nose as t
 
 
 ----
-`EVENT_APOOP_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APOOP_QUES_N`
 
 English: {catname} finds a small pile of excrement.They wrinkle their nose as the dropping permeates the room with a foul stench...
@@ -12461,22 +4549,6 @@ English: {catname} finds a small pile of excrement.They wrinkle their nose as th
 English: With a well aimed strike, {catname} strikes at the poop and quickly dispatches it!{He} feels something metallic...
 
 简体中文: {catname}​看准​了​位置，​一​爪子​把​那坨​便​便​拍​了​个​稀巴烂！{He}​隐约​感觉​爪子​碰​到​个​硬邦邦​的​东西，​像​是​金属​……
-
-
-----
-`EVENT_APOOP_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12496,59 +4568,11 @@ English: Without hesitation, {catname} pounces on the poop and eviscerates it.Wh
 
 
 ----
-`EVENT_APOOP_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APOOP_REW3`
 
 English: Not taking any chances, {catname} strikes the small pile of excrement, spraying the walls with debris.{He} made a mess but nothing else seems to have happened.
 
 简体中文: {catname}​担心​大便​有​什么​幺​蛾子，​上去​就​是​一​爪子，​屎星子​溅​得​满墙​都​是。不过​除了​这​地方​弄得​一团糟，​好像​什么​也​没​发生。
-
-
-----
-`EVENT_APOOP_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12560,51 +4584,11 @@ English: {catname} pounces forward, crushing the poop in {his} paws! Excrement s
 
 
 ----
-`EVENT_APOOP_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APOOP_REW5`
 
 English: Without thinking twice, {catname} takes a large bite of poop.{He} feels a little better.
 
 简体中文: {catname}​想​都​没​想，​张嘴​就​是​一​大口。{He}​感觉​舒服​了​一点。
-
-
-----
-`EVENT_APOOP_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12624,22 +4608,6 @@ English: {catname} approaches the poop slowly, enjoying the fragrant stench.{He}
 
 
 ----
-`EVENT_APOOP_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APOOP_REW6_N`
 
 English: {catname} approaches the poop slowly, enjoying the fragrant stench.They chow down on it furiously. Is there any more?
@@ -12653,22 +4621,6 @@ English: {catname} approaches the poop slowly, enjoying the fragrant stench.They
 English: As it slides down, {catname} starts to realize how bad of an idea this was.{His} stomach turns and {he} starts to feel sick...
 
 简体中文: 大便​滑进​了​食道，​{catname}​才​意识​到​自己​这个​想法​有​多蠢。{he}​犯起​了​恶心，​肚子​里翻江倒​海​……
-
-
-----
-`EVENT_APOOP_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12688,22 +4640,6 @@ English: {catname} begins to eat the poop but lets out a cry of pain as {he} swa
 
 
 ----
-`EVENT_APOOP_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APOOP_REW8_N`
 
 English: {catname} begins to eat the poop but lets out a cry of pain as they swallow.The strange excrement shifts and expands inside of them...
@@ -12720,51 +4656,11 @@ English: {catname} looks carefully at the poop and finds a small object sticking
 
 
 ----
-`EVENT_APOOP_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APOOP_REW10`
 
 English: Buried in the poop {catname} thinks {he} sees something shiny!
 
 简体中文: {catname}​看见​大便​里边​好​像​有​什么​亮​闪闪​的​东西！
-
-
-----
-`EVENT_APOOP_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW10_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12784,59 +4680,11 @@ English: {catname} looks closely at the poop...[i]"This is incredible! It will m
 
 
 ----
-`EVENT_APOOP_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APOOP_REW12`
 
 English: {catname} digs around in the excrement, but only manages to get {himself} covered in feces!The rest of the party turn their noses away from {him} in horror at the stench...
 
 简体中文: {catname}​在​那坨​排​泄物​里翻​了​半天，​弄得​自己​浑身​是​屎！队​友​被​臭味​熏得​纷纷​别过​脸去，​非常​震惊​……
-
-
-----
-`EVENT_APOOP_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APOOP_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12856,59 +4704,11 @@ English: {catname} finds a large mound of poop.{catname} covers {his} nose with 
 
 
 ----
-`EVENT_ALARGEPOOP_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ALARGEPOOP_REW1`
 
 English: {catname} smashes the poop, spraying it across the floor.The distinct [i]plink!, plink![/i] of coins scattering on the ground reverberates throughout the room.
 
 简体中文: {catname}​抬​起​爪子，​把​那​坨​大便​拍得​满地​都​是。房间​里​回荡​起​[b]“​叮铃​”“​叮铃​”[/b]​的​声响，​硬币​滚​了​一​地。
-
-
-----
-`EVENT_ALARGEPOOP_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -12920,30 +4720,6 @@ English: {catname} pulls apart the pile and finds a large number of coins buried
 
 
 ----
-`EVENT_ALARGEPOOP_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ALARGEPOOP_REW3`
 
 English: {catname} strikes the mound and sprays excrement all over {himself}...The other cats jump back in horror at the stench!
@@ -12952,51 +4728,11 @@ English: {catname} strikes the mound and sprays excrement all over {himself}...T
 
 
 ----
-`EVENT_ALARGEPOOP_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ALARGEPOOP_REW4`
 
 English: {catname} dives into the pile of poop, destroying it from the inside out!{He} emerges a few moments later, absolutely covered in brown, smelly excrement...
 
 简体中文: {catname}​一头​扎进​了​那坨​大便，​从​里到​外把​它​搅​了​个​稀烂！没​过​多久，​{He}​就​爬​了​出来，​糊满​了​臭烘烘​的​土黄色排​泄物​……
-
-
-----
-`EVENT_ALARGEPOOP_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13016,59 +4752,11 @@ English: {catname} bites into the soft heap... it tastes great!{catname} can't g
 
 
 ----
-`EVENT_ALARGEPOOP_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ALARGEPOOP_REW6`
 
 English: {catname} devours the poop, excrement flying everywhere as he feasts.
 
 简体中文: {catname}​对​着​那​坨​便​便​狼吞​虎咽​了​起来，​吃得​大便​飞溅。
-
-
-----
-`EVENT_ALARGEPOOP_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13080,30 +4768,6 @@ English: {catname} takes a large bite of the feces.{His} insides begin to gurgle
 
 
 ----
-`EVENT_ALARGEPOOP_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ALARGEPOOP_REW8`
 
 English: {catname} eagerly gobbles down large bites of the poop.{His} insides swell and groan as {his} stomach reacts to the foul meal!
@@ -13112,51 +4776,11 @@ English: {catname} eagerly gobbles down large bites of the poop.{His} insides sw
 
 
 ----
-`EVENT_ALARGEPOOP_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ALARGEPOOP_REW9`
 
 English: {catname} discovers that the poop has become fossilized!{He} gingerly picks up the poop and stashes it in {his} pocket.
 
 简体中文: {catname}​发现​那​坨屎​居然​石化​了！{He}​小心翼翼​把​它​捡​起来，​塞进​了​口袋。
-
-
-----
-`EVENT_ALARGEPOOP_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW9_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13176,30 +4800,6 @@ English: {catname} examines the heap of poop, and finds some items inside!
 
 
 ----
-`EVENT_ALARGEPOOP_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ALARGEPOOP_REW11`
 
 English: {catname} bets there is something valuable hiding inside the poop and makes it {his} mission to dig through every last brown log!
@@ -13208,51 +4808,11 @@ English: {catname} bets there is something valuable hiding inside the poop and m
 
 
 ----
-`EVENT_ALARGEPOOP_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ALARGEPOOP_REW12`
 
 English: {catname} believes {he} sees something inside the poop and leaps into the pile, desperately searching for valuables!Hopefully that was at least a valuable lesson.
 
 简体中文: {catname}​觉得​自己​看见​大便​里边​有​什么​东西，​就​一​头​扎​了​进去，​拼命​翻​找​宝贵​的​东西！就​算​最后​一​无​所​获，​起码​也​能​获得​宝贵​的​教训。
-
-
-----
-`EVENT_ALARGEPOOP_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ALARGEPOOP_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13280,30 +4840,6 @@ English: {catname} has found a mega huge poop!{catname} looks up in awe at the m
 
 
 ----
-`EVENT_AMEGAHUGEPOOP_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AMEGAHUGEPOOP_REW1`
 
 English: {catname} lays into the massive poop with {his} paws, sending chunks flying everywhere!Whatever laid this beauty must have also eaten a whole lot of coins!
@@ -13312,51 +4848,11 @@ English: {catname} lays into the massive poop with {his} paws, sending chunks fl
 
 
 ----
-`EVENT_AMEGAHUGEPOOP_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AMEGAHUGEPOOP_REW2`
 
 English: Layers of brown poop crumble before {catname} as {he} pulls back the side of the pile, revealing a massive pile of coins hidden inside!
 
 简体中文: {catname}​扒开​了​大便​侧面，​一​层​层土​黄色​的​便便​就​哗啦​啦塌​了，​露​出来​了​里面​的​一​大​堆​钱！
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13376,22 +4872,6 @@ English: {catname}'s paws splatter excrement everywhere as {he} punches {his} wa
 
 
 ----
-`EVENT_AMEGAHUGEPOOP_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AMEGAHUGEPOOP_REW3_N`
 
 English: {catname}'s paws splatter excrement everywhere as they punch their way through the massive poop.They step away, proud of their work, but covered in feces!
@@ -13408,59 +4888,11 @@ English: {catname} dives face first into the massive poop and gets covered in fe
 
 
 ----
-`EVENT_AMEGAHUGEPOOP_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AMEGAHUGEPOOP_REW5`
 
 English: {catname} eats {his} fill from the huge pile of poop, acquiring an insatiable appetite for the peculiar flavor!
 
 简体中文: {catname}​在​这​座​屎山​前​敞​开肚​皮​吃​了​起来，​心满意足​后，​竟然​发现​自己​喜欢​上​了​这​种​奇怪​的​风味！
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13472,51 +4904,11 @@ English: The poop tastes delicious and {catname} eats until {his} belly is almos
 
 
 ----
-`EVENT_AMEGAHUGEPOOP_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AMEGAHUGEPOOP_REW7`
 
 English: {catname} devours many rolls of the brown stool...{His} stomach rumbles and {he} collapses in pain!
 
 简体中文: {catname}​吃​了​好​几​根​屎​……{His}​肚子​没​过​多久​就​开始​翻江倒海，​痛得​{he}​站​都​站​不​起来！
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13536,22 +4928,6 @@ English: {catname} consumes the poop but it tastes gross!{He} feels a growing pr
 
 
 ----
-`EVENT_AMEGAHUGEPOOP_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AMEGAHUGEPOOP_REW8_N`
 
 English: {catname} consumes the poop but it tastes gross!They feel a growing pressure from their stomach as gasses from the feces begin to expand!
@@ -13568,59 +4944,11 @@ English: {catname} carefully digs through the huge pile and finds a section that
 
 
 ----
-`EVENT_AMEGAHUGEPOOP_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AMEGAHUGEPOOP_REW10`
 
 English: {catname} meticulously searches through the gargantuan pile of stool and finds several trinkets!
 
 简体中文: {catname}​仔仔细细​翻遍​了​这​坨​巨型​便便，​竟然​在​里头​翻出​了​几样​小​玩意儿！
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13632,59 +4960,11 @@ English: {catname} pokes the huge pile of poop, looking for loot, and it collaps
 
 
 ----
-`EVENT_AMEGAHUGEPOOP_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AMEGAHUGEPOOP_REW12`
 
 English: {catname} leaps into the huge pile of feces, looking for treasure!Moments later {catname} crawls out, drenched in poop!
 
 简体中文: {catname}​觉得​巨型​便便​里​肯定​有​宝贝，​就​一​头​扎​了​进去！没​过​多久，​{catname}​从​爬​了​出来，​浑身​上下​都​糊满​了！
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AMEGAHUGEPOOP_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13704,30 +4984,6 @@ English: {catname} comes across a mummified corpse.The body is dried and hardene
 
 
 ----
-`EVENT_MUMMIFIEDCORPSE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUMMIFIEDCORPSE_REW1`
 
 English: {catname} tears into the fragile body, crumbling the bones and dry skin to dust.{catname} feels very strong!
@@ -13736,51 +4992,11 @@ English: {catname} tears into the fragile body, crumbling the bones and dry skin
 
 
 ----
-`EVENT_MUMMIFIEDCORPSE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUMMIFIEDCORPSE_REW2`
 
 English: {catname} mercilessly pulls the mummified body apart.{catname} purrs as {his} demonstration of strength impresses the others!
 
 简体中文: {catname}​把​干尸撕​了​个​稀​巴烂。其他​猫​看​得​一​愣​一愣，​{catname}​得意​地​呼噜​了​几​声！
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13800,59 +5016,11 @@ English: {catname} pulls at the body but it is hard as rock and {he} is unable t
 
 
 ----
-`EVENT_MUMMIFIEDCORPSE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUMMIFIEDCORPSE_REW4`
 
 English: {catname} tears the corpse apart, and a swarm of fleas bursts out, biting {him} all over!
 
 简体中文: {catname}​把​尸体​撕​得​稀烂，​结果​里头​涌出​一​群​跳蚤，​对​着​{him}​一​通乱咬！
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13864,59 +5032,11 @@ English: {catname} looks closely at the body...There are holes in its neck and t
 
 
 ----
-`EVENT_MUMMIFIEDCORPSE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUMMIFIEDCORPSE_REW6`
 
 English: {catname} senses a creature lurking in the dark nearby...{He} leads the party in an ambush!
 
 简体中文: {catname}​察觉​附近​暗处​藏​着​什么​东西​……于​是​{He}​带​着​队伍立刻​发动​伏击！
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13928,59 +5048,11 @@ English: {catname} tries to pry into the fossilized remains but cuts {himself} o
 
 
 ----
-`EVENT_MUMMIFIEDCORPSE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUMMIFIEDCORPSE_REW8`
 
 English: {catname}'s fur stands up on end as {he} senses something quietly entering the room...{catname} turns to see the creature standing right behind {him}!
 
 简体中文: {catname}​的​毛一下炸​了​起来，​因为​{he}​感觉​有​东西​悄​悄进​了​房间​……{catname}​一​转头，​看到​那​家​伙​就​站​在​身后！
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -13992,59 +5064,11 @@ English: Lumps of mummified flesh tumble away from the corpse as {catname} digs 
 
 
 ----
-`EVENT_MUMMIFIEDCORPSE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUMMIFIEDCORPSE_REW10`
 
 English: {catname} examines the body and notices it is clutching something...
 
 简体中文: {catname}​把​尸体​仔细​检查​了​一​圈，​发现​它​爪子​里攥​着​什么​东西​……
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14056,51 +5080,11 @@ English: As {catname} is attempting to loot the corpse, it rolls oddly almost li
 
 
 ----
-`EVENT_MUMMIFIEDCORPSE_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUMMIFIEDCORPSE_REW12`
 
 English: As {catname} is looking around the body for something useful, {he} catches its eye and could swear it winks at {him}.{catname} cannot shake that image from {his} mind.
 
 简体中文: {catname}​正在​观察​死​猫身​上​有​没​有​能​用​的​东西，​一​不​留神​对​上​了​它​的​眼睛。​{he}​几乎​可以​确定，​那​家​伙刚​才​冲​着​自己​眨​了​下眼。那​画面​死​死​刻​在​了​{catname}​脑​海里，​怎么​都​甩​不掉。
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUMMIFIEDCORPSE_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14128,59 +5112,11 @@ English: {catname} ignores the strange hand and moves on.
 
 
 ----
-`EVENT_MONKEYPAW_LEAVE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW_LEAVE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW_LEAVE_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MONKEYPAW1_QUES`
 
 English: {catname} discovers a strange disembodied hand. The fingers of the hand are raised upward, unmoving.
 
 简体中文: {catname}​发现​一​只​诡异​的​断手，​手​指朝​上​竖​着，​一动​不动。
-
-
-----
-`EVENT_MONKEYPAW1_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW1_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW1_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14192,59 +5128,11 @@ English: {catname} squints {his} eyes, looking carefully at it safely from a dis
 
 
 ----
-`EVENT_MONKEYPAW1_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW1_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW1_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MONKEYPAW1_REW2`
 
 English: {catname} approaches the large hand and cautiously places {his} paw onto the upraised palm...
 
 简体中文: {catname}​走近​那​只​大手，​小心​翼翼​地​把​{his}​爪子​按​在​高举​的​掌心​……
-
-
-----
-`EVENT_MONKEYPAW1_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW1_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW1_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14256,59 +5144,11 @@ English: {catname} comes upon a large monkey hand. It has three fingers raised u
 
 
 ----
-`EVENT_MONKEYPAW2_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW2_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW2_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MONKEYPAW2_REW1`
 
 English: {catname} walks around the strange hand but doesn't see anything to do.
 
 简体中文: {catname}​绕​着​那​只​怪​手走​了​一​圈，​没​看​出来​能​干​什么。
-
-
-----
-`EVENT_MONKEYPAW2_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW2_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW2_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14320,59 +5160,11 @@ English: {catname} thinks for a minute, then moves up and touches the weird paw.
 
 
 ----
-`EVENT_MONKEYPAW2_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW2_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW2_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MONKEYPAW3_QUES`
 
 English: {catname} finds a strange hand, with one finger down and two up.
 
 简体中文: {catname}​发现​一​只​诡异​的​手，​一​根手​指弯​下，​两​根​竖起。
-
-
-----
-`EVENT_MONKEYPAW3_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW3_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW3_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14384,30 +5176,6 @@ English: That's not the strangest thing {catname} has seen today. At least this 
 
 
 ----
-`EVENT_MONKEYPAW3_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW3_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW3_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MONKEYPAW3_REW2`
 
 English: {catname} trots up to the large hand and places {his} paw on it. One of the massive fingers moves down.
@@ -14416,51 +5184,11 @@ English: {catname} trots up to the large hand and places {his} paw on it. One of
 
 
 ----
-`EVENT_MONKEYPAW3_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW3_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW3_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MONKEYPAW4_QUES`
 
 English: {catname} sees a giant hand, with one finger raised in defiance at {him}. {He} thinks {he} recalls hearing a story about something like this from one of the old cats back home...
 
 简体中文: {catname}​看到​一​只​巨大​的​手，​竖起​一​根手指，​仿佛​在​挑衅​{him}​。​{He}​突然​想​起来，​家里​有​只​老猫​讲​过​一​个​故事，​讲​的​好像​就​是​这​种​东西​……
-
-
-----
-`EVENT_MONKEYPAW4_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW4_QUES_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14480,59 +5208,11 @@ English: {catname} sits and stares at the raised finger, waiting for something t
 
 
 ----
-`EVENT_MONKEYPAW4_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW4_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW4_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MONKEYPAW4_REW2`
 
 English: Remembering what that old cat had told {him}, {catname} reaches up and touches the giant hand...
 
 简体中文: {catname}​想​起​了​那​只​老猫​说​过​的话，​就​伸出​爪子​碰​了​碰​大手​……
-
-
-----
-`EVENT_MONKEYPAW4_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW4_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW4_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14552,30 +5232,6 @@ English: The monkey paw grants {catname} a wish!
 
 
 ----
-`EVENT_MONKEYPAWWISH_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAWWISH_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAWWISH_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MONKEYPAW_WISH1`
 
 English: Strength beyond your wildest dreams
@@ -14589,22 +5245,6 @@ English: Strength beyond your wildest dreams
 English: {catname} feels {his} body swell as {he} grows larger and larger... So big {he} can barely move!
 
 简体中文: {catname}​感觉​身体​开始​膨胀，​大​了​一​圈​一​圈​……​大到​{he}​都​快动​不​了​了！
-
-
-----
-`EVENT_MONKEYPAW_WISH1_REW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW_WISH1_REW_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14632,30 +5272,6 @@ English: {catname} feels {his} skin and organs begin to boil as {his} dna is scr
 
 
 ----
-`EVENT_MONKEYPAW_WISH2_REW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW_WISH2_REW_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW_WISH2_REW_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MONKEYPAW_WISH3`
 
 English: An immensely powerful item
@@ -14672,30 +5288,6 @@ English: {catname} is granted their wish and an item magically materializes in f
 
 
 ----
-`EVENT_MONKEYPAW_WISH3_REW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW_WISH3_REW_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW_WISH3_REW_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MONKEYPAW_WISH4`
 
 English: Learn unfathomably powerful abilities
@@ -14709,22 +5301,6 @@ English: Learn unfathomably powerful abilities
 English: {catname} feels a splitting pain in {his} head as {he} suddenly fathoms the vast possibilities of all things. {He} begins to drool as {his} brain cells are overridden with new knowledge.
 
 简体中文: {catname}​瞬间​看透​了​万事万物​的​无穷​可能，​脑袋​像​撕裂​了​一样，​剧痛​难忍。​随着​汹涌​而​来​的​新​知识​占据​了​{his}​脑​细胞，​口水​不​受​控制​地​从​{he}​嘴角​流下。
-
-
-----
-`EVENT_MONKEYPAW_WISH4_REW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MONKEYPAW_WISH4_REW_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14752,30 +5328,6 @@ English: {catname} finds a small, helpless fetus lying on the floor.It stares up
 
 
 ----
-`EVENT_FETUS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FETUS_REW1`
 
 English: The cats chow down on the fetus. It is delicious!
@@ -14789,22 +5341,6 @@ English: The cats chow down on the fetus. It is delicious!
 English: {catname} digs in, eating {his} fill of the soft flesh...{He} feels invigorated!
 
 简体中文: {catname}​吃​了​起来，​把​软软​的​肉吃​了​个​够​……{He}​觉得​精神​振奋！
-
-
-----
-`EVENT_FETUS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14824,22 +5360,6 @@ English: {catname} eats the fetus, but it tastes vile!{He} starts to feel sick f
 
 
 ----
-`EVENT_FETUS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FETUS_REW3_N`
 
 English: {catname} eats the fetus, but it tastes vile!They start to feel sick from eating the strange meat.{catname} is poisoned!
@@ -14856,59 +5376,11 @@ English: As {catname} bites into the fetus, a parasite hiding inside the body br
 
 
 ----
-`EVENT_FETUS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FETUS_REW5`
 
 English: {catname} comforts the little fellow with kind words and the fetus becomes a friend!
 
 简体中文: {catname}​哄好​了​小家​伙，​就​跟​胎儿成​了​朋友！
-
-
-----
-`EVENT_FETUS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -14920,30 +5392,6 @@ English: {catname} gives the fetus lots of wet kisses and it giggles in delight!
 
 
 ----
-`EVENT_FETUS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FETUS_REW7`
 
 English: {catname} moves close to give the fetus a kiss but it bites {catname} on the nose!
@@ -14952,51 +5400,11 @@ English: {catname} moves close to give the fetus a kiss but it bites {catname} o
 
 
 ----
-`EVENT_FETUS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FETUS_REW8`
 
 English: {catname} attempts to comfort the fetus, but when {he} gets close it transforms and grabs onto {catname}!
 
 简体中文: {catname}​想​哄​一​哄​胎儿，​可​刚​一​靠近​它​就​变​了​个​形态，​死​死​抓住​了​{catname}​！
-
-
-----
-`EVENT_FETUS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15016,51 +5424,11 @@ English: {catname} ignores the fetus.
 
 
 ----
-`EVENT_FETUS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FETUS_REW10`
 
 English: {catname} leaves the fetus alone...{He} can't shake the feeling of guilt over abandoning it and lags behind the party, feeling sad.{catname} will go last next battle.
 
 简体中文: {catname}​没有​管胎儿，​直接​走开​了​……可​{He}​总​觉得​自己​做​得​不​对，​满心​愧疚，​垂头​丧气​地​走​在​队伍​最后。{catname}​下​一​场​战斗会​最后​行动。
-
-
-----
-`EVENT_FETUS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FETUS_REW10_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15088,30 +5456,6 @@ English: {catname} wrinkles {his} nose at the distinct smell of iron in the air.
 
 
 ----
-`EVENT_BLOODSTAIN_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLOODSTAIN_ALT_FUTURE_QUES`
 
 English: A small pool of liquid shines in the sterile air.The liquid gleams under the bright lights of the future.
@@ -15128,30 +5472,6 @@ English: A dark pool of liquid is on the ground.Bubbles rise from the surface of
 
 
 ----
-`EVENT_BLOODSTAIN_ALT_THEEND_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_ALT_THEEND_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_ALT_THEEND_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLOODSTAIN_REW1`
 
 English: It tastes almost sweet. {catname} laps up the thick surface.
@@ -15160,51 +5480,11 @@ English: It tastes almost sweet. {catname} laps up the thick surface.
 
 
 ----
-`EVENT_BLOODSTAIN_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLOODSTAIN_REW2`
 
 English: {catname} leans over and stares into the warm pool.Behind {his} reflection, {he} sees something looking back at {him}.
 
 简体中文: {catname}​俯​下身，​盯着​那​滩​温热​的​东西。{he}​借​着​液体​表面​的​倒影，​看见​身后​有​什么​东西​正​盯​着​自己。
-
-
-----
-`EVENT_BLOODSTAIN_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15224,51 +5504,11 @@ English: The blood tastes bitter and stale. {catname} swallows repeatedly, tryin
 
 
 ----
-`EVENT_BLOODSTAIN_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLOODSTAIN_REW4`
 
 English: As {catname} dips {his} tongue into the viscous liquid, {he} feels something leap up from the pool and latch onto {him}!
 
 简体中文: {catname}​刚​把​舌头​伸进​黏稠​的​液体，​就​感觉​里​边蹿​出来​个​什么​东西，​黏到​了​自己​身​上！
-
-
-----
-`EVENT_BLOODSTAIN_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15288,59 +5528,11 @@ English: {catname} steps carefully around the dark pool without disturbing it.
 
 
 ----
-`EVENT_BLOODSTAIN_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLOODSTAIN_ALT_REW1`
 
 English: It takes time, but {catname} manages to lap up a lot of the liquid.It tastes good and {catname} feels stronger.
 
 简体中文: {catname}​花​了​好​一​会​儿，​才​把​那​滩​东西​舔掉​了​不少。味道​还​不错，​{catname}​觉得​自己​更​强壮​了。
-
-
-----
-`EVENT_BLOODSTAIN_ALT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_ALT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_ALT_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15352,30 +5544,6 @@ English: {catname} laps up the strange liquid. It is tangy, but tastes delicious
 
 
 ----
-`EVENT_BLOODSTAIN_ALT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_ALT_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_ALT_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLOODSTAIN_ALT_REW3`
 
 English: {catname} drinks the liquid but it tastes very bitter.{His} stomach begins to ache and {catname} feels hot.
@@ -15384,59 +5552,11 @@ English: {catname} drinks the liquid but it tastes very bitter.{His} stomach beg
 
 
 ----
-`EVENT_BLOODSTAIN_ALT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_ALT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_ALT_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BLOODSTAIN_ALT_REW4`
 
 English: {catname} leans {his} face down into the viscous liquid to drink...The pool begins to splash and bubble as small parasites latch onto {catname}!
 
 简体中文: {catname}​把​脸探​向​那​滩​黏稠​的​液体，​低头​喝​了​起来​……液体​像​活​了​一样，​溅起​了​泡泡，​里面​蹿出​一​只​只​小寄生​虫，​黏​在​了​{catname}​身​上！
-
-
-----
-`EVENT_BLOODSTAIN_ALT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_ALT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BLOODSTAIN_ALT_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15456,51 +5576,11 @@ English: {catname} discovers a hunk of rotting meat, partially decomposed.
 
 
 ----
-`EVENT_ROTTENMEAT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ROTTENMEAT_REW1`
 
 English: "A meal is a meal," thinks {catname}, as {he} gobbles down the rancid flesh.
 
 简体中文: “​有​得​吃​就​不​错​了。​”{catname}​一​边​想​着，​一​边​狼吞虎咽​吃下​了​那​块​臭肉。
-
-
-----
-`EVENT_ROTTENMEAT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15520,30 +5600,6 @@ English: The poisonous flesh tastes gross. {catname} feels an odd sensation in {
 
 
 ----
-`EVENT_ROTTENMEAT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ROTTENMEAT_REW3`
 
 English: What might have once been a nutritious meal has long since become toxic waste.
@@ -15557,22 +5613,6 @@ English: What might have once been a nutritious meal has long since become toxic
 English: Overcome with hunger, {catname} consumes the rotting meat. Feeling sick to {his} stomach, {he} feels a growing urge to puke...
 
 简体中文: {catname}​已经​饿得​没​办法，​只​能​吃下​了​那​块​烂肉。​{his}​胃​里​难​受​得​要​命，​想吐​的​感觉​一​阵​强过​一​阵​……
-
-
-----
-`EVENT_ROTTENMEAT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15592,59 +5632,11 @@ English: Although aged, much of the meat still appears edible. {catname} stashes
 
 
 ----
-`EVENT_ROTTENMEAT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ROTTENMEAT_REW6`
 
 English: {catname} notices a maggot looking inquisitively at the meat. Knowing the rotting meal will be much more enjoyed by the maggot, {catname} offers it the meal and gains a friend!
 
 简体中文: {catname}​看到​有​条蛆​正​好奇​地​盯​着​那​块肉。​知道​这​顿​烂肉​更​合蛆​的​胃口，​{catname}​把​肉​让​给​了​它，​顺带交​了​个​朋友！
-
-
-----
-`EVENT_ROTTENMEAT_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15656,51 +5648,11 @@ English: As {catname} pokes at the aging flesh, a bunch of angry maggots jump ou
 
 
 ----
-`EVENT_ROTTENMEAT_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ROTTENMEAT_REW8`
 
 English: {catname} leans in close to the foul pile and sniffs carefully. The rank stench intrigues {him} and {he} doesn't notice a small creature wriggle into {his} fur.
 
 简体中文: {catname}​凑近​那​块​臭​烘烘​的​烂肉，​小心​翼翼​地闻​了闻。​刺鼻​的​味道​勾走​了​{him}​的​所有​注意力，​{he}​完全​没察觉​有​个​小​东西​钻进​了​自己​的​毛里。
-
-
-----
-`EVENT_ROTTENMEAT_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15720,59 +5672,11 @@ English: Tearing away the moldy flesh {catname} discovers the remaining bones co
 
 
 ----
-`EVENT_ROTTENMEAT_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ROTTENMEAT_REW10`
 
 English: {catname} pulls the rotten bits of flesh away, revealing more edible meat below.
 
 简体中文: {catname}​一点点​撕掉​了​腐烂​的​肉，​露出​了​里面​还​能​吃​的​部分。
-
-
-----
-`EVENT_ROTTENMEAT_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15784,30 +5688,6 @@ English: After picking it up, {catname} realizes it would make a great weapon.
 
 
 ----
-`EVENT_ROTTENMEAT_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ROTTENMEAT_REW12`
 
 English: {catname} gingerly picks up the hunk of meat showing it off to {his} party members. It explodes, splattering everyone with toxic chunks!
@@ -15816,51 +5696,11 @@ English: {catname} gingerly picks up the hunk of meat showing it off to {his} pa
 
 
 ----
-`EVENT_ROTTENMEAT_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW12_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ROTTENMEAT_REW13`
 
 English: As {he} greedily digs through the rotting flesh, looking for treasure within, {catname} becomes infected!
 
 简体中文: {catname}​埋头​在​烂肉​里来​回翻，​想​找到​里边​的​宝贝，​结果​被​感染​了！
-
-
-----
-`EVENT_ROTTENMEAT_REW13_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ROTTENMEAT_REW13_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15888,51 +5728,11 @@ English: A strange figure made of sticks and twine hangs before {catname}.A shiv
 
 
 ----
-`EVENT_OMINOUSSIGN_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OMINOUSSIGN_REW1`
 
 English: {catname} tears down the weird figure and pulls it apart easily, grinning in triumph.A calm settles over {catname}. {He} feels reassured that this deed will be rewarded in the coming battle.
 
 简体中文: {catname}​把​那​小​人​一​把​扯​了​下来，​三​两​下​就​撕​了​个​干净，​脸​上​露出​胜利​的​笑容。{catname}​心里​安定​了​下来。​{He}​觉得​自己​干​了​件​好​事，​下场​战​斗​准​能​得到​回报。
-
-
-----
-`EVENT_OMINOUSSIGN_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -15952,59 +5752,11 @@ English: {catname} rips the ominous figure down and pulls it apart with {his} pa
 
 
 ----
-`EVENT_OMINOUSSIGN_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OMINOUSSIGN_REW3`
 
 English: {catname} swats at the hanging sign with {his} paw, but can't pull it down.A sudden sense of foreboding tingles down {catname}'s spine...
 
 简体中文: {catname}​抬​爪拍​了​拍挂​着​的​小人，​怎么​也​扯​不​下来。{catname}​的​脊梁骨​突然窜​上​来​一​股​不​安​……
-
-
-----
-`EVENT_OMINOUSSIGN_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16016,59 +5768,11 @@ English: {catname} reaches up and touches the strange wooden figure, and lets ou
 
 
 ----
-`EVENT_OMINOUSSIGN_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OMINOUSSIGN_REW5`
 
 English: {catname} examines the ominous sign... It appears to be a warning!The party takes care moving forward, allowing them to ambush the next battle!
 
 简体中文: {catname}​仔细​打量​起​了​那个​不​吉利​的​小人​……​怎么​看​都​像​是​在​警告​什么！几​只​猫​小心​前行，​在下​一​场​战斗抢​占​先机，​打​了​对​方​个​措手​不​及！
-
-
-----
-`EVENT_OMINOUSSIGN_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16080,30 +5784,6 @@ English: {catname} stares at the strange sign and ponders its meaning...After so
 
 
 ----
-`EVENT_OMINOUSSIGN_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OMINOUSSIGN_REW7`
 
 English: {catname} ponders the strange wooden figure for a while, not paying attention to {his} surroundings...It's a trap!
@@ -16112,51 +5792,11 @@ English: {catname} ponders the strange wooden figure for a while, not paying att
 
 
 ----
-`EVENT_OMINOUSSIGN_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OMINOUSSIGN_REW8`
 
 English: The strange shape creeps into {catname}'s mind, and {he} begins seeing them everywhere!Still shaking with fear at an image {he} can't unsee, the other cats manage to corral {catname} onward...
 
 简体中文: 那个​诡异​的​轮廓​钻进​了​{catname}​的​脑子，​{he}​觉得​不​管到​了​哪里​眼前​都​有​那​东西！脑子​里​的​画面​怎么​都​赶​不​走，​吓得​{catname}​止​不​住​地​发抖，​其他​猫费​了​好​大力气，​才​勉​强拖​着​{He}​继续​走​了​……
-
-
-----
-`EVENT_OMINOUSSIGN_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16176,59 +5816,11 @@ English: {catname} gingerly pulls the ratty figure down and pockets it.
 
 
 ----
-`EVENT_OMINOUSSIGN_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OMINOUSSIGN_REW10`
 
 English: {catname} carefully detaches the wooden shape and brings it back to the other cats.
 
 简体中文: {catname}​把​那个​破破​烂烂​的​木头​小人​小心翼翼​从​绳子​上解​了​下来，​准备​带给​其他​猫瞧​一瞧。
-
-
-----
-`EVENT_OMINOUSSIGN_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16240,59 +5832,11 @@ English: {catname} tries to pull it down, but it keeps slipping through {his} pa
 
 
 ----
-`EVENT_OMINOUSSIGN_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OMINOUSSIGN_REW12`
 
 English: A terrifying screech echoes in {catname}'s mind as {he} touches the ominous sign... {He} recoils in pain, trying to pull {himself} away, but the wooden figure latches onto {him}!
 
 简体中文: {catname}​一​碰​到​那个​不​吉利​的​小人，​脑子​里​就​回起​了​撕心​裂肺​的​尖叫​……{He}​痛​得往​后​猛缩，​拼命​想​抽身，​可​那​木头​小人​却​黏​在​了​{him}​身​上！
-
-
-----
-`EVENT_OMINOUSSIGN_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OMINOUSSIGN_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16312,30 +5856,6 @@ English: A scent is in the air. It's sweet, almost intoxicating, but something a
 
 
 ----
-`EVENT_STRANGEFLOWERS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEFLOWERS_REW1`
 
 English: Delicious. {catname} ravenously devours the flowers, rolling on the ground as a strange sensation washes over {him}.
@@ -16344,51 +5864,11 @@ English: Delicious. {catname} ravenously devours the flowers, rolling on the gro
 
 
 ----
-`EVENT_STRANGEFLOWERS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEFLOWERS_REW2`
 
 English: As {catname} consumes the soft petals, {he} feels a rush of clarity in {his} mind.
 
 简体中文: {catname}​嚼​着​柔软​的​花瓣，​脑子​一下子​变得​清晰​了。
-
-
-----
-`EVENT_STRANGEFLOWERS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16408,59 +5888,11 @@ English: {catname} blinks rapidly as {his} senses are bombarded by the sharp fla
 
 
 ----
-`EVENT_STRANGEFLOWERS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEFLOWERS_REW4`
 
 English: {catname} devours the pale flowers.Suddenly, {his} muscles clench as {his} senses become sharpened. There is a crazed look in {his} eyes!
 
 简体中文: {catname}​吃起​了​这​丛​煞白​的​花。{his}​突然​肌肉​紧绷，​所有​感官​变得​异常​敏锐，​眼里​闪​着​一丝​癫狂​的​光！
-
-
-----
-`EVENT_STRANGEFLOWERS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16472,59 +5904,11 @@ English: As {catname} shreds the plant, a delicious and intoxicating odor fills 
 
 
 ----
-`EVENT_STRANGEFLOWERS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEFLOWERS_REW6`
 
 English: {catname} pulls the flowers apart, ripping up the roots. A strange bulb is revealed beneath!
 
 简体中文: {catname}​把​花连​根拔起，​下面​竟然​露出​一​个​怪模​怪样​的​球茎！
-
-
-----
-`EVENT_STRANGEFLOWERS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16536,51 +5920,11 @@ English: When the delicate petals are bruised and cut, a powerful fragrance fill
 
 
 ----
-`EVENT_STRANGEFLOWERS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEFLOWERS_REW8`
 
 English: As {catname} lashes out at the plant, it strikes back!A thorny stem wraps around {his} outstretched arm and {he} jumps back, howling in pain.
 
 简体中文: {catname}​朝​那​株​怪​花扑​了​过去，​结果​它​竟然​还​手！带刺​的​花茎​缠​上​{his}​的​胳膊，​扎得​猫惨叫​一​声​猛​地​跳​开​了。
-
-
-----
-`EVENT_STRANGEFLOWERS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16600,59 +5944,11 @@ English: {catname} digs around underneath the soft leaves of the plant, and find
 
 
 ----
-`EVENT_STRANGEFLOWERS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEFLOWERS_REW10`
 
 English: Hiding beneath the alluring flowers {catname} finds a rare patch of delicious, luminescent grass!
 
 简体中文: 在​那片​勾人​的​怪花​下面，​{catname}​发现​一​小​片​稀罕​的​荧光草，​看​着​就​很​好​吃！
-
-
-----
-`EVENT_STRANGEFLOWERS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16664,51 +5960,11 @@ English: As {catname} carefully looks beneath the flowers, they let out a soft p
 
 
 ----
-`EVENT_STRANGEFLOWERS_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRANGEFLOWERS_REW12`
 
 English: {catname}'s eyes grow heavy. Since nothing is going on, {he} decides now is a good time to sleep. {he}'s suddenly so tired...
 
 简体中文: {catname}​眼皮​越来越沉。​反正​周围​也​没​什么​情况，​{he}​打算​睡​一觉。​刚才​还​很​精神，​突然​就​累得​不​想动​了​……
-
-
-----
-`EVENT_STRANGEFLOWERS_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRANGEFLOWERS_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16736,59 +5992,11 @@ English: {catname} has found a large mushroom. What should {he} do with it?
 
 
 ----
-`EVENT_MUSHROOM_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUSHROOM_REW1`
 
 English: {catname} munches on the soft flesh of the mushroom.{He} feels {his} mind expanding with a temporary rush of brilliance. The possibilities are endless!
 
 简体中文: {catname}​咬​着​蘑菇​柔软​的​肉，​津津​有​味​地​吃​了​起来。{He}​感觉​脑子​像​突然开​了​窍，​什么​事​都​想​明白​了，​什么​事情​都​有​可能！
-
-
-----
-`EVENT_MUSHROOM_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16800,51 +6008,11 @@ English: Taking a large bite out of the mushroom, {catname} considers the many p
 
 
 ----
-`EVENT_MUSHROOM_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUSHROOM_REW3`
 
 English: As {he} chews on the soft flesh of the mushroom, {catname}'s mind begins to spin. Despite having trouble focusing, {he} stumbles on.
 
 简体中文: {catname}​嚼​着​蘑菇​柔软​的​肉，​脑袋​一​阵阵​发晕。​{he}​发现​自己​没​办法​集中​精力，​但​还是​跌跌​撞撞​地​继续​走​了。
-
-
-----
-`EVENT_MUSHROOM_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16864,22 +6032,6 @@ English: {catname} takes a timid bite. Then another bite. {He} then furiously de
 
 
 ----
-`EVENT_MUSHROOM_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUSHROOM_REW4_N`
 
 English: {catname} takes a timid bite. Then another bite. They then furiously devour the supple mushroom!{catname} looks around, eager for more...
@@ -16896,59 +6048,11 @@ English: {catname} plucks the mushroom up by the stem. It might be useful later 
 
 
 ----
-`EVENT_MUSHROOM_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUSHROOM_REW6`
 
 English: In the dim light {catname} notices luminescent veins running down the stem of the mushroom. {He} delicately uproots the mushroom and tucks it away.
 
 简体中文: {catname}​借​着​昏暗​的​光，​看到​蘑菇柄​上​有​几道​细细​的​荧光​纹路​一​路​往下。​{He}​把​蘑菇​小心翼翼连​根拔起，​揣​了​起来。
-
-
-----
-`EVENT_MUSHROOM_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -16960,59 +6064,11 @@ English: As {catname} attempts to pull up the mushroom, it releases a cloud of s
 
 
 ----
-`EVENT_MUSHROOM_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUSHROOM_REW8`
 
 English: As {catname} roughly pulls at the mushroom, it releases a toxic cloud of spores!Breathing in the dense particles, {catname} shudders. {His} eyes begin darting around menacingly.
 
 简体中文: {catname}​使​劲扯​那​棵​蘑菇，​结果​它​喷出​一团​有毒​的​孢子！浓密​的​颗粒​一下​吸进​了​鼻子，​{catname}​浑身​一​哆嗦。​{His}​眼​珠子​飞转，​眼里​透​着​一​股​凶光。
-
-
-----
-`EVENT_MUSHROOM_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17024,30 +6080,6 @@ English: {catname} notices that the mushroom has grown up over the body of some 
 
 
 ----
-`EVENT_MUSHROOM_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUSHROOM_REW10`
 
 English: Beneath the innocent looking shroom is the carcass of a powerful creature. {catname} pulls it out...
@@ -17056,51 +6088,11 @@ English: Beneath the innocent looking shroom is the carcass of a powerful creatu
 
 
 ----
-`EVENT_MUSHROOM_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MUSHROOM_REW11`
 
 English: {catname} sees something poking out from beneath the mushroom...As {he} moves closer to investigate, a skeletal arm reaches out and strikes {him}!
 
 简体中文: {catname}​发现​蘑菇底​下​有​个​什么​东西​……{he}​凑近​想​看​个​清楚，​结果​一​只​白森森​的​骷髅​手​伸​出来​就​打​{him}​！
-
-
-----
-`EVENT_MUSHROOM_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW11_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17120,30 +6112,6 @@ English: Distracted sniffing the odd mushroom, a rotting skeletal hand reaches o
 
 
 ----
-`EVENT_MUSHROOM_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MUSHROOM_REW12_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMELLYBAG_NAME`
 
 English: Smelly Bag
@@ -17157,22 +6125,6 @@ English: Smelly Bag
 English: A putrid stench is on the air.{catname} wrinkles {his} nose as {he} finds the source, an incredibly smelly bag.
 
 简体中文: 空气​里​飘​着​恶心​的​臭味。{catname}​皱​起​鼻子​循​着​味道​找​过去，​发现​源头​是​一​个​臭到​离谱​的​袋子。
-
-
-----
-`EVENT_SMELLYBAG_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_QUES_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17192,59 +6144,11 @@ English: {catname} sees something poking out through the top of the bag and pull
 
 
 ----
-`EVENT_SMELLYBAG_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMELLYBAG_REW2`
 
 English: {catname} finds an old string holding the bag shut and carefully pulls it open...
 
 简体中文: {catname}​发现​袋口​系​着​一​根​旧​绳子，​就​小心​翼翼​解开​了​……
-
-
-----
-`EVENT_SMELLYBAG_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17256,59 +6160,11 @@ English: {catname} gets close to the bag and a large worm slides out and bites {
 
 
 ----
-`EVENT_SMELLYBAG_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMELLYBAG_REW4`
 
 English: As {catname} approaches the bag, a parasite leaps out and latches onto {him}!
 
 简体中文: {catname}​刚凑​到​袋子​跟​前，​里边​就​蹿​出来​了​一​只​寄生​虫，​黏到​了​{him}​身​上！
-
-
-----
-`EVENT_SMELLYBAG_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17320,59 +6176,11 @@ English: {catname} rips open the smelly bag and finds something among the trash.
 
 
 ----
-`EVENT_SMELLYBAG_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMELLYBAG_REW6`
 
 English: The rotting bag succumbs to {catname}'s assault and breaks open, revealing several items within!
 
 简体中文: {catname}​一顿​乱撕​猛抓，​烂糟糟​的​袋子​终于​屈服，​露出​了​里面​的​几样​东西！
-
-
-----
-`EVENT_SMELLYBAG_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17384,59 +6192,11 @@ English: The bag leaps forward and attacks {catname}!{catname} bolts in surprise
 
 
 ----
-`EVENT_SMELLYBAG_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMELLYBAG_REW8`
 
 English: As {catname} goes to strike what {he} thought was just a bag, it bites {his} face!
 
 简体中文: {catname}​以​为​只​是​个​普通​袋子，​就​打​了​过去，​谁​知道​它​照​着​{his}​脸​就​是​一​口！
-
-
-----
-`EVENT_SMELLYBAG_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17448,30 +6208,6 @@ English: {catname} pries open the bag and reaches in, looking for something usef
 
 
 ----
-`EVENT_SMELLYBAG_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMELLYBAG_REW10`
 
 English: {catname} pulls the stinky bag open and a bunch of items tumble out!
@@ -17480,51 +6216,11 @@ English: {catname} pulls the stinky bag open and a bunch of items tumble out!
 
 
 ----
-`EVENT_SMELLYBAG_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMELLYBAG_REW11`
 
 English: {catname} reaches into the bag and digs around. {He} feels something latch onto {him}!
 
 简体中文: {catname}​把​爪子​伸进袋子翻​了​起来。​{He}​感觉​有​什么​东西​黏​在​了​自己​身​上！
-
-
-----
-`EVENT_SMELLYBAG_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW11_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17544,30 +6240,6 @@ English: As {catname} digs through the bag, the waste and filth stick to {his} f
 
 
 ----
-`EVENT_SMELLYBAG_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMELLYBAG_REW12_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ASMALLPILEOFSTONES_NAME`
 
 English: A small pile of stones
@@ -17584,59 +6256,11 @@ English: {catname} finds a small pile of stones scattered on the ground.
 
 
 ----
-`EVENT_ASMALLPILEOFSTONES_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ASMALLPILEOFSTONES_REW1`
 
 English: {catname} gobbles up the rocks. They are quite crunchy.
 
 简体中文: {catname}​大口​嚼起​了​石头，​咔嚓​咔嚓​还​挺脆。
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17648,30 +6272,6 @@ English: With great effort, {catname} chews on the rocks and swallows them.
 
 
 ----
-`EVENT_ASMALLPILEOFSTONES_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ASMALLPILEOFSTONES_REW3`
 
 English: {catname} tries to bite through a rock but cracks {his} tooth instead!
@@ -17680,51 +6280,11 @@ English: {catname} tries to bite through a rock but cracks {his} tooth instead!
 
 
 ----
-`EVENT_ASMALLPILEOFSTONES_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ASMALLPILEOFSTONES_REW4`
 
 English: {catname} fills {his} mouth with rocks and tries to chew them...{catname} howls in pain as {his} jaw breaks!
 
 简体中文: {catname}​往​嘴​里塞​了​一​把​石头，​使​劲嚼​啊​嚼​……结果​下巴​脱臼​了，​疼得​{catname}​嗷嗷直​叫！
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17744,59 +6304,11 @@ English: {catname} gathers up the rocks to use for later.
 
 
 ----
-`EVENT_ASMALLPILEOFSTONES_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ASMALLPILEOFSTONES_REW6`
 
 English: {catname} spends time meticulously picking up every rock {he} can find in the area.It takes a while but {catname} is rewarded for {his} efforts!
 
 简体中文: {catname}​把​能​找到​的​石头​全​都​一​颗​一​颗捡​了​起来。虽然​花​了​点​时间，​但​这些​工夫​没有​白费！
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17808,59 +6320,11 @@ English: {catname} fills {his} pockets to the brim with rocks!It slows {him} dow
 
 
 ----
-`EVENT_ASMALLPILEOFSTONES_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ASMALLPILEOFSTONES_REW8`
 
 English: [i]"Wow! What a cute rock!"[/i] exclaims {catname}, and picks up one of the larger rocks.The other cats look on skeptically but no one has the heart to tell {catname} it's just a rock.
 
 简体中文: “​哇！​这个​石头​真​可​爱！​”{catname}​大叫​一声，​挑块​大​石头捡​了​起来。其他​猫​在​一​旁​看得​直​摇头，​可谁​也​没​忍心告诉​{catname}​那​就​只​是​块​普通​的​石头。
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17872,59 +6336,11 @@ English: {catname} looks closely at the rocks, and finds some coins mixed in!
 
 
 ----
-`EVENT_ASMALLPILEOFSTONES_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ASMALLPILEOFSTONES_REW10`
 
 English: Upon closer examination, {catname} discovers that the rocks are made of gold![i]"We're rich!"[/i]
 
 简体中文: {catname}​仔细​一瞧，​发现​这些​“​石头​”​是​金子​做​的​！“​我们​发财​了！​”
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -17936,59 +6352,11 @@ English: Convinced there is something here that doesn't meet the eye, {catname} 
 
 
 ----
-`EVENT_ASMALLPILEOFSTONES_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ASMALLPILEOFSTONES_REW12`
 
 English: {catname} examines the rocks for ages, getting more and more excited the longer that goes on.They are just rocks, but {catname} is obsessed with them!
 
 简体中文: {catname}​研究​了​半天​这些​石头，​越​看越​喜欢。明明​就​是​一​堆​普通​的​石头，​{catname}​却​怎么​也​挪​不​开眼​了！
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ASMALLPILEOFSTONES_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18008,51 +6376,11 @@ English: {catname} discovers a basket of fruit. The warm smell of fresh citrus a
 
 
 ----
-`EVENT_FRUITBASKET_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FRUITBASKET_REW1`
 
 English: Warm juice from the fruit runs down {catname}'s chin as {he} devours the delicious fruit.
 
 简体中文: {catname}​大口​大口​啃​着​美味​的​水果，​温热​的​汁水​留​着​满下巴​都​是。
-
-
-----
-`EVENT_FRUITBASKET_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18072,59 +6400,11 @@ English: The fruit is tasty! {catname} and the other cats gobble up the whole ba
 
 
 ----
-`EVENT_FRUITBASKET_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FRUITBASKET_REW3`
 
 English: {catname} bites into a piece of fruit, then spits it out in disgust! It's poisoned!
 
 简体中文: {catname}​咬​了​一口​水果，​就​嫌弃​地吐​了​出来！​里边​有​毒！
-
-
-----
-`EVENT_FRUITBASKET_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18136,59 +6416,11 @@ English: The fruit tastes great, at first... But after {catname} and the other c
 
 
 ----
-`EVENT_FRUITBASKET_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FRUITBASKET_REW5`
 
 English: {catname} crushes the fruit, spraying juice everywhere.It smells nice but nothing happens...
 
 简体中文: {catname}​砸烂​了​水果，​汁水​溅​得到​处​都​是。闻​着​很​香，​但​什么​也​没​发生​……
-
-
-----
-`EVENT_FRUITBASKET_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18200,59 +6432,11 @@ English: {catname} tears open the fruit and pokes through the remains, looking f
 
 
 ----
-`EVENT_FRUITBASKET_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FRUITBASKET_REW7`
 
 English: {catname} pushes the basket of fruit over and steps on the fruit, squeezing their juices out onto the ground.
 
 简体中文: {catname}​推翻​了​果篮，​然后​使​劲踩​了​几脚，​汁水淌​了​一​地。
-
-
-----
-`EVENT_FRUITBASKET_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18264,51 +6448,11 @@ English: {catname} smashes the fruit, and a swarm of fruit flies surround the ca
 
 
 ----
-`EVENT_FRUITBASKET_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FRUITBASKET_REW9`
 
 English: {catname} examines the fruit in the basket and finds one that looks fresh. {He} shares it with the rest of the party.
 
 简体中文: {catname}​在​果篮​里​挑挑​拣拣，​找到​一​个​看起来​新鲜​的，​分给​了​队​里​其他​的​猫猫。
-
-
-----
-`EVENT_FRUITBASKET_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW9_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18328,30 +6472,6 @@ English: Upon closer inspection, {catname} notices that the fruit is shimmering 
 
 
 ----
-`EVENT_FRUITBASKET_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FRUITBASKET_REW11`
 
 English: As {catname} was examining the fruit, {he} was not paying attention to {his} surroundings... It's a trap!
@@ -18360,59 +6480,11 @@ English: As {catname} was examining the fruit, {he} was not paying attention to 
 
 
 ----
-`EVENT_FRUITBASKET_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FRUITBASKET_REW12`
 
 English: {catname} picks up one of the strange fruits, and it rots in {his} paws!{catname} jumps back in fear as the whole basket begins to rapidly decompose!
 
 简体中文: {catname}​拿起​了​一​颗​奇怪​的​水果，​结果​它​直接​烂​在​在​爪子​里​了！整篮​水果​也​开始​飞快​腐烂，​吓得​{catname}​猛​地​跳开​了！
-
-
-----
-`EVENT_FRUITBASKET_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FRUITBASKET_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18432,30 +6504,6 @@ English: {catname} sees something ahead. At first {he} is unable to distinguish 
 
 
 ----
-`EVENT_HUMANSKIN_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HUMANSKIN_REW1`
 
 English: {catname} tugs at the loose skin with {his} teeth, pulling chunks off and eating them. Tasty!
@@ -18464,51 +6512,11 @@ English: {catname} tugs at the loose skin with {his} teeth, pulling chunks off a
 
 
 ----
-`EVENT_HUMANSKIN_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HUMANSKIN_REW2`
 
 English: {catname} twitches as {he} chews on the dry skin. {He} feels a terrible itching sensation in {his} head as {catname}'s eyes mutate and become round!
 
 简体中文: {catname}​一​边​嚼​着​干皮，​一​边​身子​抽动。​{catname}​脑袋​里​出现​一​阵​难忍​的​奇痒，​眼睛​开始​突变，​变成​了​圆形！
-
-
-----
-`EVENT_HUMANSKIN_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18528,22 +6536,6 @@ English: {catname} bites into the leathery skin. It is chewy and tastes weird. {
 
 
 ----
-`EVENT_HUMANSKIN_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HUMANSKIN_REW3_N`
 
 English: {catname} bites into the leathery skin. It is chewy and tastes weird. They feel their stomach begin to turn...
@@ -18557,22 +6549,6 @@ English: {catname} bites into the leathery skin. It is chewy and tastes weird. T
 English: {catname} chews on the tough skin. {His} eyes glaze over and {he} starts shaking uncontrollably!
 
 简体中文: {catname}​嚼起​了​又​老​又​韧​的​皮。​{His}​眼​神​渐​渐​涣散​了，​整​个​身子​开始止​不​住​地​发抖！
-
-
-----
-`EVENT_HUMANSKIN_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18592,59 +6568,11 @@ English: {catname} examines the loose flaps of skin. Looking into the... mouth?{
 
 
 ----
-`EVENT_HUMANSKIN_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HUMANSKIN_REW6`
 
 English: {catname} sticks {his} head inside the strange head, looking for anything within.Before {he} can react, the leathery husk falls on {him}!
 
 简体中文: {catname}​把​脑袋​伸进​了​那颗​怪​“​头​”​，​想​看​看​里面​有​没​有​东西。还​没​等​{He}​反应​过来，​那​张​皮壳​就​套​在​了​{him}​身​上！
-
-
-----
-`EVENT_HUMANSKIN_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18656,51 +6584,11 @@ English: Even though it has no eyes, {catname} feels as if it is staring right a
 
 
 ----
-`EVENT_HUMANSKIN_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HUMANSKIN_REW8`
 
 English: {catname} stares at the ghastly head...{He} blinks and shudders. How long has {he} been sitting here staring at it?{catname} turns away, but when {he} closes {his} eyes, the face is still haunting {him}.
 
 简体中文: {catname}​直​勾​勾​盯​着​那​颗​惊悚​的​“​头​”……{He}​眨​眨眼，​打​了​个​寒颤。​{he}​已经​坐​在​这​儿​盯​着​它​看​了​多久​了？{catname}​转开​了，​可是​一​闭​上眼，​脑海里​还是​会​出现​那​张脸。
-
-
-----
-`EVENT_HUMANSKIN_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18720,59 +6608,11 @@ English: {catname} walks around the strange husk but doesn't see anything worth 
 
 
 ----
-`EVENT_HUMANSKIN_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HUMANSKIN_REW10`
 
 English: {catname} notices that the eyebrows on the head seem intact. {catname} tears the eyebrows off and wears them!
 
 简体中文: {catname}​发现​那​张​脸上​的​眉毛​似乎​完好​无损。​{catname}​把​眉毛扯​了​下来，​安在​了​自己​脸​上！
-
-
-----
-`EVENT_HUMANSKIN_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18784,51 +6624,11 @@ English: {catname} tugs at the skin, trying to find something useful to do with 
 
 
 ----
-`EVENT_HUMANSKIN_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HUMANSKIN_REW12`
 
 English: {catname} pulls at the skin, and a large hunk tears off.{He} tries to eat it, but as {catname} swallows the tough leather, {he} chokes!
 
 简体中文: {catname}​使​劲​一扯，​从​那​张皮上​扯下​了​一​大​块。{He}​想​把​它​吃下去，​可​这​皮​又​老​又​韧，​{catname}​刚咽下去​就​噎住​了！
-
-
-----
-`EVENT_HUMANSKIN_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HUMANSKIN_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18856,22 +6656,6 @@ English: {catname} discovers a strange bottle with a Viper label on it.{He} thin
 
 
 ----
-`EVENT_BOTTLEOFVIPERBOOZE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOTTLEOFVIPERBOOZE_QUES_N`
 
 English: {catname} discovers a strange bottle with a Viper label on it.They think it might be some kind of booze..?
@@ -18888,51 +6672,11 @@ English: {catname} cautiously drinks the dark liquid. It tastes odd... but very 
 
 
 ----
-`EVENT_BOTTLEOFVIPERBOOZE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOTTLEOFVIPERBOOZE_REW2`
 
 English: {catname} pops off the lid and downs the strange liquid...{He} feels {his} stomach bubbling and a toxic taste splashes onto {his} tongue. {catname} feels a strong urge to spit!
 
 简体中文: {catname}“​啪​”​地​撬​开瓶盖，​一​仰头​把​奇怪​的​液体灌​了​下去​……{He}​感觉​胃​里​咕噜咕嘟​冒泡，​舌头​上​是​一​股​苦味。​{catname}​很​想​多​吐​几​口​口水，​把​嘴里​的​味道​弄出​去！
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -18952,59 +6696,11 @@ English: {catname} takes a gulp of the liquid and immediately begins convulsing 
 
 
 ----
-`EVENT_BOTTLEOFVIPERBOOZE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOTTLEOFVIPERBOOZE_REW4`
 
 English: {catname} downs the bottle and lets out a loud belch...Then a howl! The powerful toxin melts {him} from the inside out!
 
 简体中文: {catname}​把​整瓶​都​灌​了​下去，​先​是​打​了​个​响亮​的​嗝​……紧​接​着​一声​惨叫！​剧毒正​从​里到​外​把​{him}​一点点溶解！
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19016,59 +6712,11 @@ English: {catname} picks up the bottle and dumps out the unknown liquid.
 
 
 ----
-`EVENT_BOTTLEOFVIPERBOOZE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOTTLEOFVIPERBOOZE_REW6`
 
 English: {catname} tucks away the bottle. Maybe {he}'ll drink it later?
 
 简体中文: {catname}​把​瓶子​收​了​起来，​说​不定​可以​留​着​以后​再​喝？
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19080,30 +6728,6 @@ English: {catname} picks up the bottle and cracks the lid to sniff at what might
 
 
 ----
-`EVENT_BOTTLEOFVIPERBOOZE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOTTLEOFVIPERBOOZE_REW8`
 
 English: {catname} goes to pick up the bottle, but a venomous snake comes out of the bottle and bites {him}!{catname}'s body is wracked with pain!
@@ -19112,59 +6736,11 @@ English: {catname} goes to pick up the bottle, but a venomous snake comes out of
 
 
 ----
-`EVENT_BOTTLEOFVIPERBOOZE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOTTLEOFVIPERBOOZE_REW9`
 
 English: {catname} opts to leave the bottle alone and moves on.
 
 简体中文: {catname}​决定​不理​这个​瓶子，​继续​往​前​走​了。
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOTTLEOFVIPERBOOZE_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19184,59 +6760,11 @@ English: {catname} finds a hairball made of chunks of fur and hair.It has small 
 
 
 ----
-`EVENT_HAIRBALL_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HAIRBALL_REW1`
 
 English: {catname} takes a bite of the grey mass.It's crunchy and bits of fur get stuck in {his} teeth.
 
 简体中文: {catname}​咬​了​一口​一团​灰色​的​东西。嚼​起来​咔嚓​咔嚓​的，​有些​毛卡​在​了​{his}​牙​缝里。
-
-
-----
-`EVENT_HAIRBALL_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19248,59 +6776,11 @@ English: {catname} bites into the lumpy ball. There is a raw primal quality to i
 
 
 ----
-`EVENT_HAIRBALL_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HAIRBALL_REW3`
 
 English: {catname} starts eating the hairball, and starts gagging involuntarily. {He} starts to feel sick...
 
 简体中文: {catname}​吃起​了​那团​毛球，​没​过​多久​就​忍​不​住​干呕​起来。​{He}​感觉​不​太​舒服​……
-
-
-----
-`EVENT_HAIRBALL_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19312,59 +6792,11 @@ English: This might just be the worst thing {catname} has ever put in {his} mout
 
 
 ----
-`EVENT_HAIRBALL_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HAIRBALL_REW5`
 
 English: {catname} examines the hairball and feels something hard and metal buried inside...
 
 简体中文: {catname}​仔细​检查​那​团​毛球，​发现​里面​有​个​硬​东西，​摸起来​像​是​金属​……
-
-
-----
-`EVENT_HAIRBALL_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19376,59 +6808,11 @@ English: The dim light must have tricked {him}!{catname} stares in awe at the ha
 
 
 ----
-`EVENT_HAIRBALL_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HAIRBALL_REW7`
 
 English: {catname} picks up the hairball and pulls it apart, trying to wear it as a sweater.The other cats don't have the heart to tell {him} how absolutely hideous it looks!
 
 简体中文: {catname}​捡​起​毛球​把​它​扯松，​想套​在​身上​当毛​衣穿。其他​猫实​在​不忍​心告诉​{him}​，​这​玩意其实​丑得​没​眼​看！
-
-
-----
-`EVENT_HAIRBALL_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19440,59 +6824,11 @@ English: {catname} grabs the hairball and tries putting it on {his} head like a 
 
 
 ----
-`EVENT_HAIRBALL_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HAIRBALL_REW9`
 
 English: That thing looks gross. {catname} leaves it alone.
 
 简体中文: 那​个​东西​看​着​就​恶心。​{catname}​没​去​碰​它。
-
-
-----
-`EVENT_HAIRBALL_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HAIRBALL_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19512,59 +6848,11 @@ English: A field of tall grass stands before {catname}, blocking {his} way. {cat
 
 
 ----
-`EVENT_TALLGRASS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLGRASS_REW1`
 
 English: {catname} beats {his} way through the dense brush, and discovers a hidden path leading to the next battle!
 
 简体中文: {catname}​劈​开茂密​的​草丛，​发现​了​一​条​隐秘​的​小路，​直接​通往​下​一​场​战斗！
-
-
-----
-`EVENT_TALLGRASS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19576,59 +6864,11 @@ English: {catname} rips through the tall grass, revealing a secret stash!
 
 
 ----
-`EVENT_TALLGRASS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLGRASS_REW3`
 
 English: {catname} leaps into the tall grass, striking with {his} paws.The grass makes way to thorny brambles beneath which tear into {catname}'s skin!
 
 简体中文: {catname}​扑进草丛，​劈开​了​草。草下​漏出​了​荆棘，​划破​了​{catname}​的​皮！
-
-
-----
-`EVENT_TALLGRASS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19640,51 +6880,11 @@ English: {catname} strikes at the grass. Before {he} can react, large brambles l
 
 
 ----
-`EVENT_TALLGRASS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLGRASS_REW5`
 
 English: {catname} chews on the tall grass. Delicious! {He} devours the tasty greens.
 
 简体中文: {catname}​对​着​草丛嚼​了​起来。​好​吃！​{He}​把​眼前​的​草吃​得​一​干​二净。
-
-
-----
-`EVENT_TALLGRASS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19704,59 +6904,11 @@ English: As {he} carefully chews the tender blades, the grass begins spreading a
 
 
 ----
-`EVENT_TALLGRASS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLGRASS_REW7`
 
 English: {catname} attempts to bite the grass but before {he} can, large brambles wrap around {him}!
 
 简体中文: {catname}​刚​要​张嘴​吃草，​就​被​一​大​丛荆棘​捆住​了！
-
-
-----
-`EVENT_TALLGRASS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19768,51 +6920,11 @@ English: {catname} chews on the grass. It is dry and tastes pretty gross.Maybe t
 
 
 ----
-`EVENT_TALLGRASS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLGRASS_REW9`
 
 English: As {catname} digs through the tall grass, {he} smells something DELICIOUS!{catname} frantically searches for the source and finds it!
 
 简体中文: {catname}​在​草丛​里一​通​乱扒，​闻到​一​股​香气{catname}​循​着​气味​发疯​似地​四处​搜寻，​最后​找到​了！
-
-
-----
-`EVENT_TALLGRASS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW9_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19832,30 +6944,6 @@ English: {catname} wades through the tall grass, and sees something sticking out
 
 
 ----
-`EVENT_TALLGRASS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLGRASS_REW11`
 
 English: {catname} attempts to push through the grass looking for loot, but gets tangled in thick brambles!
@@ -19864,59 +6952,11 @@ English: {catname} attempts to push through the grass looking for loot, but gets
 
 
 ----
-`EVENT_TALLGRASS_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TALLGRASS_REW12`
 
 English: {catname} approaches the tall grass...Suddenly, large brambles reach out and grapple {him}!
 
 简体中文: {catname}​走​了​过去​……这​时​一​大​丛荆棘​突然​伸​出来，​缠住​了​{him}​！
-
-
-----
-`EVENT_TALLGRASS_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TALLGRASS_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -19936,30 +6976,6 @@ English: {catname} finds a purse on the ground.Its charming colors seem out of p
 
 
 ----
-`EVENT_WOMANSPURSE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WOMANSPURSE_REW1`
 
 English: {catname} digs around in the purse, and finds all sorts of cosmetics.{He} glams it up and feels very pretty!
@@ -19968,51 +6984,11 @@ English: {catname} digs around in the purse, and finds all sorts of cosmetics.{H
 
 
 ----
-`EVENT_WOMANSPURSE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WOMANSPURSE_REW2`
 
 English: {catname} looks in the purse and finds mostly expired candy, makeup, and other useless items.Reaching further in, {he} feels an object with {his} paw and pulls it out...
 
 简体中文: {catname}​翻​开包，​里面​尽​是​过期​糖果、​化​妆品​之类​的​没用​东西。{he}​往​深处​再​摸​了​摸，​爪子​碰到​了​什么​东西，​就​掏​了​出来​……
-
-
-----
-`EVENT_WOMANSPURSE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20032,51 +7008,11 @@ English: {catname} dumps the purse open and the contents spills out onto the gro
 
 
 ----
-`EVENT_WOMANSPURSE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WOMANSPURSE_REW4`
 
 English: Tearing open the purse, {catname} is disappointed to find mostly useless items were inside.{He} does find a pill though and promptly swallows it!
 
 简体中文: {catname}​扯开​了​包，​发现​里面​大多​是​没用​的​东西，​有点​失望。{He}​倒​是​摸到​了​一​粒药，​二话​不​说​就​吞​了​下去！
-
-
-----
-`EVENT_WOMANSPURSE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20096,59 +7032,11 @@ English: {catname} digs around in the purse with {his} paw and feels some small 
 
 
 ----
-`EVENT_WOMANSPURSE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WOMANSPURSE_REW6`
 
 English: {catname} knocks the purse over and meows excitedly as lots of pills and coins spill out!
 
 简体中文: {catname}​把​包一​掀，​大把​的​药​和​钱滚​了​出来，​{catname}​兴奋​得​喵​喵叫！
-
-
-----
-`EVENT_WOMANSPURSE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20160,30 +7048,6 @@ English: {catname} looks inside the purse and spies some old hard candies. {catn
 
 
 ----
-`EVENT_WOMANSPURSE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WOMANSPURSE_REW8`
 
 English: Although it mostly contained random junk, {catname} does spy an odd looking candy and pops it in {his} mouth.It tastes really weird! {catname} starts to feel sick.
@@ -20192,51 +7056,11 @@ English: Although it mostly contained random junk, {catname} does spy an odd loo
 
 
 ----
-`EVENT_WOMANSPURSE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WOMANSPURSE_REW9`
 
 English: [i]"What use would I have of a purse? I'm a cat,"[/i] {catname} thinks, as {he} ignores the purse.
 
 简体中文: “​这​包​我​一​只​猫拿​着​能​有​什么​用？​”{catname}​心​里​嘀咕​一​句，​直接​走​开​了。
-
-
-----
-`EVENT_WOMANSPURSE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WOMANSPURSE_REW9_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20264,30 +7088,6 @@ English: {catname} finds an old can.{He} can feel something sloshing around insi
 
 
 ----
-`EVENT_OLDCAN_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OLDCAN_REW1`
 
 English: {catname} cracks it open and drinks from the can...A refreshing, delicious beverage! {catname} feels particularly ready for the next battle.
@@ -20296,51 +7096,11 @@ English: {catname} cracks it open and drinks from the can...A refreshing, delici
 
 
 ----
-`EVENT_OLDCAN_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OLDCAN_REW2`
 
 English: As {catname} gulps down the strange liquid, {he} feels a buzz of energy!{His} toes quiver, itching to run forever!
 
 简体中文: {catname}​咕咚咕咚​地​喝​着​奇怪​的​液体，​觉得​体​内​一​股​能量​涌​了​上​来！{His}​爪尖​直颤，​恨不​得立马撒腿狂奔！
-
-
-----
-`EVENT_OLDCAN_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20360,59 +7120,11 @@ English: {catname} pops open the can and gulps down the thick liquid within.{His
 
 
 ----
-`EVENT_OLDCAN_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OLDCAN_REW4`
 
 English: {catname} pauses briefly after opening the can before tossing it down.{His} senses feel dulled as the warm liquid begins to foam in {his} mouth. {catname} lets out a loud burp.
 
 简体中文: {catname}​打​开易拉罐​后​停​了​一下，​接​着​仰头​把​里面​的​东西​灌​了​下去。{His}​的​感觉​渐​渐​发钝，​温热​的​液体​在​{his}​嘴里​开始​出现​泡沫。​{catname}​打​了​个​响嗝。
-
-
-----
-`EVENT_OLDCAN_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20424,30 +7136,6 @@ English: {catname} picks up the can. It might be useful later?
 
 
 ----
-`EVENT_OLDCAN_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OLDCAN_REW6`
 
 English: {catname} goes to stash the old can, but it bursts open in {his} paws and something foul leaps out!
@@ -20456,51 +7144,11 @@ English: {catname} goes to stash the old can, but it bursts open in {his} paws a
 
 
 ----
-`EVENT_OLDCAN_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OLDCAN_REW7`
 
 English: [i]"Probably not a good idea to drink random unmarked beverages. Still though..."[/i] {catname} thinks as {he} moves on.
 
 简体中文: “​来​路​不明​的​东西，​还是​不​要​喝​为​好，​可是​……”{catname}​一​边​想​着，​一​边​继续​往​前​走​了。
-
-
-----
-`EVENT_OLDCAN_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OLDCAN_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20528,59 +7176,11 @@ English: A rock lies in {catname}'s path. {He} normally wouldn't have given it a
 
 
 ----
-`EVENT_AROCK_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AROCK_REW1`
 
 English: {catname} pounces on the rock, smashing it asunder! Now there are several smaller rocks!
 
 简体中文: {catname}​猛扑​上​去，​把​石头​砸开​了！​一​块​石头​变成​几​块​碎​石头​了！
-
-
-----
-`EVENT_AROCK_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20592,59 +7192,11 @@ English: {catname} breaks open the rock. The top layer falls away revealing some
 
 
 ----
-`EVENT_AROCK_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AROCK_REW3`
 
 English: Mustering {his} strength, {catname} pounces at the rock! Ouch! Why did {he} do that?
 
 简体中文: {catname}​憋足​了​劲，​朝石头扑​了！​啊​哟！​{he}​为什么​要​扑​它？
-
-
-----
-`EVENT_AROCK_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20656,59 +7208,11 @@ English: {catname} saunters over to the rock and strikes suddenly, punching it w
 
 
 ----
-`EVENT_AROCK_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AROCK_REW5`
 
 English: {catname} picks up the rock and examines it more closely...
 
 简体中文: {catname}​捡起​石头，​放​到​眼前​仔细端详​……
-
-
-----
-`EVENT_AROCK_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20720,51 +7224,11 @@ English: {catname} picks up the rock. {he} begins petting and talking to it.The 
 
 
 ----
-`EVENT_AROCK_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AROCK_REW7`
 
 English: What was {he} thinking? It's just a rock.{catname} ignores it and moves on.
 
 简体中文: {he}​当时​是​怎么​想​的？​这​就​是​块​石头​啊。{catname}​没理会​它，​继续​往​前​走​了。
-
-
-----
-`EVENT_AROCK_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AROCK_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20792,59 +7256,11 @@ English: A skull lies before {catname}. The unblinking eyes of the skull stare a
 
 
 ----
-`EVENT_HOLLOWSKULL_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HOLLOWSKULL_REW1`
 
 English: Unperturbed by the creepy skull, {catname} flips it over and pulls out its teeth.
 
 简体中文: 虽然​骷髅头​看​着​阴森森，​{catname}​却​毫​不​在​意，​把​它​翻​了​个面，​拔下​了​它​的​牙。
-
-
-----
-`EVENT_HOLLOWSKULL_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20856,59 +7272,11 @@ English: Unperturbed by the creepy skull, {catname} flips it over but doesn't fi
 
 
 ----
-`EVENT_HOLLOWSKULL_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HOLLOWSKULL_REW3`
 
 English: {catname} picks up the pale skull and holds the trophy over {his} head triumphantly!
 
 简体中文: {catname}​捡​起​白森森​的​骷髅头，​像​战利品​一样​把​它​举​在​头顶！
-
-
-----
-`EVENT_HOLLOWSKULL_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20920,59 +7288,11 @@ English: {catname} moves close to the skull, debating what to do next, when sudd
 
 
 ----
-`EVENT_HOLLOWSKULL_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HOLLOWSKULL_REW5`
 
 English: {catname} knocks over the skull. A sudden sense of guilt washes over {him}.Why is {his} first instinct to always desecrate the dead? What did it do to deserve this?
 
 简体中文: {catname}​装翻​了​骷​髅头，​心头​突然​涌​上​一​股​说​不清​的​愧疚。{his}​第一​反​应​怎么​总是​亵渎​逝者？​它们​招谁​惹谁​了？
-
-
-----
-`EVENT_HOLLOWSKULL_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLLOWSKULL_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -20992,59 +7312,11 @@ English: {catname} wrinkles {his} nose.What is that familiar smell? Is it... Tun
 
 
 ----
-`EVENT_TUNACAN_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TUNACAN_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TUNACAN_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TUNACAN_REW1`
 
 English: {catname} cracks open the can of tuna. Absolutely delectable! What a treat!
 
 简体中文: {catname}​打开​了​金枪​鱼​罐头。​味道绝​了！​这​一​口​过瘾！
-
-
-----
-`EVENT_TUNACAN_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TUNACAN_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TUNACAN_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21056,30 +7328,6 @@ English: {catname} opens the can. Buried in the tuna {he} sees something stickin
 
 
 ----
-`EVENT_TUNACAN_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TUNACAN_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TUNACAN_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TUNACAN_REW3`
 
 English: {catname} attempts to break open the can with {his} teeth. The sharp metal cuts into {his} mouth.
@@ -21088,59 +7336,11 @@ English: {catname} attempts to break open the can with {his} teeth. The sharp me
 
 
 ----
-`EVENT_TUNACAN_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TUNACAN_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TUNACAN_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TUNACAN_REW4`
 
 English: After cracking open the can {catname} aggressively digs into the yummy tuna...{catname} lets out a yelp as {he} discovers the tuna is full of glass and spits it out!
 
 简体中文: {catname}​打开​罐头​后，​一头​扎进​了​香喷喷​的​金枪​鱼​……{catname}​突然​呜咽​了​一​声​——{he}​发现​鱼肉​里​边尽​是​碎玻璃，​赶紧​全吐​了​出来！
-
-
-----
-`EVENT_TUNACAN_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TUNACAN_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TUNACAN_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21160,59 +7360,11 @@ English: {catname} discovers some coins scattered on the ground.[i]"Why would so
 
 
 ----
-`EVENT_AFEWCOINS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AFEWCOINS_REW1`
 
 English: {catname} picks up the coins.
 
 简体中文: {catname}​把​硬币捡​了​起来。
-
-
-----
-`EVENT_AFEWCOINS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21224,59 +7376,11 @@ English: When {he} goes to pick up the coins, {catname} notices a small satchel 
 
 
 ----
-`EVENT_AFEWCOINS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AFEWCOINS_REW3`
 
 English: {catname} goes to pick up the coins but they are stuck fast to the ground. What a mean prank!
 
 简体中文: {catname}​去​捡​硬币，​却​发现​牢牢粘​在​了​地​上。​真够​缺德​的​！
-
-
-----
-`EVENT_AFEWCOINS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21288,59 +7392,11 @@ English: {catname} tries but can't pick up the coins!The other cats laugh at {hi
 
 
 ----
-`EVENT_AFEWCOINS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AFEWCOINS_REW5`
 
 English: The coins look valuable! {catname} quickly picks them all up.
 
 简体中文: 这​几​枚​硬币​看​着​挺值​钱！​{catname}​三​两​下​全​揣进​了​兜里。
-
-
-----
-`EVENT_AFEWCOINS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21360,22 +7416,6 @@ English: {catname} examines the coins but they seem worthless.As {he} leans clos
 
 
 ----
-`EVENT_AFEWCOINS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_AFEWCOINS_REW7_N`
 
 English: {catname} examines the coins but they seem worthless.As they lean close to sniff them, {catname} gets a whiff of something truly foul, a butt penny!
@@ -21389,22 +7429,6 @@ English: {catname} examines the coins but they seem worthless.As they lean close
 English: {catname} turns the coins over in {his} paws to examine them.{catname} gives one a lick to see if {he} recognizes the type of metal. Yuck!
 
 简体中文: {catname}​把​硬币​放​在​爪子​上，​颠来​颠​去​仔细​观察​起来。{catname}​想​看看​是​什么​金属，​就​舔​了​舔其中​一​枚。​呕！
-
-
-----
-`EVENT_AFEWCOINS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21424,30 +7448,6 @@ English: {catname} ignores the coins.
 
 
 ----
-`EVENT_AFEWCOINS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_AFEWCOINS_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APUZZLEBOX_NAME`
 
 English: A Puzzle Box
@@ -21464,59 +7464,11 @@ English: {catname} finds a small metal puzzle box with a myriad of intricate des
 
 
 ----
-`EVENT_APUZZLEBOX_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APUZZLEBOX_REW1`
 
 English: {catname} turns the cube over in {his} paws, pushing and pulling and trying to pry it open with {his} claws, but to no avail...
 
 简体中文: {catname}​把​盒子​放​在​爪子​上​翻来​翻去，​按​了​按​又​拉​了​拉，​还​想​用​爪尖​抠开，​但​都​没​成功​……
-
-
-----
-`EVENT_APUZZLEBOX_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21528,59 +7480,11 @@ English: With careful examination and a few deliberate gestures, {catname} solve
 
 
 ----
-`EVENT_APUZZLEBOX_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APUZZLEBOX_REW3`
 
 English: {catname} plays with the box for a time, but is unable to figure out how to open it.
 
 简体中文: {catname}​摆弄​了​半天，​还是​不​知道​这​东西​要​怎么​打开。
-
-
-----
-`EVENT_APUZZLEBOX_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21592,59 +7496,11 @@ English: Whirs and clicking sounds emanate from the box as {catname} unlocks it.
 
 
 ----
-`EVENT_APUZZLEBOX_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_APUZZLEBOX_REW5`
 
 English: The box looks very complicated and {catname} can't be bothered after such a long and grueling day.
 
 简体中文: 这个​盒子​看​着​非常​复杂，​{catname}​累​了​一​整​天，​实​在​懒得​再费​这个​神。
-
-
-----
-`EVENT_APUZZLEBOX_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_APUZZLEBOX_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21664,30 +7520,6 @@ English: {catname} finds an old can. It looks like it was buried long ago. [i]"I
 
 
 ----
-`EVENT_TIMECAPSULE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TIMECAPSULE_REW1`
 
 English: {catname} breaks the lid off and an assortment of items tumble out.Looks like it was a time capsule left by someone long ago.
@@ -21696,51 +7528,11 @@ English: {catname} breaks the lid off and an assortment of items tumble out.Look
 
 
 ----
-`EVENT_TIMECAPSULE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TIMECAPSULE_REW2`
 
 English: {catname} deftly cracks open the can. {He} pulls out an old tattered note which crumbles to dust in {his} paws.{catname} reaches further into the time capsule...
 
 简体中文: {catname}​利落​地​撬​开​罐子，​拽出​一​张​破烂​的​纸条，​纸条​在​{his}​爪子​里化成​了​粉。{catname}​把​爪子​伸进​了​罐子​……
-
-
-----
-`EVENT_TIMECAPSULE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21760,51 +7552,11 @@ English: {catname} smacks the old tin, breaking it, but cuts {himself} in the pr
 
 
 ----
-`EVENT_TIMECAPSULE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TIMECAPSULE_REW4`
 
 English: {catname} hears a crunching sound as {he} breaks the canister.{He} feels a sharp pain as shards of metal burrow into {his} paw.
 
 简体中文: {catname}​咔嚓​一​声​砸开​了​罐子。{he}​感到​一​阵​剧痛，​有​金​属​片​扎进​{he}​爪子​了。
-
-
-----
-`EVENT_TIMECAPSULE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21824,51 +7576,11 @@ English: It appears to be an old time capsule!{catname} carefully opens the cont
 
 
 ----
-`EVENT_TIMECAPSULE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TIMECAPSULE_REW6`
 
 English: {catname} shakes the old capsule and hears something tumbling about inside.{He} excitedly opens the lid...
 
 简体中文: {catname}​晃​了​晃​这个​旧​胶囊，​听到​里面​有​东西。{He}​兴​冲​冲​掀​开​了​盖子​……
-
-
-----
-`EVENT_TIMECAPSULE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21888,22 +7600,6 @@ English: {catname} studies the old canister. It seems harmless?{He} goes to open
 
 
 ----
-`EVENT_TIMECAPSULE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TIMECAPSULE_REW7_N`
 
 English: {catname} studies the old canister. It seems harmless?They go to open it, but it bursts open before they get the chance! It was booby trapped!
@@ -21920,59 +7616,11 @@ English: {catname} opens the lid and peeks inside the canister and sees a bunch 
 
 
 ----
-`EVENT_TIMECAPSULE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TIMECAPSULE_REW9`
 
 English: {catname} bats the can around for a bit then gets bored and moves on.
 
 简体中文: {catname}​把​罐子​拨来​拨​去​玩​了​一​会​儿，​玩腻​了​之后​就​继续​赶路​了。
-
-
-----
-`EVENT_TIMECAPSULE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TIMECAPSULE_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -21992,30 +7640,6 @@ English: While travelling, {catname} finds a locket. It appears to be in decent 
 
 
 ----
-`EVENT_LOCKET_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKET_REW1`
 
 English: {catname} flips open the locket to find a picture of an unfamiliar face looking back at {him}.The original owner must have cared about them, but it's useless to {catname}.
@@ -22024,51 +7648,11 @@ English: {catname} flips open the locket to find a picture of an unfamiliar face
 
 
 ----
-`EVENT_LOCKET_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKET_REW2`
 
 English: {catname} opens the locket and stares at the oddly familiar face within.{catname} knows that {he} has never met them, but perhaps {he} will?
 
 简体中文: {catname}​打​开​吊坠，​看着​里面​的​那​张脸，​莫名​其妙​感觉​很​眼熟。{catname}​知道​自己​没​见​过​对方，​说​不定​以后​会​遇上？
-
-
-----
-`EVENT_LOCKET_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22088,59 +7672,11 @@ English: {catname} tries to open the locket, but try as {he} might, it remains c
 
 
 ----
-`EVENT_LOCKET_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKET_REW4`
 
 English: {catname} attempts to open the locket, but just ends up breaking it instead!
 
 简体中文: {catname}​想​打​开​吊坠，​结果​把​它​弄坏​了！
-
-
-----
-`EVENT_LOCKET_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22152,51 +7688,11 @@ English: After closer examination, {catname} discovers it is made of gold!
 
 
 ----
-`EVENT_LOCKET_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKET_REW6`
 
 English: Looking closely at the locket, {catname} discovers a hidden compartment on the back! {He} pops it open!
 
 简体中文: {catname}​细细​打量​了​一​番，​发现​背面​有​个​暗格！​{He}“​咔​”​地​一下​把​暗格​打开​了！
-
-
-----
-`EVENT_LOCKET_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22216,30 +7712,6 @@ English: After close inspection, the locket appears to be useless. {catname} tos
 
 
 ----
-`EVENT_LOCKET_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKET_REW8`
 
 English: As {catname} inspects the locket, a small shard of the metal breaks off into the flesh of {his} paw!{catname} tries to pull it out but it is stuck fast.
@@ -22248,59 +7720,11 @@ English: As {catname} inspects the locket, a small shard of the metal breaks off
 
 
 ----
-`EVENT_LOCKET_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKET_REW9`
 
 English: {catname} ignores the locket.
 
 简体中文: {catname}​没有​管​那​个​吊坠。
-
-
-----
-`EVENT_LOCKET_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKET_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22320,22 +7744,6 @@ English: {catname} finds a strange egg. It is larger than any normal egg {he} ha
 
 
 ----
-`EVENT_WEIRDEGG_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WEIRDEGG_QUES_N`
 
 English: {catname} finds a strange egg. It is larger than any normal egg they have seen before.It appears to be quivering slightly, although that might be an illusion.
@@ -22349,22 +7757,6 @@ English: {catname} finds a strange egg. It is larger than any normal egg they ha
 English: {catname} cracks the egg open and a delicious liquid flows out. {He} eagerly laps it up.
 
 简体中文: {catname}​敲​开​了​蛋，​美味​的​汁液流​了​出来，​{He}​迫​不​及​待​地舔​了​个​精光。
-
-
-----
-`EVENT_WEIRDEGG_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22384,51 +7776,11 @@ English: {catname} smashes open the egg with a resounding 'crack!' A pale, invig
 
 
 ----
-`EVENT_WEIRDEGG_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WEIRDEGG_REW3`
 
 English: As {catname} cracks the egg open, {he} is horrified as a small creature tumbles out.It makes a small squawk before keeling over. What has {he} done?!
 
 简体中文: {catname}​敲​开​了​蛋，​里头​滚​出来​了​一​个​小家​伙，​把​{he}​吓坏​了。小​不点​小​声叫​了​一下，​就​瘫倒​了。​{he}​这​是​干​了​什么？！
-
-
-----
-`EVENT_WEIRDEGG_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22448,59 +7800,11 @@ English: Thinking nothing of it, {catname} whacks the egg, breaking the shell.Ag
 
 
 ----
-`EVENT_WEIRDEGG_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WEIRDEGG_REW5`
 
 English: {catname} picks up the weird egg and tucks it away to investigate later.
 
 简体中文: {catname}​收起​了​这​颗​奇怪​的​蛋，​留​着​以后​再​研究。
-
-
-----
-`EVENT_WEIRDEGG_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22512,59 +7816,11 @@ English: {catname} picks up the strange egg. It feels warm to the touch and {he}
 
 
 ----
-`EVENT_WEIRDEGG_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WEIRDEGG_REW7`
 
 English: {catname} attempts to pick it up, but it bursts open!The horrifying monster that was within bruises {him} before {catname} is able to push it away!
 
 简体中文: {catname}​想​把​蛋捡​起来，​它​却​突然​开​了！里面​钻​出来​个​恐怖​的​怪物，​把​{catname}​狠​狠揍​了​一顿，​{him}​好​不​容易​才​把​它​推开！
-
-
-----
-`EVENT_WEIRDEGG_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22576,59 +7832,11 @@ English: {catname} goes to grab the egg, but it bursts open!Large eyes and rolls
 
 
 ----
-`EVENT_WEIRDEGG_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WEIRDEGG_REW9`
 
 English: {catname} leaves the strange egg alone.
 
 简体中文: {catname}​没有​理会​那​颗​奇怪​的​蛋。
-
-
-----
-`EVENT_WEIRDEGG_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WEIRDEGG_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22648,22 +7856,6 @@ English: In a dimly lit corner {catname} finds an old magazine.After brushing of
 
 
 ----
-`EVENT_RACYMAGAZINE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_RACYMAGAZINE_QUES_N`
 
 English: In a dimly lit corner {catname} finds an old magazine.After brushing off the dust, they discover it's a copy of PlayCat!
@@ -22680,51 +7872,11 @@ English: {catname} flips it open, and {his} eyes go wide at the fold-out three p
 
 
 ----
-`EVENT_RACYMAGAZINE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_RACYMAGAZINE_REW2`
 
 English: {catname} opens it, and starts mimicking the cats' poses on the colorful pages.{He} rolls over on the ground and lifts a paw inquisitively into the air...
 
 简体中文: {catname}​翻​开杂志，​模仿起​了​彩页​上​那些​猫​的​姿势。{He}​在​地上​打​了​个滚，​好奇​地​把​爪子​高高举起​……
-
-
-----
-`EVENT_RACYMAGAZINE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22744,59 +7896,11 @@ English: Nothing could have prepared {catname} for the horrifying images inside.
 
 
 ----
-`EVENT_RACYMAGAZINE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_RACYMAGAZINE_REW4`
 
 English: A single tear runs down {catname}'s cheek as {he} stands transfixed looking at the horrifying images within.{catname} will never be the same again...
 
 简体中文: {catname}​怔​在​原地，​看​着​里边​恐怖​的​画面，​脸​上​滑​下​一​滴​泪水。{catname}​此​刻变​了，​再​也​回​不​到​从前​了​……
-
-
-----
-`EVENT_RACYMAGAZINE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22808,51 +7912,11 @@ English: Feeling uncomfortable with the other cats watching, {catname} decides i
 
 
 ----
-`EVENT_RACYMAGAZINE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_RACYMAGAZINE_REW6`
 
 English: {catname} resists the urge to look, and feels a surge of confidence as {he} walks away.
 
 简体中文: {catname}​硬​是​忍住​没​看，​转身​离开​时，​{he}​心底​涌​上​来​了​一​股​自信。
-
-
-----
-`EVENT_RACYMAGAZINE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22872,51 +7936,11 @@ English: Feeling shy, {catname} puts it back down and walks away.
 
 
 ----
-`EVENT_RACYMAGAZINE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_RACYMAGAZINE_REW8`
 
 English: {catname} tosses the magazine back down and turns to leave.It inadvertently falls open and what {he} sees leaves {his} head spinning.
 
 简体中文: {catname}​把​杂志丢​了​回去，​转身​走​了。杂志砸​在​地上，​正好​翻开​了，​{he}​余​光扫​了​一​眼，​脑子​“​嗡​”​地​一下​炸开​了。
-
-
-----
-`EVENT_RACYMAGAZINE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_RACYMAGAZINE_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -22944,22 +7968,6 @@ English: A pill bottle lies before {catname}. {He} wonders what could be inside.
 
 
 ----
-`EVENT_PILLBOTTLE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILLBOTTLE_QUES_N`
 
 English: A pill bottle lies before {catname}. They wonder what could be inside.
@@ -22976,59 +7984,11 @@ English: {catname} pops the lid open and several pills tumble out into {his} paw
 
 
 ----
-`EVENT_PILLBOTTLE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILLBOTTLE_REW2`
 
 English: {catname} pops the lid off and a cloud of magic dust sprays up at {his} face.
 
 简体中文: {catname}​打​开​瓶盖，​一团​魔法粉末喷​在​了​{his}​脸上。
-
-
-----
-`EVENT_PILLBOTTLE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23040,30 +8000,6 @@ English: {catname} opens the bottle and finds a strange looking pill inside.With
 
 
 ----
-`EVENT_PILLBOTTLE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILLBOTTLE_REW4`
 
 English: {catname} was never told to not eat random things {he} finds, so after opening the bottle, {catname} quickly scarfs down the hard object inside.
@@ -23072,51 +8008,11 @@ English: {catname} was never told to not eat random things {he} finds, so after 
 
 
 ----
-`EVENT_PILLBOTTLE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILLBOTTLE_REW5`
 
 English: {catname} opens the bottle and examines the contents.It's candy! {He} shares them with the rest of the party.
 
 简体中文: {catname}​打​开​瓶子​想​看看​里面装​的​什么。是​糖！​{He}​大方​地​分给​了​队​里​其他​猫猫。
-
-
-----
-`EVENT_PILLBOTTLE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23136,22 +8032,6 @@ English: {catname} shakes the bottle, rattling the contents within.Opening it up
 
 
 ----
-`EVENT_PILLBOTTLE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILLBOTTLE_REW6_N`
 
 English: {catname} shakes the bottle, rattling the contents within.Opening it up, they find a lot of pills inside!
@@ -23168,30 +8048,6 @@ English: {catname} peers through the transparent side of the container. It looks
 
 
 ----
-`EVENT_PILLBOTTLE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILLBOTTLE_REW8`
 
 English: {catname} pops open the lid and gives the pills within a sniff.[i]"These smell FABULOUS!"[/i] {catname} thinks, before quickly stashing the bottle away so no one else can have them.
@@ -23200,59 +8056,11 @@ English: {catname} pops open the lid and gives the pills within a sniff.[i]"Thes
 
 
 ----
-`EVENT_PILLBOTTLE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILLBOTTLE_REW9`
 
 English: {catname} thinks better of it and leaves the pill bottle alone.
 
 简体中文: {catname}​觉得​还是​不​碰​那个​药瓶​为​好。
-
-
-----
-`EVENT_PILLBOTTLE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILLBOTTLE_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23280,59 +8088,11 @@ English: {catname} smashes the coffin open. The bones of its' long dead occupant
 
 
 ----
-`EVENT_COFFIN_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_COFFIN_REW2`
 
 English: {catname} rips the lid off the old coffin and pulls out the corpse lying within...
 
 简体中文: {catname}​撬​开棺​材板，​把​里头​的​尸体拖​了​出来​……
-
-
-----
-`EVENT_COFFIN_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23344,59 +8104,11 @@ English: After {catname} rips off the coffin lid, an angry zombie stumbles out!
 
 
 ----
-`EVENT_COFFIN_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_COFFIN_REW4`
 
 English: {catname} leaps at the old coffin and tears open the lid.A decayed hand reaches out and grips {him} with unnatural strength...
 
 简体中文: {catname}​扑向​那口​旧​棺材，​捣烂​了​棺材板。里头​伸出​一​只​腐烂​的​手，​用​异乎​寻常​的​力量​死​死​攥住​了​{him}……
-
-
-----
-`EVENT_COFFIN_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23408,51 +8120,11 @@ English: {catname} carefully lifts the lid of the coffin.Amidst the skeletal rem
 
 
 ----
-`EVENT_COFFIN_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_COFFIN_REW6`
 
 English: Pushing the coffin's lid open, {catname} finds a decaying corpse within. {He} pulls it apart...
 
 简体中文: {catname}​推开​棺​材板，​发现​里头​有​一​具​腐烂​的​尸体。​{He}​把​它​扯得​乱七八​糟​……
-
-
-----
-`EVENT_COFFIN_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23472,30 +8144,6 @@ English: {catname} pries the coffin open revealing a zombie within!{catname} tak
 
 
 ----
-`EVENT_COFFIN_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_COFFIN_REW8`
 
 English: Eager to find treasure within the coffin, {catname} carelessly throws the lid open, and a monster within bites {him}!
@@ -23504,59 +8152,11 @@ English: Eager to find treasure within the coffin, {catname} carelessly throws t
 
 
 ----
-`EVENT_COFFIN_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_COFFIN_REW9`
 
 English: {catname} has seen enough corpses for a lifetime and doesn't need to look at another.
 
 简体中文: {catname}​这​辈子​见过​的​尸体​够​多​了，​不​需要​再​看​了。
-
-
-----
-`EVENT_COFFIN_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COFFIN_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23576,22 +8176,6 @@ English: {catname} comes upon a charming little clam.It's so... beautiful! {He} 
 
 
 ----
-`EVENT_CLAM_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLAM_QUES_N`
 
 English: {catname} comes upon a charming little clam.It's so... beautiful! They feel a growing urge to lean in closer...
@@ -23608,59 +8192,11 @@ English: {catname} leans in and gives the clam a kiss!The clam pops open and kis
 
 
 ----
-`EVENT_CLAM_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLAM_REW2`
 
 English: {catname} gives the clam a kiss with {his} tongue.It pops open revealing a shiny stone inside!
 
 简体中文: {catname}​伸出​舌头舔​了​舔蛤蜊。蛤蜊​张开​了​壳，​露出​了​一​颗​发光​的​石头！
-
-
-----
-`EVENT_CLAM_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23672,59 +8208,11 @@ English: {catname} leans in to give the clam a kiss, and when {his} nose is abou
 
 
 ----
-`EVENT_CLAM_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLAM_REW4`
 
 English: Drawn in by the alluring clam, {catname} closes {his} eyes and moves in close to the clam...It snaps shut on {his} face!
 
 简体中文: {catname}​被​蛤蜊​迷住​了，​闭​上​眼​睛凑​了​上​去​……结果​蛤蜊​“​啪​”​地​一​声​夹住​了​{his}​脸！
-
-
-----
-`EVENT_CLAM_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23736,59 +8224,11 @@ English: {catname} resists the temptation and smashes the little clam instead.
 
 
 ----
-`EVENT_CLAM_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLAM_REW6`
 
 English: Ignoring the clam's charm, {catname} prys it open looking for treasure within...
 
 简体中文: {catname}​不​吃​蛤蜊​那​一​套，​撬开壳​找起​了​宝贝​……
-
-
-----
-`EVENT_CLAM_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23800,30 +8240,6 @@ English: {catname} attempts to crush the clam, but it snaps at {him} instead!
 
 
 ----
-`EVENT_CLAM_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLAM_REW8`
 
 English: {catname} jumps on the small clam, trying to crush it beneath {him}, but the clam slams shut on {his} paw!
@@ -23832,59 +8248,11 @@ English: {catname} jumps on the small clam, trying to crush it beneath {him}, bu
 
 
 ----
-`EVENT_CLAM_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLAM_REW9`
 
 English: {catname} barely resists the urge to kiss the clam and runs away instead.
 
 简体中文: {catname}​强忍​住亲​它​的​冲动，​扭头​走​开​了。
-
-
-----
-`EVENT_CLAM_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLAM_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23904,59 +8272,11 @@ English: {catname} finds a metal grate. Could it lead to somewhere else?
 
 
 ----
-`EVENT_GRATINGINTHEFLOOR_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GRATINGINTHEFLOOR_REW1`
 
 English: {catname} breaks the hatch open, and sneaks inside... {catname} leads the cats through a secret entrance to the next area, giving them the element of surprise!
 
 简体中文: {catname}​砸​开格栅，​悄悄​进去​了​……{catname}​领​着​其他​猫，​钻过​暗道，​没​想到​进​了​下​一​个​区域！
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -23968,51 +8288,11 @@ English: {catname} throws the grate open and crawls inside...
 
 
 ----
-`EVENT_GRATINGINTHEFLOOR_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GRATINGINTHEFLOOR_REW3`
 
 English: {catname} pushes the grate aside, but as {he} does, a swarm of rats crawl out, biting and poisoning all the cats!
 
 简体中文: {catname}​刚​把​格栅​推到​一边，​就​涌​出来​了​一​大​群​老鼠，​咬伤​了​所有​猫，​大家​都​中毒​了！
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24032,59 +8312,11 @@ English: {catname} breaks the grate open, and to {his} horror, a giant fetus cra
 
 
 ----
-`EVENT_GRATINGINTHEFLOOR_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GRATINGINTHEFLOOR_REW5`
 
 English: {catname} looks around the grate and finds a few coins wedged in the corners.
 
 简体中文: {catname}​看​了​看格栅​周围，​在​边角​抠出​了​几​块​钱。
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24096,59 +8328,11 @@ English: {catname} notices that the grate looks loose and pushes it open, reveal
 
 
 ----
-`EVENT_GRATINGINTHEFLOOR_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GRATINGINTHEFLOOR_REW7`
 
 English: {catname} looks around the grate but doesn't suss out anything interesting.
 
 简体中文: {catname}​看​了​看格栅​周围，​没​瞧​出​什么​名堂。
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24160,59 +8344,11 @@ English: {catname} approaches the grate and looks down beneath metal bars. {catn
 
 
 ----
-`EVENT_GRATINGINTHEFLOOR_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GRATINGINTHEFLOOR_REW9`
 
 English: {catname} steps carefully around the grate and on to the next area.
 
 简体中文: {catname}​小心翼翼绕​开格栅，​去​下​一​个​区域​了。
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GRATINGINTHEFLOOR_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24232,51 +8368,11 @@ English: {catname} finds an old television set.Although it has seen better days,
 
 
 ----
-`EVENT_BROKENTV_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BROKENTV_REW1`
 
 English: {catname} punches the screen, smashing the fragile glass.{He} winces as the glass scratches {him}, but manages to pull out a sharp chunk of the display.
 
 简体中文: {catname}​抬爪砸​向​屏幕，​砸碎​了​玻璃。{He}​被​划得​龇牙​咧嘴，​但​还是​从​屏幕​上​抠下​了​一​块​锋利​的​碎玻璃。
-
-
-----
-`EVENT_BROKENTV_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24296,59 +8392,11 @@ English: {catname} tears apart the old device, sending glass and wires flying ev
 
 
 ----
-`EVENT_BROKENTV_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BROKENTV_REW3`
 
 English: The glass display shatters when {catname} hits it, sending glass flying!Blood dripping from {his} arm, {catname} limps away.
 
 简体中文: {catname}​一爪​打烂​了​屏幕，​玻璃​碎片​四溅！{catname}​一​瘸​一​拐​地​走​开​了，​前​腿滴​着​血。
-
-
-----
-`EVENT_BROKENTV_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24360,59 +8408,11 @@ English: As {catname}'s paw flies through the fragile glass display, electricity
 
 
 ----
-`EVENT_BROKENTV_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BROKENTV_REW5`
 
 English: {catname} watches transfixed as the old screen comes alive with hilarious animated cartoons!{catname} feels happy happy and full of joy!
 
 简体中文: 旧​电视​放起​了​无​厘头​的​动​画片，​{catname}​看​得入​了​神！{catname}​开心​开心​极​了。
-
-
-----
-`EVENT_BROKENTV_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24424,59 +8424,11 @@ English: Wow! A thrilling action movie plays on the screen, gripping {catname}'s
 
 
 ----
-`EVENT_BROKENTV_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BROKENTV_REW7`
 
 English: Ominous music begins playing and a spooky ghost jumps out at {catname} from within the screen!
 
 简体中文: 电视​响起​了​阴森​的​音乐，​屏幕​里​跳出​了​个​鬼魂，​朝​{catname}​扑​了​过来！
-
-
-----
-`EVENT_BROKENTV_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24488,59 +8440,11 @@ English: {catname} flips on the television and leans close to see what's on the 
 
 
 ----
-`EVENT_BROKENTV_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BROKENTV_REW9`
 
 English: Annoyed by the constant buzzing of the television, {catname} leaves it alone.
 
 简体中文: {catname}​嫌​电视​滋滋啦啦​聒噪，​直接​走​了。
-
-
-----
-`EVENT_BROKENTV_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENTV_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24600,59 +8504,11 @@ English: A massive deformed head lies before {catname}.Mouth agape, its single, 
 
 
 ----
-`EVENT_WATCHINGHEAD_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGHEAD_REW1`
 
 English: {catname} leaps at the strange head, striking it before it has time to react!{catname} rips out its single eye as a trophy.
 
 简体中文: {catname}​扑​向​怪头，​趁​它​没​反应​过​来，​上去​就​是​一​爪！{catname}​抠下​了​那​只​眼睛，​当作战利品收​了​起来。
-
-
-----
-`EVENT_WATCHINGHEAD_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24664,59 +8520,11 @@ English: {catname} strikes the monstrous head! It lets out a shudder, then defla
 
 
 ----
-`EVENT_WATCHINGHEAD_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGHEAD_REW3`
 
 English: {catname} attacks the giant head, but it awakens and bites at {his} face!{catname} turns in shame at {his} now disfigured face.
 
 简体中文: {catname}​朝​怪头​扑​过去，​没​想到​它​醒​了​过来，​一口​咬住​了​{his}​脸！{catname}​脸​被​咬烂​了，​备​感耻辱，​转​了​过去。
-
-
-----
-`EVENT_WATCHINGHEAD_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24728,30 +8536,6 @@ English: {catname} sneaks up to attack, but it rises up and makes a terrifying s
 
 
 ----
-`EVENT_WATCHINGHEAD_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGHEAD_REW5`
 
 English: Not diverting {his} gaze, {catname} quietly skirts around the giant head.It continues to stare off blankly into the distance.
@@ -24760,59 +8544,11 @@ English: Not diverting {his} gaze, {catname} quietly skirts around the giant hea
 
 
 ----
-`EVENT_WATCHINGHEAD_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGHEAD_REW6`
 
 English: {catname} sneaks past the strange head, but the giant head's eye remains fixated on {catname} as {he} moves...
 
 简体中文: {catname}​想​悄​悄​绕​过去，​可​大​脑袋​的​独眼​死​死​盯​着​{catname}​，​{he}​走​到​哪里，​视线​就​跟​到​哪里​……
-
-
-----
-`EVENT_WATCHINGHEAD_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24832,30 +8568,6 @@ English: The giant deformed head is back...?{catname} pauses, confused. This isn
 
 
 ----
-`EVENT_WATCHINGHEAD2_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD2_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD2_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGHEAD2_REW1`
 
 English: {catname} strikes the monstrous head! It lets out a shudder, then deflates slowly like a balloon...{catname} digs into the remains and pulls something out...
@@ -24864,59 +8576,11 @@ English: {catname} strikes the monstrous head! It lets out a shudder, then defla
 
 
 ----
-`EVENT_WATCHINGHEAD2_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD2_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD2_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WATCHINGHEAD2_REW2`
 
 English: {catname} sneaks up to attack, but it rises up and makes a terrifying sucking sound!The cats howl in pain as their faces are ripped towards it!Each cat lost part of their face!
 
 简体中文: {catname}​想​摸​过去​偷袭，​怪头​却​竖​了​起来，​发出​用力​吸气​的​恐怖​声响！猫​猫们​的​脸要​被​吸过去​了，​他们​一​阵​阵地​惨叫！每​只​猫​的​脸​都​掉​了​一​块​皮！
-
-
-----
-`EVENT_WATCHINGHEAD2_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD2_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WATCHINGHEAD2_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -24936,59 +8600,11 @@ English: {catname} spies a cute little bird.It looks very soft... And also very 
 
 
 ----
-`EVENT_SMALLBIRD_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMALLBIRD_REW1`
 
 English: {catname} pounces on the bird, and catches it in {his} teeth!This will make a fine treat!
 
 简体中文: {catname}​扑​了​过去，​一口​叼住​了​它！这​下​能​美​餐​一顿​了！
-
-
-----
-`EVENT_SMALLBIRD_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25000,59 +8616,11 @@ English: {catname} stalks the small bird, {his} tail low to the ground and {his}
 
 
 ----
-`EVENT_SMALLBIRD_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMALLBIRD_REW3`
 
 English: {catname} leaps after the bird, but it evades {him}!Feathers fly as the bird swoops at {catname}, stealing some of {his} coins!
 
 简体中文: {catname}​飞身​扑​过去，​小鸟​却​闪开​了！一时间​羽毛​乱飞，​它​回头​朝​着​{catname}​俯​冲​下来，​抢走​了​{his}​几​枚​硬币！
-
-
-----
-`EVENT_SMALLBIRD_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25064,59 +8632,11 @@ English: {catname} attempts to sneak up on the bird, but at the last minute it t
 
 
 ----
-`EVENT_SMALLBIRD_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMALLBIRD_REW5`
 
 English: {catname} saunters up to the small bird and offers it a seed.The bird happily hops over, eager for snack. Little does it know but IT will be the snack today!
 
 简体中文: {catname}​慢悠悠踱​到​小鸟​跟​前，​递​出来​一​颗​种子。鸟儿欢快​地蹦​了​过来，​眼巴巴​等​着​美食​送​上来。​可​它​哪里​知道，​自己​马上​就​要​变成​美食​了！
-
-
-----
-`EVENT_SMALLBIRD_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25128,59 +8648,11 @@ English: {catname} makes some chirping sounds deep in {his} throat, and the bird
 
 
 ----
-`EVENT_SMALLBIRD_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMALLBIRD_REW7`
 
 English: Attempting to charm the little bird, {catname} holds out a few coins in his paw.The bird snatches them away before {he} can react!
 
 简体中文: {catname}​想​哄​住​小鸟，​伸出​爪子，​爪上​有​几​块​钱。可​鸟儿​一下子​就​把​钱​叼走​了，​{he}​都​没​反应​过来，​！
-
-
-----
-`EVENT_SMALLBIRD_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25192,59 +8664,11 @@ English: {catname} places some seeds on {his} head, hoping that the bird will co
 
 
 ----
-`EVENT_SMALLBIRD_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMALLBIRD_REW9`
 
 English: It may look cute and fluffy but {catname} knows birds can be a pain so {he} leaves it alone.
 
 简体中文: 小鸟​虽然​看起来​软乎乎​毛茸茸，​可​{catname}​知道​这些​家伙​有时候​不​好惹，​就​直接​绕​开​了。
-
-
-----
-`EVENT_SMALLBIRD_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBIRD_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25264,51 +8688,11 @@ English: A large pile of trash blocks {catname}'s way ahead.The large heap is co
 
 
 ----
-`EVENT_WALLOFCATS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WALLOFCATS_REW1`
 
 English: {catname} climbs onto the pile and pulls at some of the objects, looking for anything useful.Most of it looks like junk but {he} manages to salvage some scraps!
 
 简体中文: {catname}​爬​上​尸堆，​扒来​扒去，​想​找到​有用​的​东西。大部分​都​是​破烂，​不过​{he}​最后​扒出​了​剩饭​剩​菜！
-
-
-----
-`EVENT_WALLOFCATS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25328,22 +8712,6 @@ English: Wrinkling {his} nose at the stench of the pile, {catname} digs around u
 
 
 ----
-`EVENT_WALLOFCATS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WALLOFCATS_REW2_N`
 
 English: Wrinkling their nose at the stench of the pile, {catname} digs around until they feel an object against their paw, deep within the pile. They pull it out!
@@ -25360,59 +8728,11 @@ English: {catname} pulls at the pile, digging for scraps.Tossing aside bodies an
 
 
 ----
-`EVENT_WALLOFCATS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WALLOFCATS_REW4`
 
 English: {catname} dives into the pile of bodies, searching for loot...A metal rod hidden in the heap impales {catname} in the head!
 
 简体中文: {catname}​一头​扎进​尸堆​里​翻​找战利品​……没​想到​里面​有​根​金​属棍，​捅穿​了​{catname}​的​脑袋！
-
-
-----
-`EVENT_WALLOFCATS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25424,51 +8744,11 @@ English: {catname} tears through the pile, collecting useful scraps.
 
 
 ----
-`EVENT_WALLOFCATS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WALLOFCATS_REW6`
 
 English: {catname} smashes through the bodies, tearing them apart!Deep in the pile {he} finds something...
 
 简体中文: {catname}​用力​扒开​了​挡路​的​尸体，​把​它们​抓得​稀巴烂！{he}​在​尸堆​深处​摸到​了​什么​东西​……
-
-
-----
-`EVENT_WALLOFCATS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25488,59 +8768,11 @@ English: {catname} tries to force {his} way into the pile of cat bodies but is s
 
 
 ----
-`EVENT_WALLOFCATS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WALLOFCATS_REW8`
 
 English: {catname} attacks the pile of bodies, trying to push it over...Instead the pile collapses on {catname}, and something sharp buried in the pile stabs {him}!
 
 简体中文: {catname}​拳​打脚踢，​想​把​这​一​堆​死​猫​整​个​推倒​……尸​堆塌​了，​却​压​在​了​{catname}​身​上，​里面​埋着​的​尖东西​扎到​了​{him}​！
-
-
-----
-`EVENT_WALLOFCATS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25552,59 +8784,11 @@ English: {catname} carefully searches through some of the nearby cats and finds 
 
 
 ----
-`EVENT_WALLOFCATS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WALLOFCATS_REW10`
 
 English: {catname} sees something poking out from the pile and pulls it out!
 
 简体中文: {catname}​看到​一​堆​死​猫​里​边​支​棱​着​一​个​东西，​就​把​它​拽​了​出来！
-
-
-----
-`EVENT_WALLOFCATS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25616,51 +8800,11 @@ English: Trying to get a better look, {catname} climbs onto the pile...Something
 
 
 ----
-`EVENT_WALLOFCATS_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WALLOFCATS_REW12`
 
 English: {catname} thinks {he} sees something in the pile and tries to pull it out...A heap collapses on {him} and {catname} is struck in the head by falling debris!
 
 简体中文: {catname}​觉得​自己​看见​了​什么​东西，​就​伸爪​去​拽​……结果​带塌​了​一​堆​东西，​劈头​盖脸​砸​在​了​{him}​脑袋​上！
-
-
-----
-`EVENT_WALLOFCATS_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WALLOFCATS_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25688,59 +8832,11 @@ English: {catname} finds a knife stuck in a wall.
 
 
 ----
-`EVENT_KNIFEINTHEWALL_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_KNIFEINTHEWALL_REW1`
 
 English: Whoever put the knife here must have been very strong, because try as {he} might, {catname} can barely make it budge.
 
 简体中文: 刀​不​知道​是​谁​插​在​这里​的，​力​气​想​必​不​小，​{catname}​使​出​吃奶​的​劲儿往​外拔，​刀​也​纹丝​不动。
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25752,59 +8848,11 @@ English: {catname} pulls at the knife with all {his} strength but nothing happen
 
 
 ----
-`EVENT_KNIFEINTHEWALL_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_KNIFEINTHEWALL_REW3`
 
 English: {catname} tries to pry the knife lose but fails. It is stuck fast.
 
 简体中文: {catname}​想​把​刀撬松，​结果​没​撬动，​刀​还是​插得​死死​的。
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25816,51 +8864,11 @@ English: With great effort, {catname} pulls on the knife... After a long moment,
 
 
 ----
-`EVENT_KNIFEINTHEWALL_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_KNIFEINTHEWALL_REW5`
 
 English: {catname} pulls at the knife, but {his} paw slips and {he} cuts {himself} on the blade, causing {him} to start bleeding!
 
 简体中文: {catname}​使​劲​拽刀，​结果​爪子​一滑，​自己​被​刀划​了​个​口子，​血​当场​就​涌​了​出来！
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_KNIFEINTHEWALL_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25888,22 +8896,6 @@ English: While walking through the junkyard, {catname} spots a rusty old car. {H
 
 
 ----
-`EVENT_LOCKEDTRUNK_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDTRUNK_QUES_N`
 
 English: While walking through the junkyard, {catname} spots a rusty old car. They feel a strong urge to look in the trunk, still locked after all these years.
@@ -25917,22 +8909,6 @@ English: While walking through the junkyard, {catname} spots a rusty old car. Th
 English: The lock worn with rust and weather, {catname} manages to pop the trunk open. {He} looks inside for anything worth taking...
 
 简体中文: 锁​经过​风吹​雨淋，​已经​锈得​不​成样子，​{catname}​三​两​下​就​把​后备箱​撬​开​了。​{He}​看​了​看​里边，​想​找到​用​得​着​的​东西​……
-
-
-----
-`EVENT_LOCKEDTRUNK_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -25952,51 +8928,11 @@ English: {catname} pries the lock open and looks inside the old trunk. Treasure!
 
 
 ----
-`EVENT_LOCKEDTRUNK_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDTRUNK_REW3`
 
 English: An odd smell is emanating from the car... {catname} works the trunk lid loose and pops it open.{He} stares down at the decomposing corpse within. Its mouth is open in a final cry for help, left forever unanswered. So tragic!
 
 简体中文: 车​里​飘出​一​股​怪味​……{catname}​一​顿​捣鼓，​撬松​了​后备​箱盖，​一​把​掀开。{He}​盯​着​里头​那​具​腐烂​的​尸体，​看​它​的​嘴大​张着，​像​是​想​发出​最后​一​声​求救，​可惜​永​远​得​不​到​回应​了。​太​惨啦！
-
-
-----
-`EVENT_LOCKEDTRUNK_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26016,59 +8952,11 @@ English: Feeling like this might be {his} lucky day, {catname} breaks into the t
 
 
 ----
-`EVENT_LOCKEDTRUNK_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDTRUNK_REW5`
 
 English: {catname} shrugs. Probably just old car junk in there. What good could that be? {catname} uses paws, not wheels, after all.
 
 简体中文: {catname}​耸​了​耸肩。​里头​多​半​是​些​破烂​零件，​能​有​什么​好​东西？​再​说​了，​{catname}​不​开车，​四​只​爪子​走​天下。
-
-
-----
-`EVENT_LOCKEDTRUNK_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26080,51 +8968,11 @@ English: {catname} walks away from the old junker. It probably went fast in its 
 
 
 ----
-`EVENT_LOCKEDTRUNK_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDTRUNK_REW7`
 
 English: {catname} walks a little closer, sniffing the air to identify an odd scent coming from the car. It doesn't smell good!Better not investigate. {He} turns to leave, but the trunk pops open with a bang, revealing a frightening skeleton inside!
 
 简体中文: {catname}​凑近​了​点，​闻​了​闻，​发现​空气​中​有​股怪味，​这个​气味​不​对​劲！还是​不​调查​了。​{He}​转身​要​走，​后备​箱​却​“​砰​”​地​一​声​弹开，​里头​居然​有​一​个​恐怖​的​骷髅​骨架！
-
-
-----
-`EVENT_LOCKEDTRUNK_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDTRUNK_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26152,59 +9000,11 @@ English: {catname} finds a nest full of mice. They seem to be sleeping for the m
 
 
 ----
-`EVENT_MOUSENEST_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOUSENEST_REW1`
 
 English: {catname} sneaks among the snoozing mice and joins them for a nap.One of the mice snuggles up in {his} fur. {catname} made a friend!
 
 简体中文: {catname}​悄悄溜进​老鼠​中间，​跟​它们​一​块​儿眯​了​一觉。一​只​老鼠靠​了​过来，​依偎​在​{his}​毛里。​{catname}​交​了​个​新​朋友！
-
-
-----
-`EVENT_MOUSENEST_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26216,59 +9016,11 @@ English: {catname} approaches the mice and says hello.One of the mice leaps up o
 
 
 ----
-`EVENT_MOUSENEST_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOUSENEST_REW3`
 
 English: {catname} tries to make friends with the mice, but they squeak loudly and bite {him}!
 
 简体中文: {catname}​想​跟​老鼠​交​个​朋友，​结果​它们​吱吱​大叫，​还​咬​了​{him}​！
-
-
-----
-`EVENT_MOUSENEST_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26280,59 +9032,11 @@ English: {catname} attempts to join the mice in their nap, but one of the mice b
 
 
 ----
-`EVENT_MOUSENEST_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOUSENEST_REW5`
 
 English: {catname} leaps into the tussle of mice and bites and claws at them!{catname} proudly displays {his} trophies to the other cats.
 
 简体中文: {catname}​一头扑进​乱​成​一团​的​老鼠堆，​对​着​它们​又​撕​又​咬！{catname}​朝​其他​猫猫​显摆​了​自己​的​战利品。
-
-
-----
-`EVENT_MOUSENEST_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26344,30 +9048,6 @@ English: Carefully sneaking up first, {catname} lets out an intimidating roar an
 
 
 ----
-`EVENT_MOUSENEST_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOUSENEST_REW7`
 
 English: {catname} pounces into the mice nest, but they dart away too fast for {his} paws.The mice scurry away with some of {his} food in the chaos!
@@ -26376,59 +9056,11 @@ English: {catname} pounces into the mice nest, but they dart away too fast for {
 
 
 ----
-`EVENT_MOUSENEST_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MOUSENEST_REW8`
 
 English: {catname} jumps into the middle of the mice nest, attempting to catch one.They turn on {him} and bite at {catname} savagely, tearing into {his} fur!
 
 简体中文: {catname}​跳进​老​鼠窝，​想​逮​住​一​只。老鼠​发起​反击，​扑向​{catname}​一​通​撕咬，​把​{him}​咬得​遍体​鳞伤！
-
-
-----
-`EVENT_MOUSENEST_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MOUSENEST_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26448,51 +9080,11 @@ English: A giant stone fountain sits in front of {catname}. It's pouring water m
 
 
 ----
-`EVENT_FOUNTAIN_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FOUNTAIN_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FOUNTAIN_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FOUNTAIN_REW1`
 
 English: {catname} laps up water from the fountain. {He} feels a tingling sensation as all of {his} wounds and scars wash away.
 
 简体中文: {catname}​舔起​了​喷泉​的​水。​一阵​酥麻漫遍​{his}​全身，​身上​的​伤口​和​旧疤​一点​一点​消​失​得​干​干​净净。
-
-
-----
-`EVENT_FOUNTAIN_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FOUNTAIN_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26512,22 +9104,6 @@ English: {catname} feels a flood of stillness wash over {his} body, as all of {h
 
 
 ----
-`EVENT_FOUNTAIN_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FOUNTAIN_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FOUNTAIN_REW2_N`
 
 English: {catname} feels a flood of stillness wash over their body, as all of their aches and pains are removed in an instant. They look up at the fountain with renewed vigor for life.{catname} has become a baby kitten again!
@@ -26541,22 +9117,6 @@ English: {catname} feels a flood of stillness wash over their body, as all of th
 English: {catname} feels a terrible squeezing sensation in {his} skull as {his} head shrinks! {He} lets out a pitiful "Mew!" as {his} brain becomes that of a kitten.
 
 简体中文: {catname}​的​脑袋​一​阵​紧缩，​眼​看​着​缩小​了​一​圈！​{He}“​喵​”​了​一​声，​可怜​兮兮​的，​脑子​变成​了​猫​崽子​的​脑子。
-
-
-----
-`EVENT_FOUNTAIN_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FOUNTAIN_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26576,59 +9136,11 @@ English: The other cats look on in surprise as {catname} shrinks down into a sma
 
 
 ----
-`EVENT_FOUNTAIN_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FOUNTAIN_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FOUNTAIN_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FOUNTAIN_LEAVE`
 
 English: {catname} isn't thirsty.
 
 简体中文: {catname}​不渴。
-
-
-----
-`EVENT_FOUNTAIN_LEAVE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FOUNTAIN_LEAVE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FOUNTAIN_LEAVE_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26648,59 +9160,11 @@ English: Put {his} leg in the hole
 
 
 ----
-`EVENT_LEGINSIDE_ANSW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEGINSIDE_ANSW_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEGINSIDE_ANSW_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ARMINSIDE_ANSW`
 
 English: Put {his} arm in the hole
 
 简体中文: 把​胳膊伸​进洞​里
-
-
-----
-`EVENT_ARMINSIDE_ANSW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ARMINSIDE_ANSW_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ARMINSIDE_ANSW_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26712,51 +9176,11 @@ English: Put {his} tail in the hole
 
 
 ----
-`EVENT_TAILINSIDE_ANSW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAILINSIDE_ANSW_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAILINSIDE_ANSW_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXWITHAHOLE_QUES`
 
 English: {catname} finds a cardboard box with a hole in it. {He} wonders what could be inside! What should {he} do?
 
 简体中文: {catname}​发现​一​个​纸箱，​上面​有​个洞。​{He}​很​好奇​里面装​了​什么​东西！​{he}​接​下来​该​怎么​办？
-
-
-----
-`EVENT_BOXWITHAHOLE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_QUES_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26776,22 +9200,6 @@ English: {catname} pokes {his} leg into the hole... {He} feels an odd tingling s
 
 
 ----
-`EVENT_BOXWITHAHOLE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXWITHAHOLE_REW1_N`
 
 English: {catname} pokes their leg into the hole... They feel an odd tingling sensation as their leg mutates!
@@ -26805,22 +9213,6 @@ English: {catname} pokes their leg into the hole... They feel an odd tingling se
 English: {catname} sticks {his} leg in the cardboard box. {He} feels a surge of warmth and {his} leg feels great!
 
 简体中文: {catname}​把​腿伸​进纸箱。​一​股​暖​流涌​了​上来，​{his}​腿​舒服极​了！
-
-
-----
-`EVENT_BOXWITHAHOLE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26840,51 +9232,11 @@ English: {catname} shoves {his} leg into the hole and is greeted with a loud cru
 
 
 ----
-`EVENT_BOXWITHAHOLE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXWITHAHOLE_REW4`
 
 English: {catname} places {his} leg into the cardboard box. Something grabs onto it violently! As {he} desperately tries to pull away, the thing inside the box twists...
 
 简体中文: {catname}​把​腿探进​了​纸箱，​却​被​什么​东西​猛​地​抓住​了！​{he}​拼命往​回抽，​箱子​里​那​东西扭​了​起来​……
-
-
-----
-`EVENT_BOXWITHAHOLE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26904,22 +9256,6 @@ English: {catname} gingerly places {his} paw into the hole. Something inside pok
 
 
 ----
-`EVENT_BOXWITHAHOLE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXWITHAHOLE_REW5_N`
 
 English: {catname} gingerly places their paw into the hole. Something inside pokes at it, and when they withdraw their paw, {catname} finds it has been enhanced!
@@ -26933,22 +9269,6 @@ English: {catname} gingerly places their paw into the hole. Something inside pok
 English: {catname} injects {his} arm into the cardboard box. The moment {he} does, {catname} feels a surge of strength as {his} paw is mutated!
 
 简体中文: {catname}​把​胳膊​伸进​了​纸箱，​刚伸​进去，​就​感觉​胳​膊​有​了​一​股​力量​——{his}​爪子​突变​了！
-
-
-----
-`EVENT_BOXWITHAHOLE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -26968,51 +9288,11 @@ English: {catname} puts {his} paw into the cardboard box. Something inside clamp
 
 
 ----
-`EVENT_BOXWITHAHOLE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXWITHAHOLE_REW8`
 
 English: {catname} carelessly shoves {his} paw into the hole, then screams out in terror as {he} feels unimaginable pain!
 
 简体中文: {catname}​把​爪子​冒冒失失​地​塞进​了​洞里，​结果​突然​一​阵​剧痛，​痛得​{he}​惨叫​起来！
-
-
-----
-`EVENT_BOXWITHAHOLE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27032,22 +9312,6 @@ English: {catname} slips {his} tail into the hole... {He} feels a surge of warmt
 
 
 ----
-`EVENT_BOXWITHAHOLE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXWITHAHOLE_REW9_N`
 
 English: {catname} slips their tail into the hole... They feel a surge of warmth as their tail mutates!
@@ -27064,30 +9328,6 @@ English: {catname} slides {his} tail into the opening in the cardboard box. A ti
 
 
 ----
-`EVENT_BOXWITHAHOLE_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXWITHAHOLE_REW11`
 
 English: Thinking he has outsmarted whatever prankster is inside, {catname} pokes {his} tail through the hole in the cardboard box...
@@ -27096,59 +9336,11 @@ English: Thinking he has outsmarted whatever prankster is inside, {catname} poke
 
 
 ----
-`EVENT_BOXWITHAHOLE_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BOXWITHAHOLE_REW12`
 
 English: {catname} nervously puts {his} tail into the strange hole. Before {he} can react, blood splatters everywhere as {his} tail is cut! {catname} screams in terror!
 
 简体中文: {catname}​提心​吊胆​地​把​尾巴​伸进​了​那个​怪洞，​还​没​反应​过来，​就​被​割伤​了，​血溅​得到​处​都​是​！​{catname}​慌得​大叫​起来！
-
-
-----
-`EVENT_BOXWITHAHOLE_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BOXWITHAHOLE_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27168,59 +9360,11 @@ English: {catname} finds the large entrance to a crypt. Its stone door is sealed
 
 
 ----
-`EVENT_SEALEDCRYPT_QUES1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_QUES1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_QUES1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEALEDCRYPT_QUES2`
 
 English: {catname} discovers a stone crypt. Its large stone door is shut but is cracked somewhat.
 
 简体中文: {catname}​发现​了​一​座​石头​墓穴，​巨大​的​石门​关着，​不过​门​上​有​几道​裂缝。
-
-
-----
-`EVENT_SEALEDCRYPT_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_QUES2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27232,59 +9376,11 @@ English: {catname} finds a large stone crypt. Its stone door has been damaged, a
 
 
 ----
-`EVENT_SEALEDCRYPT_QUES3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_QUES3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_QUES3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEALEDCRYPT_QUES4`
 
 English: A large stone crypt entrance lies before {catname}. The large stone entrance seems to have been cracked and broken from age... Or maybe from something else?
 
 简体中文: {catname}​眼前​的​石门​里边​是​一​座​巨大​的​石墓。​大石门​可能​因为​年代​久远，​满​是​裂纹​和​破损​的​痕迹​……​不然​也​可能​是​什么​别​的​原因？
-
-
-----
-`EVENT_SEALEDCRYPT_QUES4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_QUES4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_QUES4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27296,30 +9392,6 @@ English: {catname} finds a stone crypt, its door is heavily damaged. {catname} t
 
 
 ----
-`EVENT_SEALEDCRYPT_QUES5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_QUES5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_QUES5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEALEDCRYPT_REW1`
 
 English: {catname} swings at the stone door, damaging it, but is unable to break in.
@@ -27328,51 +9400,11 @@ English: {catname} swings at the stone door, damaging it, but is unable to break
 
 
 ----
-`EVENT_SEALEDCRYPT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEALEDCRYPT_REW2`
 
 English: {catname} bashes the door, breaking some of the stone loose. {He} thinks he can see something glinting within and reaches to pull it out...
 
 简体中文: {catname}​猛撞​石门，​撞掉​了​门上​的​几​块​石头。​{He}​看到​里面​好​像​有​东西​在​闪，​就​伸爪​去​掏​……
-
-
-----
-`EVENT_SEALEDCRYPT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27392,22 +9424,6 @@ English: {catname} swings {his} arm at the stone door. {He} lets out a howl in p
 
 
 ----
-`EVENT_SEALEDCRYPT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEALEDCRYPT_REW3_N`
 
 English: {catname} swings their arm at the stone door. They let out a howl in pain!
@@ -27421,22 +9437,6 @@ English: {catname} swings their arm at the stone door. They let out a howl in pa
 English: {catname} attempts to smash the door, but only ends up making a ton of noise. {He} looks around nervously as the sounds echo throughout the boneyard... {He} starts to hear movement all around {him}!
 
 简体中文: {catname}​想​把​门砸开，​结果​门​没​砸开，​倒​是​闹出​了​不小​的​动静。​声音​在​墓园​回荡，​吓得​{He}​四​下​张望​……{He}​感觉​四面​八方​都​有​东​西动​了​起来！
-
-
-----
-`EVENT_SEALEDCRYPT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27456,59 +9456,11 @@ English: {catname} feels it would probably be best if {he} didn't disturb whatev
 
 
 ----
-`EVENT_SEALEDCRYPT_LEAVE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_LEAVE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_LEAVE_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SEALEDCRYPT_OPENED`
 
 English: The last remains of the stone door crumble away. A lumbering figure emerges from the crypt towards {catname}...
 
 简体中文: 石门​的​残骸塌​了​下来，​墓穴​走出​了​一​个​庞然​大物，​迈​着​沉重​的​步子​朝​{catname}​走​了​过来​……
-
-
-----
-`EVENT_SEALEDCRYPT_OPENED_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_OPENED_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SEALEDCRYPT_OPENED_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27552,30 +9504,6 @@ English: [i]"GOLEM KNOW WAY AROUND! GOLEM HELP YOU SMASH NEXT BATTLE!"[/i]{catna
 
 
 ----
-`EVENT_MEATGOLEM_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MEATGOLEM_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MEATGOLEM_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GOLEMSCREAM_ANSW`
 
 English: SCREAM!
@@ -27589,30 +9517,6 @@ English: SCREAM!
 English: [i]"AAARRRRRRRRRGGGGGGGGGGHHHHHHHHHH!!!!"[/i]{catname} isn't quite sure how that helped, but it definitely sent nearby critters running in terror.
 
 简体中文: “​啊​————————————————————​！！！！！​”{catname}​不​知道​他​喊​这​一​声​有​什么​用，​不过​确实​把​附近​的​小​东西​都​吓跑​了。
-
-
-----
-`EVENT_MEATGOLEM_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MEATGOLEM_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MEATGOLEM_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27632,30 +9536,6 @@ English: [i]"GOLEM FIND TREASURE! YOU HAVE NOW!"[/i]{catname} accepts the gift.
 
 
 ----
-`EVENT_MEATGOLEM_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MEATGOLEM_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MEATGOLEM_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GOLEMLICK_ANSW`
 
 English: LICK!
@@ -27669,22 +9549,6 @@ English: LICK!
 English: [i]"HERE KITTY KITTY! GOLEM MAKE KITTY FEEL BETTER!"[/i]The golem gives {catname} a slobbery lick. {He} feels a lot better!
 
 简体中文: [b]“​小​猫猫，​来！​魔像​让​猫猫​舒服！​”[/b]魔​像​黏糊糊​地舔​了​{catname}​一口。​{He}​感觉​好多​了！
-
-
-----
-`EVENT_MEATGOLEM_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MEATGOLEM_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27712,59 +9576,11 @@ English: {catname}'s path is impeded by a barbed wire fence. {He} considers {his
 
 
 ----
-`EVENT_BARBEDWIREFENCE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BARBEDWIREFENCE_REW1`
 
 English: {catname} carefully cuts a path through the barbed wiring, allowing the cats to continue onward.
 
 简体中文: {catname}​小心翼​翼​划开​了​铁丝网，​给​大家​开​了​一​条路。
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27776,59 +9592,11 @@ English: {catname} deftly cuts the wire in front of {him}, clearing a path forwa
 
 
 ----
-`EVENT_BARBEDWIREFENCE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BARBEDWIREFENCE_REW3`
 
 English: {catname} tries to cut through the sharp wires, but gets tangled in the wire as it digs into {his} skin!
 
 简体中文: {catname}​想​划​开​锋利​的​铁丝，​却​被​缠住​了，​铁丝​勒进​了​{his}​的​肉！
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27840,51 +9608,11 @@ English: The sharp wire cuts into {catname} soft, furry skin causing {him} to bl
 
 
 ----
-`EVENT_BARBEDWIREFENCE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BARBEDWIREFENCE_REW5`
 
 English: {catname} tries to squeeze through the sharp barbed wire. {He} squirms {his} way through, although not unscathed.
 
 简体中文: {catname}​想​从​带刺​的​铁丝​间​隙钻​过去，​费劲​扭​着​身子​才​挤​了​进去，​但​身上​没​少​挂彩。
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -27904,30 +9632,6 @@ English: {catname} sneaks through the barbed wire. {He} doesn't think anyone wou
 
 
 ----
-`EVENT_BARBEDWIREFENCE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BARBEDWIREFENCE_REW7`
 
 English: {catname} attempts to push {his} way through the sharp wires, but gets cut over and over again!
@@ -27936,51 +9640,11 @@ English: {catname} attempts to push {his} way through the sharp wires, but gets 
 
 
 ----
-`EVENT_BARBEDWIREFENCE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BARBEDWIREFENCE_REW8`
 
 English: Part-way through the barbed fence, {catname} gets stuck! The sharp wires dig into {his} skin. {He}'s barely able to escape with {his} life!
 
 简体中文: {catname}​硬往​铁丝​网​里钻，​结果​钻到​一半​卡住​了！​带刺​的​铁丝​扎进​了​肉里，​{He}​硬钻​了​过来，​勉​强​保住​了​一​条命！
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28000,59 +9664,11 @@ English: Smartly, {catname} decides it would be best to find a safer route.
 
 
 ----
-`EVENT_BARBEDWIREFENCE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BARBEDWIREFENCE_REW10`
 
 English: {catname} is too intimidated and sheepishly leads the party on a much longer route...
 
 简体中文: {catname}​心里​没底，​只好​灰溜​溜​领着​大家​绕​了​条远​路​……
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BARBEDWIREFENCE_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28096,59 +9712,11 @@ English: {catname} finds a bunch of trash bags. They look full!
 
 
 ----
-`EVENT_TRASHBAGS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRASHBAGS_REW1`
 
 English: {catname} rips the bags open and devours anything that looks remotely edible. In one of the bags {he} finds a weird foot.
 
 简体中文: {catname}​撕开​了​垃圾袋，​只要​看着​还​能​吃​的​就​全​塞进​了​嘴里。​{he}​在​一​个​袋子​里边翻​出来​一​只​奇怪​的​脚。
-
-
-----
-`EVENT_TRASHBAGS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28160,30 +9728,6 @@ English: {catname} gobbles up leftover food within the bags. Tasty!
 
 
 ----
-`EVENT_TRASHBAGS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRASHBAGS_REW3`
 
 English: {catname} feverishly devours whatever trash is in the bags, and {his} stomach starts cramping.Something {he} ate doesn't sit well with {him}...
@@ -28192,51 +9736,11 @@ English: {catname} feverishly devours whatever trash is in the bags, and {his} s
 
 
 ----
-`EVENT_TRASHBAGS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRASHBAGS_REW4`
 
 English: {catname} digs through the trash bags eating random scraps of spoiled meat.Part-way through {he} feels an overwhelming revulsion towards what {he} is doing...
 
 简体中文: {catname}​翻起​了​垃圾袋，​看见​烂肉​也​吃。{he}​翻​到​一半，​突然​感觉​自己​这样​恶心极​了​……
-
-
-----
-`EVENT_TRASHBAGS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28256,59 +9760,11 @@ English: {catname} pulls open the bags and digs around in the filth looking for 
 
 
 ----
-`EVENT_TRASHBAGS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRASHBAGS_REW6`
 
 English: {catname} opens the bags, looking for treasure...
 
 简体中文: {catname}​打​开​袋子，​想​找到​宝藏​……
-
-
-----
-`EVENT_TRASHBAGS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28320,59 +9776,11 @@ English: {catname} leaps into the trash bags, digging through the refuse. When {
 
 
 ----
-`EVENT_TRASHBAGS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRASHBAGS_REW8`
 
 English: {catname} breaks open the bags, and the disgusting sludge barely held within spills out and covers {him}!
 
 简体中文: {catname}​一​把​扯破​袋子，​原本​勉​强​能​兜住​的​恶心​污泥​一下子​涌​出来，​糊​了​{him}​一​身！
-
-
-----
-`EVENT_TRASHBAGS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28384,59 +9792,11 @@ English: {catname} leaps onto the bags with claws out, slashing! Something in on
 
 
 ----
-`EVENT_TRASHBAGS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRASHBAGS_REW10`
 
 English: {catname} strikes at the bags, tearing them open. Rotting gunk from within the bags bursts out onto {catname}'s paws!
 
 简体中文: {catname}​举爪​抓开​了​袋子，​里头​烂得​不​成样子​的​东西​“​噗​”​地喷​了​出来，​溅得​{catname}​两​个​爪子​都​是​！
-
-
-----
-`EVENT_TRASHBAGS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28448,59 +9808,11 @@ English: {catname} attacks one of the bags, but it burts open and a garbage mons
 
 
 ----
-`EVENT_TRASHBAGS_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRASHBAGS_REW12`
 
 English: {catname} hits one of the bags, but it wasn't trash!A giant chummy emerges from the thin plastic and strikes {him}!
 
 简体中文: {catname}​朝​一​个​袋子​打去，​谁​知​那​里头​就​不​是​垃圾！一​个​魁梧​的​好​大​饵​撞破​了​薄薄​的​塑料​袋，​冲​着​{him}​来​了！
-
-
-----
-`EVENT_TRASHBAGS_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRASHBAGS_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28520,30 +9832,6 @@ English: A strong current of water impedes {catname}'s way forward.
 
 
 ----
-`EVENT_STRONGCURRENT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRONGCURRENT_REW1`
 
 English: {catname} wades through the water and reaches the other side feeling invigorated from the cold water.
@@ -28552,51 +9840,11 @@ English: {catname} wades through the water and reaches the other side feeling in
 
 
 ----
-`EVENT_STRONGCURRENT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRONGCURRENT_REW2`
 
 English: {catname} swims through the torrent of water. {He} feels strengthened from the workout!
 
 简体中文: {catname}​游​过​湍急​的​水流。​{He}​折腾​了​一​通，​感觉​自己​更​强壮​了！
-
-
-----
-`EVENT_STRONGCURRENT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28616,30 +9864,6 @@ English: {catname} struggles to push through the fast flowing water, but eventua
 
 
 ----
-`EVENT_STRONGCURRENT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRONGCURRENT_REW4`
 
 English: {catname} tries to paddles {his} way across but struggles against the strong current. {catname} barely reaches the other side, exhausted and shivering, only to discover it was a trap!
@@ -28648,51 +9872,11 @@ English: {catname} tries to paddles {his} way across but struggles against the s
 
 
 ----
-`EVENT_STRONGCURRENT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRONGCURRENT_REW5`
 
 English: {catname} leaps across the torrent of water, landing on the other side. {He} flexes {his} arms in pride at {his} accomplishment.
 
 简体中文: {catname}​跃​过​水面，​落在​了​对面。​{He}​得意地​举​起​手臂，​炫耀​肌肉。
-
-
-----
-`EVENT_STRONGCURRENT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28712,51 +9896,11 @@ English: With careful precision, {catname} jumps across the stream of water!
 
 
 ----
-`EVENT_STRONGCURRENT_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRONGCURRENT_REW7`
 
 English: {catname} goes to jump across but {his} leg slips on the wet rocks and {he} tumbles into the torrent!
 
 简体中文: {catname}​正​要​起跳，​却​在​湿滑​的​石头​上滑​了​一下，​整​只​猫​栽进​了​急流！
-
-
-----
-`EVENT_STRONGCURRENT_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28776,30 +9920,6 @@ English: {catname} doesn't jump far enough and nearly drowns in the deep current
 
 
 ----
-`EVENT_STRONGCURRENT_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRONGCURRENT_REW9`
 
 English: It is probably for the best that {catname} goes around. {He} wouldn't want to get {his} feet wet.
@@ -28808,59 +9928,11 @@ English: It is probably for the best that {catname} goes around. {He} wouldn't w
 
 
 ----
-`EVENT_STRONGCURRENT_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRONGCURRENT_REW10`
 
 English: {catname} follows the stream away from the main path, leading into a darker region...
 
 简体中文: {catname}​顺​着​水流​走下​了​大陆，​进​了​一​片​阴暗​的​区域​……
-
-
-----
-`EVENT_STRONGCURRENT_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRONGCURRENT_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28880,59 +9952,11 @@ English: A large bear trap blocks {catname}'s way forward...
 
 
 ----
-`EVENT_BEARTRAP_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BEARTRAP_REW1`
 
 English: {catname} uses a stick to safely disarm the trap.
 
 简体中文: {catname}​找​来​根​棍子，​安全​地​拆除了​兽夹。
-
-
-----
-`EVENT_BEARTRAP_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -28944,51 +9968,11 @@ English: With lightning fast reflexes, {catname} triggers the trap and jumps bac
 
 
 ----
-`EVENT_BEARTRAP_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BEARTRAP_REW3`
 
 English: {catname} bats at the trap with {his} paw trying to trigger it safely. Looks like it requires more weight. {He} pushes down on the trap...
 
 简体中文: {catname}​用​爪子​拨​了​拨捕​兽夹，​想​提前​触​发​它，​可是​没有​反应。​看样子​还​得​再​加点​重量，​于是​{He}​往​夹子​上​使​劲​一​按​……
-
-
-----
-`EVENT_BEARTRAP_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29008,51 +9992,11 @@ English: {catname} tries to show off, taking a running jump at the trap to trigg
 
 
 ----
-`EVENT_BEARTRAP_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BEARTRAP_REW5`
 
 English: {catname} carefully moves around the trap. {He} discovers a chain tied to the other side and pulls on it!
 
 简体中文: {catname}​小心翼翼绕​过​夹子，​发现​另​一​头​拴​着​一​根​链子，​于是​伸​爪拽​了​一下！
-
-
-----
-`EVENT_BEARTRAP_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29072,30 +10016,6 @@ English: {catname} skirts around the trap, and finds a release button on the oth
 
 
 ----
-`EVENT_BEARTRAP_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BEARTRAP_REW7`
 
 English: {catname} tries to walk around the trap, but stumbles in the narrow space and gets caught!
@@ -29104,51 +10024,11 @@ English: {catname} tries to walk around the trap, but stumbles in the narrow spa
 
 
 ----
-`EVENT_BEARTRAP_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BEARTRAP_REW8`
 
 English: {catname} leaps over the large trap, but it snaps at {him} mercilessly as {he} passes over it!
 
 简体中文: {catname}​纵身跃过​那个​大​夹子，​可​就​在​{he}​掠​过​上空​的​时候，​夹子​毫​不​留情​地​夹住​了​{him}​！
-
-
-----
-`EVENT_BEARTRAP_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEARTRAP_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29208,59 +10088,11 @@ English: [i]"Well done. Have this small trinket..."[/i]The strange beast looks d
 
 
 ----
-`EVENT_BAPHOMET_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BAPHOMET_REW2`
 
 English: [i]"Most impressive...You have my... blessing!"[/i]{catname} does not feel very blessed.
 
 简体中文: “​了​不起​啊​……我​……​赐福于​你！​”{catname}​却​没​觉得​自己​获得​了​什么​福赐。
-
-
-----
-`EVENT_BAPHOMET_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29280,30 +10112,6 @@ English: [i]"Yes... well done!"[/i]{catname}'s eyes roll back in {his} head and 
 
 
 ----
-`EVENT_BAPHOMET_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BAPHOMET_REW5`
 
 English: [i]"Yes... wait, why are you still alive?"[/i]
@@ -29320,59 +10128,11 @@ English: [i]"HA HA HA."[/i][b][a:shake]"FOOL!"[/a][/b]{catname} dies.
 
 
 ----
-`EVENT_BAPHOMET_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BAPHOMET_REW7`
 
 English: {catname} turns away from the strange creature and leaves... probably for the best!
 
 简体中文: {catname}​转身​走开​了​……​那个​怪物​还是​不​招惹​为​好！
-
-
-----
-`EVENT_BAPHOMET_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29389,22 +10149,6 @@ English: [i]"How dare you turn your back on me!You will [b]regret[/b] this!"[/i]
 English: [i]"It would have been better if you had made a deal!Now you will be plagued with tragedy!"[/i]A shudder goes down {catname}'s spine as {he} slinks away.
 
 简体中文: “​你​刚才​就​该​答​应！现在​就​要​灾祸​缠身​了！​”{catname}​脊​背窜​上​来​一​阵​寒意，​夹​着​尾巴​溜走​了。
-
-
-----
-`EVENT_BAPHOMET_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BAPHOMET_REW9_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29432,30 +10176,6 @@ English: A beggar with sad eyes holds up a small cardboard sign to {catname}.[i]
 
 
 ----
-`EVENT_ABEGGAR_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ABEGGAR_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ABEGGAR_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ABEGGAR_REW1`
 
 English: The beggar accepts {catname}'s donation and pulls out something small and hands it to {him} in thanks.
@@ -29464,59 +10184,11 @@ English: The beggar accepts {catname}'s donation and pulls out something small a
 
 
 ----
-`EVENT_ABEGGAR_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ABEGGAR_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ABEGGAR_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ABEGGAR_REW2`
 
 English: It's your lucky day! The beggar gives {catname} a present in return!
 
 简体中文: 今天​走运啦！​乞丐送​了​{catname}​一​份​礼物！
-
-
-----
-`EVENT_ABEGGAR_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ABEGGAR_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ABEGGAR_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29552,22 +10224,6 @@ English: {catname} reaches into {his} pocket to hand over the money, and realize
 
 
 ----
-`EVENT_BEGGAR_NOTENOUGHMONEY_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BEGGAR_NOTENOUGHMONEY_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BEGGAR_NOTENOUGHMONEY_N`
 
 English: {catname} reaches into their pocket to hand over the money, and realizes they do not have enough! The beggar scowls at them for getting their hopes up.
@@ -29581,30 +10237,6 @@ English: {catname} reaches into their pocket to hand over the money, and realize
 English: As {catname} walks away the beggar looks on, forlorn...
 
 简体中文: {catname}​走​开​了，​乞丐​怅然​若失​地望​着​猫​的​背影​……
-
-
-----
-`EVENT_ABEGGAR_LEAVE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ABEGGAR_LEAVE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ABEGGAR_LEAVE_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29624,30 +10256,6 @@ English: {catname} finds a lush cat bed. Its plush fabric looks like the perfect
 
 
 ----
-`EVENT_CATBED_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATBED_REW1`
 
 English: {catname} falls fast asleep and dreams about being back home where it is safe and warm.
@@ -29656,51 +10264,11 @@ English: {catname} falls fast asleep and dreams about being back home where it i
 
 
 ----
-`EVENT_CATBED_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATBED_REW2`
 
 English: The luxurious curves of the bed embrace {catname} like a soft hug.When {he} wakes, {catname} feels rejuvenated and ready for anything!
 
 简体中文: 猫窝厚实舒适，​像柔​和​的​怀抱​一样​拥​着​{catname}​。{catname}​一​觉​醒来，​觉得​浑身舒坦、​精神​抖擞！
-
-
-----
-`EVENT_CATBED_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29720,30 +10288,6 @@ English: {catname} tries to rest, but quickly discovers the bed is infested with
 
 
 ----
-`EVENT_CATBED_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATBED_REW4`
 
 English: {catname} should have known better. Nothing is soft here...Fleas and maggots crawl all over {catname}, biting {him}!
@@ -29752,59 +10296,11 @@ English: {catname} should have known better. Nothing is soft here...Fleas and ma
 
 
 ----
-`EVENT_CATBED_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CATBED_REW5`
 
 English: {catname} doubts it would be safe to sleep here. It's not a good time to get complacent.
 
 简体中文: {catname}​觉得​在​这里​睡觉​不​太​安全，​这个​时候​不​能​掉以​轻心。
-
-
-----
-`EVENT_CATBED_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CATBED_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29824,51 +10320,11 @@ English: {catname} finds a tape recorder, its tape reels whirring quietly.
 
 
 ----
-`EVENT_TAPERECORDER_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TAPERECORDER_REW1`
 
 English: Rewinding the tape, {catname} listens to the whole message contained on it.{He} meditates on the strange words of the recording, learning new techniques!
 
 简体中文: {catname}​把​磁带倒​回去，​听​了​一​遍​里头录​的​整段话。{He}​琢磨​了​磁带​那些​奇奇​怪怪​的话，​学到​了​新​本​事！
-
-
-----
-`EVENT_TAPERECORDER_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29896,59 +10352,11 @@ English: The tape recorder spins and a strange howling emits from the speakers..
 
 
 ----
-`EVENT_TAPERECORDER_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TAPERECORDER_REW4`
 
 English: The tape recorder emits a terrifying howling sound!{catname}'s hair stands up on end. Something truly horrifying is happening and it is too late to stop!
 
 简体中文: 录​音机​发出​一​阵​恐怖​的​嚎叫！{catname}​浑身​的​毛​都​竖​了​起来。​正在​发生​什么​恐怖​的​事情，​想​停​都​来​不​及​了！
-
-
-----
-`EVENT_TAPERECORDER_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -29960,59 +10368,11 @@ English: {catname} hits the recorder with {his} paws, banging on the various but
 
 
 ----
-`EVENT_TAPERECORDER_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TAPERECORDER_REW6`
 
 English: {catname} leaps onto the recorder, tearing out the tape and shredding it into useless plastic!The tape recorder has been [b]permanently[/b] destroyed.
 
 简体中文: {catname}​扑​到​录音机​上，​拉出​磁带，​扯得​乱七八​糟！录音机​[b]​彻底​[/b]​报废​了。
-
-
-----
-`EVENT_TAPERECORDER_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30024,30 +10384,6 @@ English: The tape recorder spins and a strange howling emits from the speakers..
 
 
 ----
-`EVENT_TAPERECORDER_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TAPERECORDER_REW8`
 
 English: The tape recorder emits a terrifying howling sound!{catname}'s hair stands up on end. Something truly horrifying is happening and it is too late to stop!
@@ -30056,59 +10392,11 @@ English: The tape recorder emits a terrifying howling sound!{catname}'s hair sta
 
 
 ----
-`EVENT_TAPERECORDER_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TAPERECORDER_REW9`
 
 English: {catname} ignores the recorder.
 
 简体中文: {catname}​没有​理会​录​音机。
-
-
-----
-`EVENT_TAPERECORDER_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TAPERECORDER_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30128,51 +10416,11 @@ English: A deep hole in the Earth lies before {catname}. Orange red light dances
 
 
 ----
-`EVENT_HOLEINTHEEARTH_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HOLEINTHEEARTH_REW1`
 
 English: {catname} carefully crawls down the hole...{He} emerges several minutes later with a glowing item clutched in {his} paw!
 
 简体中文: {catname}​小心翼翼​地​爬​进洞​里​……几​分​钟​后，​{he}​爬​了​出来，​爪子​攥​着​一​件​发光​的​东西！
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30192,30 +10440,6 @@ English: {catname} descends into the hole...A hideous laugh breaks the nervous s
 
 
 ----
-`EVENT_HOLEINTHEEARTH_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HOLEINTHEEARTH_REW3`
 
 English: {catname} leaps into the hole...The smell of burning hair envelops the party as {catname} reemerges!
@@ -30224,51 +10448,11 @@ English: {catname} leaps into the hole...The smell of burning hair envelops the 
 
 
 ----
-`EVENT_HOLEINTHEEARTH_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HOLEINTHEEARTH_REW4`
 
 English: {catname} tries to carefully lower {himself} into the hole but tumbles in, head first!{catname} cries out in pain as {he} struggles to escape from the burning flames below!
 
 简体中文: {catname}​想​慢慢​从​洞口​滑下去，​结果​一​个​没​稳住，​头朝​下栽​了​进去！{catname}​在​底下​的​火里​拼命​挣扎，​疼得​直​叫唤！
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30288,30 +10472,6 @@ English: {catname} tosses something from {his} backpack into the hole...
 
 
 ----
-`EVENT_HOLEINTHEEARTH_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HOLEINTHEEARTH_REW6`
 
 English: {catname} offers up a sacrificial item to the hole...From the depths of hell below a powerful item is returned!
@@ -30320,51 +10480,11 @@ English: {catname} offers up a sacrificial item to the hole...From the depths of
 
 
 ----
-`EVENT_HOLEINTHEEARTH_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HOLEINTHEEARTH_REW7`
 
 English: {catname} tosses an item into the hole. {He} hears a faint hissing sound as it burns up deep below.
 
 简体中文: {catname}​把​一​件​东西​丢​进​洞​里，​底​下​传来​若​有​若无​的​“​嘶嘶​”​声，​那​东西​被​烧​了​个​精光。
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30384,59 +10504,11 @@ English: {catname} pulls an item from {his} bag to toss in the hole but knocks o
 
 
 ----
-`EVENT_HOLEINTHEEARTH_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HOLEINTHEEARTH_REW9`
 
 English: {catname} does peek into the ominous looking hole, but opts to walk carefully around it instead.
 
 简体中文: {catname}​朝​那​个​阴森森​的​洞里​看​了​一​眼，​最后​还是​小心​翼翼​绕​开​了。
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HOLEINTHEEARTH_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30472,30 +10544,6 @@ English: A large writhing pile of maggots blocks the way forward!What should {ca
 
 
 ----
-`EVENT_WRITHINGPILEOFMAGGOTS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WRITHINGPILEOFMAGGOTS_REW1`
 
 English: {catname} sees something useful poking out from beneath the maggot swarm and pulls it out...
@@ -30504,59 +10552,11 @@ English: {catname} sees something useful poking out from beneath the maggot swar
 
 
 ----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WRITHINGPILEOFMAGGOTS_REW2`
 
 English: Carefully digging into the writhing heap, {catname} pulls something out!
 
 简体中文: {catname}​小心翼翼​地​把​爪子​探进​扭动​的​蛆，​从​里头​掏出​了​一样​东西！
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30576,59 +10576,11 @@ English: {catname} gets too close and one of the worms burrows into {him}!
 
 
 ----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WRITHINGPILEOFMAGGOTS_REW5`
 
 English: {catname} smashes a bunch of the small maggots, but nothing seems to happen.
 
 简体中文: {catname}​一​爪子​拍下去，​砸扁​了​一​片​小蛆，​结果​好​像​什么​事​都​没​发生。
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30640,30 +10592,6 @@ English: {catname} strikes at the maggots, scaring them aside to reveal what the
 
 
 ----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WRITHINGPILEOFMAGGOTS_REW7`
 
 English: {catname} leans in and gives the cute little maggots a kiss...A few of them become {his} friends!
@@ -30672,59 +10600,11 @@ English: {catname} leans in and gives the cute little maggots a kiss...A few of 
 
 
 ----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WRITHINGPILEOFMAGGOTS_REW8`
 
 English: {catname} licks the cute little maggots and they follow {him} to {his} next adventure, hoping for more affection!
 
 简体中文: {catname}​伸​舌头舔​了​舔​那​几​只​可爱​的​小蛆，​它们​就​颠颠​地​跟​着​{him}​踏上​了​下​一​段​冒险，​盼​着​能​多​得​到​些​疼爱！
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WRITHINGPILEOFMAGGOTS_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30744,59 +10624,11 @@ English: {catname} finds a large pipe that is clogged with debris and waste.
 
 
 ----
-`EVENT_CLOGGEDPIPES_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLOGGEDPIPES_REW1`
 
 English: Seeing a way to unclog the pipe, {catname} pulls out a branch that was impeding flow...A huge wave of water explodes from the pipe, drenching everything!
 
 简体中文: {catname}​发现​了​管道​堵塞​的​关键​原因，​伸爪​把​卡​在​里头​的​一​根​树​枝抽​了​出来​……结果​管口​涌​出来​一​大​股水，​把​所有​东西​都​浇透​了！
-
-
-----
-`EVENT_CLOGGEDPIPES_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30808,59 +10640,11 @@ English: {catname} sees something stuck in the sludge at the end of the pipe and
 
 
 ----
-`EVENT_CLOGGEDPIPES_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLOGGEDPIPES_REW3`
 
 English: {catname} digs through the thick waste with {his} paws, completely ruining {his} clean fur.
 
 简体中文: {catname}​在​那堆​黏稠​的​脏东西​里​一​通​乱掏，​弄脏​自己​一​身​干净​的​毛。
-
-
-----
-`EVENT_CLOGGEDPIPES_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30872,59 +10656,11 @@ English: Squishing {his} nose, {catname} leaps into the pipe and pulls out as mu
 
 
 ----
-`EVENT_CLOGGEDPIPES_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLOGGEDPIPES_REW5`
 
 English: With surprising fury, {catname} busts the clog open with {his} paws!A massive torrent of water blasts from the pipe, throwing {catname} back!
 
 简体中文: {catname}​突然​像​变​了​只猫，​怒气​冲​冲​地​捅碎​了​堵​在​管子​里​的​东西！管道​喷出​一​道​巨大​的​水柱，​把​{catname}​顶​了​出去！
-
-
-----
-`EVENT_CLOGGEDPIPES_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -30936,30 +10672,6 @@ English: {catname} digs through the slush and finds an item!
 
 
 ----
-`EVENT_CLOGGEDPIPES_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLOGGEDPIPES_REW7`
 
 English: {catname} throws {himself} into the pipe pulling as much gunk and waste out as {he} can, emerging moments later covered in sludge!
@@ -30968,59 +10680,11 @@ English: {catname} throws {himself} into the pipe pulling as much gunk and waste
 
 
 ----
-`EVENT_CLOGGEDPIPES_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CLOGGEDPIPES_REW8`
 
 English: {catname} smashes {his} way through the thick sludge trying to clear the clogged pipe, but only ends up covered in disgusting refuse.
 
 简体中文: {catname}​一​爪​一​爪​用力​砸​着​黏厚​的​污泥，​想​把​管子​捅开，​结果​没有​捅开，​还​搞​得​自己​浑身​都​是​恶心​的​垃圾。
-
-
-----
-`EVENT_CLOGGEDPIPES_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CLOGGEDPIPES_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31037,30 +10701,6 @@ English: Shiny thing in a pool
 English: Beneath the surface of a murky pool of water {catname} spies something shiny!
 
 简体中文: {catname}​透​过​浑浊​的​池水，​瞥见​底​下​好​像​有​什么​发光​的​东西！
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31088,59 +10728,11 @@ English: {catname} wades into the water and finds some coins at the bottom!
 
 
 ----
-`EVENT_SHINYTHINGINAPOOL_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SHINYTHINGINAPOOL_REW2`
 
 English: With a splash, {catname} dives into the pool...Moments later {catname} breaches the surface of the water with an item clutched in {his} paws!
 
 简体中文: 只​听​“​扑​通​”​一声，​{catname}​一头​扎进​了​水池​……过​了​一​会​儿，​{catname}​破水​而出，​爪子​紧紧攥​着​件​东西！
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31152,59 +10744,11 @@ English: {catname} leaps recklessly into the pool and only gets a mouthful of to
 
 
 ----
-`EVENT_SHINYTHINGINAPOOL_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SHINYTHINGINAPOOL_REW4`
 
 English: {catname} dives into the water trying to reach the bottom of the pool but almost drowns in the foul muck!The other cats manage to pull {catname} out.
 
 简体中文: {catname}​扎进水池，​想​去​池底​看看，​结果​差点​被​臭水​呛​死！幸​好​其他​猫​把​{catname}​捞​了​上来。
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31216,59 +10760,11 @@ English: {catname} pulls an item out from {his} backpack and fishes out the item
 
 
 ----
-`EVENT_SHINYTHINGINAPOOL_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SHINYTHINGINAPOOL_REW6`
 
 English: {catname} reaches into the murky water and pulls up the item at the bottom!
 
 简体中文: {catname}​把​爪子​探进浑水，​捞出​了​池底​的​东西！
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31280,59 +10776,11 @@ English: {catname} reaches into the pool with an item from {his} backpack but fu
 
 
 ----
-`EVENT_SHINYTHINGINAPOOL_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SHINYTHINGINAPOOL_REW8`
 
 English: {catname} trips into the pool and almost drowns in the foul water!
 
 简体中文: {catname}​脚​下​一​滑​跌进水池，​差点​被​恶心​的​脏水​淹​死！
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SHINYTHINGINAPOOL_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31352,22 +10800,6 @@ English: {catname} squints {his} eyes, peering through the hot shimmering air. {
 
 
 ----
-`EVENT_MIRAGE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MIRAGE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MIRAGE_QUES_N`
 
 English: {catname} squints their eyes, peering through the hot shimmering air. They think they see something on the horizon!
@@ -31384,30 +10816,6 @@ English: After trudging through the hot sand for what could be hours, {catname} 
 
 
 ----
-`EVENT_MIRAGE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MIRAGE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MIRAGE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MIRAGE_REW2`
 
 English: Amid the steaming dunes, {catname} comes upon a travelling merchant!
@@ -31416,59 +10824,11 @@ English: Amid the steaming dunes, {catname} comes upon a travelling merchant!
 
 
 ----
-`EVENT_MIRAGE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MIRAGE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MIRAGE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MIRAGE_REW3`
 
 English: After wandering for hours under the scorching sun, {catname} gives up on leading the party...
 
 简体中文: {catname}​顶​着​毒太​阳晃​了​好几​个​钟头，​没力​气​带队​了​……
-
-
-----
-`EVENT_MIRAGE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MIRAGE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MIRAGE_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31496,30 +10856,6 @@ English: The cats come upon an encampment, its occupants resting in the hot afte
 
 
 ----
-`EVENT_MIRAGE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MIRAGE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MIRAGE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OASIS_NAME`
 
 English: Oasis
@@ -31536,59 +10872,11 @@ English: {catname} finds an oasis with a small shaded pool of water. {catname}'s
 
 
 ----
-`EVENT_OASIS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OASIS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OASIS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OASIS_REW1`
 
 English: {catname} gulps down the fresh water. {He} had forgotten how wonderful the feeling of water is!
 
 简体中文: {catname}​咕咚咕​咚灌​了​一​大​口水。​{He}​差点忘​了​喝水​的​感觉​这么​爽！
-
-
-----
-`EVENT_OASIS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OASIS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OASIS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31608,30 +10896,6 @@ English: The warm water tastes salty, but {catname} continues drinking from the 
 
 
 ----
-`EVENT_OASIS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OASIS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OASIS_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OASIS_REW4`
 
 English: {catname} laps up the water from the strange pool. It has a strange sweet taste that reminds {him} of {his} mother's warm milk.{catname} has become a kitten!
@@ -31640,59 +10904,11 @@ English: {catname} laps up the water from the strange pool. It has a strange swe
 
 
 ----
-`EVENT_OASIS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OASIS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OASIS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_OASIS_REW5`
 
 English: Despite the dry heat of the desert, {catname} decides it would be best to move on. Free water in this dreadful place is too good to be true!
 
 简体中文: 沙漠​热得​要​命，​{catname}​虽然​渴得​不行，​还是​决定​继续​赶路。​这​种​鬼地方​怎么​可能​有​免费​的​水喝？​有​猫腻！
-
-
-----
-`EVENT_OASIS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OASIS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_OASIS_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31709,30 +10925,6 @@ English: Mysterious Tomb
 English: An ancient stone structure protrudes from the dry desert surface. Large doors protect whatever is entombed inside.What should {catname} do?
 
 简体中文: 干燥​的​沙漠​突兀​地​立​着​一座​古老​的​石头​建筑，​大门​守护​着​葬​在​里面​的​东西。{catname}​该​怎么​办？
-
-
-----
-`EVENT_MYSTERIOUSTOMB_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31760,22 +10952,6 @@ English: {catname} lets out a stuttered growl as {he} barely manages to force th
 
 
 ----
-`EVENT_MYSTERIOUSTOMB_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB_REW1_N`
 
 English: {catname} lets out a stuttered growl as they barely manage to force the heavy door open...
@@ -31792,59 +10968,11 @@ English: With brute force, {catname}'s paws force the door open...
 
 
 ----
-`EVENT_MYSTERIOUSTOMB_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB_REW3`
 
 English: {catname} tries to pull the heavy doors open but they are stuck fast.
 
 简体中文: {catname}​使​劲拽​沉重​的​门，​可​它们​纹丝​不动。
-
-
-----
-`EVENT_MYSTERIOUSTOMB_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31856,51 +10984,11 @@ English: {catname} begins to pry the door open but it slams shut on {his} arm!
 
 
 ----
-`EVENT_MYSTERIOUSTOMB_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB_REW5`
 
 English: {catname} thinks better of it. {He} doesn't feel up for raiding a tomb today.
 
 简体中文: {catname}​转念​一​想​还​是​算​了，​{He}​今天​没​心情​盗墓。
-
-
-----
-`EVENT_MYSTERIOUSTOMB_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31917,30 +11005,6 @@ English: {catname} thinks better of it. They don't feel up to raiding a tomb tod
 English: {catname} looks inside the door and sees steps leading downward into darkness.Unlike the outside, the stone here is in great condition, untouched by the passage of time.Decorative looking slots are etched into the walls beside each step.
 
 简体中文: {catname}​看​了​看​里边，​看见​有​一​段​向​下​的​阶梯，​伸进黑​漆漆​的​深处。这里​的​石头​保存​得​很​好，​跟​外头​不​一样，​看​不出​岁月​的​痕迹。每​一​级​台​阶​旁边​的​墙上，​都​刻​着​几​道​像​是​装饰​的​凹槽。
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -31968,22 +11032,6 @@ English: Poisoned darts fly out from the slots as {catname} runs down the stairs
 
 
 ----
-`EVENT_MYSTERIOUSTOMB1_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB1_REW1_N`
 
 English: Poisoned darts fly out from the slots as {catname} runs down the stairs!They manage to dodge most of the darts but gets stung by a few.
@@ -32000,30 +11048,6 @@ English: {catname} deftly leaps down from step to step, dodging flying darts tha
 
 
 ----
-`EVENT_MYSTERIOUSTOMB1_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB1_REW3`
 
 English: As {catname} walks down the stairs, poisoned darts shoot out and stab {him}!{catname} tries to press on but gets riddled with more darts and runs screaming from the tomb!
@@ -32032,51 +11056,11 @@ English: As {catname} walks down the stairs, poisoned darts shoot out and stab {
 
 
 ----
-`EVENT_MYSTERIOUSTOMB1_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB1_REW4`
 
 English: Poisoned darts leap from the slots on the walls and sting {catname}. {He} retreats, howling in pain!The darts must have been laced with something even worse than poison...
 
 简体中文: 墙​上​的​凹槽​弹出​毒镖，​射中​了​{catname}​。​{He}​疼​得​嗷​嗷叫，​退​了​回去！这些​镖​上抹​的​东西，​肯定​不​是​毒药​那么​简单​……
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32096,59 +11080,11 @@ English: It looks way too spooky down there!{catname} turns back and continues o
 
 
 ----
-`EVENT_MYSTERIOUSTOMB1_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB1_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB2_QUES`
 
 English: {catname} finds a large ominous doorway leading into the crypt.The skeletal remains of would-be grave robbers lay about within...
 
 简体中文: {catname}​发现​一​个​阴森​的​大门，​里面​就​是​墓室。墓​内​到​处​都​有些​白骨，​应该​是​没​能​得手​的​那些​盗墓​贼​……
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32168,30 +11104,6 @@ English: Try as {he} might, {catname} cannot muster up the courage to go on.{cat
 
 
 ----
-`EVENT_MYSTERIOUSTOMB2_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB2_END_RETRY`
 
 English: Try again?
@@ -32208,30 +11120,6 @@ English: {catname} shakes the fear and doubt from {his} mind and steps bravely i
 
 
 ----
-`EVENT_MYSTERIOUSTOMB2_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB2_END_NEXT`
 
 English: Look around
@@ -32245,22 +11133,6 @@ English: Look around
 English: {catname}'s tail quivers in fear and {his} hair stands up on end...{He} dashes back up the stairs to safety!
 
 简体中文: {catname}​吓​得​尾巴​直抖，​浑身​的​毛​都​炸​起来​了​……{He}​一​溜​烟蹿回​上面，​逃到​了​安全​的​地方！
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32288,30 +11160,6 @@ English: {catname} steps brazenly into the tomb, and doors in the entrance slam 
 
 
 ----
-`EVENT_MYSTERIOUSTOMB2_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB2_REW5`
 
 English: Not wanting to add another set of bones, {catname} quickly retreats back out of the tomb!
@@ -32320,59 +11168,11 @@ English: Not wanting to add another set of bones, {catname} quickly retreats bac
 
 
 ----
-`EVENT_MYSTERIOUSTOMB2_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB2_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB3_QUES`
 
 English: Within the crypt chamber {catname} finds a stone sarcophagus.
 
 简体中文: 墓室​深处，​{catname}​发现​一​具​石棺。
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32392,30 +11192,6 @@ English: The treasure hoard of a long dead king lies within!{catname} retrieves 
 
 
 ----
-`EVENT_MYSTERIOUSTOMB3_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB3_REW2`
 
 English: After pushing the lid clear, {catname} finds an artifact clasped in the hands of the long dead mummy within.
@@ -32424,59 +11200,11 @@ English: After pushing the lid clear, {catname} finds an artifact clasped in the
 
 
 ----
-`EVENT_MYSTERIOUSTOMB3_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB3_REW3`
 
 English: When the lid falls away {catname} looks down at the mummy lying within...It's eyes snap open and it begins to rise up out of the sarcophagus!
 
 简体中文: 棺材​板​掉落，​{catname}​低头往​里​看去，​发现​里头​躺​着​具木​乃​伊​……它​的​眼睛​猛​地​睁开，​直接​坐​了​起来！
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32496,30 +11224,6 @@ English: {catname} pulls at the lid of the sarcophagus, and triggers a trap!Purp
 
 
 ----
-`EVENT_MYSTERIOUSTOMB3_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB3_REW5`
 
 English: {catname} has seen enough!Best to let the dead rest.
@@ -32528,59 +11232,11 @@ English: {catname} has seen enough!Best to let the dead rest.
 
 
 ----
-`EVENT_MYSTERIOUSTOMB3_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB3_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB4_QUES`
 
 English: With a blood-curdling scream, the mummy attacks {catname}![i]In the brief instant before {his} reflexes set in, {catname} ponders the strange series of events in {his} life that brought {him} here...[/i]
 
 简体中文: 木乃伊​发出​凄厉​的​尖叫，​朝​{catname}​扑​了​过来！[b]​还​没​反应​过来​的​那​一​刹​那，​{catname}​脑子​里​闪过​了​一​连​串​荒诞​的​画面，​回顾​自己​是​怎么​一​路​走到​这个​地步​……[/b]
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32600,59 +11256,11 @@ English: {catname} distracts the mummy by throwing bones from the tomb at it and
 
 
 ----
-`EVENT_MYSTERIOUSTOMB4_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB4_REW2`
 
 English: {catname} deftly dodges the incoming attack and counters, striking the fragile skeleton in the jaw!The mummy's head splits in half and it collapses back into the open sarcophagus!
 
 简体中文: {catname}​手脚麻利​地​闪​过​那​一击，​一​爪​劈​在​了​骷髅​那​脆弱​的​下巴​上！木​乃伊​的​脑袋​啪​地​裂成​两​半，​瘫回​了​敞开​的​石棺​里！
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32664,59 +11272,11 @@ English: Too startled to react, the mummy grips {catname}'s head with its bony h
 
 
 ----
-`EVENT_MYSTERIOUSTOMB4_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTOMB4_REW4`
 
 English: [b][i]How dare you disturb my sleep![/i][/b]The mummy bites into {catname}'s skull, spewing {his} brain matter across the room.{catname}'s lifeless body is tossed aside to the floor and the mummy returns to its eternal slumber...
 
 简体中文: [b]“​谁​给​你​的​胆子​打扰​我​清梦！​”[/b]木乃伊​一口​咬碎​{catname}​的​头骨，​{his}​脑​浆​呼啦​一下​喷得​满屋​都​是。{catname}​顿​时​没​了​生气，​木乃​伊​把​尸体​随手甩​在​地上，​回去​继续​长眠​了​……
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTOMB4_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32736,59 +11296,11 @@ English: A wrinkly, withered old head is tucked in the ring of a tire.It stares 
 
 
 ----
-`EVENT_HEADINATIRE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HEADINATIRE_REW1`
 
 English: {catname} puckers up and gives the weird head a kiss on the forehead...Nothing seems to happen.
 
 简体中文: {catname}​噘​起嘴，​往​那​颗头​的​额头​上​亲​了​一口​……似乎​无事​发生。
-
-
-----
-`EVENT_HEADINATIRE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32800,30 +11312,6 @@ English: {catname} bravely gives the head a wet kiss and it grins happily!Now th
 
 
 ----
-`EVENT_HEADINATIRE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HEADINATIRE_REW3`
 
 English: The old wrinkled skin tastes disgusting and {catname} almost gags as the dry lips of the head try to kiss {him} back!
@@ -32832,51 +11320,11 @@ English: The old wrinkled skin tastes disgusting and {catname} almost gags as th
 
 
 ----
-`EVENT_HEADINATIRE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HEADINATIRE_REW4`
 
 English: {catname}'s rough tongue rips off a hunk of the decaying skin and {he} inadvertently swallows a leathery hunk of the rotting flesh!
 
 简体中文: {catname}​粗糙​的​舌头​一卷，​刮下​一​大​块​腐烂​的​脸皮，​一​个​不​留神，​那​块​皮革​一样​的​烂肉​就​被​{he}​吞​了​下去！
-
-
-----
-`EVENT_HEADINATIRE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32896,59 +11344,11 @@ English: {catname} darts away before getting too close to the head!
 
 
 ----
-`EVENT_HEADINATIRE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HEADINATIRE_REW6`
 
 English: {catname} leaps over the tire and continues on, feeling proud of {his} acrobatics!
 
 简体中文: {catname}​一​跃​跳​过​轮胎，​一​边​往​前​走，​一​边​感叹​自己​的​身手​实​在​了​不​得！
-
-
-----
-`EVENT_HEADINATIRE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -32960,59 +11360,11 @@ English: {catname} tries to dart past the head but it reaches out and bites into
 
 
 ----
-`EVENT_HEADINATIRE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HEADINATIRE_REW8`
 
 English: {catname} turns to run away but the head leaps forward and rips into {his} body, crushing bones! {catname} barely manages to wriggle free from its deadly grasp!
 
 简体中文: {catname}​转身​要​跑，​结果​那​颗头​猛​地​扑​上​来​又​撕​又​咬，​生生​咬碎​了​{his}​骨头！​{catname}​拼​了​老命，​才​挣脱​了​那​要​命​的​钳制！
-
-
-----
-`EVENT_HEADINATIRE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33024,59 +11376,11 @@ English: {catname} strikes at the strange head and it deflates like a balloon fu
 
 
 ----
-`EVENT_HEADINATIRE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HEADINATIRE_REW10`
 
 English: With lighting fast strikes, {catname} rips open the head and it collapses into the tire.
 
 简体中文: {catname}​对​着​怪头​上​去​就​是​几​爪子，​动作​快​得​像​闪电。​整颗头​被​撕得​七零八落，​坍进​了​轮胎里。
-
-
-----
-`EVENT_HEADINATIRE_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33088,51 +11392,11 @@ English: {catname} trades blows with the head but it emerges the victor, biting 
 
 
 ----
-`EVENT_HEADINATIRE_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_HEADINATIRE_REW12`
 
 English: {catname} goes to bite the head but it tries to devour {catname}, face first! Teeth scrape against {catname}'s skull as {he} pulls {himself} free...
 
 简体中文: {catname}​刚​打算​下嘴，​那​颗头​就​扑​上​来​咬住​了​{he}​的​脸，​居然​想​从​脸开始​把​{catname}​整​个​吃掉！​它​的​牙死​死箍​在​{catname}​的​头骨​上，​{he}​顾​不​上疼，​拼​了​命才​挣脱​出来​……
-
-
-----
-`EVENT_HEADINATIRE_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_HEADINATIRE_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33176,59 +11440,11 @@ English: {catname} finds a locked crate.
 
 
 ----
-`EVENT_LOCKEDCRATE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDCRATE_REW1`
 
 English: Worn with age, the fitting holding the lock snaps off easily under {catname}'s paw.
 
 简体中文: 锁扣​年​久​失修，​{catname}​伸爪​几​下​就​把​锁砸​开​了。
-
-
-----
-`EVENT_LOCKEDCRATE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33240,59 +11456,11 @@ English: {catname} smashes the lock open and looks inside!
 
 
 ----
-`EVENT_LOCKEDCRATE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDCRATE_REW3`
 
 English: Whatever was put inside the crate, the original owner did not want to be stolen...Try as {he} might, {catname} can't get the lock to budge!
 
 简体中文: 不​管箱子​里装​了​什么，​原主人​肯定​不​想​让​人​偷​走​……{catname}​折腾​了​半天，​那​把​锁​还​是​纹丝​不动！
-
-
-----
-`EVENT_LOCKEDCRATE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33304,51 +11472,11 @@ English: {catname} busts open the lock and looks inside...A glowing skeletal cor
 
 
 ----
-`EVENT_LOCKEDCRATE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDCRATE_REW5`
 
 English: {catname} carefully picks the lock.In the crate {he} finds a bunch of junk, likely sentimental to whoever put it there.
 
 简体中文: {catname}​小心翼翼撬​开锁。结果​箱子​里头​都​是​些​破烂​——​不过​对​箱子​的​主人​来说，​可能​有​什么​纪念​意义​吧。
-
-
-----
-`EVENT_LOCKEDCRATE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33368,30 +11496,6 @@ English: {catname} deftly picks the lock!This must have been someone's emergency
 
 
 ----
-`EVENT_LOCKEDCRATE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDCRATE_REW7`
 
 English: {catname} fumbles with the lock for a while but eventually gives up.
@@ -33400,59 +11504,11 @@ English: {catname} fumbles with the lock for a while but eventually gives up.
 
 
 ----
-`EVENT_LOCKEDCRATE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LOCKEDCRATE_REW8`
 
 English: {catname} sneakily picks the lock, only to look down in horror at the glowing radioactive corpse the crate was protecting {him} from!
 
 简体中文: {catname}​鬼鬼祟祟​地​撬​开锁，​低头​一​看，​吓得​不轻。​里头​装​着​具​发​着​光​的​尸体，​原来​里头​的​东西​有​辐射，​这​箱子​是​在​保护​{him}​！
-
-
-----
-`EVENT_LOCKEDCRATE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LOCKEDCRATE_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33472,59 +11528,11 @@ English: {catname} finds a mysterious manual with strange writing on the cover.
 
 
 ----
-`EVENT_MYSTERIOUSMANUAL_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMANUAL_REW1`
 
 English: {catname} flips open the cover of the small book...It's a map! Looking closely, {catname} discovers several hidden passageways that will allow the party to ambush the next two battles!
 
 简体中文: {catname}​翻​开​小​册子​的​封面​……发现​是​地图！​{catname}​仔细​一​看，​在​上面​发现​了​好​几​条​隐秘​的​通道。​下​两​场​战斗​可以​打​对​手​个​措手​不​及​了！
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33536,51 +11544,11 @@ English: {catname} attempts to read the strange writing in the manual...It provi
 
 
 ----
-`EVENT_MYSTERIOUSMANUAL_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMANUAL_REW3`
 
 English: {catname} tries to decipher the cryptic text, but has no idea what it means!{He} insists on trying to figure it out and wastes so much time the party gets ambushed!
 
 简体中文: {catname}​想​破译​那​本​天​书​一样​的​手册，​结果​还​是​一​个​字​都​没​看懂！{He}​不​信邪，​非要​死磕​到底，​结果​浪费​了​太多​时间，​连累​队​伍​中​了​埋伏！
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33600,22 +11568,6 @@ English: As {he} stares down at the strange letters, the letters begin swimming 
 
 
 ----
-`EVENT_MYSTERIOUSMANUAL_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMANUAL_REW4_N`
 
 English: As they stare down at the strange letters, the letters begin swimming in front of {catname}'s eyes like reflections on a murky pool.{catname} realizes for the first time they can't read!
@@ -33629,30 +11581,6 @@ English: As they stare down at the strange letters, the letters begin swimming i
 English: {catname} turns away from the strange booklet. Reading was never {his} strong suit anyhow.
 
 简体中文: {catname}​绕开​了​那本​古怪​的​小​册子。​反正​看​书​从​来​就​不​是​{his}​强项。
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMANUAL_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33672,30 +11600,6 @@ English: Molten, glowing, radioactive waste slowly oozes from a fissure in the w
 
 
 ----
-`EVENT_ELEPHANTSFOOT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOT_ANSW`
 
 English: Move Closer
@@ -33712,59 +11616,11 @@ English: {catname} lets out a yelp as the radiation pierces {his} body and mutat
 
 
 ----
-`EVENT_ELEPHANTSFOOT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOT_REW2`
 
 English: The heat emanating from the molten waste feels soothing to {catname}, even as it mutates {his} body!
 
 简体中文: 虽然​熔融​废料​让​{he}​的​身体​突变​了，​但​{catname}​还​是​觉得​那​股​热气​烘得​身体​暖暖​的，​舒服得​不​行！
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33776,30 +11632,6 @@ English: The heat from the radiation is so hot {catname}'s skin begins to burn f
 
 
 ----
-`EVENT_ELEPHANTSFOOT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOT_REW4`
 
 English: The radiation blankets {catname}'s body and {he} can feel {himself} begin to boil from the inside out!{catname} flees from the room, vomiting from a sickness deep in {his} belly.
@@ -33808,59 +11640,11 @@ English: The radiation blankets {catname}'s body and {he} can feel {himself} beg
 
 
 ----
-`EVENT_ELEPHANTSFOOT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOT_REW5`
 
 English: The hot tingly feeling persists for a short while after leaving, but otherwise {catname} feels unaffected.
 
 简体中文: 离开​之后，​那​股​火辣辣​的​感觉​持续​了​一​小​会儿。​不过​除此​之外，​{catname}​并​没有​觉得​有​什么​异样。
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOT_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -33880,30 +11664,6 @@ English: Heat from the elephant's foot now permeates every cell of {catname}'s b
 
 
 ----
-`EVENT_ELEPHANTSFOOTCLOSER_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOTCLOSER_ANSW`
 
 English: Move Even Closer!
@@ -33920,30 +11680,6 @@ English: The tingling on {catname}'s skin erupts as {his} body mutates into a st
 
 
 ----
-`EVENT_ELEPHANTSFOOTCLOSER_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOTCLOSER_REW2`
 
 English: A euphoric sensation washes over {catname}. Now totally immersed in the sensation, {his} overstimulated mind craves more... more!
@@ -33952,51 +11688,11 @@ English: A euphoric sensation washes over {catname}. Now totally immersed in the
 
 
 ----
-`EVENT_ELEPHANTSFOOTCLOSER_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOTCLOSER_REW3`
 
 English: The tingling heat turns to pain and {catname} whimpers as {he} begins to burn alive!
 
 简体中文: 那​股灼热​从​隐隐​刺痛​变成​了​剧痛，​{catname}​身​上​着​了​火，​疼得​低​声呜咽​起来！
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34016,22 +11712,6 @@ English: Every cell in {catname}'s body screams in agony and {he} stumbles away 
 
 
 ----
-`EVENT_ELEPHANTSFOOTCLOSER_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOTCLOSER_REW4_N`
 
 English: Every cell in {catname}'s body screams in agony and they stumble away from the room in a daze...
@@ -34048,30 +11728,6 @@ English: Coming to {his} senses, {catname} flees from the room!Small dots sparkl
 
 
 ----
-`EVENT_ELEPHANTSFOOTCLOSER_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTCLOSER_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOTEVENCLOSER_NAME`
 
 English: Elephant's Foot Even Closer
@@ -34085,22 +11741,6 @@ English: Elephant's Foot Even Closer
 English: Where is {he}? Is this hell? Is this heaven?{His} brain is boiling yet {catname} wonders if {he} can hold out... just a little longer!
 
 简体中文: {he}​这​是​在​哪里？​是​地狱？​还是​天堂？{His}​脑子​正在​沸腾，​{catname}​却​还​在​犹豫：​自己​能​不​能​……​再​撑​一​会​儿，​就​一​小​会​儿！
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_QUES_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34128,22 +11768,6 @@ English: {catname} stands transfixed for several moments longer facing the glowi
 
 
 ----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOTEVENCLOSER_REW1_N`
 
 English: {catname} stands transfixed for several moments longer facing the glowing shrine, sweat drenching their fur.They turn away at last, their body ravished and twisted by the radiation.
@@ -34160,51 +11784,11 @@ English: Time seems to drag on, and {catname} is lost in the overwhelming sensat
 
 
 ----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOTEVENCLOSER_REW3`
 
 English: {catname} can no longer feel the heat. {He} IS heat. {catname} finally manages to turn away from the glowing heap, a small cloud of steam following in {his} wake.
 
 简体中文: {catname}​已经​感觉​不​到​热​了。​{He}​就​是​热​能​本身。{catname}​终于​离开​了​那堆​发光​的​物质，​{his}​身后​还​拖​着​一​小​团蒸汽。
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34224,59 +11808,11 @@ English: Sweat and blood are steaming out of {catname}'s fur like water off a ho
 
 
 ----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ELEPHANTSFOOTEVENCLOSER_REW5`
 
 English: {catname} turns away from the strange mound, meandering into the cold, damp rooms beyond, {his} mind still longing for that deep, deep warmth...
 
 简体中文: {catname}​转身​离开​那​团​古怪​的​物质，​在​又​冷​又​湿​的​房间​里缓慢行​进着，​心​里​却​还​在​贪恋​那​股​深入​骨髓​的​暖意​……
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ELEPHANTSFOOTEVENCLOSER_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34328,59 +11864,11 @@ English: {catname} makes {his} way carefully through the sharp rocks and scree..
 
 
 ----
-`EVENT_JAGGEDPATHWAY_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_JAGGEDPATHWAY_REW3`
 
 English: {catname} tries to navigate through the dangerous caves, but slips and scratches {himself} on a sharp rocky outcrop...{catname} howls as blood starts spraying from {his} wounds!
 
 简体中文: {catname}​想​穿过​这​片​危险​的​洞穴，​结果​脚下​一滑，​被​突起​的​尖石​划伤​了​……{catname}​疼​得​直叫，​血从​伤口​里喷​了​出来！
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34392,59 +11880,11 @@ English: The passageway is lined with sharp rocks and bones which tear into {cat
 
 
 ----
-`EVENT_JAGGEDPATHWAY_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_JAGGEDPATHWAY_REW5`
 
 English: {catname} finds a different, less ominous looking path to carry on.
 
 简体中文: {catname}​找到​另​一​条​没​那么​阴森​的​路，​继续​往​前走。
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34456,59 +11896,11 @@ English: Backtracking a ways, {catname} discovers a hidden passageway that the p
 
 
 ----
-`EVENT_JAGGEDPATHWAY_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_JAGGEDPATHWAY_REW7`
 
 English: Doubling back, {catname} tries to find a better way forward but ends up getting hopelessly lost!
 
 简体中文: {catname}​调头​返​回​想​找​条​更​好​的​路，​结果​彻底​迷路​了！
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34520,59 +11912,11 @@ English: {catname} tries to climb back up the way {he} came, but accidentally di
 
 
 ----
-`EVENT_JAGGEDPATHWAY_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_JAGGEDPATHWAY_STALACTITE_QUES`
 
 English: {catname} howls in pain at the giant stalactite buried in {his} skull!The other cats bet they could help {him} by pulling it out... Should they?
 
 简体中文: {catname}​头​上​插​着​一​大​根钟​乳石，​痛得​叫出​了​声！其他​猫猫​在​商量​要​不​要​帮​{him}​拔​出来​……​要​拔​吗？
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34600,59 +11944,11 @@ English: The cats help {catname} carefully pull the stalactite out of {his} head
 
 
 ----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_JAGGEDPATHWAY_STALACTITE_REW2`
 
 English: The other cats carefully help {catname} extract the protruding rock from {his} head...
 
 简体中文: 猫猫们​小心​翼翼​地​拔出​了​{catname}​脑袋上​的​钟乳​石​……
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34664,30 +11960,6 @@ English: {catname} howls in pain as the cats yank at the stalactite stuck in {hi
 
 
 ----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_JAGGEDPATHWAY_STALACTITE_REW4`
 
 English: The cats pull at the stalactite in {catname}'s skull, and it breaks off in pieces...They extract the remaining chunks and look down at the bloody chasm on top of {catname}'s head. They're pretty sure there are supposed to be more brains in there... oh well!
@@ -34696,59 +11968,11 @@ English: The cats pull at the stalactite in {catname}'s skull, and it breaks off
 
 
 ----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_JAGGEDPATHWAY_STALACTITE_REW5`
 
 English: {catname} is too afraid and won't let the cats get anywhere near the giant rock protruding from {his} skull!
 
 简体中文: {catname}​吓坏​了，​死活​不​让​其他​猫靠近​那​块​嵌​在​自己​头​上​的​大石头！
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_JAGGEDPATHWAY_STALACTITE_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34765,30 +11989,6 @@ English: Mysterious Stranger
 English: [i]Would you like to play a game? Just place your paw right here and we shall begin...[/i]{catname} peers beneath the stranger's patchwork cloak but can't see what is hiding within. Cats are pretty fast though... {He} might win!
 
 简体中文: “​想​玩​个​游戏​吗？​爪子​放​在​这里​就​可以​开始​了​……”{catname}​想​知道​那​身满​是​补丁​的​斗篷​下​到​底藏​着​什么​猫腻，​可惜​没​看​出来。​不过​猫​嘛，​身​手​够​快​……{He}​还是​有​赢面​的​！
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34832,59 +12032,11 @@ English: {catname} barely pulls {his} paw back at the last second![i]Impressive.
 
 
 ----
-`EVENT_MYSTERIOUSSTRANGER_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSSTRANGER_REW2`
 
 English: Before the stranger could barely move the large knife, {catname} darts {his} paw away to safety![i]Most impressive... I think you win today. I give up![/i]
 
 简体中文: 还​没​等​陌生​人​挥刀，​{catname}​就​唰地​把​爪子​收​了​回来！​安全​了！“​厉害​厉害​……​算​你​赢​了。​我​认输！​”
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34896,59 +12048,11 @@ English: {catname} concentrates on the stranger's movements but {he} is caught b
 
 
 ----
-`EVENT_MYSTERIOUSSTRANGER_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSSTRANGER_REW4`
 
 English: The knife slams down, cutting off {catname}'s finger![i]Are you even trying?!? Pay attention this time![/i]The stranger reaches out and grabs {catname}'s paw, forcing {him} to play again!
 
 简体中文: 刀子​狠狠​落下，​砍断​了​{catname}​的​指头！“​能​不​能​认​真点？！​这​次​给​我​好​好​玩！​”陌生人​一​把​抓住​{catname}​的​爪子，​逼​着​{him}​再​来​一​把！
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -34960,59 +12064,11 @@ English: {catname} doesn't like the vibe of this situation and decides it is pro
 
 
 ----
-`EVENT_MYSTERIOUSSTRANGER_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSSTRANGER_REW6`
 
 English: {catname} clutches {his} paw in shame and runs away!
 
 简体中文: {catname}​攥​着​{his}​爪子，​又​羞​又​恼，​转身​就​跑！
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSSTRANGER_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35029,30 +12085,6 @@ English: Demonic Idol
 English: A large demonic statue sits before {catname}.It clutches a large bowl in its hands and asks for a sacrifice!
 
 简体中文: {catname}​眼​前​杵​着​一​座​巨大​的​恶魔​雕像。它​手里​捧​着​一​只​大钵，​是​在​索要​祭品！
-
-
-----
-`EVENT_DEMONICIDOL_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35088,30 +12120,6 @@ English: {catname} scratches {his} paw and releases some blood into the bowl...
 
 
 ----
-`EVENT_DEMONICIDOL_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEMONICIDOL_REW1_B`
 
 English: [i]"What an insult, you call that mere pittance a sacrifice?"[/i]
@@ -35128,30 +12136,6 @@ English: Without hesitating, {catname} releases a drop of blood into the bowl...
 
 
 ----
-`EVENT_DEMONICIDOL_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEMONICIDOL_REW2_B`
 
 English: [i]"At least you were quick about it."[/i] The terrifying figure looks pleased.
@@ -35165,30 +12149,6 @@ English: [i]"At least you were quick about it."[/i] The terrifying figure looks 
 English: {catname} cuts {his} arm and allows the blood to flow into the bowl...
 
 简体中文: {catname}​割​开胳膊，​让​血流进钵​里​……
-
-
-----
-`EVENT_DEMONICIDOL_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35216,22 +12176,6 @@ English: {catname}'s blood flows into the bowl and {he} stumbles away, dizzy wit
 
 
 ----
-`EVENT_DEMONICIDOL_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEMONICIDOL_REW5_N`
 
 English: {catname}'s blood flows into the bowl and they stumble away, dizzy with weakness.Nothing seems to happen.
@@ -35248,51 +12192,11 @@ English: {catname}'s blood stains the ground and the bowl is full almost to the 
 
 
 ----
-`EVENT_DEMONICIDOL_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEMONICIDOL_REW7`
 
 English: {catname} nearly passes out as {he} drains {his} blood into the bowl...[i]"Yes, give it all! Perfect!"[/i]  The demonic idol is grinning with pleasure at the sight of the full bowl of {catname}'s blood.
 
 简体中文: {catname}​的​血几乎​放干，​全进​了​钵里，​{he}​差点晕​过去。“​没错，​全​给​我！​完美！​”​恶魔像​看​着​满满​一​钵​{catname}​的​血，​咧​着​嘴笑​得​心满意足。
-
-
-----
-`EVENT_DEMONICIDOL_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35312,51 +12216,11 @@ English: [i]"I am pleased by your commitment! A glorious sacrifice!"[/i]The bowl
 
 
 ----
-`EVENT_DEMONICIDOL_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEMONICIDOL_REW9`
 
 English: {catname}'s blood drains into the bowl.{He} feels only a little stronger for how much that hurt!
 
 简体中文: {catname}​的​血流​进钵里。都​疼成​这样​了，​{He}​觉得​自己​也​就​稍微​强壮​了​一​丁点，​白白受​了​那么​多​罪！
-
-
-----
-`EVENT_DEMONICIDOL_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW9_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35376,51 +12240,11 @@ English: {catname} leaves the statue alone.
 
 
 ----
-`EVENT_DEMONICIDOL_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEMONICIDOL_REW11`
 
 English: {catname} wants to leave but feels an overwhelming urge to please the statue...{He} grits {his} teeth and shakes {his} mind free of the feeling.
 
 简体中文: {catname}​想​走，​可心​里​却​冒出​一​股​强烈​的​冲动，​想​要​取悦​那​座​雕​像​……{He}​咬​紧​牙关，​把​这​念​头​从​脑子​里甩​了​出去。
-
-
-----
-`EVENT_DEMONICIDOL_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW11_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35440,30 +12264,6 @@ English: {catname} turns to leave...[i]"How dare you deny me! What an insult! Yo
 
 
 ----
-`EVENT_DEMONICIDOL_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEMONICIDOL_REW12_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GIANTSLEEPINGSHARK_NAME`
 
 English: Giant Sleeping Shark
@@ -35480,59 +12280,11 @@ English: A giant sleeping shark blocks the way forward in front of {catname}!
 
 
 ----
-`EVENT_GIANTSLEEPINGSHARK_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GIANTSLEEPINGSHARK_REW1`
 
 English: {catname} quietly sneaks by, careful not to disturb the snoozing shark...
 
 简体中文: {catname}​悄悄溜​过去，​生怕​一​个​不​留神，​就​会​吵醒​睡​梦​中​的​鲨鱼​……
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35544,59 +12296,11 @@ English: As {catname} sneaks by, {he} is able to steal the shark's treasure!
 
 
 ----
-`EVENT_GIANTSLEEPINGSHARK_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GIANTSLEEPINGSHARK_REW3`
 
 English: The shark wakes up and bites at {catname}!Blood flies everywhere as the giant teeth sink deep into {catname}.
 
 简体中文: 鲨​鱼醒​了，​张口​咬​向​{catname}​！鲜血四溅，​巨齿​深​深嵌​在​{catname}​身上。
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35608,59 +12312,11 @@ English: The shark is enraged by {catname}, and bites {him} with its giant rows 
 
 
 ----
-`EVENT_GIANTSLEEPINGSHARK_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GIANTSLEEPINGSHARK_REW5`
 
 English: {catname} successfully runs away from the giant shark!
 
 简体中文: {catname}​成功​从​巨鲨​身边​逃走​了！
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35672,59 +12328,11 @@ English: {catname} runs past the shark and finds {himself} overlooking the next 
 
 
 ----
-`EVENT_GIANTSLEEPINGSHARK_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GIANTSLEEPINGSHARK_REW7`
 
 English: The shark wakes and chases {catname}!{He} barely manages to escape but is exhausted from all the running.
 
 简体中文: 鲨​鱼醒​了，​朝​{catname}​追​了​过来！{He}​好​不​容易​才​逃脱，​可​这​一​路​狂奔​下来，​把​自己​累坏​了。
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35744,59 +12352,11 @@ English: The shark gives {catname} a large, teethy grin then falls back to sleep
 
 
 ----
-`EVENT_GIANTSLEEPINGSHARK_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GIANTSLEEPINGSHARK_REW10`
 
 English: The shark is impressed by the small cat before him and smiles fondly.It follows {catname} into the next room!
 
 简体中文: 鲨鱼​被​眼前​这​只​小猫​打动​了，​宠溺​地笑​了​笑。它​居然​跟​着​{catname}​进​了​下​一​个​房间！
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35808,59 +12368,11 @@ English: The shark kisses {catname} back, then winks...The large rows of teeth s
 
 
 ----
-`EVENT_GIANTSLEEPINGSHARK_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GIANTSLEEPINGSHARK_REW12`
 
 English: As {catname} kisses the huge shark, it's jaw opens and it bites {catname} on the face, tearing off {his} face!
 
 简体中文: {catname}​凑​上​去亲​那头​巨鲨，​没​想到​鲨鱼​对​着​{catname}​的​脸​一​口​咬下去，​把​{he}​整​张脸​都​撕​下来​了！
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIANTSLEEPINGSHARK_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35896,59 +12408,11 @@ English: {catname} finds a well used toilet. Who knows what might lurk within it
 
 
 ----
-`EVENT_USETHETOILET_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_USETHETOILET_REW1`
 
 English: {catname} carefully uses the toilet...{His} contribution is appreciated! The toilet man is happy.
 
 简体中文: {catname}​小心翼翼​地​上​了​趟厕​所​……马桶人​对​{His}“​贡献​”​很​满意。
-
-
-----
-`EVENT_USETHETOILET_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -35960,59 +12424,11 @@ English: The toilet man is very pleased with {catname}'s performance!
 
 
 ----
-`EVENT_USETHETOILET_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_USETHETOILET_REW3`
 
 English: {catname} tries to go but is nervous and only releases a tiny turd... it is not worthy!
 
 简体中文: {catname}​想拉，​可是​太​紧​张​了，​只​憋出​了​一​小​坨​……​根本​不​够​格！
-
-
-----
-`EVENT_USETHETOILET_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36024,51 +12440,11 @@ English: The toilet man is angry!{catname} howls in pain as it grabs at {him} fr
 
 
 ----
-`EVENT_USETHETOILET_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_USETHETOILET_REW5`
 
 English: {catname} sits on the toilet and moments later the party hears a satisfying 'sploosh' sound.{He} feels a lot better!
 
 简体中文: {catname}​坐​上​马桶，​没​一​会​儿队伍​就​听到​了​畅快​的​“​扑​通​”​声。{He}​舒服多​了！
-
-
-----
-`EVENT_USETHETOILET_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36088,59 +12464,11 @@ English: {catname} releases an incredibly massive turd into the toilet with a ma
 
 
 ----
-`EVENT_USETHETOILET_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_USETHETOILET_REW7`
 
 English: {catname} tries as hard as {he} can but just ends up hurting {himself}.
 
 简体中文: {catname}​使​出​吃奶​的​劲儿，​结果​反倒​把​自己​憋伤​了。
-
-
-----
-`EVENT_USETHETOILET_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36152,59 +12480,11 @@ English: {catname} pushes way too hard and something ruptures inside {him}!
 
 
 ----
-`EVENT_USETHETOILET_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_USETHETOILET_REW9`
 
 English: {catname} flushes {himself} down the toilet!?!
 
 简体中文: {catname}​把​自己​冲进​马桶​了？！！
-
-
-----
-`EVENT_USETHETOILET_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_USETHETOILET_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36232,59 +12512,11 @@ English: {catname} finds a broken cylinder. Strange green goo is pooled beneath 
 
 
 ----
-`EVENT_BROKENCANISTER_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BROKENCANISTER_REW1`
 
 English: {catname} rubs the strange liquid on {his} face, mutating it!
 
 简体中文: {catname}​把​这​古怪​的​液体​往​脸​上​一抹，​结果​{his}​脸​突变​了！
-
-
-----
-`EVENT_BROKENCANISTER_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36296,59 +12528,11 @@ English: Unable to resist the strange temptation, {catname} rubs the sweet smell
 
 
 ----
-`EVENT_BROKENCANISTER_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BROKENCANISTER_REW3`
 
 English: {catname} moves in close to sniff the strange liquid...A bubble from beneath the liquid's surface pops, spraying {catname} in the face and blinding {him}!
 
 简体中文: {catname}​凑近​那​片​诡异​的​液体​想闻​一闻​……液体​表面​冒出​一​个​气泡，​“​啵​”​地​一下​炸开，​喷​了​{catname}​一脸，​结果​把​{him}​眼睛​弄瞎​了！
-
-
-----
-`EVENT_BROKENCANISTER_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36360,51 +12544,11 @@ English: The liquid looks soothing, and {catname} rubs some on {his} face...{cat
 
 
 ----
-`EVENT_BROKENCANISTER_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BROKENCANISTER_REW5`
 
 English: {catname} laps up some of the thick liquid. It tastes strange, but good.{catname} feels {his} body mutate!
 
 简体中文: {catname}​舔​了​几口​浓稠​的​液体。​味道​怪怪​的，​但​还​挺​上头。{catname}​感觉​身体​突变​了！
-
-
-----
-`EVENT_BROKENCANISTER_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36424,22 +12568,6 @@ English: {catname} tastes the liquid... it is delicious!{He} gobbles it up as {h
 
 
 ----
-`EVENT_BROKENCANISTER_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BROKENCANISTER_REW6_N`
 
 English: {catname} tastes the liquid... it is delicious!They gobble it up as their body mutates!
@@ -36456,22 +12584,6 @@ English: {catname} licks the green goo. It tastes absolutely vile!{He} tries to 
 
 
 ----
-`EVENT_BROKENCANISTER_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BROKENCANISTER_REW7_N`
 
 English: {catname} licks the green goo. It tastes absolutely vile!They try to spit it out, but the sticky substance sticks to everything, poisoning {catname}!
@@ -36485,22 +12597,6 @@ English: {catname} licks the green goo. It tastes absolutely vile!They try to sp
 English: The strange goo tastes gross going down but {catname} keeps going. {He} begins to feel strange...
 
 简体中文: 那​黏​液诡​异​得​很，​味道​那​叫​一​个​恶心，​可​{catname}​还​是​一​口​接​一口​地​舔​着。​{He}​开始​觉得​不​太​对​劲​……
-
-
-----
-`EVENT_BROKENCANISTER_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BROKENCANISTER_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36528,59 +12624,11 @@ English: An unmarked grave lies in the ground before {catname}.
 
 
 ----
-`EVENT_UNMARKEDGRAVE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_UNMARKEDGRAVE_REW1`
 
 English: {catname} examines the tombstone and finds the name of an enemy on it!That should make the next battle easier...
 
 简体中文: {catname}​仔​细瞧​了​瞧墓碑，​居然​在​上头​发现​了​敌人​的​名字！这样​的话，​下​一​场​战斗​应该​能​打得​轻​松点​……
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36592,51 +12640,11 @@ English: {catname}'s name is on the tomb!{catname} looks closer, but there is no
 
 
 ----
-`EVENT_UNMARKEDGRAVE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_UNMARKEDGRAVE_REW3`
 
 English: {catname}'s mother's name is on the tomb!A deep fear grips {catname} and {he} runs away.
 
 简体中文: 墓碑​上刻​的​是​{catname}​妈妈​的​名字！{catname}​心​里生出​一​股​深深​的​恐惧，​吓得​转身​就​跑。
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36656,22 +12664,6 @@ English: {catname} reads {his} own name on the tombstone!Dread overwhelms {catna
 
 
 ----
-`EVENT_UNMARKEDGRAVE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_UNMARKEDGRAVE_REW4_N`
 
 English: {catname} reads their own name on the tombstone!Dread overwhelms {catname} as they realize their death is imminent.
@@ -36688,30 +12680,6 @@ English: {catname} turns and runs away from the grave!
 
 
 ----
-`EVENT_UNMARKEDGRAVE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_UNMARKEDGRAVE_REW6`
 
 English: {catname} runs as fast as {he}'s ever run in {his} life away from the tomb!
@@ -36720,51 +12688,11 @@ English: {catname} runs as fast as {he}'s ever run in {his} life away from the t
 
 
 ----
-`EVENT_UNMARKEDGRAVE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_UNMARKEDGRAVE_REW7`
 
 English: {catname} wants to flee, but {he} feels compelled to read the name on the head stone...
 
 简体中文: {catname}​想​躲​得​远远​的，​可​还​是​忍不​住凑​过去​看​一​眼​墓碑​上​的​名字​……
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36784,30 +12712,6 @@ English: {catname} turns to run but trips over a giant big toe protruding from t
 
 
 ----
-`EVENT_UNMARKEDGRAVE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_UNMARKEDGRAVE_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFSKULLS_NAME`
 
 English: Pile of Skulls
@@ -36824,59 +12728,11 @@ English: {catname} finds a pile of skulls.It seems odd that there are no bodies?
 
 
 ----
-`EVENT_PILEOFSKULLS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFSKULLS_REW1`
 
 English: {catname} tries to talk to the skulls, but don't respond as they are just bones.
 
 简体中文: {catname}​试​着​跟头​骨​说话，​可​它们​一声​不​吭​——​毕竟​就​是​一​堆​骨头。
-
-
-----
-`EVENT_PILEOFSKULLS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36888,59 +12744,11 @@ English: The skulls tell {catname} of a place where there is buried treasure!{ca
 
 
 ----
-`EVENT_PILEOFSKULLS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFSKULLS_REW3`
 
 English: {catname} tries both verbal and non-verbal communication but they seem to just be inert skulls.
 
 简体中文: {catname}​又​是​说话​又​是​比划，​可​这些​头骨​一​点​反应​都​没有。
-
-
-----
-`EVENT_PILEOFSKULLS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -36952,59 +12760,11 @@ English: The skulls whisper to {catname}, telling {him} about the horrifying rea
 
 
 ----
-`EVENT_PILEOFSKULLS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFSKULLS_REW5`
 
 English: One of the skulls had a gold tooth! Score!{catname} deftly pulls it out.
 
 简体中文: 里头​有​个​头骨，​居然​带​了​颗金牙！​发财​了！{catname}​伸爪，​利落​地​把​牙抠​了​下来。
-
-
-----
-`EVENT_PILEOFSKULLS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37016,30 +12776,6 @@ English: {catname} pulls the bones apart and fashions them into gear!
 
 
 ----
-`EVENT_PILEOFSKULLS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFSKULLS_REW7`
 
 English: One of the skulls clamps down on {catname}'s paw with its jaw!
@@ -37048,59 +12784,11 @@ English: One of the skulls clamps down on {catname}'s paw with its jaw!
 
 
 ----
-`EVENT_PILEOFSKULLS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PILEOFSKULLS_REW8`
 
 English: As {catname} moves up to the skulls, they begin violently biting {him} in every place imaginable!{catname} howls in pain under the barrage of clanking teeth!
 
 简体中文: {catname}​一​凑近，​那​堆头骨突​然动​了​起来，​疯​了​一样​追​着​{him}​咬！牙齿咔哒咔哒地​在​{catname}​身​上​一​通​乱咬，​疼得​{him}​嗷嗷直​叫！
-
-
-----
-`EVENT_PILEOFSKULLS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PILEOFSKULLS_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37144,59 +12832,11 @@ English: A giant big toe protrudes from the ground!{catname} stares in puzzlemen
 
 
 ----
-`EVENT_BIGTOE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BIGTOE_QUES2`
 
 English: {catname} whirls around to face the big toe!
 
 简体中文: {catname}​猛​地​转​过身，​正面对​上​那​只​大脚趾！
-
-
-----
-`EVENT_BIGTOE_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_QUES2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37208,59 +12848,11 @@ English: {catname} pulls the toe out...It will make a good meal!
 
 
 ----
-`EVENT_BIGTOE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BIGTOE_REW2`
 
 English: {catname} yanks the large toe out of the ground and saves it as a juicy snack for later!
 
 简体中文: {catname}​把​那​只​大脚趾​从​地里​硬拽​了​出来，​打算​留​着​回头​当零嘴​吃！
-
-
-----
-`EVENT_BIGTOE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37272,59 +12864,11 @@ English: {catname} tries to pull out the toe, but it fights back!
 
 
 ----
-`EVENT_BIGTOE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BIGTOE_REW4`
 
 English: {catname} moves to grab the giant toe, but before {he} can react, it latches onto {him}!
 
 简体中文: {catname}​伸爪​想​拽​那​只​巨型​大脚趾，​可​还​没​等​{he}​反应​过来，​那​玩意儿​就​缠上​了​{him}​！
-
-
-----
-`EVENT_BIGTOE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37336,51 +12880,11 @@ English: {catname} bites into the toe... it is yummy!
 
 
 ----
-`EVENT_BIGTOE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BIGTOE_REW6`
 
 English: The large toe is soft and thick.Juices from the delicious toe run down {catname}'s chin as {he} devours it!
 
 简体中文: 这​只​大脚趾​软乎​又​肥美。{catname}​大口​大口啃​了​起来，​里头​的​汁水​就​这么​顺​着​{he}​的​下巴往​下淌！
-
-
-----
-`EVENT_BIGTOE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37400,51 +12904,11 @@ English: {catname} tries to bite the toe but it clamps down on {him}!
 
 
 ----
-`EVENT_BIGTOE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BIGTOE_REW8`
 
 English: {catname} is about to bite into the toe when suddenly {he} feels that {he} is being watched.{catname} hears a strange voice in the wind...[i]Where is my toe??[/i]
 
 简体中文: {catname}​正​要​咬下去，​突然​感觉​有​什么​东西​在​盯着​自己。这​时​一​阵​风​吹过，​{catname}​听见​一道​诡异​的​声音​……“​我​脚趾头​呢？？​”
-
-
-----
-`EVENT_BIGTOE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37464,59 +12928,11 @@ English: {catname} rips the nail off the toe!
 
 
 ----
-`EVENT_BIGTOE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BIGTOE_REW10`
 
 English: {catname} effortlessly tears the toe nail off the large toe...
 
 简体中文: {catname}​轻轻​松松​就​拔掉​了​大脚​趾​上​的​趾甲​……
-
-
-----
-`EVENT_BIGTOE_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37528,59 +12944,11 @@ English: With surprising dexterity, the large toe slams down on {catname}'s leg!
 
 
 ----
-`EVENT_BIGTOE_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BIGTOE_REW12`
 
 English: {catname} tugs on the toe nail, and the toe starts moving. It was a giant sleeping monster!{catname} jumps in fright and runs for {his} life!
 
 简体中文: {catname}​揪​着​指甲​一拽，​那​脚趾​就动​了​起来。​原来​是​个​睡​着​了​的​巨怪，​还​被​这​一​拽​给​弄醒​了！{catname}​吓得​一​蹦​三​尺高，​拼​了​命地​逃走​了！
-
-
-----
-`EVENT_BIGTOE_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BIGTOE_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37624,22 +12992,6 @@ English: {catname} leads the way down into the necropolis.The other cats hear a 
 
 
 ----
-`EVENT_TRAVERSETHENECROPOLIS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAVERSETHENECROPOLIS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAVERSETHENECROPOLIS_REW2_N`
 
 English: {catname} leads the way down into the necropolis.The other cats hear a loud scraping sound and suddenly {catname} goes flying past them, bleeding profusely.[i]We're leaving![/i] {catname} shouts as they run past the party back up the stairs!
@@ -37664,59 +13016,11 @@ English: The party descends down the stairs into the necropolis...Moments later 
 
 
 ----
-`EVENT_TRAVERSETHENECROPOLIS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAVERSETHENECROPOLIS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAVERSETHENECROPOLIS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TRAVERSETHENECROPOLIS_REW5`
 
 English: The cats explore the necropolis for a time until...{catname} finds a treasure room!
 
 简体中文: 猫猫们​在​地下​墓城​里​探索​了​一​阵子，​然后​……{catname}​发现​了​一​间​藏宝屋！
-
-
-----
-`EVENT_TRAVERSETHENECROPOLIS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAVERSETHENECROPOLIS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAVERSETHENECROPOLIS_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37744,30 +13048,6 @@ English: {catname} decides it is probably best not to risk getting lost in there
 
 
 ----
-`EVENT_TRAVERSETHENECROPOLIS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAVERSETHENECROPOLIS_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TRAVERSETHENECROPOLIS_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCREATURE_NAME`
 
 English: Mysterious Creature
@@ -37784,59 +13064,11 @@ English: {catname} finds a strange creature, its body deformed and distorted int
 
 
 ----
-`EVENT_MYSTERIOUSCREATURE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCREATURE_REW1`
 
 English: {catname} reaches out and touches the strange deformed animal...{His} body convulses as it mutates!
 
 简体中文: {catname}​伸​爪碰​了​碰​那​只​畸形​怪物​……{His}​身体​抽搐​起来，​然后​就​突变​了！
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37848,59 +13080,11 @@ English: The creature howls at {catname} in silent agony.{catname} looks down as
 
 
 ----
-`EVENT_MYSTERIOUSCREATURE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCREATURE_REW3`
 
 English: {catname} moves close and inspects the creature...It reaches out and grabs hold of {catname}!
 
 简体中文: {catname}​凑近​观察​那​只​生物​……它​突然​伸​出手，​一​把​抓住​了​{catname}​！
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37912,59 +13096,11 @@ English: The creature rolls over and spits something gross all over {catname}!
 
 
 ----
-`EVENT_MYSTERIOUSCREATURE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCREATURE_REW5`
 
 English: {catname} runs away from the abhorrent creature!
 
 简体中文: {catname}​撒腿​就​跑，​离开​了​这个​令​人​作呕​的​怪物！
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -37976,30 +13112,6 @@ English: {catname} and the party run past the strange creature.They find an alte
 
 
 ----
-`EVENT_MYSTERIOUSCREATURE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCREATURE_REW7`
 
 English: {catname} tries to get past the creature but it reaches out and grabs {his} leg!
@@ -38008,59 +13120,11 @@ English: {catname} tries to get past the creature but it reaches out and grabs {
 
 
 ----
-`EVENT_MYSTERIOUSCREATURE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCREATURE_REW8`
 
 English: {catname} is mesmerized by the bizarre creature and turns away too late!The creature touches {catname}, spreading a terrible blight to {him}!
 
 简体中文: {catname}​盯​着​那​只​诡异​的​生物​看​得入​了​迷，​等​回​过​神​想​走​的​时候，​已经​来​不​及​了！那​只​生物​碰​了​碰​{catname}​，​让​{him}​染​上​了​一​种​可怕​的​毛病！
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCREATURE_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38080,59 +13144,11 @@ English: The legs of a deceased human are sticking out of the ground.[i]What a t
 
 
 ----
-`EVENT_STUCKCORPSE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STUCKCORPSE_REW1`
 
 English: {catname} manages to pull some coins out of the corpse's pockets.
 
 简体中文: {catname}​从​死​人口​袋​里​摸出​了​几​块​钱。
-
-
-----
-`EVENT_STUCKCORPSE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38144,51 +13160,11 @@ English: {catname} searches in and around the hole and finds some gear left behi
 
 
 ----
-`EVENT_STUCKCORPSE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STUCKCORPSE_REW3`
 
 English: Spiders from inside the hole crawl out when {catname} approaches!They bite {him} and spew sticky webs everywhere!
 
 简体中文: {catname}​刚​一​靠近，​洞里​就​爬​出来​一​群​蜘蛛！蜘​蛛咬​了​{him}​，​还​到​处往​外喷​黏​糊糊​的​蛛网！
-
-
-----
-`EVENT_STUCKCORPSE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38208,30 +13184,6 @@ English: {catname} digs into the hole looking for treasure, and a swarm of spide
 
 
 ----
-`EVENT_STUCKCORPSE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STUCKCORPSE_REW5`
 
 English: {catname} pulls the corpse out, disassembling it one bone at a time.
@@ -38240,51 +13192,11 @@ English: {catname} pulls the corpse out, disassembling it one bone at a time.
 
 
 ----
-`EVENT_STUCKCORPSE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STUCKCORPSE_REW6`
 
 English: As {catname} pulls the corpse out, {he} discovers that it was holding something!
 
 简体中文: {catname}​拽​尸体​的​时候，​发现​它​手里​还​攥​着​什么​东西！
-
-
-----
-`EVENT_STUCKCORPSE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38304,59 +13216,11 @@ English: This corpse looks like Butch??A chill goes down {catname}'s spine...[i]
 
 
 ----
-`EVENT_STUCKCORPSE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STUCKCORPSE_REW8`
 
 English: {catname} pulls the corpse out of the hole.Looking at the hole now that it is unclogged, it appears to have an odd shape...
 
 简体中文: {catname}​把​尸体​从​洞​里拽​了​出来。洞口​现在​空​了，​形状​看​上​去​有​点怪​……
-
-
-----
-`EVENT_STUCKCORPSE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STUCKCORPSE_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38376,30 +13240,6 @@ English: {catname} hears something whispering from the darkness...Should the par
 
 
 ----
-`EVENT_SOMETHINGWHISPERING_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SOMETHINGWHISPERING_REW1`
 
 English: The cats carry on, their ears alert to signs of danger.After traveling for a time, the whispering fades into the distance.
@@ -38416,59 +13256,11 @@ English: {catname} bravely leads on despite the ominous whispering.
 
 
 ----
-`EVENT_SOMETHINGWHISPERING_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SOMETHINGWHISPERING_REW3`
 
 English: As {catname} moves forward, the whispering turns into chanting coming from beneath {his} feet!{catname} runs for {his} life in fear!
 
 简体中文: {catname}​继续​往​前走，​那​阵​低​语​变成​了​吟唱声，​从​{his}​脚底传​了​出来！{catname}​吓​得拼​了​命​地​往​前​跑！
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38488,59 +13280,11 @@ English: {catname} turns away from the path and finds a new one that is less dis
 
 
 ----
-`EVENT_SOMETHINGWHISPERING_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SOMETHINGWHISPERING_REW6`
 
 English: {catname} finds a better way through the caves!
 
 简体中文: {catname}​在​洞穴​里​找到​一​条​更​好​的​路！
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38560,30 +13304,6 @@ English: Worried it is a bad omen, {catname} leads the party away.As the party w
 
 
 ----
-`EVENT_SOMETHINGWHISPERING_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SOMETHINGWHISPERING_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEWALL_NAME`
 
 English: Crack in the wall
@@ -38597,22 +13317,6 @@ English: Crack in the wall
 English: {catname} finds a crack in the wall.{He} wonders what might lie beyond...
 
 简体中文: {catname}​发现​墙​上​有​道​裂缝。{He}​在​想​里面​会​不​会​藏​着​什么​东西​……
-
-
-----
-`EVENT_CRACKINTHEWALL_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_QUES_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38632,59 +13336,11 @@ English: {catname} finds a damaged crack in the wall.{catname} might be able to 
 
 
 ----
-`EVENT_CRACKINTHEWALL_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_QUES2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEWALL_QUES3`
 
 English: {catname} finds a break in the wall as if someone has broken into it.{He} thinks {he} sees treasure hiding inside!
 
 简体中文: {catname}​发现​墙​上​有​个​缺口，​像​是​被​人​砸开​的。{He}​好像​看见​里面​藏​着​宝贝！
-
-
-----
-`EVENT_CRACKINTHEWALL_QUES3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_QUES3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_QUES3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38704,59 +13360,11 @@ English: {catname} slams {his} weapon into the crack and manages to break it ope
 
 
 ----
-`EVENT_CRACKINTHEWALL_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEWALL_REW2`
 
 English: {catname} uses {his} weapon to pry off part of the wall.Coins spill out from widened the crack!
 
 简体中文: {catname}​用​武器​撬下​了​一​小​块​墙体。几​枚​硬币​从​变大​的​裂缝​里掉​了​出来！
-
-
-----
-`EVENT_CRACKINTHEWALL_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38768,59 +13376,11 @@ English: {catname} wedges {his} weapon into the gap in the wall and pulls.{His} 
 
 
 ----
-`EVENT_CRACKINTHEWALL_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEWALL_REW4`
 
 English: {catname} strikes the wall with {his} weapon...Rocks from the ceiling collapse down atop {him} and the party! Debris wedges its way into the crack, sealing it up.
 
 简体中文: {catname}​抡​起武器​往墙​上​砸​……天​花板​开始​往​下掉​石头，​砸​向​{him}​和​队伍！​碎石卡进裂缝，​又​把​它​给​封​上​了。
-
-
-----
-`EVENT_CRACKINTHEWALL_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38832,59 +13392,11 @@ English: {catname} swings at the crack in the wall but nothing happens so {he} w
 
 
 ----
-`EVENT_CRACKINTHEWALL_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEWALL_REW6`
 
 English: {catname} strikes at the crack, breaking off pieces of the wall.Some coins tumble out of the widened gap!
 
 简体中文: {catname}​挥爪狠狠砸​向​裂缝，​撬下​几​块​碎裂​的​墙体。几​枚​硬币​从​变大​的​裂缝​里滚​了​出来！
-
-
-----
-`EVENT_CRACKINTHEWALL_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38896,59 +13408,11 @@ English: {catname} punches the wall...It hurts!
 
 
 ----
-`EVENT_CRACKINTHEWALL_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEWALL_REW8`
 
 English: {catname} winds up and swings at the crack with all {his} strength...{He} howls in pain from the impact!
 
 简体中文: {catname}​铆足​了​劲，​伸爪​朝裂​缝狠狠砸​去​……结果​力道​太猛，​反震​得​{He}​嗷嗷叫！
-
-
-----
-`EVENT_CRACKINTHEWALL_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -38960,59 +13424,11 @@ English: {catname} reaches through the crack in the wall and pulls out some loot
 
 
 ----
-`EVENT_CRACKINTHEWALL_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEWALL_REW10`
 
 English: Jackpot! {catname} fishes out a bag of treasure that was stashed in the wall.
 
 简体中文: 中​大​奖​了！​{catname}​从​墙缝​里掏​了​一​袋​宝贝​出来。
-
-
-----
-`EVENT_CRACKINTHEWALL_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39024,59 +13440,11 @@ English: {catname} reaches through the crack looking for treasure, but all that 
 
 
 ----
-`EVENT_CRACKINTHEWALL_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEWALL_REW12`
 
 English: {catname} pokes his head through the wall looking for treasure...Something large grabs onto {him} and pulls {catname} through the wall!
 
 简体中文: {catname}​把​脑袋伸进墙​缝​找宝​贝​……墙​里头​有​个​大家​伙一​把​抓住​{him}​，​把​{catname}​整​个​拽​了​进去！
-
-
-----
-`EVENT_CRACKINTHEWALL_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEWALL_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39093,30 +13461,6 @@ English: Hanging Meat
 English: {catname} finds a strange lump of pulsating meat hanging down from the ceiling.Maybe it leaked through from another floor?
 
 简体中文: {catname}​发现​天​花板​上​垂​下来​一​团​古怪​的​肉，​还​在​一​突​一突​地​搏动。会​不​会​是​从​上面​那​层​漏​下来​的？
-
-
-----
-`EVENT_LEAKINGMEAT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39144,51 +13488,11 @@ English: {catname} takes a large bite out of the hanging meat. It tastes strange
 
 
 ----
-`EVENT_LEAKINGMEAT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LEAKINGMEAT_REW2`
 
 English: Juices run down {catname}'s chin as {he} devours the meat. It tastes delicious!
 
 简体中文: {catname}​对​着​那团​肉​大​快​朵颐，​肉汁​顺​着​{he}​的​下巴往​下淌。​太​好​吃​了！
-
-
-----
-`EVENT_LEAKINGMEAT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39208,22 +13512,6 @@ English: {catname}'s body begins to shake and mutate after {he} bites into the s
 
 
 ----
-`EVENT_LEAKINGMEAT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LEAKINGMEAT_REW3_N`
 
 English: {catname}'s body begins to shake and mutate after they bite into the strange meat...
@@ -39240,59 +13528,11 @@ English: It tastes gross! {catname} spits out the rotting meat, but it is too la
 
 
 ----
-`EVENT_LEAKINGMEAT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LEAKINGMEAT_REW5`
 
 English: {catname} licks the meat, swallowing the moist juices on the outside of the flesh. {his} body mutates!
 
 简体中文: {catname}​舔​了​舔​那​团肉，​把​肉​表面​那​层​湿乎乎​的​汁水​也​咽​了​下去。​{his}​身体​突变​了！
-
-
-----
-`EVENT_LEAKINGMEAT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39304,30 +13544,6 @@ English: {catname} kisses the strange flesh. It begins to move!A large mouth ope
 
 
 ----
-`EVENT_LEAKINGMEAT_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LEAKINGMEAT_REW7`
 
 English: As {catname}'s tongue meets the flesh, it awakens and latches onto {him}!
@@ -39336,59 +13552,11 @@ English: As {catname}'s tongue meets the flesh, it awakens and latches onto {him
 
 
 ----
-`EVENT_LEAKINGMEAT_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_LEAKINGMEAT_REW8`
 
 English: {catname} approaches the strange meat and brings {his} lips to touch it...Terror and confusion grips {catname}'s face as {his} mouth mutates into a horrifying shape!
 
 简体中文: {catname}​凑​过去，​嘴唇​贴上​了​那团​怪肉​……{catname}​发现​自己​的​嘴变​了​个样子，​一​脸​惊恐，​不​知​所​措！
-
-
-----
-`EVENT_LEAKINGMEAT_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_LEAKINGMEAT_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39408,59 +13576,11 @@ English: {catname} finds a dying fetus, quivering in fright and pain.
 
 
 ----
-`EVENT_DYINGFETUS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DYINGFETUS_REW1`
 
 English: Showing pity for the small thing, {catname} comforts it.The fetus is pleased and joins the cats!
 
 简体中文: {catname}​心疼​这个​小​东西，​就​凑​过去​安抚​它。胎儿​很​受用，​就​跟​着​猫猫们​一起​走​了！
-
-
-----
-`EVENT_DYINGFETUS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39472,59 +13592,11 @@ English: {catname}'s affection calms the fetus and it rests peacefully. Karma up
 
 
 ----
-`EVENT_DYINGFETUS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DYINGFETUS_REW3`
 
 English: The fetus rejects {catname}'s attempts at comforting it, getting angry instead!It attacks!
 
 简体中文: {catname}​的​安抚​不仅​没​起​作用，​反而​激怒​了​胎儿！它​发起​了​攻击！
-
-
-----
-`EVENT_DYINGFETUS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39536,59 +13608,11 @@ English: {catname} tries to comfort the fetus, but it bites {him}!{catname}'s mo
 
 
 ----
-`EVENT_DYINGFETUS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DYINGFETUS_REW5`
 
 English: {catname} deftly patches up the fetus, saving its life!It is grateful and joins in for the next battle!
 
 简体中文: {catname}​利落​地​给​胎儿​包扎​好​伤口，​救​了​它​一命！它​感动​极​了，​跟​着​大家​加入​了​下​一​场​战斗！
-
-
-----
-`EVENT_DYINGFETUS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39600,51 +13624,11 @@ English: As {catname} patches the fetus's wounds, it looks up gratefully at {him
 
 
 ----
-`EVENT_DYINGFETUS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DYINGFETUS_REW7`
 
 English: {catname} tries to mend the fetus's wounds, but it thinks {he} is attacking and desperately swings at {catname}!
 
 简体中文: {catname}​想​给​胎儿​处理​伤口，​可​它​却​以​为​{he}​要​伤害​自己，​拼命​朝​{catname}​乱挥乱​打！
-
-
-----
-`EVENT_DYINGFETUS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39664,59 +13648,11 @@ English: Not used to this kind of pressure, {catname} fumbles and accidentally s
 
 
 ----
-`EVENT_DYINGFETUS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DYINGFETUS_REW9`
 
 English: {catname} crushes the fetus's skull. It dies.
 
 简体中文: {catname}​一​把​捏碎​了​胎儿​的​头骨。​它​死​了。
-
-
-----
-`EVENT_DYINGFETUS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39728,30 +13664,6 @@ English: {catname} squishes the fetus and its guts spill out!
 
 
 ----
-`EVENT_DYINGFETUS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DYINGFETUS_REW11`
 
 English: {catname} crushes the small fetus, killing it instantly.
@@ -39760,59 +13672,11 @@ English: {catname} crushes the small fetus, killing it instantly.
 
 
 ----
-`EVENT_DYINGFETUS_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DYINGFETUS_REW12`
 
 English: {catname} hears a loud thumping and sliding sound and looks up in horror!The fetus's mom is coming, and it looks angry!
 
 简体中文: {catname}​听见​一​阵​沉重​的​撞击​声，​夹杂​着​拖行​的​动静，​吓得​毛​都​炸​了！胎儿​的​妈妈​来​了，​而且​看​起来​很​生气！
-
-
-----
-`EVENT_DYINGFETUS_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DYINGFETUS_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39832,59 +13696,11 @@ English: A pit of snakes block the way before {catname}!
 
 
 ----
-`EVENT_PITOFSNAKES_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PITOFSNAKES_REW1`
 
 English: {catname} dives into the pit, dispatching snakes left and right!
 
 简体中文: {catname}​一头​扎进​坑​里，​左右​开弓，​干掉​了​一​条​又​一​条​蛇！
-
-
-----
-`EVENT_PITOFSNAKES_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39896,30 +13712,6 @@ English: {catname} leaps into the pit, unleashing an awe-inspiring flurry of def
 
 
 ----
-`EVENT_PITOFSNAKES_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PITOFSNAKES_REW3`
 
 English: {catname} tries to fight the snakes but is overwhelmed, bitten all over and poisoned!
@@ -39928,51 +13720,11 @@ English: {catname} tries to fight the snakes but is overwhelmed, bitten all over
 
 
 ----
-`EVENT_PITOFSNAKES_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PITOFSNAKES_REW4`
 
 English: The sheer number of bites covering {catname} when {he} stumbles out of the pit is alarming, but {he} manages to survive...{catname}'s body begins to mutate from all the venom flowing through {his} veins.
 
 简体中文: {catname}​从​坑里​跌跌撞撞​地​爬​出来，​身上​密密麻麻全​是​咬痕，​但​好歹​捡回​了​一​条命​……毒液​在​{catname}​血管里​乱窜，​{his}​身体​开始​突变​了。
-
-
-----
-`EVENT_PITOFSNAKES_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -39992,51 +13744,11 @@ English: {catname} manages to leap over the snakes and makes it away unscathed.
 
 
 ----
-`EVENT_PITOFSNAKES_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PITOFSNAKES_REW6`
 
 English: {catname} darts past the snakes!On the way by {he} spies an item that they are guarding and snatches it!
 
 简体中文: {catname}​飞快​从​蛇群​中​间​穿​了​过去！途​中​{he}​瞥见​蛇群​正​守​着​一​件​东西，​顺手​就​一​把​抄走​了！
-
-
-----
-`EVENT_PITOFSNAKES_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40056,22 +13768,6 @@ English: {catname} falls short and lands in the pit! The snakes bite {him} sever
 
 
 ----
-`EVENT_PITOFSNAKES_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PITOFSNAKES_REW7_N`
 
 English: {catname} falls short and lands in the pit! The snakes bite them several times before they are able to scramble out!
@@ -40088,30 +13784,6 @@ English: {catname} barely clears the pit, landing awkwardly on the edge and brea
 
 
 ----
-`EVENT_PITOFSNAKES_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PITOFSNAKES_REW9`
 
 English: {catname} charms one of the snakes and lures it to leave the pit and join the cats!
@@ -40120,59 +13792,11 @@ English: {catname} charms one of the snakes and lures it to leave the pit and jo
 
 
 ----
-`EVENT_PITOFSNAKES_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_PITOFSNAKES_REW10`
 
 English: {catname} lures several of the snakes away from the pit with {his} charm and befriends them!
 
 简体中文: {catname}​发动​洗脑​攻势，​成功​把​好几​条​蛇​引出​蛇坑，​还​跟​它们​交上​了​朋友！
-
-
-----
-`EVENT_PITOFSNAKES_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40192,30 +13816,6 @@ English: {catname} tries to sweet talk the snakes, but gets bitten in the face i
 
 
 ----
-`EVENT_PITOFSNAKES_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_PITOFSNAKES_REW12_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_METEOR_NAME`
 
 English: Meteor
@@ -40232,59 +13832,11 @@ English: At the heart of a small crater, {catname} finds a strange vibrating met
 
 
 ----
-`EVENT_METEOR_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_METEOR_REW1`
 
 English: {catname} pockets the small meteor for later.
 
 简体中文: {catname}​把​小陨​石揣​进兜​里，​打算​留​着​以后用。
-
-
-----
-`EVENT_METEOR_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40296,51 +13848,11 @@ English: {catname} picks up the meteor. The vibrations feel strange in {his} paw
 
 
 ----
-`EVENT_METEOR_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_METEOR_REW3`
 
 English: An amoeba hiding on the meteor latches onto {catname}! {He} tries to shake it off but it is stuck fast!
 
 简体中文: 陨石​上​面藏​着​条变​形​虫，​一下子​黏​在​了​{catname}​身​上！​{He}​使​劲​想​把​它​甩掉，​可​那​虫​就​是​纹丝​不动！
-
-
-----
-`EVENT_METEOR_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40360,59 +13872,11 @@ English: {catname} moves to pick up the meteor, but giant space amoebas leap out
 
 
 ----
-`EVENT_METEOR_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_METEOR_REW5`
 
 English: As {catname} pulls the fragile meteor apart, a strange liquid sprays out of it and mutates {catname}!
 
 简体中文: {catname}​没费​什么​力气​就​掰开​了​陨石，​这​时​一​股​诡异​的​液体喷​了​出来，​{catname}​突变​了！
-
-
-----
-`EVENT_METEOR_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40424,59 +13888,11 @@ English: {catname} cracks open the meteor and a warm green liquid gushes out of 
 
 
 ----
-`EVENT_METEOR_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_METEOR_REW7`
 
 English: {catname} breaks the meteor open, and is sprayed with a foul liquid that was trapped inside!
 
 简体中文: {catname}​砸​开陨石，​被​封​在​里头​的​一​股​恶臭​液体喷​了​一​身！
-
-
-----
-`EVENT_METEOR_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40488,59 +13904,11 @@ English: A dense liquid seeps out of the meteor as {catname} tries to break it o
 
 
 ----
-`EVENT_METEOR_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_METEOR_REW9`
 
 English: {catname} isn't interested in strange, one-of-a-kind, vibrating meteors and walks off to the next area.
 
 简体中文: {catname}​对​这​种​古古​怪怪、​震个​不​停而且​没​见过​的​陨石​不​感​兴趣，​直接​就​走​向​下​一​片​区域​了。
-
-
-----
-`EVENT_METEOR_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_METEOR_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40560,51 +13928,11 @@ English: {catname} finds a large crashed mechanical object!Maybe it is some kind
 
 
 ----
-`EVENT_CRASHEDOBJECT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRASHEDOBJECT_REW1`
 
 English: {catname} digs around in the wreckage until {he} finds something useful!
 
 简体中文: {catname}​在​残骸​里​一​通​翻找，​终于​扒拉出点​有​用​的​东西！
-
-
-----
-`EVENT_CRASHEDOBJECT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40624,59 +13952,11 @@ English: {catname} explores the crashed object and finds a sweet sci-fi weapon!
 
 
 ----
-`EVENT_CRASHEDOBJECT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRASHEDOBJECT_REW3`
 
 English: {catname} digs through the wreckage but can't find anything worth salvaging.
 
 简体中文: {catname}​在​残骸​里翻​了​个遍，​也​没​找​出​什么​值得​带走​的​东西。
-
-
-----
-`EVENT_CRASHEDOBJECT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40688,59 +13968,11 @@ English: While examining the wreckage, {catname} accidentally sits on something.
 
 
 ----
-`EVENT_CRASHEDOBJECT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRASHEDOBJECT_REW5`
 
 English: Something whirs and clicks and a light turns on!It doesn't seem to do much, but {catname} feels very smart for having figured it out!
 
 简体中文: 只​听​有​什么​东西​嗡​嗡转​了​几下，​然后​是​咔哒​咔哒​的​声音，​有​盏​灯​亮​起来​了！虽然​看起来​没​什么​用，​不过​{catname}​还​是​觉得​自己​很​厉害，​连​这​东西​都​能​弄明白！
-
-
-----
-`EVENT_CRASHEDOBJECT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40752,59 +13984,11 @@ English: The ship turns on, and stands up...It was a big mech! {catname} is stok
 
 
 ----
-`EVENT_CRASHEDOBJECT_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRASHEDOBJECT_REW7`
 
 English: {catname} tries to repair the ship but can't make heads or tails of it.
 
 简体中文: {catname}​想​修飞船，​可​琢磨​了​半天，​还是​不​知道​从​哪​里​入手。
-
-
-----
-`EVENT_CRASHEDOBJECT_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40816,59 +14000,11 @@ English: {catname} tinkers with the ship, trying to fix it, when a sharp piece o
 
 
 ----
-`EVENT_CRASHEDOBJECT_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRASHEDOBJECT_REW9`
 
 English: Tucked in a protected compartment, {catname} finds a robot and turns it on!
 
 简体中文: {catname}​在​一​个​防护​隔舱里​发现​了​一​个​机器​人，​就​把​它​启动​了！
-
-
-----
-`EVENT_CRASHEDOBJECT_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40880,30 +14016,6 @@ English: After further inspection, the wreckage contains several robots, still i
 
 
 ----
-`EVENT_CRASHEDOBJECT_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRASHEDOBJECT_REW11`
 
 English: {catname} tries {his} best to figure out the large pile of wreckage but it's no use.
@@ -40912,59 +14024,11 @@ English: {catname} tries {his} best to figure out the large pile of wreckage but
 
 
 ----
-`EVENT_CRASHEDOBJECT_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRASHEDOBJECT_REW12`
 
 English: {catname} wastes so much time trying to figure out the wrecked ship that the party gets ambushed!
 
 简体中文: {catname}​在​这​艘​坠毁​的​飞船​上​花​了​太多​时间，​结果​害得​队​伍​中​了​埋伏！
-
-
-----
-`EVENT_CRASHEDOBJECT_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRASHEDOBJECT_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -40981,30 +14045,6 @@ English: Mysterious Crater
 English: {catname} finds a mysterious crater in the ground.{He} can't see what lies in shadow at the bottom, but {catname} thinks {he} could find a way down.
 
 简体中文: {catname}​在​地上​发现​一​个​神秘​的​陨石坑。坑底藏​在​阴影里，​{catname}​看​不​清里头​有​什么，​不过​{he}​觉得​可以​想​办法​下去​看看。
-
-
-----
-`EVENT_MYSTERIOUSCRATER_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCRATER_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCRATER_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41032,59 +14072,11 @@ English: In the crater {catname} finds fragments of a destroyed meteor!
 
 
 ----
-`EVENT_MYSTERIOUSCRATER_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCRATER_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCRATER_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCRATER_REW3`
 
 English: {catname} scrambles down the crater wall into the darkness below...
 
 简体中文: {catname}​忙乱​地​沿​着​坑壁往​下爬，​钻进​了​地下​的​黑暗​……
-
-
-----
-`EVENT_MYSTERIOUSCRATER_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCRATER_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCRATER_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41096,59 +14088,11 @@ English: As {catname} descends into the crater, {he} is attacked by a giant Amoe
 
 
 ----
-`EVENT_MYSTERIOUSCRATER_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCRATER_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCRATER_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCRATER_REW5`
 
 English: {catname} leads the party safely around the crater and on to the next area.
 
 简体中文: {catname}​领​着​队伍​绕​开陨​石坑，​往下​一​片​区域​去​了。
-
-
-----
-`EVENT_MYSTERIOUSCRATER_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCRATER_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCRATER_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41168,59 +14112,11 @@ English: {catname} finds several syringes full of a unknown colored liquids.Whic
 
 
 ----
-`EVENT_NEEDLES_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NEEDLES_AGAIN_QUES`
 
 English: {catname} wants to inject another needle!
 
 简体中文: {catname}​还​想​再​扎​一​针！
-
-
-----
-`EVENT_NEEDLES_AGAIN_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_AGAIN_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_AGAIN_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41256,51 +14152,11 @@ English: {catname} feels a strange tingling sensation as {his} body mutates!
 
 
 ----
-`EVENT_NEEDLES_MUTATE_REW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_MUTATE_REW_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_MUTATE_REW_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NEEDLES_REW1`
 
 English: {catname} injects the red syringe. The strange liquid quickly courses through {his} veins.{He} feels stronger!
 
 简体中文: {catname}​拿起​红色​那​管扎​在​身上。​不明​液体​很​快​顺​着​{his}​血管流遍​全身。{He}​觉得​自己​变强​了！
-
-
-----
-`EVENT_NEEDLES_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41320,22 +14176,6 @@ English: {catname} feels an overwhelming burst of strength, then a strange tingl
 
 
 ----
-`EVENT_NEEDLES_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NEEDLES_REW2_N`
 
 English: {catname} feels an overwhelming burst of strength, then a strange tingling feeling as they gain a mutation!What a rush!
@@ -41352,59 +14192,11 @@ English: {catname}'s body quivers as the liquid from within the syringe takes ho
 
 
 ----
-`EVENT_NEEDLES_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NEEDLES_REW4`
 
 English: {catname} shakes as the injection leaves {his} body feeling frail and disfigured...
 
 简体中文: 一​针​过​后，​{catname}​虚​弱​得​整​只猫​都​在​抖，​身体​开始​变形​……
-
-
-----
-`EVENT_NEEDLES_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41416,30 +14208,6 @@ English: {catname}'s mind spins with energy. This was a great idea!
 
 
 ----
-`EVENT_NEEDLES_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NEEDLES_REW6`
 
 English: {catname} plunges the needle deep into {his} skin and squeezes the syringe.What an incredible feeling!
@@ -41448,51 +14216,11 @@ English: {catname} plunges the needle deep into {his} skin and squeezes the syri
 
 
 ----
-`EVENT_NEEDLES_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NEEDLES_REW7`
 
 English: {catname} injects the liquid from the blue syringe...{He} feels a numbness in {his} mind as if {he} just forgot something important but can't remember what it is.
 
 简体中文: {catname}​打​了​那​管​蓝色​的​液体​……{He}​脑子​里​一片​发懵，​感觉​自己​好​像​忘​了​什么​要​紧事，​可​又​怎么​都​想​不​起来。
-
-
-----
-`EVENT_NEEDLES_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41512,22 +14240,6 @@ English: {catname}'s body quivers and mutates and {he} gets a splitting head ach
 
 
 ----
-`EVENT_NEEDLES_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NEEDLES_REW8_N`
 
 English: {catname}'s body quivers and mutates and they get a splitting head ache!
@@ -41544,59 +14256,11 @@ English: {catname} feels an odd sensation. It is hard to describe, but for some 
 
 
 ----
-`EVENT_NEEDLES_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NEEDLES_REW10`
 
 English: {catname} injects {himself} with the yellow liquid.Wow! {catname} feels great!
 
 简体中文: {catname}​打​了​那​管​黄色​液体。哇！​{catname}​感觉​特别​好！
-
-
-----
-`EVENT_NEEDLES_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41608,51 +14272,11 @@ English: The needle stings as {catname} presses it under {his} skin.Did it do an
 
 
 ----
-`EVENT_NEEDLES_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NEEDLES_REW12`
 
 English: {catname}'s eyes fill with tears of discomfort after injecting {himself}.{He} feels a sudden sadness and begins shaking in despair.
 
 简体中文: {catname}​给​自己​打​完针，​难​受​得​眼泪​都​出来​了。{He}​没​来​由​地​难​过​起来，​绝望​地​抖​个​不​停。
-
-
-----
-`EVENT_NEEDLES_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NEEDLES_REW12_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41680,30 +14304,6 @@ English: {catname} finds an odd device with buttons and a lever controlling a ro
 
 
 ----
-`EVENT_ODDDEVICE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ODDDEVICE_PUSHBUTTONS_ANSW`
 
 English: Push buttons
@@ -41728,59 +14328,11 @@ English: {catname} pushes some of the buttons!An energy beam fires at {him}, mut
 
 
 ----
-`EVENT_ODDDEVICE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ODDDEVICE_REW2`
 
 English: {catname} reaches up and presses the buttons...A blinding hot laser beams down on {him} and {his} body mutates!
 
 简体中文: {catname}​伸爪​去​按​了​几​个​按钮​……一道​灼热​晃眼​的​激光​射​在​{him}​身上，​{his}​身体​就​突变​了！
-
-
-----
-`EVENT_ODDDEVICE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41792,30 +14344,6 @@ English: {catname} presses a button on the console...The machine emits a devasta
 
 
 ----
-`EVENT_ODDDEVICE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ODDDEVICE_REW4`
 
 English: {catname} smashes buttons on the machine until something happens...A giant laser beam slices through {his} flesh!
@@ -41824,51 +14352,11 @@ English: {catname} smashes buttons on the machine until something happens...A gi
 
 
 ----
-`EVENT_ODDDEVICE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ODDDEVICE_REW5`
 
 English: {catname} yanks the lever down.A glowing beam washes over {catname} and {he} feels... different!
 
 简体中文: {catname}​把​拉杆​猛​地​往​下​一拽。一道​光束扫​过​{catname}​，​{he}​感觉​自己​……​有​什么​地方​不​一样​了！
-
-
-----
-`EVENT_ODDDEVICE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41888,30 +14376,6 @@ English: {catname} bravely pulls the lever on the device.A powerful beam of ligh
 
 
 ----
-`EVENT_ODDDEVICE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ODDDEVICE_REW7`
 
 English: {catname} pulls the lever and is immediately struck with a sickening ray, blasting from an arm of the device above {him}!
@@ -41920,59 +14384,11 @@ English: {catname} pulls the lever and is immediately struck with a sickening ra
 
 
 ----
-`EVENT_ODDDEVICE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_ODDDEVICE_REW8`
 
 English: {catname} yanks down the lever...A purple cloud of toxic smoke streams down from the device, choking {catname} in foul fumes!
 
 简体中文: {catname}​猛​地往​下拽拉杆​……一​团​紫烟​从​装置​里​喷涌​出来，​直往​下灌，​{catname}​被​熏得​根本​喘​不过​气来！
-
-
-----
-`EVENT_ODDDEVICE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_ODDDEVICE_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -41992,30 +14408,6 @@ English: A large block of ice is before {catname}.Looking deep into the ice, {ca
 
 
 ----
-`EVENT_FROZENHUMANOID_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FROZENHUMANOID_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FROZENHUMANOID_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FROZENHUMANOID_BREAKICE_ANSW`
 
 English: Break ice
@@ -42032,51 +14424,11 @@ English: {catname} breaks through the ice, and frees a cave baby stuck inside!It
 
 
 ----
-`EVENT_FROZENHUMANOID_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FROZENHUMANOID_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FROZENHUMANOID_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FROZENHUMANOID_REW2`
 
 English: {catname} tries to break through the ice but it is so terribly cold...{His} paws go numb all over, but {he} likes the sensation!
 
 简体中文: {catname}​想​砸​开冰块，​可​这​冰实​在​太冷​了​……四​只​爪子​全​冻麻​了，​可​{he}​居然​还​挺​喜欢​这​种​感觉！
-
-
-----
-`EVENT_FROZENHUMANOID_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FROZENHUMANOID_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42096,30 +14448,6 @@ English: {catname} tries to break through the ice but only ends up exhausted and
 
 
 ----
-`EVENT_FROZENHUMANOID_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FROZENHUMANOID_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FROZENHUMANOID_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_FROZENHUMANOID_REW4`
 
 English: It's alive! The caveman trapped inside breaks out and charges towards the cats!
@@ -42133,30 +14461,6 @@ English: It's alive! The caveman trapped inside breaks out and charges towards t
 English: {catname} is cold enough already!
 
 简体中文: {catname}​已经​觉得​很​冷​了！
-
-
-----
-`EVENT_FROZENHUMANOID_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FROZENHUMANOID_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_FROZENHUMANOID_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42176,30 +14480,6 @@ English: Beneath a towering mound of ice and fur, {catname} sees a dead mammoth.
 
 
 ----
-`EVENT_DEADMAMMOTH_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADMAMMOTH_REW1`
 
 English: Although a bit crunchy from being frozen, the meat is still edible and the cats enjoy a feast!
@@ -42216,30 +14496,6 @@ English: {catname} bites into the large mammoth...The meat is still tender and f
 
 
 ----
-`EVENT_DEADMAMMOTH_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADMAMMOTH_REW3`
 
 English: {catname} eats some of the meat, but it has spoiled!{catname} has been poisoned.
@@ -42248,51 +14504,11 @@ English: {catname} eats some of the meat, but it has spoiled!{catname} has been 
 
 
 ----
-`EVENT_DEADMAMMOTH_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADMAMMOTH_REW4`
 
 English: There is so much meat! {catname} just keeps eating and eating until {he} is completely stuffed...
 
 简体中文: 这里​的​肉多​得​吃​不​完！​{catname}​一口​接​一口，​根本​停​不​下来，​直到​把​自己​撑​得动弹​不​得​……
-
-
-----
-`EVENT_DEADMAMMOTH_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42312,30 +14528,6 @@ English: {catname} tears apart the mammoth and extracts some of the bones...
 
 
 ----
-`EVENT_DEADMAMMOTH_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADMAMMOTH_REW6`
 
 English: What an immense creature! {catname} and the cats pull it apart, fashioning all sorts of gear!
@@ -42344,59 +14536,11 @@ English: What an immense creature! {catname} and the cats pull it apart, fashion
 
 
 ----
-`EVENT_DEADMAMMOTH_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADMAMMOTH_REW7`
 
 English: It wasn't dead!The mammoth strikes {catname} savagely before {he} can react.
 
 简体中文: 它​根本​没​死！不​等​{catname}​反应，​猛犸​就​狠​狠撞​了​过来。
-
-
-----
-`EVENT_DEADMAMMOTH_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42416,30 +14560,6 @@ English: After approaching the frozen mammoth, {catname} finds a scared mammoth 
 
 
 ----
-`EVENT_DEADMAMMOTH_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEADMAMMOTH_REW10`
 
 English: The mammoth is almost frozen to death. The cats warm it up with wet kisses and it becomes a friend!
@@ -42453,30 +14573,6 @@ English: The mammoth is almost frozen to death. The cats warm it up with wet kis
 English: {catname} tries to revive the mammoth, but it appears to have been dead for a long time.
 
 简体中文: {catname}​想​让​猛犸复活，​可​它​看样子​已经​死​了​很​久​了。
-
-
-----
-`EVENT_DEADMAMMOTH_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEADMAMMOTH_REW11_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42504,59 +14600,11 @@ English: {catname} finds a mysterious tent made of old hides.Through cracks in t
 
 
 ----
-`EVENT_MYSTERIOUSTENT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTENT_REW1`
 
 English: {catname} pushes open the flap of the door. There is a warm fire lit inside!The cats rest around the fire, waiting out the long cold night...
 
 简体中文: {catname}​推开​门帘，​发现​里面生​了​火，​很​暖​和！猫猫们​围​着​火堆​休息，​打算​在​这里​捱过​这​漫长​的​寒夜​……
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42568,59 +14616,11 @@ English: {catname} pushes {his} way through the tent door and finds a shop insid
 
 
 ----
-`EVENT_MYSTERIOUSTENT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTENT_REW3`
 
 English: Inside the tent {catname} finds a bedraggled shop keeper with a few wares.
 
 简体中文: {catname}​进​了​帐篷，​里头​有​位​邋里​邋遢​的​店主，​守​着​几样​货。
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42632,59 +14632,11 @@ English: {catname} bursts into the tent, disturbing a caveman in the middle of d
 
 
 ----
-`EVENT_MYSTERIOUSTENT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSTENT_REW5`
 
 English: {catname} ignores the tent and moves on to the next area.
 
 简体中文: {catname}​没理会​那​顶​帐篷，​继续​前往​下​一​区​域​去​了。
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSTENT_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42704,59 +14656,11 @@ English: {catname} finds a mysterious cave. {He} can hear scary voices echoing f
 
 
 ----
-`EVENT_MYSTERIOUSCAVE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE_REW1`
 
 English: {catname} enters the cave.{He} follows the cave downwards, squeezing through crevices and traveling deeper within...
 
 简体中文: {catname}​走进洞穴。{He}​一​路​向​下，​挤过​一​道​道​岩缝，​越​走​越​深​……
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42768,59 +14672,11 @@ English: {catname} hears a familiar voice echoing through the cave as {he} enter
 
 
 ----
-`EVENT_MYSTERIOUSCAVE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE_REW3`
 
 English: {catname} hears someone calling {his} name from within the cave!Spooked by the strange voice, {catname} runs away in fear!
 
 简体中文: {catname}​听见​洞穴​深处​有​人​在​叫​{his}​名​字！！那​声​音诡​异​得​很，​{catname}​被​吓得​拔腿​就​跑！
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42832,59 +14688,11 @@ English: Strange voices echo through the cave, clouding {catname}'s mind and fil
 
 
 ----
-`EVENT_MYSTERIOUSCAVE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE_REW5`
 
 English: {catname} senses something strange about this cave, as if some being is guarding it.{He} opts to leave it alone.
 
 简体中文: {catname}​觉得​这​洞​穴透​着​股诡​异劲儿，​好像​有​什么​东西​守​在​里头。{He}​觉得​还是​直接​略​过​为​妙。
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -42912,30 +14720,6 @@ English: {catname} finds a rope tied above a deep shaft that leads into an abyss
 
 
 ----
-`EVENT_MYSTERIOUSCAVE1_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE1_REW1`
 
 English: {catname} makes {his} way down the rope to the base of the chasm.The darkness is broken by the soft glow of light splashing on the walls of the cavern ahead...
@@ -42944,51 +14728,11 @@ English: {catname} makes {his} way down the rope to the base of the chasm.The da
 
 
 ----
-`EVENT_MYSTERIOUSCAVE1_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE1_REW2`
 
 English: {catname} feels as if {he} was destined to travel this path!{He} rappels down the chasm effortlessly as if {he} has done it a thousand times before...
 
 简体中文: {catname}​觉得​自己​命​中​注定​要​走​这​条​路！{He}​毫​不费力​地顺​着​绳子​降下​深坑，​动作​熟​练得​就​像​干过​上​千​次​一样​……
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43008,22 +14752,6 @@ English: Reverberating through the caves below, {catname} hears the stern voice 
 
 
 ----
-`EVENT_MYSTERIOUSCAVE1_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE1_REW3_N`
 
 English: Reverberating through the caves below, {catname} hears the stern voice of their father!They scramble back up the rope and flee the cave in fear!
@@ -43040,22 +14768,6 @@ English: Strange sounds and voices fill the cave and {catname}'s mind fills with
 
 
 ----
-`EVENT_MYSTERIOUSCAVE1_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE1_REW4_N`
 
 English: Strange sounds and voices fill the cave and {catname}'s mind fills with chaos!They scramble to safety outside the cave, visibly shaken with fear.
@@ -43069,30 +14781,6 @@ English: Strange sounds and voices fill the cave and {catname}'s mind fills with
 English: {catname} peers down the chasm past the rope which leads into the darkness below...Best not to risk it! {catname} returns to the surface.
 
 简体中文: {catname}​探头往​深​坑​下​一​看，​垂下去​的​绳子​被​黑暗​吞噬，​一​眼望​不​到​头​……这​个​险不冒​也​罢！​{catname}​回到​了​地面​上。
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE1_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43120,30 +14808,6 @@ English: A strange glowing figure sits before {catname}!Power emanates from its 
 
 
 ----
-`EVENT_MYSTERIOUSCAVE2_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE2_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE2_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE2_REW1`
 
 English: A long time passes as the glowing one explains, using spoken and unspoken words, the meaning of life to {catname}.{catname}'s mind is at peace and {his} heart is warmed by the knowledge imparted to {him}.
@@ -43152,51 +14816,11 @@ English: A long time passes as the glowing one explains, using spoken and unspok
 
 
 ----
-`EVENT_MYSTERIOUSCAVE2_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE2_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE2_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE2_REW2`
 
 English: The glowing one weaves together the story of {catname}'s life and purpose.{catname} now fully understands who {he} really is!
 
 简体中文: 发光者​把​{catname}​这​辈子​的​经历​和​使命​编成​故事​讲​给​{he}​听。{catname}​终于​明白​自己​究竟​是​谁​了！
-
-
-----
-`EVENT_MYSTERIOUSCAVE2_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE2_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43216,51 +14840,11 @@ English: The glowing one speaks to {catname}, but the words have no meaning and 
 
 
 ----
-`EVENT_MYSTERIOUSCAVE2_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE2_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE2_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE2_REW4`
 
 English: The glowing one tells {catname} dark and terrible secrets about the world.{catname}'s blood runs cold and {his} ears invert back into {his} skull.{He} was not supposed to hear those terrible words!
 
 简体中文: 发光者​跟​{catname}​讲​起​了​这​世道​里​阴暗​又​可怕​的​秘密。{catname}​听​完吓​得​浑身血​都​凉​了，​两​只​耳朵​“​唰​”​地​缩回​了​脑壳。这些​事太​可怕​了，​{He}​压根​就​不​该​听！
-
-
-----
-`EVENT_MYSTERIOUSCAVE2_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE2_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43296,30 +14880,6 @@ English: {catname} turns to the base of the rope and looks up...It sure is a lon
 
 
 ----
-`EVENT_MYSTERIOUSCAVE3_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE3_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE3_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE3_REW1`
 
 English: {catname} climbs back up the way {he} came in and exits the cave.
@@ -43328,51 +14888,11 @@ English: {catname} climbs back up the way {he} came in and exits the cave.
 
 
 ----
-`EVENT_MYSTERIOUSCAVE3_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE3_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE3_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE3_REW2`
 
 English: As {he} climbs back up, {catname} ponders the words that the Glowing One spoke to {him}.A vigor and excitement for life fills {catname} as {he} thinks of the battle ahead!
 
 简体中文: 往​上爬​的​工夫，​{catname}​回味​着​发光者​刚才​跟​自己​说​的​那些​话。一​想到​前头​还​有​硬仗​要​打，​{catname}​就​浑身​都​来​了​劲，​整​只​猫​都​精神​抖擞​起来！
-
-
-----
-`EVENT_MYSTERIOUSCAVE3_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE3_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43392,22 +14912,6 @@ English: {catname} tries to climb up but falls back to the bottom and breaks {hi
 
 
 ----
-`EVENT_MYSTERIOUSCAVE3_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE3_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCAVE3_REW3_N`
 
 English: {catname} tries to climb up but falls back to the bottom and breaks their leg!They turn awkwardly back to the Glowing One who is now before them again...
@@ -43421,30 +14925,6 @@ English: {catname} tries to climb up but falls back to the bottom and breaks the
 English: {catname} tries to use the rope to pull {himself} up, but slips and tumbles back down!
 
 简体中文: {catname}​想​借​着​绳子​爬​回去，​结果​爪子​一​打滑，​又​骨碌​碌摔​了​回去！
-
-
-----
-`EVENT_MYSTERIOUSCAVE3_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE3_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCAVE3_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43464,59 +14944,11 @@ English: {catname} finds a large pit full of tar.It has a terribly pungent smell
 
 
 ----
-`EVENT_TARPITS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TARPITS_REW1`
 
 English: {catname} gracefully sprints over the tar pits without getting stuck.It gives the party an opportunity to ambush the next battle!
 
 简体中文: {catname}​身​手​矫健，​飞快​跑​过​整片​焦油坑，​一点​也​没​被​黏住。这​一下​让​队​伍​占​了​先机，​下​一​仗​可以​打敌​人​个​出其​不​意！
-
-
-----
-`EVENT_TARPITS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43528,59 +14960,11 @@ English: {catname} wades into the tar and befriends some tar creatures on the wa
 
 
 ----
-`EVENT_TARPITS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TARPITS_REW3`
 
 English: It wasn't easy, but {catname} manages to make it to the other side only partially coated in sticky tar.
 
 简体中文: {catname}​费​了​好大​的​劲，​总算到​了​对岸，​身上​虽​说​蹭上​了​点黏​糊糊​的​焦油，​可​大​半​个​身子​还​算​干净。
-
-
-----
-`EVENT_TARPITS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43600,59 +14984,11 @@ English: {catname} navigates around the tar pit to the other side.
 
 
 ----
-`EVENT_TARPITS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TARPITS_REW6`
 
 English: {catname} finds an alternate path away from the tar pit...It leads to a strange cave!
 
 简体中文: {catname}​找到​另​一​条路，​不​用​从​焦油​坑过​了​……路​的​那​一头，​是​一​个​诡异​的​洞穴！
-
-
-----
-`EVENT_TARPITS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43664,59 +15000,11 @@ English: {catname} tries to find a way around but gets lost in the dense flora..
 
 
 ----
-`EVENT_TARPITS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_TARPITS_REW8`
 
 English: {catname} gets hopelessly lost!There is so much undergrowth here it is impossible for {him} to navigate.
 
 简体中文: {catname}​彻底​迷路​了！这​地方​的​灌木​长​得​太密，​{him}​压​根辨​不​清方向。
-
-
-----
-`EVENT_TARPITS_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_TARPITS_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43736,59 +15024,11 @@ English: {catname} finds a huge nest full of enormous eggs!
 
 
 ----
-`EVENT_NESTOFEGGS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NESTOFEGGS_REW1`
 
 English: {catname}'s teeth crunch through the brittle shell of the eggs, releasing a delicious nectar within!
 
 简体中文: {catname}​一口​咬穿​薄薄​的​蛋壳，​里头​的​甜浆流​了​出来，​味道​好极​了！
-
-
-----
-`EVENT_NESTOFEGGS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43816,59 +15056,11 @@ English: {catname} devours one of the eggs. It tastes absolutely wretched!
 
 
 ----
-`EVENT_NESTOFEGGS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NESTOFEGGS_REW5`
 
 English: {catname} grabs one of the eggs and pockets it.
 
 简体中文: {catname}​抓起​一​颗蛋，​揣进​了​兜里。
-
-
-----
-`EVENT_NESTOFEGGS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43880,59 +15072,11 @@ English: {catname} snatches up all of the eggs!
 
 
 ----
-`EVENT_NESTOFEGGS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NESTOFEGGS_REW7`
 
 English: As {catname} goes to pick up one of the eggs, a large shadow falls over {him} and the nest...The mother is here! Before {he} can react, the enraged Raptor tears into {catname}!
 
 简体中文: {catname}​正​打算​捡​颗蛋，​眼前​就​出现​一​大​片​阴影，​把​{he}​和​蛋窝​都​罩​在​里头​……“​妈妈​”​回来​了！​还​没​反应​过来，​那头​迅猛龙​就​怒气​冲​冲​地​朝​{catname}​猛扑​过​来！
-
-
-----
-`EVENT_NESTOFEGGS_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -43952,59 +15096,11 @@ English: {catname} kisses an egg and it begins to hatch! The baby raptor mistake
 
 
 ----
-`EVENT_NESTOFEGGS_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NESTOFEGGS_REW10`
 
 English: {catname} looks on in wonder as the eggs all begin to hatch!The cats help them out of the sticky mess of shells and the raptor kittens join the party.
 
 简体中文: 一​窝​蛋​一​个​接​一​个​地​破壳，​看得​{catname}​眼睛​都​直​了！猫猫们​帮着​这些​小家​伙​从​黏糊糊​的​碎蛋​壳​里​爬​出来，​几​只​迅猛龙​宝宝​就​这么​加入​了​队伍。
-
-
-----
-`EVENT_NESTOFEGGS_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44016,59 +15112,11 @@ English: After disturbing the eggs, {catname} looks on in surprise as the eggs h
 
 
 ----
-`EVENT_NESTOFEGGS_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_NESTOFEGGS_REW12`
 
 English: The moment {catname} leans in to kiss an egg, it bursts open and the raptor within bites {him} in the eye!
 
 简体中文: {catname}​刚​凑近​其中​一​颗蛋，​想​要​亲​一​亲​它，​没​想到​它​啪地​炸开，​刚破壳​的​迅猛​龙咬​了​{him}​眼睛​一口！
-
-
-----
-`EVENT_NESTOFEGGS_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_NESTOFEGGS_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44085,30 +15133,6 @@ English: Vending Machine
 English: {catname} finds a large vending machine.Looking through the glass window {he} sees rows and rows of goodies inside!
 
 简体中文: {catname}​发现​一​台​大大​的​自动​售​货机。{he}​隔​着​玻璃​窗往​里​看，​一​排​排好​东西​码​得​满满​当​当！
-
-
-----
-`EVENT_VENDINGMACHINE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44136,51 +15160,11 @@ English: {catname} tries to put in the coins but foolishly did not have enough.
 
 
 ----
-`EVENT_VENDINGMACHINE_REW0_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW0_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW0_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_VENDINGMACHINE_REW1`
 
 English: {catname} pushes coins into the slot...Moments later {he} hears a loud banging sound then some items pop out!
 
 简体中文: {catname}​把​钱塞进​投币口​……没​多​久​{he}​就​听见​“​咚咚​”​的​闷响，​机器​里​有​东西​掉​出来​了！
-
-
-----
-`EVENT_VENDINGMACHINE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44200,51 +15184,11 @@ English: {catname} pays 10 coins and a bunch of items tumble down out of the ven
 
 
 ----
-`EVENT_VENDINGMACHINE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_VENDINGMACHINE_REW3`
 
 English: {catname} hears a thunk after each time {he} slides a coin into the machine...Nothing happens. What a scam! The vending machine must be broken.
 
 简体中文: {catname}​每​往​机器​里​塞​一​块​钱，​就​听见​“​咚​”​的​一​声​闷响​……可​机器​里​根本​没​东西​掉​出来。​骗钱​呢！​这​售​货机绝​对​坏​了。
-
-
-----
-`EVENT_VENDINGMACHINE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44264,59 +15208,11 @@ English: {catname} pushes {his} coins into the machine...It begins shaking viole
 
 
 ----
-`EVENT_VENDINGMACHINE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_VENDINGMACHINE_REW5`
 
 English: {catname} shakes the vending machine and several of the items inside drop out!
 
 简体中文: {catname}​摇​了​摇自动​售​货机，​结果​掉​了​好​几样​东西​下来！
-
-
-----
-`EVENT_VENDINGMACHINE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44328,30 +15224,6 @@ English: {catname} deftly tips the vending machine and shakes it causing items t
 
 
 ----
-`EVENT_VENDINGMACHINE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_VENDINGMACHINE_REW7`
 
 English: {catname} shakes the vending machine valiantly but the items inside are held fast.
@@ -44360,51 +15232,11 @@ English: {catname} shakes the vending machine valiantly but the items inside are
 
 
 ----
-`EVENT_VENDINGMACHINE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_VENDINGMACHINE_REW8`
 
 English: {catname} pushes and pulls at the machine, trying to dislodge some of the contents...{He} slips and the whole machine tips over on top of {him}!
 
 简体中文: {catname}​又​推​又​拽，​想​把​里头​的​东西​晃​出来​……结果​{he}​脚​下​一滑，​带翻​了​机器，​直接​压​在​{him}​身​上！
-
-
-----
-`EVENT_VENDINGMACHINE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW8_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44424,30 +15256,6 @@ English: {catname} ignores the vending machine and moves on.
 
 
 ----
-`EVENT_VENDINGMACHINE_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VENDINGMACHINE_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STARTDIGGING_NAME`
 
 English: Start Digging
@@ -44464,59 +15272,11 @@ English: {catname} finds a pile of dirt with a shovel next to it.Something must 
 
 
 ----
-`EVENT_STARTDIGGING_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STARTDIGGING_QUES2`
 
 English: {catname} finds a partially dug hole with a spade nearby.Perhaps someone was digging here looking for treasure?
 
 简体中文: {catname}​发现​个​挖​了​一半​的​洞，​边​上​放​了​把​铁锹。之前​是​不​是​有​人​来​这里​挖过​宝贝？
-
-
-----
-`EVENT_STARTDIGGING_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_QUES2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44528,51 +15288,11 @@ English: {catname} finds a large hole dug into the ground.
 
 
 ----
-`EVENT_STARTDIGGING_QUES3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_QUES3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_QUES3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STARTDIGGING_REW1`
 
 English: {catname} makes some progress digging into the ground.{He} hears a thunk as {his} shovel hits something...
 
 简体中文: {catname}​挖​了​一​会​儿，​有​了​进展。只​听​“​咣​”​的​一​声，​{his}​铲子​碰到​了​什么​硬​东西​……
-
-
-----
-`EVENT_STARTDIGGING_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44592,59 +15312,11 @@ English: {catname} digs furiously and makes huge progress expanding the hole!
 
 
 ----
-`EVENT_STARTDIGGING_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STARTDIGGING_REW3`
 
 English: {catname} tries to dig but injures {himself} instead!
 
 简体中文: {catname}​想​接​着​挖，​结果​一​不​留神​伤​着​自己​了！
-
-
-----
-`EVENT_STARTDIGGING_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44656,59 +15328,11 @@ English: The old spade handle is rough and splinters from the old wood dig into 
 
 
 ----
-`EVENT_STARTDIGGING_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STARTDIGGING_REW5`
 
 English: {catname} climbs into the hole and finds a treasure box at the bottom!
 
 简体中文: {catname}​爬​进洞​里，​结果​在​底下​发现​一​个​宝箱！
-
-
-----
-`EVENT_STARTDIGGING_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44720,59 +15344,11 @@ English: {catname} reaches down into the hole and pulls out a treasure box!
 
 
 ----
-`EVENT_STARTDIGGING_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STARTDIGGING_REW7`
 
 English: {catname} looks around at the bottom of the hole...There's nothing there. Perhaps it was already looted?
 
 简体中文: {catname}​低头​朝洞​底​扫​了​一​圈​……空空如​也。​自己​是​不​是​来​晚​了？
-
-
-----
-`EVENT_STARTDIGGING_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44784,59 +15360,11 @@ English: {catname} attempts to scramble down into the hole and look for treasure
 
 
 ----
-`EVENT_STARTDIGGING_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STARTDIGGING_REW9`
 
 English: {catname} moves on.
 
 简体中文: {catname}​没有​停留，​继续​往​前​走​了。
-
-
-----
-`EVENT_STARTDIGGING_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STARTDIGGING_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44856,59 +15384,11 @@ English: {catname} finds a computer console with an array of buttons and knobs.
 
 
 ----
-`EVENT_COMPUTERCONSOLE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_COMPUTERCONSOLE_REW1`
 
 English: {catname} presses buttons until the display reads: [b]Turn off robots?[/b]{catname} presses confirm!
 
 简体中文: {catname}​噼​里​啪啦一​通​乱按，​然后​屏幕​上​跳出​一​行字：[b]​关闭​所有​机器​人？​[/b]{catname}​伸爪​按​下​“​确​认​”​！
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44920,51 +15400,11 @@ English: {catname} hacks the console and forces open a secret compartment...A fr
 
 
 ----
-`EVENT_COMPUTERCONSOLE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_COMPUTERCONSOLE_REW3`
 
 English: {catname} tries {his} best but has no idea what {he} is doing...
 
 简体中文: {catname}​使​出浑身解数​捣鼓​起来，​可​其实​{he}​根本​不​知道​自己​在​干​什么​……
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -44984,51 +15424,11 @@ English: {catname} is navigating through the console's menus when suddenly an al
 
 
 ----
-`EVENT_COMPUTERCONSOLE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_COMPUTERCONSOLE_REW5`
 
 English: {catname} smashes the computer and it shuts off.{He} tries to reboot it but the console is dead.
 
 简体中文: {catname}​对​着​计算​机一​通​乱砸，​它​直接​关机​了。{He}​想​重启​一下，​但​控制​台​已经​彻底​报废​了。
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45048,30 +15448,6 @@ English: {catname} slams the console over and over until it shuts off.The cats n
 
 
 ----
-`EVENT_COMPUTERCONSOLE_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_COMPUTERCONSOLE_REW7`
 
 English: {catname} hits the console a bunch of times but nothing seems to happen.
@@ -45080,59 +15456,11 @@ English: {catname} hits the console a bunch of times but nothing seems to happen
 
 
 ----
-`EVENT_COMPUTERCONSOLE_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_COMPUTERCONSOLE_REW8`
 
 English: {catname} tries to punch the computer but the hard metal case breaks {his} paw!
 
 简体中文: {catname}​对​着​计算​机梆​梆砸​了​几​下，​谁​知​金属​外壳​硬​得​很，​机器​没​事，​倒​把​自己​的​爪子​震断​了！
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_COMPUTERCONSOLE_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45152,51 +15480,11 @@ English: A mysterious building looms ahead. {catname} approaches cautiously...An
 
 
 ----
-`EVENT_MYSTERIOUSBUILDING_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSBUILDING_REW1`
 
 English: {catname} sneaks up to the doorway, fearing the worst...Inside {he} finds a shop!
 
 简体中文: {catname}​蹑手蹑脚​地​摸​到​门口，​心里​做好​了​最坏​的​打算​……结果​门​里头​居然​是​家​店！
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45216,51 +15504,11 @@ English: {catname} boldly runs into the ominous structure...Inside is a rare dis
 
 
 ----
-`EVENT_MYSTERIOUSBUILDING_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSBUILDING_REW3`
 
 English: {catname} thinks {he} can see something within the interior as {he} approaches the doorway.Legs trembling, but not wanting to lose {his} nerve, {catname} ventures within...
 
 简体中文: {catname}​走近​门口​时，​觉得​里头​好​像​有​什么​东西。尽管​腿​在​打颤，​但​{catname}​不​想​就​这么​怂​了，​还是​咬牙走​了​进去​……
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45277,30 +15525,6 @@ English: {catname} thinks they can see something within the interior as they app
 English: {catname} can't shake the feeling this was a terrible idea...A chill goes down {catname}'s spine and {his} hair stands up on end.
 
 简体中文: {catname}​怎么​想​都​觉得，​这个​决定​不​太​妙​……一​股​寒意顺​着​脊背往​上蹿，​{catname}​浑身​的​毛​都​炸​了​起来。
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSBUILDING_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45328,30 +15552,6 @@ English: A grotesque, writhing, cancerous mass of flesh lies in a heap before {c
 
 
 ----
-`EVENT_BALLOFCANCER_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFCANCER_REW1`
 
 English: {catname} tries to eat from the large mass of flesh. It doesn't taste great but satisfies {him} a tad.
@@ -45360,51 +15560,11 @@ English: {catname} tries to eat from the large mass of flesh. It doesn't taste g
 
 
 ----
-`EVENT_BALLOFCANCER_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFCANCER_REW2`
 
 English: {catname} bites into the cancerous mass, unsure what to expect.It tastes... odd. As {he} continues to eat from it, {catname} feels {his} body rapidly begin to mutate!
 
 简体中文: {catname}​没​多​想，​就​一口​咬进​那​坨​癌变​的​肉。味道​……​怪怪​的。​吃​着​吃着，​{catname}​发现​身体​开始​快速​突变​了！
-
-
-----
-`EVENT_BALLOFCANCER_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45424,59 +15584,11 @@ English: {catname} takes a large bite from the strange creature. It tastes prett
 
 
 ----
-`EVENT_BALLOFCANCER_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFCANCER_REW4`
 
 English: {catname} eats part of the disgusting creature. It tastes vile and wriggles on the way down!
 
 简体中文: 虽然​觉得​这​东西​很​恶心，​{catname}​还​是​吃​了​一点。​味道​糟​糕透​了，​咽下去​的​时候​那​小​块肉​还​在​蠕动！
-
-
-----
-`EVENT_BALLOFCANCER_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45488,59 +15600,11 @@ English: {catname} leans in and kisses the strange creature...Hard to tell, but 
 
 
 ----
-`EVENT_BALLOFCANCER_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFCANCER_REW6`
 
 English: {catname} plants a large kiss on the strange creature.It smiles in a gross but reassuring way and begins to follow {catname} around!
 
 简体中文: {catname}​对​着​那个​怪​东西，​狠​狠亲​了​一口。它​笑​了，​笑得​挺​恶心，​却​莫​名​让​猫猫们​觉得​安心。​接着​它​就​跟​着​{catname}​到​处跑​了​起来！
-
-
-----
-`EVENT_BALLOFCANCER_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45552,59 +15616,11 @@ English: As {catname} brings {his} face close to the mass it attacks {him}, ripp
 
 
 ----
-`EVENT_BALLOFCANCER_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFCANCER_REW8`
 
 English: {catname} howls in distress as the horrific creature latches on to {his} face!The cats look on in horror as {catname} turns to them, {his} body shaking in fear...{catname}'s mouth and eyes are gone!
 
 简体中文: 那个​可怕​的​家伙​“​啪​”​地​贴​在​{catname}​脸​上，​{he}​痛​得​嚎叫​起来！{catname}​浑身​打颤​地​转​过​脸来，​看得​其他​猫猫​心头​一​紧​……{catname}​的​嘴​和​眼睛，​全​没​了！
-
-
-----
-`EVENT_BALLOFCANCER_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45616,51 +15632,11 @@ English: {catname} crushes the frail mass, sending moist hunks of meat flying in
 
 
 ----
-`EVENT_BALLOFCANCER_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFCANCER_REW10`
 
 English: As {catname} tears the mass of cancer apart, {he} feels a fantastic surge of energy rush through {him}!
 
 简体中文: {catname}​把​那​坨​癌变​的​肉扯​得​七零八落，​这​时​一​股​能量​猛​地​涌遍​全身，​{he}​顿​时​觉得​浑身舒坦、​说​不​出​的​畅快！
-
-
-----
-`EVENT_BALLOFCANCER_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW10_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45680,59 +15656,11 @@ English: {catname} strikes the mass with {his} paw, but it gets stuck.{catname} 
 
 
 ----
-`EVENT_BALLOFCANCER_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BALLOFCANCER_REW12`
 
 English: {catname} strikes at the ball of cancer. It seems to have little effect except to make it mad!The strange mass shifts and attacks {catname} back!
 
 简体中文: {catname}​对​着​肉球​一​通​拍打。​可除了​把​它​惹毛，​貌似​没​起​到​别​的​作用！那​坨​怪肉​一​阵​挪动，​朝​{catname}​反扑​了​过来！
-
-
-----
-`EVENT_BALLOFCANCER_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BALLOFCANCER_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45752,59 +15680,11 @@ English: {catname} discovers a large crack in the earth. Who knows how far down 
 
 
 ----
-`EVENT_CRACKINTHEEARTH_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEEARTH_REW1`
 
 English: {catname} looks beneath the lip of the crack and spies something poking out just within reach!
 
 简体中文: {catname}​探头​朝裂​缝口子​底​下瞧，​一​眼​瞥见​有​个​东西​冒​了​出来，​正​好​够​得​着！
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45816,59 +15696,11 @@ English: There is a strange membrane blocking the way down, but {catname} sees s
 
 
 ----
-`EVENT_CRACKINTHEEARTH_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEEARTH_REW3`
 
 English: As {catname} approaches the crevice a terrifying monster rises up and attacks {him}!{catname} is barely able to escape its grasp!
 
 简体中文: {catname}​刚​靠近​那道​裂缝，​就​看​见​个​怪物​猛地​一蹿，​朝​{him}​扑​过​来！{catname}​连滚​带爬，​好​不​容易​捡回​了​一​条命！
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45880,59 +15712,11 @@ English: Fear grips {catname} as a terrifying monster looms out of the crack and
 
 
 ----
-`EVENT_CRACKINTHEEARTH_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEEARTH_REW5`
 
 English: {catname} follows the fracture down deep into the earth...
 
 简体中文: {catname}​顺​着​那道​裂缝，​一​路往​地底​深处​钻​去​……
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -45944,51 +15728,11 @@ English: {catname} finds a hidden pathway leading downwards at top of the crack 
 
 
 ----
-`EVENT_CRACKINTHEEARTH_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEEARTH_REW7`
 
 English: {catname} can't shake a sense of foreboding as {he} scrambles {his} way down the narrow crack...
 
 简体中文: {catname}​沿​着​狭窄​的​裂缝，​连爬​带蹭​地往​下面挪，​心里​那​股​不祥​的​预感​怎么​也​甩​不​掉​……
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW7_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46008,59 +15752,11 @@ English: {catname} struggles, but manages to navigate a way down the steep crevi
 
 
 ----
-`EVENT_CRACKINTHEEARTH_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_CRACKINTHEEARTH_REW9`
 
 English: {catname} takes a wide berth around the large crevice and makes {his} way safely past.
 
 简体中文: {catname}​绕开​了​那道​大裂隙，​无惊​无险​地​到​了​那​一头。
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_CRACKINTHEEARTH_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46080,59 +15776,11 @@ English: A dust storm ahead is blowing debris and sand everywhere.Inside the dus
 
 
 ----
-`EVENT_DUSTSTORM_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DUSTSTORM_REW1`
 
 English: {catname} calls out to the figure inside the storm.It smiles, then turns and leaves.
 
 简体中文: {catname}​朝风​暴里​的​那个​身影喊​了​一声。它​笑​了​笑，​转身​离开​了。
-
-
-----
-`EVENT_DUSTSTORM_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46152,30 +15800,6 @@ English: {catname} cries out to the figure in the storm, but {his} voice is lost
 
 
 ----
-`EVENT_DUSTSTORM_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DUSTSTORM_REW4`
 
 English: The figure inside the storm approaches and attacks!
@@ -46192,59 +15816,11 @@ English: {catname} escapes the cyclone of wind and dust!
 
 
 ----
-`EVENT_DUSTSTORM_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DUSTSTORM_REW6`
 
 English: Sand stings {catname}'s face as the wind gusts in a fervor around {him}.{catname} runs like the wind and escapes!
 
 简体中文: 狂风​肆虐，​沙子​把​{catname}​的​脸刮​得​生疼。{catname}​撒​开腿​跑​得​跟​阵风似​的，​逃出去​了！
-
-
-----
-`EVENT_DUSTSTORM_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46256,59 +15832,11 @@ English: {catname} tries to flee but the sand storm engulfs the area in never en
 
 
 ----
-`EVENT_DUSTSTORM_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DUSTSTORM_REW8`
 
 English: {catname} turns to run but it is too late...The figure inside the storm leaps forward and attacks!
 
 简体中文: {catname}​转身​想跑，​可​已经​来​不​及​了​……风​暴里​的​那个​身影猛​地​窜​上​前来，​发起​了​攻击！
-
-
-----
-`EVENT_DUSTSTORM_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DUSTSTORM_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46400,22 +15928,6 @@ English: {catname} finds a strange vibrating meteor.{He} hears a deep humming so
 
 
 ----
-`EVENT_VIBRATINGMETEOR_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VIBRATINGMETEOR_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_VIBRATINGMETEOR_QUES_N`
 
 English: {catname} finds a strange vibrating meteor.They hear a deep humming sound as it pulses with energy...
@@ -46432,30 +15944,6 @@ English: {catname} reaches out and grabs the meteor, pocketing it!
 
 
 ----
-`EVENT_VIBRATINGMETEOR_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VIBRATINGMETEOR_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VIBRATINGMETEOR_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_VIBRATINGMETEOR_REW2`
 
 English: {catname} reaches out and grips the meteor with {his} paws...{catname}'s body trembles and convulses as {his} body mutates!
@@ -46464,51 +15952,11 @@ English: {catname} reaches out and grips the meteor with {his} paws...{catname}'
 
 
 ----
-`EVENT_VIBRATINGMETEOR_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VIBRATINGMETEOR_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VIBRATINGMETEOR_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_VIBRATINGMETEOR_REW3`
 
 English: Terrible pain wracks {catname}'s body as {he} touches the meteor with {his} paws.{catname} recoils in fright but it's too late... the meteor has already mutated {him}!
 
 简体中文: {catname}​的​爪子​刚碰​到​陨石，​一阵​钻心​的​剧痛​就​窜遍​了​全身。{catname}​吓​得​赶紧​缩回爪子，​可​已经​晚​了​……{he}​已经​突变​了！
-
-
-----
-`EVENT_VIBRATINGMETEOR_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VIBRATINGMETEOR_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46528,22 +15976,6 @@ English: {catname} releases a howl of agony as {he} grabs the meteor!{catname}'s
 
 
 ----
-`EVENT_VIBRATINGMETEOR_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VIBRATINGMETEOR_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_VIBRATINGMETEOR_REW4_N`
 
 English: {catname} releases a howl of agony as they grab the meteor!{catname}'s body twists into horrible contortions as their body is ravaged by countless mutations!
@@ -46557,30 +15989,6 @@ English: {catname} releases a howl of agony as they grab the meteor!{catname}'s 
 English: {catname} fears the strange power of the vibrating meteor and leaves well enough alone...
 
 简体中文: {catname}​觉得​这​块​震动​陨石​的​力量​太​诡异，​不​敢​招惹，​识趣​地​走开​了​……
-
-
-----
-`EVENT_VIBRATINGMETEOR_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VIBRATINGMETEOR_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_VIBRATINGMETEOR_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46600,59 +16008,11 @@ English: {catname} finds a large mysterious jar.Peering through the murky liquid
 
 
 ----
-`EVENT_MYSTERIOUSJAR_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSJAR_QUES2`
 
 English: Try as {he} might to resist, {catname} feels an irresistible urge to open the jar and free whatever is trapped inside!
 
 简体中文: {catname}​忍​了​又​忍，​还是​压不​下​心头​那​股​冲动。​{he}​一​心​想​打​开​罐子，​把​里面​困​着​的​东西​放​出来！
-
-
-----
-`EVENT_MYSTERIOUSJAR_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_QUES2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46669,30 +16029,6 @@ English: Free
 English: {catname} twists the lid of the jar off and tips it over, spilling the contents onto the ground...Something tumbles out of the jar and looks up at {catname} with gratitude!
 
 简体中文: {catname}​拧​开​盖子，​把​罐子​一倒，​里头​的​东西​哗啦​一下​全倒​在​地​上​……有​个​小家​伙​从​罐子​里滚​了​出来，​它​抬头​看​向​{catname}​，​一​脸​感激！
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46752,59 +16088,11 @@ English: {catname} opens the jar and pulls out the creature within...It shivers,
 
 
 ----
-`EVENT_MYSTERIOUSJAR_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSJAR_REW3`
 
 English: {catname} twists the lid and it bursts open!Before {he} can react, the monster inside attacks {catname}, then takes off!{catname} looks around in surprise, bloodied, bruised and poisoned from the encounter.
 
 简体中文: {catname}​一​拧​盖子，​罐子​“​嘭​”​地​炸开​了！{he}​还​没​反应​过来，​里面​的​怪物​就​扑​上​来​狠​狠揍​了​{catname}​一顿，​然后​就​逃走​了！{catname}​满​脸震惊地​四​下​张望，​浑身​是​血，​青一​块​紫​一​块​的，​而且​还​中​了​毒。
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46816,59 +16104,11 @@ English: {catname} pops the lid off and a terrifying creature leaps out and take
 
 
 ----
-`EVENT_MYSTERIOUSJAR_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSJAR_REW5`
 
 English: {catname} ignores the jar and moves on.
 
 简体中文: {catname}​没理会​罐子，​继续​前进​了。
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46880,30 +16120,6 @@ English: {catname} tries to turn away but the creature in the jar moves and {cat
 
 
 ----
-`EVENT_MYSTERIOUSJAR_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSJAR_REW7`
 
 English: {catname} is spooked by whatever is inside and leaves the jar alone!
@@ -46912,59 +16128,11 @@ English: {catname} is spooked by whatever is inside and leaves the jar alone!
 
 
 ----
-`EVENT_MYSTERIOUSJAR_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSJAR_REW8`
 
 English: {catname} feels guilty for abandoning the creature trapped inside...How long has it been stuck in there?
 
 简体中文: {catname}​丢​下​罐子​里​的​小​东西，​心里​有点​过意​不​去​……它​在​里头困​了​多久​呢？
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSJAR_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -46984,30 +16152,6 @@ English: A small fetus floats before {catname} with an inquisitive look on its f
 
 
 ----
-`EVENT_STEVENFETUS_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STEVENFETUS_QUES2`
 
 English: A small fetus floats before {catname} with an inquisitive look on its face.[i]"Wait, wasn't I just here?"[/i] {catname} looks around, bewildered.
@@ -47016,51 +16160,11 @@ English: A small fetus floats before {catname} with an inquisitive look on its f
 
 
 ----
-`EVENT_STEVENFETUS_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_QUES2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STEVENFETUS_QUES3`
 
 English: A small fetus floats before {catname} with an inquisitive look on its face.[i]"What the hell is going on!?"[/i] {catname} screams.{He} looks at the other cats for help but they seem unconcerned.
 
 简体中文: 一​个​小胚​胎飘​在​{catname}​眼前，​一​脸​好奇。[b]“​这​特么​到​底​怎么​回事？！​”[/b]{catname}​高声​喊道。{He}​扭头​向​其他​猫猫​求助，​可​大家​似乎​都​并不​在​意。
-
-
-----
-`EVENT_STEVENFETUS_QUES3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_QUES3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47080,59 +16184,11 @@ English: {catname} feels a relentless pull in the back of {his} mind like an itc
 
 
 ----
-`EVENT_STEVENFETUS_QUES4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_QUES4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_QUES4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STEVENFETUS_REW1`
 
 English: {catname} approaches the fetus inquisitively...It pulls off a part of itself and attaches it onto {catname}'s skin!
 
 简体中文: {catname}​好奇​地​凑近​那个​胚胎​……只见​它​从​自己​身​上​扯​下​一​块肉，​啪地​按​在​了​{catname}​身​上！
-
-
-----
-`EVENT_STEVENFETUS_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47144,30 +16200,6 @@ English: {catname} attempts to communicate with the strange hovering fetus.It sm
 
 
 ----
-`EVENT_STEVENFETUS_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STEVENFETUS_REW3`
 
 English: The fetus starts screaming at {catname}, going on incoherently about something that makes no sense to {him}.
@@ -47176,51 +16208,11 @@ English: The fetus starts screaming at {catname}, going on incoherently about so
 
 
 ----
-`EVENT_STEVENFETUS_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STEVENFETUS_REW4`
 
 English: The strange fetus starts rambling on angrily about something incoherent to {catname}.This whole experience feels oddly familiar like a bad dream {he} keeps having over and over...
 
 简体中文: 那个​怪胚​胎气呼呼​地念​叨​起来，​可​{catname}​压根​就​听​不懂。这​段​经历​莫​名​有些​熟悉，​就​像​一​个​{he}​翻​来​覆​去​做​了​无数遍​的​噩梦​……
-
-
-----
-`EVENT_STEVENFETUS_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47240,22 +16232,6 @@ English: Something about the strange fetus feels offputting to {catname} so {he}
 
 
 ----
-`EVENT_STEVENFETUS_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STEVENFETUS_REW5_N`
 
 English: Something about the strange fetus feels offputting to {catname} so they leave it alone.
@@ -47269,30 +16245,6 @@ English: Something about the strange fetus feels offputting to {catname} so they
 English: {catname} panics and runs away!
 
 简体中文: {catname}​慌​了​神，​撒腿​就​跑！
-
-
-----
-`EVENT_STEVENFETUS_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STEVENFETUS_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47312,30 +16264,6 @@ English: {catname} finds a mysterious obelisk jutting out from the moon's surfac
 
 
 ----
-`EVENT_MYSTERIOUSOBELISK_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSOBELISK_TOUCH_ANSW`
 
 English: Touch obelisk
@@ -47352,59 +16280,11 @@ English: The obelisk reacts to {catname}'s touch, glowing with energy!It infuses
 
 
 ----
-`EVENT_MYSTERIOUSOBELISK_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSOBELISK_REW1A`
 
 English: maxing out {his} starting mana for the next battle!
 
 简体中文: 让​{he}​下​一​场​战斗​的​开场​魔能​直接拉满！
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW1A_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW1A_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW1A_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47416,59 +16296,11 @@ English: providing {him} with health regen for the next battle!
 
 
 ----
-`EVENT_MYSTERIOUSOBELISK_REW1B_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW1B_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW1B_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSOBELISK_REW1C`
 
 English: empowering {his} next spell for the next battle!
 
 简体中文: 让​{he}​下​一​场​战斗​中​施放​的​下​一​个​法术​威力​更​大！
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW1C_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW1C_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW1C_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47480,59 +16312,11 @@ English: {catname} reaches out and touches the obelisk and it bursts into flames
 
 
 ----
-`EVENT_MYSTERIOUSOBELISK_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSOBELISK_REW2A`
 
 English: {catname} feels heat surging through {his} body, and {his} paws begin to glow with heat!
 
 简体中文: {catname}​感觉​热流​在​体内​翻涌，​两​只​爪子​开始​发烫​发光！
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW2A_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW2A_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW2A_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47544,30 +16328,6 @@ English: A chunk of the obelisk melts off and falls to {catname}'s feet.
 
 
 ----
-`EVENT_MYSTERIOUSOBELISK_REW2B_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW2B_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW2B_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSOBELISK_REW3`
 
 English: {catname} touches the obelisk and a powerful wave of energy pulses courses through {his} body...
@@ -47576,51 +16336,11 @@ English: {catname} touches the obelisk and a powerful wave of energy pulses cour
 
 
 ----
-`EVENT_MYSTERIOUSOBELISK_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSOBELISK_REW4`
 
 English: {catname} reaches out and touches the obelisk and it begins to glow and shake... {He} tries to pull {his} paw away but {catname}'s body is overwhelmed by the powerful energy emanating from the obelisk.All of {catname}'s abilities have been rerolled!
 
 简体中文: {catname}​伸​爪碰​了​碰方碑，​它​开始​发光、​震动​……{catname}​想​把​爪子​抽​回来，​可方​碑​涌出​的​强大​能量​直接​吞​没​了​{He}​。{catname}​的​所有​能力​都​被​重掷​了！
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47637,30 +16357,6 @@ English: {catname} reaches out and touches the obelisk and it begins to glow and
 English: Fearing what terrible and unnatural things might happen if {he} were to touch the alien obelisk, {catname} leaves it alone.
 
 简体中文: {catname}​担心碰​了​这个​外星​方碑会​发生​什么​邪门​的​事，​于是​决定​不​去​招惹​它。
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSOBELISK_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47688,51 +16384,11 @@ English: A small black hole beckons {catname} toward it, pulling at every hair o
 
 
 ----
-`EVENT_SMALLBLACKHOLE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMALLBLACKHOLE_REW1`
 
 English: {catname}'s hand disappears into the darkness of the hole as {he} reaches inside.
 
 简体中文: {catname}​伸​爪往​里探，​整​只​爪子​一下子​消失​在​了​黑洞​无尽​的​黑暗里。
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47752,59 +16408,11 @@ English: With great effort, {catname} pulls {his} arm from the black hole clutch
 
 
 ----
-`EVENT_SMALLBLACKHOLE_REW1A_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW1A_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW1A_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMALLBLACKHOLE_REW1B`
 
 English: With great effort, {catname} pulls {his} arm from the black hole only to find it mutated into a strange new shape!
 
 简体中文: {catname}​使​出浑​身力气，​总算​把​胳膊​从​黑洞​里拽​了​出来。​可​{He}​低头​一​看，​发现​胳膊​突变​了，​模样​古​怪​得​很！
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW1B_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW1B_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW1B_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47816,51 +16424,11 @@ English: {catname} swipes at the black hole...{His} body convulses as it is over
 
 
 ----
-`EVENT_SMALLBLACKHOLE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_SMALLBLACKHOLE_REW3`
 
 English: {catname} reaches into the black hole with {his} arm and feels a terrible crushing sensation as the arm disintegrates into nothing!{He} recoils in horror from the black hole but it is too late. {catname}'s arm is gone!
 
 简体中文: {catname}​把​胳膊探进黑洞，​猛地​感​受​到​一​阵​碾​压般​的​剧痛​——{his}​胳膊​在​一点点化​为​乌​有！{He}​吓​得​连​忙往​后​缩，​可​已经​晚​了。​{catname}​的​胳膊​没​了！
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW3_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47880,30 +16448,6 @@ English: {catname} reaches for the black hole and is completely sucked in!A blin
 
 
 ----
-`EVENT_SMALLBLACKHOLE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_SMALLBLACKHOLE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DARKDEN_NAME`
 
 English: Dark Den
@@ -47920,59 +16464,11 @@ English: {catname} finds a dark cave in the ground.{He} can smell the musky odor
 
 
 ----
-`EVENT_DARKDEN_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DARKDEN_REW1`
 
 English: {catname} enters the den and finds a sleepy bear and befriends it!
 
 简体中文: {catname}​钻进兽穴，​遇到​一头​睡眼​惺忪​的​熊，​还​跟​它​交上​了​朋友！
-
-
-----
-`EVENT_DARKDEN_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -47984,59 +16480,11 @@ English: {catname} finds a strange glowing bear within the den. It saunters out 
 
 
 ----
-`EVENT_DARKDEN_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DARKDEN_REW3`
 
 English: A large angry bear comes charging out as {catname} approaches the den!
 
 简体中文: {catname}​刚​靠近​兽穴，​就​有​一头​大熊​气​冲​冲​地​冲​了​出来！
-
-
-----
-`EVENT_DARKDEN_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48048,59 +16496,11 @@ English: {catname} enters the dimly lit den and pokes around...The party hears a
 
 
 ----
-`EVENT_DARKDEN_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DARKDEN_REW5`
 
 English: {catname} stays clear of the ominous den.Best to not awaken whatever is sleeping inside!
 
 简体中文: {catname}​远远​避​开​那​个​邪门​的​兽穴。不管里头​睡​着​的​是​什么，​还​是​别去​惊动​的​好！
-
-
-----
-`EVENT_DARKDEN_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DARKDEN_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48120,30 +16520,6 @@ English: {catname} finds a curious looking white rabbit.It stares at {him} with 
 
 
 ----
-`EVENT_WHITERABBIT_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WHITERABBIT_REW1`
 
 English: {catname} licks the rabbit on the ear and rubs its belly.The rabbit, perhaps confused at the odd gesture, barfs up a pile of bones.{catname} didn't think rabbits were carnivores but apparently this one is?
@@ -48152,51 +16528,11 @@ English: {catname} licks the rabbit on the ear and rubs its belly.The rabbit, pe
 
 
 ----
-`EVENT_WHITERABBIT_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WHITERABBIT_REW2`
 
 English: The rabbit looks angrily at {catname} as {he} approaches, but warms up to {him} after a lot of kisses.The rabbit seems a bit temperamental, but it tags along as a friend regardless!
 
 简体中文: {catname}​一​靠近，​兔子​就​凶巴巴​地​瞪​着​{him}​，​不过​在​{he}​的​一​连​串亲亲​攻势下，​它​也​就​消​了​气。这​兔子​脾气怪​是​怪​了​点，​但​还是​跟​了​上来，​成​了​朋友！
-
-
-----
-`EVENT_WHITERABBIT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48216,59 +16552,11 @@ English: {catname} tries to tame the wild rabbit but it viciously bites {him}!
 
 
 ----
-`EVENT_WHITERABBIT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WHITERABBIT_REW4`
 
 English: {catname} tries to befriend the rabbit, but it becomes enraged!The white rabbit begins foaming at the mouth and charges the party at blinding speed!
 
 简体中文: {catname}​想​跟​兔子​套​近乎，​结果​把​它​惹毛​了！白兔​的​嘴角​冒​起​白沫，​朝队​伍​冲​了​过来，​速度​快得​离谱！
-
-
-----
-`EVENT_WHITERABBIT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48280,59 +16568,11 @@ English: The rabbit leads {catname} to a secret stash of coins!
 
 
 ----
-`EVENT_WHITERABBIT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WHITERABBIT_REW6`
 
 English: {catname} follows the white rabbit down into a hole where it leads {him} to a secret treasure stash!
 
 简体中文: {catname}​跟​着​白兔​钻进​了​一​个​洞里，​最后​发现​了​一​个​秘密​宝藏！
-
-
-----
-`EVENT_WHITERABBIT_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48344,30 +16584,6 @@ English: {catname} follows the rabbit down into a burrow where it suddenly tears
 
 
 ----
-`EVENT_WHITERABBIT_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WHITERABBIT_REW8`
 
 English: Following the white rabbit down into its den, {catname} suddenly finds {himself} surrounded by corpses of numerous cats...Realizing {his} mistake, {catname} turns to leave but it is too late!
@@ -48376,59 +16592,11 @@ English: Following the white rabbit down into its den, {catname} suddenly finds 
 
 
 ----
-`EVENT_WHITERABBIT_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_WHITERABBIT_REW9`
 
 English: There's a suspicious look in the rabbit's eyes and {catname} isn't having any of it.
 
 简体中文: 兔子​眼神​里​透​着​鬼祟​的​精光，​{catname}​才​不​上​它​的​当。
-
-
-----
-`EVENT_WHITERABBIT_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_WHITERABBIT_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48448,59 +16616,11 @@ English: {catname} finds a stray cat hiding beneath some large ferns.Its fragile
 
 
 ----
-`EVENT_STRAYCAT_ALT_JURASSIC_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_JURASSIC_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_JURASSIC_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_ALT_ICEAGE_QUES`
 
 English: {catname} finds a stray cat, its small body shivering in the cold.It looks up at {catname} with sad, quivering eyes.
 
 简体中文: {catname}​发现​一​只​流浪猫，​小小​的​身子​在​寒风​里直​打​哆嗦。它​抬头望​着​{catname}​，​眼里满​是​悲伤，​泪光​闪动。
-
-
-----
-`EVENT_STRAYCAT_ALT_ICEAGE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_ICEAGE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_ICEAGE_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48520,59 +16640,11 @@ English: After just a few licks, the small stray takes an immediate liking to {c
 
 
 ----
-`EVENT_STRAYCAT_ALT_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_ALT_REW3`
 
 English: {catname} strikes the stray cat and steals its meager possessions.It lies in a crumpled heap, crying in misery at the endless cruelty of this harsh world.
 
 简体中文: {catname}​打​了​流浪​猫​一顿，​还​抢走​了​它​那点​可怜​的​家当。它​蜷成​一​团瘫​在​地上，​哭得​撕心裂肺​——​这​世道​怎么​就​这么​狠，​没​完没​了​地折​磨​它。
-
-
-----
-`EVENT_STRAYCAT_ALT_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48584,30 +16656,6 @@ English: {catname} dispatches the stray cat easily and removes its hide.
 
 
 ----
-`EVENT_STRAYCAT_ALT_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_ALT_REW5`
 
 English: {catname} strikes down the weak stray in a few swift blows...Strange and disturbing memories flood {catname}'s mind. Was this cat {his} ancestor?!
@@ -48616,51 +16664,11 @@ English: {catname} strikes down the weak stray in a few swift blows...Strange an
 
 
 ----
-`EVENT_STRAYCAT_ALT_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_ALT_REW6`
 
 English: The stray puts up little fight and crumples to the ground dead.Looking down at the corpse, {catname} has a brief moment of recognition, then {his} eyes glaze over.{catname} has killed their own great grandfather! {He} feels {his} existence fading...
 
 简体中文: 那​只​流浪猫​几乎​没​怎么​反抗，​就​软倒​在​地​上​断​了​气。{catname}​低头​看​着​尸体，​突然​认出​了​那​是​谁，​{his}​眼神​瞬间​呆滞。{catname}​竟然杀​了​自己​的​老祖​宗！​{He}​感觉​自己​正在​一点点消失​……
-
-
-----
-`EVENT_STRAYCAT_ALT_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW6_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48680,30 +16688,6 @@ English: {catname} leaves the stray alone and sneaks past without it noticing.
 
 
 ----
-`EVENT_STRAYCAT_ALT_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_ALT_REW8`
 
 English: {catname} tries to sneak only to find {himself} surrounded by enemies...It was an ambush!
@@ -48712,59 +16696,11 @@ English: {catname} tries to sneak only to find {himself} surrounded by enemies..
 
 
 ----
-`EVENT_STRAYCAT_ALT_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_STRAYCAT_ALT_REW9`
 
 English: {catname} tries to sneak past the stray, but it lashes out and strikes ferociously at the cats!
 
 简体中文: {catname}​想​从​流浪​猫身边溜​过去，​没​想到​它​突然​发难，​恶狠狠​地朝​大家​扑​过​来！
-
-
-----
-`EVENT_STRAYCAT_ALT_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_STRAYCAT_ALT_REW9_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48781,30 +16717,6 @@ English: Mysterious Chamber
 English: In the center of a room {catname} finds mysterious chamber with a large chair inside.Within the enclosure, {catname} finds 3 labelled buttons.
 
 简体中文: {catname}​在​房间​中央​发现​一​个​神秘​的​舱，​里头​摆​着​把​大​椅子。舱里​还​有​3​个​标​着​字​的​按钮。
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48840,59 +16752,11 @@ English: The chamber whirs and a metal dome descends from the ceiling...It light
 
 
 ----
-`EVENT_MYSTERIOUSCHAMBER_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCHAMBER_REW2`
 
 English: The chamber beeps and clangs as the mechanical device envelops {catname} in warm energy waves.
 
 简体中文: 伴随​着​哔哔哔​的​声响​和​金属​撞击​的​动静，​舱里​的​机械​装置​发出​一​连​串暖​洋洋​的​能量​波，​把​{catname}​整​个​包裹​起来。
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48904,51 +16768,11 @@ English: The chamber lights up and {catname} sees metal components whirring abov
 
 
 ----
-`EVENT_MYSTERIOUSCHAMBER_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCHAMBER_REW4`
 
 English: The chamber comes to life around {catname} and {he} feels an odd sensation in {his} body...
 
 简体中文: {catname}​感觉​舱体​突然​运转​起来，​{he}​身​上​一​激灵，​总觉得​哪里​不​太​对​劲​……
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -48968,22 +16792,6 @@ English: The chamber injects {catname} and {he} feels a tension deep within {him
 
 
 ----
-`EVENT_MYSTERIOUSCHAMBER_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCHAMBER_REW5_N`
 
 English: The chamber injects {catname} and they feel a tension deep within them release.
@@ -49000,59 +16808,11 @@ English: {catname} feels a wave of calm wash over {him} as {his} ailments are wa
 
 
 ----
-`EVENT_MYSTERIOUSCHAMBER_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCHAMBER_REW7`
 
 English: The chamber starts beeping wildly and then it stabs {catname} with a syringe!
 
 简体中文: 舱里​突然响起​哔​哔哔​的​声音，​一​支​针管猛​地扎​在​{catname}​身​上！
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49064,30 +16824,6 @@ English: Arms from within the chamber dig into {catname} and inject {him} with s
 
 
 ----
-`EVENT_MYSTERIOUSCHAMBER_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCHAMBER_REW9`
 
 English: The chamber lights up and {catname} is teleported to a new place!
@@ -49096,51 +16832,11 @@ English: The chamber lights up and {catname} is teleported to a new place!
 
 
 ----
-`EVENT_MYSTERIOUSCHAMBER_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCHAMBER_REW10`
 
 English: The chamber beeps triumphantly and then in a bright flash of light it teleports {catname}!Based on how the chamber reacted, {catname} guesses that {he} has been empowered for the next event somehow...
 
 简体中文: 舱体​得意​地​哔哔​了​几声，​紧接​着​一道​强光​闪过，​把​{catname}​传​送走​了！{catname}​看舱里​这​动静，​觉得​自己​大概​是​得​了​什么​加成，​下​一​个​事件​估计​能​占点​便宜​……
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW10_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49160,59 +16856,11 @@ English: The doors slam shut and {catname} is whisked away to a new place...Stra
 
 
 ----
-`EVENT_MYSTERIOUSCHAMBER_REW11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSCHAMBER_REW12`
 
 English: An alarm siren blares as the doors to the chamber slam shut.{catname} feels a sense of dread overwhelm {him} as the doors begin to slide open...
 
 简体中文: 警报声​大作，​舱门猛​地​合​上​了。{catname}​顿​时慌​了​神，​紧接​着，​舱门​又​开始​缓缓往​两​边​滑​开​……
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW12_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW12_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSCHAMBER_REW12_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49232,30 +16880,6 @@ English: {catname} finds a mysterious machine with paper sticking out of it.
 
 
 ----
-`EVENT_MYSTERIOUSMACHINE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMACHINE_TURNITON_ANSW`
 
 English: Turn it on
@@ -49272,59 +16896,11 @@ English: {catname} tries to get the machine working by hitting it but nothing ha
 
 
 ----
-`EVENT_MYSTERIOUSMACHINE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMACHINE_REW2`
 
 English: {catname} finds a switch at the back and turns it on.It makes a series of loud beeps and mechanical sounds...
 
 简体中文: {catname}​在​机器​背面​找到​一​个​开关，​就​直接​打开​了。机器​“​哔哔哔​”​地响​了​起来，​夹杂​着​机械​运转​的​声音​……
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49336,30 +16912,6 @@ English: {catname} tries pushing the buttons and sticks {his} claws into various
 
 
 ----
-`EVENT_MYSTERIOUSMACHINE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMACHINE_REW4`
 
 English: {catname} pushes various buttons and gives the machine a good whack.It purrs to life with loud angry sounding beeps!
@@ -49368,51 +16920,11 @@ English: {catname} pushes various buttons and gives the machine a good whack.It 
 
 
 ----
-`EVENT_MYSTERIOUSMACHINE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMACHINE_REW5`
 
 English: {catname} opts to leave the weird machine alone.{He}'s not sure what the machine does, but paper doesn't sound very useful.
 
 简体中文: {catname}​觉得​这​台​机器​透​着​古怪，​还是​不​招惹​为​妙。{He}​虽然​不清楚​这​东西​是​干​什么​的，​但​纸张​什么​的​一​看​就​没​什么​大用。
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_REW5_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49464,59 +16976,11 @@ English: The machine is humming with life and waiting for {catname} to issue a c
 
 
 ----
-`EVENT_MYSTERIOUSMACHINE_GOOD_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_GOOD_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_GOOD_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMACHINE_GOOD_REW1`
 
 English: The machine roars to life and prints out a copy of {catname}!{catname} hears something behind {him} and turns to see a cat standing next to {him} that looks just like {catname}!?
 
 简体中文: 机器​轰鸣​着​启动，​打印出​一​个​{catname}​的​复制体！{catname}​听见身后​有动静，​转身​发现​多​了​一​只​猫，​还​长​得​跟​自己​一​模​一样？！
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_GOOD_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_GOOD_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_GOOD_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49536,30 +17000,6 @@ English: The strange machine starts spitting out sheet after sheet of paper, eac
 
 
 ----
-`EVENT_MYSTERIOUSMACHINE_GOOD_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_GOOD_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_GOOD_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMACHINE_BAD_NAME`
 
 English: Mysterious Machine is working bad
@@ -49576,59 +17016,11 @@ English: The machine is beeping loudly and shaking all over!{catname} should pre
 
 
 ----
-`EVENT_MYSTERIOUSMACHINE_BAD_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_BAD_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_BAD_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMACHINE_BAD_REW1`
 
 English: {catname} presses the copy button and the machine springs to life!The party of {catname}s gather around to watch while the device works. Not very exiting?{catname} looks around at the other {catname}s and then they move on to the next area.
 
 简体中文: {catname}​按​下复制键，​机器​立刻​启动​了！一​群​{catname}​围拢​过​来​看​着​它​运转。​好像​也​没​什么​特别​的？{catname}​扫​了​一​圈​周围​的​{catname}​，​然后​大家​就​往​下​一​个​地方​去​了。
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_BAD_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_BAD_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_BAD_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49640,59 +17032,11 @@ English: The machine angrily beeps at {catname}, growing smaller and smaller as 
 
 
 ----
-`EVENT_MYSTERIOUSMACHINE_BAD_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_BAD_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_BAD_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_MYSTERIOUSMACHINE_BAD_REW3`
 
 English: The machine spits out a sheet with multiple copies of the same item on it.Alarmed, the cats check their pockets... all of their stuff got replaced with duplicates of {catname}'s items!
 
 简体中文: 机器​吐出​一​张纸，​上头​印着​好多​个​同样​的​物件。猫猫们​看​完​一​惊，​赶紧摸​了​摸口​袋​……​大家​的​所有​家​当，​全​被​换成​了​{catname}​那些​东西​的​复制品！
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_BAD_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_BAD_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_MYSTERIOUSMACHINE_BAD_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49712,30 +17056,6 @@ English: {catname} sees before {him} a writhing mass of parasites in the form of
 
 
 ----
-`EVENT_BODYOFGLORG_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BODYOFGLORG_PARASITE_ANSW`
 
 English: Give parasite
@@ -49752,59 +17072,11 @@ English: The writhing mass tears a parasite off {catname} and absorbs it into it
 
 
 ----
-`EVENT_BODYOFGLORG_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BODYOFGLORG_REW2`
 
 English: The writhing mass tears a parasite off {catname} and absorbs it into itself...Nothing else seems to happen.
 
 简体中文: 那​团​寄生​虫​从​{catname}​身​上​扯​下​一​只​寄生​虫​吸进​了​“​身体​”……除此​之外，​似乎​无事​发生。
-
-
-----
-`EVENT_BODYOFGLORG_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49816,59 +17088,11 @@ English: {catname} strikes the mass of parasites and saves two maggots that were
 
 
 ----
-`EVENT_BODYOFGLORG_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BODYOFGLORG_REW4`
 
 English: {catname} attacks the writhing mass, scattering parasites onto the floor around {him}...
 
 简体中文: {catname}​朝​那团​蠕动​的​东西​发起​攻击，​把​寄生​虫​打得​七零八落，​掉​了​一​地​……
-
-
-----
-`EVENT_BODYOFGLORG_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49880,30 +17104,6 @@ English: {catname} strikes the strange body.When {he} does so, a parasite from w
 
 
 ----
-`EVENT_BODYOFGLORG_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BODYOFGLORG_REW6`
 
 English: {catname} dives at the writhing mass, attacking with {his} paws and teeth...{He} sinks into the amorphous body, becoming covered in parasites!
@@ -49912,59 +17112,11 @@ English: {catname} dives at the writhing mass, attacking with {his} paws and tee
 
 
 ----
-`EVENT_BODYOFGLORG_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_BODYOFGLORG_REW7`
 
 English: {catname} steers clear of the strange amorphous creature.
 
 简体中文: {catname}​觉得​这个​没有​定形​的​“​身体​”​古​怪​得​很，​就​远远​避​开​了。
-
-
-----
-`EVENT_BODYOFGLORG_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_BODYOFGLORG_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -49981,30 +17133,6 @@ English: Gift of Glorg
 English: Large parasites extends from Glorg's hand towards {catname}...Where should Glorg gift {catname}?
 
 简体中文: 格​洛格​的​“​手​”​上​探出​一​只​大​个​头寄​生​虫，​朝​{catname}​凑近​……格​洛格​应该​把​这​礼​物​送​给​{catname}​的​哪个​部位​呢？
-
-
-----
-`EVENT_GIFTOFGLORG_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIFTOFGLORG_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIFTOFGLORG_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -50040,30 +17168,6 @@ English: A large parasite from Glorg's body latches onto {catname}'s skull...{ca
 
 
 ----
-`EVENT_GIFTOFGLORG_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIFTOFGLORG_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIFTOFGLORG_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GIFTOFGLORG_REW2`
 
 English: A parasite extends from Glorg's hand and wraps itself around {catname}'s neck.{catname} feels a rush of excitement as energy from the parasite surges through {his} body!
@@ -50072,59 +17176,11 @@ English: A parasite extends from Glorg's hand and wraps itself around {catname}'
 
 
 ----
-`EVENT_GIFTOFGLORG_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIFTOFGLORG_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIFTOFGLORG_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_GIFTOFGLORG_REW3`
 
 English: Glorg's parasite reaches forward and latches onto {catname}'s face!{catname} feels an odd sucking sensation on {his} face as the creature empower's {his} abilities!
 
 简体中文: 格​洛格​的​寄生​虫​探身​上​前，​死​死​贴​在​了​{catname}​脸​上！{catname}​感觉​有​什么​东西​在​吸自己​的​脸，​原来​这​小​东西​在​强化​自己​的​能力！
-
-
-----
-`EVENT_GIFTOFGLORG_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIFTOFGLORG_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_GIFTOFGLORG_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -50248,59 +17304,11 @@ English: The ghastly figure of Death himself appears before {catname}![i]"Do you
 
 
 ----
-`EVENT_DEATH_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEATH_QUES2`
 
 English: Death appears again before {catname}.[i]"Ha! I have caught you again! Your days of cheating me from what is rightfully mine has come to an end... Give me your soul!"[/i]
 
 简体中文: 死​神​又​一​次​堵在​了​{catname}​眼前。“​哈！​又​让​我​逮住​了！​还​妄​想​从​我​手里​逃掉？​你​的​好日子​到头​了​……​把​你​的​灵魂​交​出来！​”
-
-
-----
-`EVENT_DEATH_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_QUES2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -50344,30 +17352,6 @@ English: [i]"You can't talk your way out of this one! Your soul is mine!"[/i]Dea
 
 
 ----
-`EVENT_DEATH_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEATH_REW4`
 
 English: [i]"Arrggh you tricked me! Fine! You get to live this time."[/i]{catname} grins smugly at {his} accomplishment as Death storms off angrily.
@@ -50376,59 +17360,11 @@ English: [i]"Arrggh you tricked me! Fine! You get to live this time."[/i]{catnam
 
 
 ----
-`EVENT_DEATH_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEATH_REW5`
 
 English: {catname} baits Death into betting more and more on the game until he bets his scythe.[i]"This is unacceptable! You must be cheating somehow! Fine... I will just reclaim my scythe from your corpse later when you inevitably meet your demise!"[/i]
 
 简体中文: {catname}​三​言​两​语​把​死​神套​了​进去，​引着​他​越​押​越​大，​最后​连镰刀​都​搭​上​了。“​不​可能！​你​肯定​耍诈​了​！算​了​……​反正​你​躲不过​必死​的​结局，​等​到​那​时，​我​再​从​你​的​尸体​上​把​镰刀​拿​回来。​”
-
-
-----
-`EVENT_DEATH_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -50448,59 +17384,11 @@ English: While Death is still rambling on in an intimidating monologue, {catname
 
 
 ----
-`EVENT_DEATH_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEATH_REW8`
 
 English: {catname} takes off before Death can react.[i]"Damn it! Where did that cat just run off to? Whatever... I don't have time for chasing cats around all day."[/i]
 
 简体中文: {catname}​趁​死神​没​反应​过来，​赶紧​开溜​了。“​可​恶！​那猫​刚刚​往​哪儿去​了？​算​了​……​我​可​没​那个​闲工夫​满​世界​追猫。​”
-
-
-----
-`EVENT_DEATH_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -50512,30 +17400,6 @@ English: {catname} takes off before Death can react.[i]"Damn it! Why are these c
 
 
 ----
-`EVENT_DEATH_REW8_B_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW8_B_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW8_B_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEATH_REW_RUNAGAIN`
 
 English: {catname} takes off again before Death can react.[i]"Damn it! How'd I let that cat slip by me again? It's so rude, {he} won't even let me finish what I have to say!"[/i]
@@ -50544,56 +17408,8 @@ English: {catname} takes off again before Death can react.[i]"Damn it! How'd I l
 
 
 ----
-`EVENT_DEATH_REW_RUNAGAIN_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW_RUNAGAIN_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW_RUNAGAIN_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `EVENT_DEATH_REW9`
 
 English: {catname} tries to dash off but Death swoops into his way.[i]"No no no... You can't just scamper off and get away with this! Your demise is long overdue!"[/i]
 
 简体中文: {catname}​刚​想​撒​腿跑，​就​被​死神​一​个​俯​冲​拦住​了​去路。“​想​得​美​……​这​回​你​算​是​栽​在​我​手里​了，​逃​不过去​了。​你​这​条命，​早​就​该​还​给​我​了！​”
-
-
-----
-`EVENT_DEATH_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`EVENT_DEATH_REW9_N`
-
-English: —
-
-简体中文: —

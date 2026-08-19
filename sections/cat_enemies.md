@@ -67,13 +67,6 @@ English: Multicat
 简体中文: 多头​猫
 
 
-`ENEMY_MULTICAT_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENEMY_GLASSSPITTER_NAME`
 

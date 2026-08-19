@@ -232,13 +232,6 @@ English: Body Spray
 简体中文: 身体​喷雾
 
 
-`ITEM_BODYSPRAY_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_BONEMARROW_NAME`
 
@@ -260,13 +253,6 @@ English: Heal to full at the end of each battle.
 English: Book
 
 简体中文: 书
-
-
-`ITEM_BOOK_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -305,13 +291,6 @@ English: +2 Health Regen.
 English: Broken Mirror
 
 简体中文: 破​镜子
-
-
-`ITEM_BROKENMIRROR_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -545,13 +524,6 @@ English: Use: Spawn a random animal familiar on an adjacent tile.[s:.7](Usable o
 English: Dumbbell
 
 简体中文: 哑铃
-
-
-`ITEM_DUMBELL_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1057,26 +1029,12 @@ English: Human Brain
 简体中文: 人​脑
 
 
-`ITEM_HUMANBRAIN_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_HUMANEYE_NAME`
 
 English: Human Eye
 
 简体中文: 人​眼
-
-
-`ITEM_HUMANEYE_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1087,26 +1045,12 @@ English: Human Foot
 简体中文: 人​脚
 
 
-`ITEM_HUMANFOOT_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_HUMANHAND_NAME`
 
 English: Human Hand
 
 简体中文: 人​手
-
-
-`ITEM_HUMANHAND_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1117,26 +1061,12 @@ English: Human Head
 简体中文: 人头
 
 
-`ITEM_HUMANHEAD_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_HUMANHEART_NAME`
 
 English: Human Heart
 
 简体中文: 人​心
-
-
-`ITEM_HUMANHEART_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1147,26 +1077,12 @@ English: Human Leg Bone
 简体中文: 人​腿骨
 
 
-`ITEM_HUMANLEGBONE_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_HUMANTOE_NAME`
 
 English: Human Toe
 
 简体中文: 人​脚趾
-
-
-`ITEM_HUMANTOE_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1235,13 +1151,6 @@ English: Your basic attack inflicts Leech 1.
 English: Jazzercise VHS Tape
 
 简体中文: 爵士​健​美​操录​像​带
-
-
-`ITEM_JAZZERCISEVHSTAPE_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1385,13 +1294,6 @@ English: Gain +2 [img:lck] each time you gain a coin.
 English: Lucky Penny
 
 简体中文: 幸​运分币
-
-
-`ITEM_LUCKYPENNY_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1657,13 +1559,6 @@ English: Old Shoe
 简体中文: 旧​鞋
 
 
-`ITEM_OLDSHOE_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_PAWN_NAME`
 
@@ -1747,13 +1642,6 @@ English: Pull Tab
 简体中文: 易拉罐拉​环
 
 
-`ITEM_PULLTAB_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_PURPLEDRINK_NAME`
 
@@ -1822,26 +1710,12 @@ English: Rat Heart
 简体中文: 老鼠心
 
 
-`ITEM_RATHEART_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_RATTAIL_NAME`
 
 English: Rat Tail
 
 简体中文: 老鼠尾巴
-
-
-`ITEM_RATTAIL_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2168,13 +2042,6 @@ English: Spotted Mushroom
 简体中文: 斑点蘑菇
 
 
-`ITEM_SPOTTEDMUSHROOM_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_SPRING_NAME`
 
@@ -2497,13 +2364,6 @@ English: Wafer
 简体中文: 圣饼
 
 
-`ITEM_WAFER_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ITEM_WATERBOTTLEFULL_NAME`
 
@@ -2601,13 +2461,6 @@ English: Use: Summon a Fly, Maggot or Flea familiar.[s:.7](Usable once per battl
 English: Wiz Cheese
 
 简体中文: 神奇奶酪
-
-
-`ITEM_WIZCHEESE_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

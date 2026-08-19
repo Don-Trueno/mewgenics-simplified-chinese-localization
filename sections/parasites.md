@@ -112,13 +112,6 @@ English: Cymothoa Exigua
 简体中文: 缩头​鱼虱
 
 
-`ARMOR_CYMOTHOAEXIGUA_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_EYEWORM_NAME`
 
@@ -230,13 +223,6 @@ English: Brace {aux}.Gain -1 [img:int] at the end of each battle, permanently.Th
 English: Sacculina Carcini
 
 简体中文: 蟹奴
-
-
-`ARMOR_SACCULINACARCINI_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

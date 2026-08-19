@@ -48,30 +48,6 @@ English: Level Up {Catname}!
 
 
 ----
-`WORLDEVENT_ENDBUTTON_LEVELUP_CAT_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_ENDBUTTON_LEVELUP_CAT_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_ENDBUTTON_LEVELUP_CAT_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_ENDBUTTON_FIGHT`
 
 English: Fight!
@@ -96,59 +72,11 @@ English: {Catname} tried to get {itemname}, but it failed.
 
 
 ----
-`WORLDEVENT_GET_ITEM_FAIL_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GET_ITEM_FAIL_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GET_ITEM_FAIL_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_GET_ITEM_SUCCESS`
 
 English: {Catname} got {itemname}!
 
 简体中文: {Catname}​得到​了​{itemname}​！
-
-
-----
-`WORLDEVENT_GET_ITEM_SUCCESS_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GET_ITEM_SUCCESS_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GET_ITEM_SUCCESS_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -160,30 +88,6 @@ English: {Catname} lost {itemname}!
 
 
 ----
-`WORLDEVENT_LOSE_ITEM_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_ITEM_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_ITEM_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_LOSE_NOTHING`
 
 English: {Catname} has nothing to lose.
@@ -192,59 +96,11 @@ English: {Catname} has nothing to lose.
 
 
 ----
-`WORLDEVENT_LOSE_NOTHING_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_NOTHING_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_NOTHING_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_TAKE_DAMAGE`
 
 English: {Catname} took {amount} damage!
 
 简体中文: {Catname}​受到​了​{amount}​点​伤害！
-
-
-----
-`WORLDEVENT_TAKE_DAMAGE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_TAKE_DAMAGE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_TAKE_DAMAGE_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -280,59 +136,11 @@ English: {Catname} learned {ability}!
 
 
 ----
-`WORLDEVENT_LEARN_ACTIVE_ABILITY_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LEARN_ACTIVE_ABILITY_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LEARN_ACTIVE_ABILITY_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_LEARN_PASSIVE_ABILITY`
 
 English: {Catname} learned {passive}!
 
 简体中文: {Catname}​学会​了​{passive}​！
-
-
-----
-`WORLDEVENT_LEARN_PASSIVE_ABILITY_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LEARN_PASSIVE_ABILITY_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LEARN_PASSIVE_ABILITY_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -344,59 +152,11 @@ English: {Catname} couldn't learn a new active because {he} had nothing new to l
 
 
 ----
-`WORLDEVENT_FAIL_LEARN_ACTIVE_ABILITY_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_FAIL_LEARN_ACTIVE_ABILITY_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_FAIL_LEARN_ACTIVE_ABILITY_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_FAIL_LEARN_PASSIVE_ABILITY`
 
 English: {Catname} couldn't learn a new passive because {he} had nothing new to learn.
 
 简体中文: {Catname}​没​学​到​新​的​被动，​因为​没有​新​东西​可学。
-
-
-----
-`WORLDEVENT_FAIL_LEARN_PASSIVE_ABILITY_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_FAIL_LEARN_PASSIVE_ABILITY_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_FAIL_LEARN_PASSIVE_ABILITY_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -408,59 +168,11 @@ English: {Catname}'s basic attack was replaced with {ability}!
 
 
 ----
-`WORLDEVENT_SWAP_BASIC_ATTACK_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_SWAP_BASIC_ATTACK_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_SWAP_BASIC_ATTACK_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_SKIP_NEXT_FIGHT`
 
 English: {Catname} will skip the next fight.
 
 简体中文: {Catname}​会​跳​过​下​一​场​战斗。
-
-
-----
-`WORLDEVENT_SKIP_NEXT_FIGHT_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_SKIP_NEXT_FIGHT_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_SKIP_NEXT_FIGHT_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -472,59 +184,11 @@ English: {Catname} has joined your party!
 
 
 ----
-`WORLDEVENT_NEW_PARTY_MEMBER_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_NEW_PARTY_MEMBER_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_NEW_PARTY_MEMBER_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_NEW_FOLLOWER`
 
 English: {Catname} has started following your party.
 
 简体中文: {Catname}​开始​跟​着​你​的​队伍​行动。
-
-
-----
-`WORLDEVENT_NEW_FOLLOWER_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_NEW_FOLLOWER_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_NEW_FOLLOWER_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -536,59 +200,11 @@ English: {Catname} got {disorder}!
 
 
 ----
-`WORLDEVENT_GAIN_DISORDER_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GAIN_DISORDER_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GAIN_DISORDER_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_CAT_CANT_LEVEL_UP`
 
 English: ...{Catname} cannot level up...
 
 简体中文: ……{Catname}​不​能​升级​……
-
-
-----
-`WORLDEVENT_CAT_CANT_LEVEL_UP_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_CAT_CANT_LEVEL_UP_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_CAT_CANT_LEVEL_UP_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -600,59 +216,11 @@ English: {Catname} got {amount} coins!
 
 
 ----
-`WORLDEVENT_GAIN_COINS_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GAIN_COINS_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GAIN_COINS_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_GAIN_1_COIN`
 
 English: {Catname} got 1 coin!
 
 简体中文: {Catname}​得到​了​1​块​钱！
-
-
-----
-`WORLDEVENT_GAIN_1_COIN_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GAIN_1_COIN_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GAIN_1_COIN_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -664,59 +232,11 @@ English: {Catname} lost {amount} coins!
 
 
 ----
-`WORLDEVENT_LOSE_COINS_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_COINS_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_COINS_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_LOSE_1_COIN`
 
 English: {Catname} lost 1 coin!
 
 简体中文: {Catname}​失去​了​1​块​钱！
-
-
-----
-`WORLDEVENT_LOSE_1_COIN_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_1_COIN_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_1_COIN_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -728,59 +248,11 @@ English: {Catname} hands over {amount} coins.
 
 
 ----
-`WORLDEVENT_SPEND_COINS_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_SPEND_COINS_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_SPEND_COINS_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_SPEND_1_COIN`
 
 English: {Catname} hands over 1 coin.
 
 简体中文: {Catname}​拿出​了​1​块钱。
-
-
-----
-`WORLDEVENT_SPEND_1_COIN_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_SPEND_1_COIN_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_SPEND_1_COIN_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -792,59 +264,11 @@ English: {Catname} stored {amount} food!
 
 
 ----
-`WORLDEVENT_GAIN_FOOD_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GAIN_FOOD_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GAIN_FOOD_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_GAIN_1_FOOD`
 
 English: {Catname} stored 1 food!
 
 简体中文: {Catname}​存下​了​1份​食物！
-
-
-----
-`WORLDEVENT_GAIN_1_FOOD_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GAIN_1_FOOD_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GAIN_1_FOOD_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -856,59 +280,11 @@ English: {Catname} lost {amount} food!
 
 
 ----
-`WORLDEVENT_LOSE_FOOD_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_FOOD_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_FOOD_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_LOSE_1_FOOD`
 
 English: {Catname} lost 1 food!
 
 简体中文: {Catname}​失去​了​1份​食物！
-
-
-----
-`WORLDEVENT_LOSE_1_FOOD_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_1_FOOD_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_LOSE_1_FOOD_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -920,59 +296,11 @@ English: {Catname} should have suffered an injury, but was immune!
 
 
 ----
-`WORLDEVENT_INJURY_PREVENTED_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_INJURY_PREVENTED_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_INJURY_PREVENTED_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_SUFFER_INJURY`
 
 English: {Catname} suffered {injury}!
 
 简体中文: {Catname}{injury}​！
-
-
-----
-`WORLDEVENT_SUFFER_INJURY_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_SUFFER_INJURY_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_SUFFER_INJURY_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -984,59 +312,11 @@ English: {Catname's} {injury} was cured!
 
 
 ----
-`WORLDEVENT_CURE_INJURY_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_CURE_INJURY_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_CURE_INJURY_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_CURE_DISORDER`
 
 English: {Catname} lost {disorder}!
 
 简体中文: {Catname}​本来​{disorder}​，​现在​好​了！
-
-
-----
-`WORLDEVENT_CURE_DISORDER_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_CURE_DISORDER_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_CURE_DISORDER_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1048,59 +328,11 @@ English: {Catname} healed to full.
 
 
 ----
-`WORLDEVENT_FULL_HEAL_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_FULL_HEAL_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_FULL_HEAL_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_HEAL`
 
 English: {Catname} healed {amount} health.
 
 简体中文: {Catname}​恢复​了​{amount}​点​生命。
-
-
-----
-`WORLDEVENT_HEAL_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_HEAL_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_HEAL_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1128,59 +360,11 @@ English: {Catname} got {statchanges}
 
 
 ----
-`WORLDEVENT_CHANGE_STATS_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_CHANGE_STATS_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_CHANGE_STATS_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `WORLDEVENT_GREW_OLD`
 
 English: {Catname} has grown old and tired!
 
 简体中文: {Catname}​老​了，​累​了！
-
-
-----
-`WORLDEVENT_GREW_OLD_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GREW_OLD_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`WORLDEVENT_GREW_OLD_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1197,30 +381,6 @@ English: The entire party has grown old and tired!
 English: {Catname} starved to death!
 
 简体中文: {Catname}​饿死​了！
-
-
-----
-`HOUSE_INTERSTITIAL_STARVED_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_STARVED_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_STARVED_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1328,30 +488,6 @@ English: {Catname} won the fight and was rewarded with {statchanges}!
 
 
 ----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_WIN_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_WIN_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_WIN_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `HOUSE_INTERSTITIAL_FIGHT_RESULT_TIE`
 
 English: There were no winners.
@@ -1368,59 +504,11 @@ English: {Catname} suffered {injury}.
 
 
 ----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_INJURY_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_INJURY_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_INJURY_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `HOUSE_INTERSTITIAL_FIGHT_RESULT_LOSE`
 
 English: {Catname} got beat up, but was not permanently injured.
 
 简体中文: {Catname}​挨​了​一​顿​胖揍，​不过​没​落​下​伤残。
-
-
-----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_LOSE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_LOSE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_LOSE_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1432,59 +520,11 @@ English: {Catname} died!
 
 
 ----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_DIE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_DIE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_FIGHT_RESULT_DIE_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `HOUSE_INTERSTITIAL_MUTATION`
 
 English: {Catname} has evolved!
 
 简体中文: {Catname}​进化​了！
-
-
-----
-`HOUSE_INTERSTITIAL_MUTATION_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_MUTATION_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_MUTATION_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1496,59 +536,11 @@ English: {Catname} lost {disorder}!
 
 
 ----
-`HOUSE_INTERSTITIAL_CURE_DISORDER_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_CURE_DISORDER_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_CURE_DISORDER_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `HOUSE_INTERSTITIAL_CURE_INJURY`
 
 English: {Catname's} {injury} was miraculously cured!
 
 简体中文: {Catname}​本来​{injury}​，​现在​竟然​治好​了！
-
-
-----
-`HOUSE_INTERSTITIAL_CURE_INJURY_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_CURE_INJURY_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_CURE_INJURY_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1560,30 +552,6 @@ English: {Catname} got {disorder}!
 
 
 ----
-`HOUSE_INTERSTITIAL_GAIN_DISORDER_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_GAIN_DISORDER_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_GAIN_DISORDER_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `HOUSE_INTERSTITIAL_BECOME_OLD`
 
 English: {Catname} has grown old and tired.
@@ -1592,59 +560,11 @@ English: {Catname} has grown old and tired.
 
 
 ----
-`HOUSE_INTERSTITIAL_BECOME_OLD_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_BECOME_OLD_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_BECOME_OLD_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `HOUSE_INTERSTITIAL_DIE_OLD_AGE`
 
 English: {Catname} has died of old age.
 
 简体中文: {Catname}​老死​了。
-
-
-----
-`HOUSE_INTERSTITIAL_DIE_OLD_AGE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_DIE_OLD_AGE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_INTERSTITIAL_DIE_OLD_AGE_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2048,59 +968,11 @@ English: Loves {Catname}
 
 
 ----
-`HOUSE_CAT_INFO_LOVER_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_CAT_INFO_LOVER_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_CAT_INFO_LOVER_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `HOUSE_CAT_INFO_RIVAL`
 
 English: Hates {Catname}
 
 简体中文: 讨厌​{Catname}
-
-
-----
-`HOUSE_CAT_INFO_RIVAL_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_CAT_INFO_RIVAL_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`HOUSE_CAT_INFO_RIVAL_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2425,59 +1297,11 @@ English: {Catname} Leveled Up!
 
 
 ----
-`LEVELUP_TITLE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`LEVELUP_TITLE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`LEVELUP_TITLE_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `LEVELUP_SUBTITLE_NOSTATS`
 
 English: {Catname} is now level {level}!
 
 简体中文: {Catname}​现在​{level}​级​啦！
-
-
-----
-`LEVELUP_SUBTITLE_NOSTATS_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`LEVELUP_SUBTITLE_NOSTATS_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`LEVELUP_SUBTITLE_NOSTATS_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2489,59 +1313,11 @@ English: {Catname} is now level {level}! {Catname} got {statchanges}!
 
 
 ----
-`LEVELUP_SUBTITLE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`LEVELUP_SUBTITLE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`LEVELUP_SUBTITLE_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `LEVELUP_BONUS_PASSIVE`
 
 English: {Catname} also learned {passive}!
 
 简体中文: {Catname}​还​学会​{passive}​啦！
-
-
-----
-`LEVELUP_BONUS_PASSIVE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`LEVELUP_BONUS_PASSIVE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`LEVELUP_BONUS_PASSIVE_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3724,59 +2500,11 @@ English: Send {Catname} to:
 
 
 ----
-`NPC_PIPEMAP_HEADER_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_PIPEMAP_HEADER_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_PIPEMAP_HEADER_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_PIPEMAP_TOOLTIP_TRASH`
 
 English: Get rid of {Catname} without receiving any favor or rewards.
 
 简体中文: 丢掉​{Catname}​，​不​会​获得​好感​和​奖励。
-
-
-----
-`NPC_PIPEMAP_TOOLTIP_TRASH_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_PIPEMAP_TOOLTIP_TRASH_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_PIPEMAP_TOOLTIP_TRASH_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4076,59 +2804,11 @@ English: Cool {Catname}
 
 
 ----
-`CAT_NAME_MOD_COOL_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_COOL_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_COOL_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `CAT_NAME_MOD_VEGAN`
 
 English: {Catname} (Vegan)|999
 
 简体中文: {Catname}​（纯素）​|999
-
-
-----
-`CAT_NAME_MOD_VEGAN_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_VEGAN_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_VEGAN_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4140,59 +2820,11 @@ English: Mr. {Catname}|1
 
 
 ----
-`CAT_NAME_MOD_MAN_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_MAN_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_MAN_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `CAT_NAME_MOD_SUPER`
 
 English: Super-{Catname}
 
 简体中文: 超级​{Catname}
-
-
-----
-`CAT_NAME_MOD_SUPER_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_SUPER_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_SUPER_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4204,30 +2836,6 @@ English: {Catname}?|1
 
 
 ----
-`CAT_NAME_MOD_AMOEBA_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_AMOEBA_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_AMOEBA_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `CAT_NAME_MOD_HIPPIE`
 
 English: {Catname} Moonbeam
@@ -4236,59 +2844,11 @@ English: {Catname} Moonbeam
 
 
 ----
-`CAT_NAME_MOD_HIPPIE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_HIPPIE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_HIPPIE_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `CAT_NAME_MOD_DEMONIC`
 
 English: Evil {Catname}
 
 简体中文: 邪恶​的​{Catname}
-
-
-----
-`CAT_NAME_MOD_DEMONIC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_DEMONIC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_DEMONIC_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4308,30 +2868,6 @@ English: Little {Catname}|3
 
 
 ----
-`CAT_NAME_MOD_DWARF_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_DWARF_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_DWARF_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `CAT_NAME_MOD_PDWARF`
 
 English: Lil' {Catname}|3
@@ -4340,59 +2876,11 @@ English: Lil' {Catname}|3
 
 
 ----
-`CAT_NAME_MOD_PDWARF_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_PDWARF_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_PDWARF_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `CAT_NAME_MOD_GIGANTISM`
 
 English: Big {Catname}|2
 
 简体中文: 大​个子​{Catname}|2
-
-
-----
-`CAT_NAME_MOD_GIGANTISM_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_GIGANTISM_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_NAME_MOD_GIGANTISM_N`
-
-English: —
-
-简体中文: —
 
 
 ----

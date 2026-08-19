@@ -161,14 +161,6 @@ English: [m:questioning]Uhhh, I think you are too poor for that right now...
 
 
 ----
-`NPC_JACK_HIDE_TEXT_1`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_JACK_JACK_SHOPUPGRADE1_1`
 
 English: [m:happy]Oh hey!

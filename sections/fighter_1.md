@@ -227,13 +227,6 @@ English: Turtle Style
 简体中文: 龟式
 
 
-`PASSIVE_TURTLESTYLE_DESC`
-
-English: —
-
-简体中文: —
-
-
 `PASSIVE_TURTLESTYLE2_DESC`
 
 English: +2 Brace

@@ -7,31 +7,6 @@ English: {SpawnedBy}'s Crow
 简体中文: {SpawnedBy}​的​乌鸦
 
 
-----
-`ENTITY_CROW_NAME_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`ENTITY_CROW_NAME_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`ENTITY_CROW_NAME_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `ENTITY_CROW_DESC`
 
 English: Inherits its owner's stats.Basic attack modifiers on its owner also get applied to the Crow.Flying.
@@ -47,26 +22,12 @@ English: Baby Squirrel
 简体中文: 松鼠宝宝
 
 
-`ENTITY_BABYSQUIRREL_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENTITY_SQUIRREL_NAME`
 
 English: Squirrel
 
 简体中文: 松鼠
-
-
-`ENTITY_SQUIRREL_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -77,26 +38,12 @@ English: Snake
 简体中文: 蛇
 
 
-`ENTITY_SNAKE_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENTITY_TURTLE_NAME`
 
 English: Turtle
 
 简体中文: 乌龟
-
-
-`ENTITY_TURTLE_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -115,26 +62,12 @@ English: Frog
 简体中文: 青蛙
 
 
-`ENTITY_FROG_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ENTITY_BEAR_NAME`
 
 English: Bear
 
 简体中文: 熊
-
-
-`ENTITY_BEAR_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -158,13 +91,6 @@ English: Gains All Stats Up each turn.Evolves into a Moth when it reaches All St
 English: Moth
 
 简体中文: 飞蛾
-
-
-`ENTITY_MOTH_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

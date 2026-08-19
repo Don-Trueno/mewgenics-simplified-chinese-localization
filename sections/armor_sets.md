@@ -1027,13 +1027,6 @@ English: Normal Ears
 简体中文: 正常​的​耳朵
 
 
-`ARMOR_CATEARS_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_CATWHISKERS_NAME`
 
@@ -1042,26 +1035,12 @@ English: Ordinary Whiskers
 简体中文: 常见​的​胡须
 
 
-`ARMOR_CATWHISKERS_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_CATCOLLAR_NAME`
 
 English: Mundane Collar
 
 简体中文: 普通​的​项圈
-
-
-`ARMOR_CATCOLLAR_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1687,13 +1666,6 @@ English: Experimental Treatment
 简体中文: 实验性​疗法
 
 
-`ARMOR_EXPERIMENTALMASK_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_EXPERIMENTALHAT_NAME`
 
@@ -1702,26 +1674,12 @@ English: Experimental Treatment
 简体中文: 实验性​疗法
 
 
-`ARMOR_EXPERIMENTALHAT_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_EXPERIMENTALNECK_NAME`
 
 English: Experimental Treatment
 
 简体中文: 实验性​疗法
-
-
-`ARMOR_EXPERIMENTALNECK_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1792,13 +1750,6 @@ English: Fatty Set Bonus!
 简体中文: 肥肥​套装​加成！
 
 
-`SETBONUS_FATTY_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_FEATHEREDVEIL_NAME`
 
@@ -1820,13 +1771,6 @@ English: Counterattack melee attackers.
 English: Feathered Cap
 
 简体中文: 羽毛​帽子
-
-
-`ARMOR_FEATHEREDCAP_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2287,13 +2231,6 @@ English: The Mind
 简体中文: 思​想
 
 
-`ARMOR_THEMIND_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_THEBODY_NAME`
 
@@ -2302,26 +2239,12 @@ English: The Body
 简体中文: 肉体
 
 
-`ARMOR_THEBODY_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_THESOUL_NAME`
 
 English: The Soul
 
 简体中文: 灵魂
-
-
-`ARMOR_THESOUL_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2782,13 +2705,6 @@ English: Lead Mask
 简体中文: 铅面​具
 
 
-`ARMOR_LEADMASK_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_LEADHELMET_NAME`
 
@@ -2797,26 +2713,12 @@ English: Lead Helmet
 简体中文: 铅头​盔
 
 
-`ARMOR_LEADHELMET_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_LEADSHOULDERPADS_NAME`
 
 English: Lead Shoulder Pads
 
 简体中文: 铅护​肩
-
-
-`ARMOR_LEADSHOULDERPADS_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2945,13 +2847,6 @@ English: +1 Brace.
 English: Leather Set Bonus!
 
 简体中文: 皮革​套装​加成！
-
-
-`SETBONUS_LEATHER_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3112,26 +3007,12 @@ English: Man's Hairpiece
 简体中文: 男式​假​发
 
 
-`ARMOR_MANHAIR_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_MANTIE_NAME`
 
 English: Man's Tie
 
 简体中文: 男式​领带
-
-
-`ARMOR_MANTIE_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4237,13 +4118,6 @@ English: Rags Set Bonus!
 简体中文: 破​布套装加成！
 
 
-`SETBONUS_RAG_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_RATHAT_NAME`
 
@@ -4657,26 +4531,12 @@ English: Rune Set Bonus!
 简体中文: 符文​套​装​加成！
 
 
-`SETBONUS_RUNE_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_SCRAPMETALHAT_NAME`
 
 English: Scrap Metal Hat
 
 简体中文: 边角​金属​帽子
-
-
-`ARMOR_SCRAPMETALHAT_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4687,26 +4547,12 @@ English: Scrap Metal Mask
 简体中文: 边角​金​属面​具
 
 
-`ARMOR_SCRAPMETALMASK_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_SCRAPMETALARMOR_NAME`
 
 English: Scrap Metal Armor
 
 简体中文: 边角​金属​盔甲
-
-
-`ARMOR_SCRAPMETALARMOR_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -4792,13 +4638,6 @@ English: Sludge Hat
 简体中文: 淤泥​帽子
 
 
-`ARMOR_SLUDGEHAT_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_SLUDGEMASK_NAME`
 
@@ -4807,26 +4646,12 @@ English: Sludge Mask
 简体中文: 淤泥​蒙面
 
 
-`ARMOR_SLUDGEMASK_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_SLUDGEARMOR_NAME`
 
 English: Sludge Necklace
 
 简体中文: 淤泥​项​链
-
-
-`ARMOR_SLUDGEARMOR_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5482,26 +5307,12 @@ English: Used Hat
 简体中文: 二​手​帽子
 
 
-`ARMOR_USEDHAT_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_USEDMASK_NAME`
 
 English: Used Glasses
 
 简体中文: 二​手眼镜
-
-
-`ARMOR_USEDMASK_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -5512,26 +5323,12 @@ English: Used Shirt
 简体中文: 二​手衬衫
 
 
-`ARMOR_USEDARMOR_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `SETBONUS_USED_NAME`
 
 English: Used Set Bonus!
 
 简体中文: 二​手​套装​加成！
-
-
-`SETBONUS_USED_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

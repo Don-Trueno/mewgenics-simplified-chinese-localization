@@ -30,13 +30,6 @@ English: Rot Fly
 简体中文: 腐烂苍蝇
 
 
-`FAMILIAR_ROTFLY_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `FAMILIAR_DEATHBOT_NAME`
 
@@ -45,26 +38,12 @@ English: Deathbot
 简体中文: 死亡机器​人
 
 
-`FAMILIAR_DEATHBOT_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `FAMILIAR_TURRET_NAME`
 
 English: Turret
 
 简体中文: 炮​台
-
-
-`FAMILIAR_TURRET_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -107,26 +86,12 @@ English: Best Bud
 简体中文: 生死​之​交
 
 
-`FAMILIAR_BESTBUD_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `FAMILIAR_CATBOT_NAME`
 
 English: Catbot
 
 简体中文: 机器​猫
-
-
-`FAMILIAR_CATBOT_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -153,26 +118,12 @@ English: Bombchu
 简体中文: 炸弹鼠
 
 
-`FAMILIAR_BOMBCHU_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `FAMILIAR_MECHSUIT_NAME`
 
 English: Mech Suit
 
 简体中文: 机甲
-
-
-`FAMILIAR_MECHSUIT_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -191,26 +142,12 @@ English: Robo-Vac
 简体中文: 扫​地​机器​人
 
 
-`FAMILIAR_ROBOVAC_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `FAMILIAR_NURSEBOT_NAME`
 
 English: Nurse Bot
 
 简体中文: 机器​护士
-
-
-`FAMILIAR_NURSEBOT_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -221,13 +158,6 @@ English: Tesla Coil
 简体中文: 特斯拉线​圈
 
 
-`FAMILIAR_TESLACOIL_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `FAMILIAR_SLEEPDEMON_NAME`
 
@@ -236,60 +166,11 @@ English: {SpawnedBy}'s Sleep Paralysis Demon
 简体中文: {SpawnedBy}​的​梦魇
 
 
-----
-`FAMILIAR_SLEEPDEMON_NAME_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`FAMILIAR_SLEEPDEMON_NAME_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`FAMILIAR_SLEEPDEMON_NAME_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `FAMILIAR_SLEEPDEMON_DESC`
 
 English: When killed, {SpawnedBy} wakes up.
 
 简体中文: 被​击杀​时，​{SpawnedBy}​会​醒来。
-
-
-----
-`FAMILIAR_SLEEPDEMON_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`FAMILIAR_SLEEPDEMON_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`FAMILIAR_SLEEPDEMON_DESC_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -300,13 +181,6 @@ English: Grub
 简体中文: 幼​虫
 
 
-`FAMILIAR_GRUB_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `FAMILIAR_CATCOPYCLOT_NAME`
 
@@ -315,31 +189,6 @@ English: {SpawnedBy}'s Clot
 简体中文: {SpawnedBy}​的​血块
 
 
-----
-`FAMILIAR_CATCOPYCLOT_NAME_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`FAMILIAR_CATCOPYCLOT_NAME_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`FAMILIAR_CATCOPYCLOT_NAME_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `FAMILIAR_CATCOPYCLOT_DESC`
 
 English: Has a chance to become a {SpawnedBy} Clone at the end of its turn.
@@ -348,42 +197,11 @@ English: Has a chance to become a {SpawnedBy} Clone at the end of its turn.
 
 
 ----
-`FAMILIAR_CATCOPYCLOT_DESC_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`FAMILIAR_CATCOPYCLOT_DESC_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`FAMILIAR_CATCOPYCLOT_DESC_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `FAMILIAR_TRIACHNID_NAME`
 
 English: Triachnid
 
 简体中文: 三​足​蛛
-
-
-`FAMILIAR_TRIACHNID_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

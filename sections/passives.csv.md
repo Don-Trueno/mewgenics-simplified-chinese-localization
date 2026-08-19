@@ -1283,20 +1283,6 @@ English: Protection
 简体中文: 保护
 
 
-`PASSIVE_PROTECTION_DESC`
-
-English: —
-
-简体中文: —
-
-
-`PASSIVE_PROTECTION2_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `PASSIVE_ROCKIN_NAME`
 
@@ -1347,20 +1333,6 @@ English: 25% chance to restore all your mana at the start of your turn.
 English: Lucky
 
 简体中文: 幸​运
-
-
-`PASSIVE_LUCKY_DESC`
-
-English: —
-
-简体中文: —
-
-
-`PASSIVE_LUCKY2_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

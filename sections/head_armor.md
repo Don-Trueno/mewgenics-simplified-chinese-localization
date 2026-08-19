@@ -457,13 +457,6 @@ English: Helmet
 简体中文: 头​盔
 
 
-`ARMOR_HELMET_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_HITLERSTOUPE_NAME`
 
@@ -1084,10 +1077,3 @@ English: Brace 4. Blind.
 English: Wig
 
 简体中文: 假​发
-
-
-`ARMOR_WIG_DESC`
-
-English: —
-
-简体中文: —

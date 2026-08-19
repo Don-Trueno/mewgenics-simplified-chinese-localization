@@ -2853,30 +2853,6 @@ English: The cats at your house awaited the return of {Catname}
 
 
 ----
-`CAT_DEFEAT_PHRASES1_ONE_CAT_1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_DEFEAT_PHRASES1_ONE_CAT_1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_DEFEAT_PHRASES1_ONE_CAT_1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `CAT_DEFEAT_PHRASES1_PLURAL_TEAM_EMPTYHOUSE_1`
 
 English: Your empty house awaited the return of {Teamname}
@@ -2898,30 +2874,6 @@ English: Your empty house awaited the return of {Teamname}
 English: Your empty house awaited the return of {Catname}
 
 简体中文: 你​空荡荡​的​房子​一直​在​等​{Catname}​回来
-
-
-----
-`CAT_DEFEAT_PHRASES1_ONE_CAT_EMPTYHOUSE_1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_DEFEAT_PHRASES1_ONE_CAT_EMPTYHOUSE_1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_DEFEAT_PHRASES1_ONE_CAT_EMPTYHOUSE_1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2960,30 +2912,6 @@ English: But they didn't return.
 English: But {he} didn't return.
 
 简体中文: 可是​{he}​没​回来
-
-
-----
-`CAT_DEFEAT_PHRASES2_ONE_CAT_1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_DEFEAT_PHRASES2_ONE_CAT_1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CAT_DEFEAT_PHRASES2_ONE_CAT_1_N`
-
-English: —
-
-简体中文: —
 
 
 ----

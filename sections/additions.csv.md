@@ -103,14 +103,6 @@ English: Mouse Wheel
 
 
 ----
-`CONTROL_BINDING_NONE`
-
-English: —
-
-简体中文: —
-
-
-----
 `ENEMY_FATWOMAN_DESC`
 
 English: Melee attacker with Knockback.Reflects projectiles. Units that contact it get knocked back.Trample.
@@ -1291,13 +1283,6 @@ English: Chungus
 简体中文: 大春哥
 
 
-`DISORDER_CHUNGUS_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `QEVENT_MEATALTAR_REW2B`
 
@@ -1307,59 +1292,11 @@ English: {Catname} lies sacrificed on top of the altar. The altar is pleased. Th
 
 
 ----
-`QEVENT_MEATALTAR_REW2B_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW2B_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW2B_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_MEATALTAR_REW3B`
 
 English: {Catname} lies sacrificed on top of the altar. The altar is pleased.The remaining cats feel great though!
 
 简体中文: {Catname}​躺​在​祭坛​上，​成​了​祭品。​祭坛心​中​愉悦。不过，​其他​猫咪​都​感觉​自己​变强​了！
-
-
-----
-`QEVENT_MEATALTAR_REW3B_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW3B_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW3B_N`
-
-English: —
-
-简体中文: —
 
 
 ----

@@ -510,13 +510,6 @@ English: GIGACHAD
 简体中文: 究极​猛​男
 
 
-`DISORDER_GIGACHAD_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `DISORDER_IMPOSTERSYNDROME_NAME`
 
@@ -583,13 +576,6 @@ English: 50% chance to start each battle dead, or alive with max hp and All Stat
 English: Scaly Scabs
 
 简体中文: 猫癣
-
-
-`DISORDER_SCALYSCABS_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1320,13 +1306,6 @@ English: Primordial Dwarf
 简体中文: 原始侏儒症
 
 
-`DISORDER_PRIMORDIALDWARF_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `DISORDER_SOCIOPATHY_NAME`
 
@@ -1729,13 +1708,6 @@ English: Down's Syndrome
 简体中文: 唐氏综合​征
 
 
-`DISORDER_DOWNSSYNDROME_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `DISORDER_TACHYSENSIA_NAME`
 
@@ -1744,26 +1716,12 @@ English: Tachysensia
 简体中文: 视物​显快症
 
 
-`DISORDER_TACHYSENSIA_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `DISORDER_SAVANTSYNDROME_NAME`
 
 English: Savant Syndrome
 
 简体中文: 学者​综合征
-
-
-`DISORDER_SAVANTSYNDROME_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1787,13 +1745,6 @@ English: Your attacks may Charm.
 English: Spina Bifida
 
 简体中文: 脊柱裂
-
-
-`DISORDER_SPINABIFIDA_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

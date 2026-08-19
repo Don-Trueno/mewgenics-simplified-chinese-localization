@@ -135,22 +135,6 @@ English: {catname} finds a large machine with several buttons.Through the transp
 
 
 ----
-`QEVENT_STACYMUTANT1_QUES1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_QUES1_F`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT1_QUES1_N`
 
 English: {catname} finds a large machine with several buttons.Through the transparent window they see a strange cat with an extra head.
@@ -164,30 +148,6 @@ English: {catname} finds a large machine with several buttons.Through the transp
 English: {catname} approaches the machine and considers {his} options.What body mutation should {he} give the Stacy clone?
 
 简体中文: {catname}​走到​了​机器​旁边，​思考​了​起来。{he}​应该​给​这个​克隆史黛西​什么​身体​突变​呢？
-
-
-----
-`QEVENT_STACYMUTANT1_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_QUES2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -207,30 +167,6 @@ English: A robotic arm swings down and injects the clone.Thorns burst through th
 
 
 ----
-`QEVENT_STACYMUTANT1_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT1_ANSW2`
 
 English: Brace
@@ -244,30 +180,6 @@ English: Brace
 English: A robotic arm swings down and injects the clone, giving it Brace!
 
 简体中文: 一​条​机械​臂转​了​下来，​给克​隆体​打​了​一针，​让​它​获得​了​招架！
-
-
-----
-`QEVENT_STACYMUTANT1_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -287,30 +199,6 @@ English: A robotic arm swings down and injects the clone...It begins to glow wit
 
 
 ----
-`QEVENT_STACYMUTANT1_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT1_ANSW4`
 
 English: No Thanks
@@ -327,59 +215,11 @@ English: {catname} pulls the lever to skip and the machine bleeps loudly at {him
 
 
 ----
-`QEVENT_STACYMUTANT1_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT1_REW4_B`
 
 English: {catname} has been poisoned and feels sick...
 
 简体中文: {catname}​中毒​了，​感觉​很​不​舒服​……
-
-
-----
-`QEVENT_STACYMUTANT1_REW4_B_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_REW4_B_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT1_REW4_B_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -399,30 +239,6 @@ English: The machine presents buttons to {catname} with elemental symbols on the
 
 
 ----
-`QEVENT_STACYMUTANT2_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT2_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT2_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT2_ANSW1`
 
 English: Fire
@@ -436,30 +252,6 @@ English: Fire
 English: The machine injects the clone...Its fur turns crimson and a flaming orb appears above its head!
 
 简体中文: 机器​给​克​隆体​打​了​一​针​……它​的​皮毛​变成​了​红色，​头上​出现​了​一​颗​熊熊​燃烧​的​魔珠！
-
-
-----
-`QEVENT_STACYMUTANT2_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT2_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT2_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -479,30 +271,6 @@ English: The clone turns icy blue as it is infused with elemental ice!
 
 
 ----
-`QEVENT_STACYMUTANT2_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT2_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT2_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT2_ANSW3`
 
 English: Lightning
@@ -516,30 +284,6 @@ English: Lightning
 English: Sparks of lightning flicker through the clone's fur!
 
 简体中文: 克​隆体​的​身上​噼噼啪​啪闪​着​闪电​的​火花！
-
-
-----
-`QEVENT_STACYMUTANT2_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT2_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT2_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -559,30 +303,6 @@ English: {catname} pulls the abort lever and the machine injects {him} instead!
 
 
 ----
-`QEVENT_STACYMUTANT2_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT2_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT2_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT3_NAME`
 
 English: Stacy Experiment
@@ -596,30 +316,6 @@ English: Stacy Experiment
 English: The clone through the window purrs with excitement as the machine presents {catname} with stat modification buttons...
 
 简体中文: 机器​出现​了​几​个​修改属性​的​按钮，​里面​的​克隆​体​兴奋​得​呼​噜​呼噜​了​起来​……
-
-
-----
-`QEVENT_STACYMUTANT3_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT3_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT3_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -639,30 +335,6 @@ English: The clone has been modified with Health Up and Speed Down!
 
 
 ----
-`QEVENT_STACYMUTANT3_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT3_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT3_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT3_ANSW2`
 
 English: Damage Up, Health Down
@@ -676,30 +348,6 @@ English: Damage Up, Health Down
 English: The clone has been modified with Damage Up and Health Down!
 
 简体中文: 克​隆​体属性​得到​修改，​伤害​提升，​生命​下降！
-
-
-----
-`QEVENT_STACYMUTANT3_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT3_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT3_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -719,30 +367,6 @@ English: The clone has gained Speed Up and Damage Down!
 
 
 ----
-`QEVENT_STACYMUTANT3_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT3_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT3_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT3_ANSW4`
 
 English: No Thanks
@@ -756,22 +380,6 @@ English: No Thanks
 English: The machine injects {catname}. {He} screams in pain as {his} entire body is torn and broken!
 
 简体中文: 机器​给​{catname}​打​了​一针。​{He}​痛​得​喵哇​乱叫，​整个​身体​都​裂开​了！
-
-
-----
-`QEVENT_STACYMUTANT3_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT3_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -799,30 +407,6 @@ English: The final phase of mutating the clone is here. {catname} must choose a 
 
 
 ----
-`QEVENT_STACYMUTANT4_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT4_ANSW1`
 
 English: Double Head
@@ -836,30 +420,6 @@ English: Double Head
 English: An additional head bursts out of the clone!It now has an extra turn every round.
 
 简体中文: 克​隆体​又​长​出​了​一​颗​脑袋！它​现在​每​轮​获得​1​个额​外​回合。
-
-
-----
-`QEVENT_STACYMUTANT4_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -879,30 +439,6 @@ English: The machine injects the clone for a final time...A third paw grows out 
 
 
 ----
-`QEVENT_STACYMUTANT4_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT4_ANSW3`
 
 English: Mirror Shine
@@ -916,30 +452,6 @@ English: Mirror Shine
 English: The clone's eyes become reflective mirrors!It has gained Projectile Reflection and Magic Release!
 
 简体中文: 克​隆体​的​眼睛​变得​像​镜子​一样！它​现在​可以​反弹​投​射物，​也​能​放出魔法！
-
-
-----
-`QEVENT_STACYMUTANT4_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -959,56 +471,8 @@ English: {catname} guesses what is coming but still winces as the machine inject
 
 
 ----
-`QEVENT_STACYMUTANT4_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_STACYMUTANT4_REW5`
 
 English: {Catname} feels exhausted...
 
 简体中文: {Catname}​感觉​累瘫​了​……
-
-
-----
-`QEVENT_STACYMUTANT4_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_STACYMUTANT4_REW5_N`
-
-English: —
-
-简体中文: —

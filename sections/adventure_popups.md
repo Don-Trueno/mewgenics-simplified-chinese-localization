@@ -63,31 +63,6 @@ English: It is now {Catname's} turn.
 简体中文: 该​{Catname}​行动​了。
 
 
-----
-`NPC_POPUP_FIRST_FIGHT_INTRO_9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_FIRST_FIGHT_INTRO_9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_FIRST_FIGHT_INTRO_9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_FIRST_FIGHT_INTRO_10`
 
 English: [m:pointdiagonal]You can tell because of that pawprint thing above {Catname's} head.
@@ -95,31 +70,6 @@ English: [m:pointdiagonal]You can tell because of that pawprint thing above {Cat
 简体中文: [m:pointdiagonal]​看见​{Catname}​头​上​那​个​爪子​没有？​谁头​上​有​这个，​就​说​明​轮​到​谁​了。
 
 
-----
-`NPC_POPUP_FIRST_FIGHT_INTRO_10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_FIRST_FIGHT_INTRO_10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_FIRST_FIGHT_INTRO_10_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_FIRST_FIGHT_INTRO_11`
 
 English: [m:pointleft]This is {Catname's} [b]basic attack[/b].
@@ -127,31 +77,6 @@ English: [m:pointleft]This is {Catname's} [b]basic attack[/b].
 简体中文: [m:pointleft]​这​是​{Catname}​的​[b]​普通​攻击​[/b]​。
 
 
-----
-`NPC_POPUP_FIRST_FIGHT_INTRO_11_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_FIRST_FIGHT_INTRO_11_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_FIRST_FIGHT_INTRO_11_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_FIRST_FIGHT_INTRO_12`
 
 English: It's [b]melee[/b] range,so you will need to move next to the rat to hit it.
@@ -344,31 +269,6 @@ English: It is now {Catname's} turn
 简体中文: 该​{Catname}​行动​了。
 
 
-----
-`NPC_POPUP_RANGED_CAT_INTRO_1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_RANGED_CAT_INTRO_1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_RANGED_CAT_INTRO_1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_RANGED_CAT_INTRO_2`
 
 English: {Catname} has a [b]ranged basic attack[/b].
@@ -376,31 +276,6 @@ English: {Catname} has a [b]ranged basic attack[/b].
 简体中文: {Catname}​用​的​是​[b]​远程​普通​攻击​[/b]​。
 
 
-----
-`NPC_POPUP_RANGED_CAT_INTRO_2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_RANGED_CAT_INTRO_2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_RANGED_CAT_INTRO_2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_RANGED_CAT_INTRO_3`
 
 English: While selecting where to move to, you can see a preview of your basic attack's [b]range[/b] in red.
@@ -739,31 +614,6 @@ English: OK, it's {Catname's} turn again.
 简体中文: 好，​又​轮​到​{Catname}​了。
 
 
-----
-`NPC_POPUP_MELEE_CAT_SPIT_1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_MELEE_CAT_SPIT_1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_MELEE_CAT_SPIT_1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_MELEE_CAT_SPIT_2`
 
 English: You now have enough mana to cast your spell, [b]Spit[/b].
@@ -999,31 +849,6 @@ English: [m:sad]Well damn, it looks like {Catname} got hit pretty hard.
 简体中文: [m:sad]​哈​呀，​看样子​{Catname}​被​揍得​不轻。
 
 
-----
-`NPC_POPUP_TUTORIAL_CAT_DIES_1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_TUTORIAL_CAT_DIES_1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_TUTORIAL_CAT_DIES_1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_TUTORIAL_CAT_DIES_2`
 
 English: [m:default]Don't worry though, {he's} not dead yet. Only [b]Downed[/b].
@@ -1031,31 +856,6 @@ English: [m:default]Don't worry though, {he's} not dead yet. Only [b]Downed[/b].
 简体中文: [m:default]​放心，​{he's}​还​没死，​只是​[b]​倒​地​[/b]​了。
 
 
-----
-`NPC_POPUP_TUTORIAL_CAT_DIES_2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_TUTORIAL_CAT_DIES_2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_TUTORIAL_CAT_DIES_2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_TUTORIAL_CAT_DIES_3`
 
 English: When a cat gets [b]Downed[/b] in a fight, they get [c:red]injured[/c] and one of their stats gets reduced. [a:shake]Permanently[/a].
@@ -1136,31 +936,6 @@ English: [m:happy]Check out ol' {Catname}, {he's} about to get a whole lot bette
 简体中文: [m:happy]​看​一​看​{Catname}​，​马上​要​变​强​一​大​截​了，​[m:pointleft]看看​这​一​堆​选​项！
 
 
-----
-`NPC_POPUP_LEVEL_UP_INTRO_3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_LEVEL_UP_INTRO_3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_LEVEL_UP_INTRO_3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_LEVEL_UP_INTRO_4`
 
 English: [m:default]Originally I was gonna let you choose yourself, but I feel the need to point something out.
@@ -1182,31 +957,6 @@ English: Check out {Catname's} current passive effect up there.
 简体中文: 先​看​上面​{Catname}​现在​的​被动​效果。
 
 
-----
-`NPC_POPUP_LEVEL_UP_INTRO_6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_LEVEL_UP_INTRO_6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_LEVEL_UP_INTRO_6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_LEVEL_UP_INTRO_7`
 
 English: [m:pointleft]Now read what [b]Sunburn[/b] does.
@@ -1631,31 +1381,6 @@ English: Aw! You have a new kitten! {He} will need to grow up before {he} can go
 简体中文: 嗷！​你​又​有​了​个​猫​崽子！​{He}​还​得​再长​一长，​才​能​去​冒险。
 
 
-----
-`NPC_POPUP_HOUSE_STRAYS_2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_STRAYS_2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_STRAYS_2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_HOUSE_STRAYS_3`
 
 English: Don't worry, there is something in the water here that makes them grow up in like 1 day.
@@ -1675,30 +1400,6 @@ English: [m:pointleft]Also look!A stray cat has come to your house looking for l
 English: [m:questioning]You should totes take {him} inside, right?
 
 简体中文: [m:questioning]​你​肯定​应该​把​{him}​抱进去​吧？
-
-
-----
-`NPC_POPUP_HOUSE_STRAYS_5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_STRAYS_5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_STRAYS_5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1731,59 +1432,11 @@ English: [m:mocking]Also, you can right click the kitten to see if {he} inherite
 
 
 ----
-`NPC_POPUP_HOUSE_PASS_DAY2_4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_PASS_DAY2_4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_PASS_DAY2_4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_HOUSE_PASS_DAY2_4_GAMEPAD`
 
 English: [m:mocking]Also, you can press {binding:Examine} while hovering over the kitten to see if {he} inherited anything from {his} parents, and check {his} stats.
 
 简体中文: [m:mocking]​对​了，​你​也​可以​把​光标放​到​小猫身上，​然后​按​{binding:Examine}​，​看看​{he}​有​没​有​继承​{his}​父母​的​什么​东西，​也​能​看到​{his}​属性。
-
-
-----
-`NPC_POPUP_HOUSE_PASS_DAY2_4_GAMEPAD_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_PASS_DAY2_4_GAMEPAD_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_PASS_DAY2_4_GAMEPAD_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1832,30 +1485,6 @@ English: [m:spacedout]That cat cannot be put into the adventure box because {he}
 
 
 ----
-`NPC_POPUP_HOUSE_RETIRED_CAT_BOX_1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_RETIRED_CAT_BOX_1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_RETIRED_CAT_BOX_1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_HOUSE_KITTEN_BOX_1`
 
 English: [m:happy]Aw, that cat can't go on an adventure yet, {he's} still a kitten and needs to grow up!
@@ -1863,60 +1492,11 @@ English: [m:happy]Aw, that cat can't go on an adventure yet, {he's} still a kitt
 简体中文: [m:happy]​哎​呀，​那个​猫​还​不​能​去​冒险，​{he's}​还​是​小猫，​还​没长​大！
 
 
-----
-`NPC_POPUP_HOUSE_KITTEN_BOX_1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_KITTEN_BOX_1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_KITTEN_BOX_1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_HOUSE_KITTEN_BOX_2`
 
 English: [m:sad]{he} just a baybay!
 
 简体中文: [m:sad]{he}​还​是​个​宝宝！
-
-
-----
-`NPC_POPUP_HOUSE_KITTEN_BOX_2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_KITTEN_BOX_2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_KITTEN_BOX_2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1927,31 +1507,6 @@ English: [m:spacedout]{He} can't be put into the adventure box because {he} alre
 简体中文: [m:spacedout]{He}​不​能​放进​冒险​箱子，​{he}​已经​打过​一​次​家​园头目​了！
 
 
-----
-`NPC_POPUP_HOUSE_STARRED_BOX_1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_STARRED_BOX_1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_HOUSE_STARRED_BOX_1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_HOUSE_STARRED_BOX_2`
 
 English: [m:winking]WHAT A DIVA!
@@ -3129,31 +2684,6 @@ English: [m:sad]Well now lil' {Catname} has had their IQ lowered by 30 or so poi
 简体中文: [m:sad]​行，​现在​小​{Catname}​智​商掉​了​差不​多​30……
 
 
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT1_1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT1_1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT1_1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT1_2`
 
 English: [m:angry]You did this! You made {Catname} queen of the short bus!
@@ -3161,31 +2691,6 @@ English: [m:angry]You did this! You made {Catname} queen of the short bus!
 简体中文: [m:angry]​都​怪​你！​你​把​{Catname}​变成​特校​尖子生​了！
 
 
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT1_2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT1_2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT1_2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT1_3`
 
 English: [m:questioning]You know you could have just not cheated right?
@@ -3250,31 +2755,6 @@ English: [m:default]{Catname} doesn't even respond when called... Look.
 简体中文: [m:default]​你​叫​{Catname}​都​没​反应​了​……​看。
 
 
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT2_3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT2_3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT2_3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT2_4`
 
 English: [m:whispering]{Catname}! {Catname}! Look over here! Pssst pssst!
@@ -3282,31 +2762,6 @@ English: [m:whispering]{Catname}! {Catname}! Look over here! Pssst pssst!
 简体中文: [m:whispering]{Catname}​！​{Catname}​！​看​这​边！​嘬嘬​嘬！
 
 
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT2_4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT2_4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT2_4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT2_5`
 
 English: [m:bored]See? Nothing...
@@ -3378,31 +2833,6 @@ English: [m:angry]Remember little {Catname}? Look at them now!
 简体中文: [m:angry]​还​记得​小​{Catname}​吗？​看看​现在​成​什么样​了！
 
 
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT3_6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT3_6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT3_6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT3_7`
 
 English: They don't even know I'm talking about them!
@@ -3417,31 +2847,6 @@ English: [m:whispering]Earth to {Catname} CAN YOU HEAR ME?!!?
 简体中文: [m:whispering]​地​球​呼​叫​{Catname}​，​听、​到、​了​吗？！？！
 
 
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT3_8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT3_8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`NPC_POPUP_STEVEN_SAVESCUM_2ALT3_8_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT3_9`
 
 English: [m:angry]Nothing... You did that to them!

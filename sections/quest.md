@@ -217,13 +217,6 @@ English: Used Princess Hat
 简体中文: 二手​公主​帽
 
 
-`ARMOR_PRINCESSHAT_FIXED_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_PUTRIDLEECH_NAME`
 

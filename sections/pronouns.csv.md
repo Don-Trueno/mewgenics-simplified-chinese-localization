@@ -261,27 +261,3 @@ English: Unknown's
 English: {Catname}'s
 
 简体中文: {Catname}​的
-
-
-----
-`CATNAME_POSSESSIVE_FORMAT_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`CATNAME_POSSESSIVE_FORMAT_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`CATNAME_POSSESSIVE_FORMAT_N`
-
-English: —
-
-简体中文: —

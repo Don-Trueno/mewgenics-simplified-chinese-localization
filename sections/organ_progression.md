@@ -40,14 +40,6 @@ English: Hehehe hope that helps.
 
 
 ----
-`NPC_ORGANGRINDER_HIDE_TEXT_1`
-
-English: —
-
-简体中文: —
-
-
-----
 `NPC_ORGANGRINDER_UNKNOWN_1`
 
 English: You appear to have unlocked something, but I don't have dialog for it. Congrats. Also fix this.

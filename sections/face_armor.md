@@ -277,13 +277,6 @@ English: Face Covering
 简体中文: 口​罩
 
 
-`ARMOR_FACECOVERING_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_FEATHEREDMASK_NAME`
 
@@ -350,13 +343,6 @@ English: +1 Kinetic Spikes. When you take damage, gain +1 [img:str]. When you ar
 English: Glasses
 
 简体中文: 眼镜
-
-
-`ARMOR_GLASSES_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -577,26 +563,12 @@ English: Mustache
 简体中文: 小​胡子
 
 
-`ARMOR_MUSTACHE_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `ARMOR_MUZZLE_NAME`
 
 English: Muzzle
 
 简体中文: 口​笼
-
-
-`ARMOR_MUZZLE_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -784,13 +756,6 @@ English: At the end of your turn, inflict Poison 1 on all units. Repeat for each
 English: Steven's Mustache
 
 简体中文: 史​蒂文​的​小胡子
-
-
-`ARMOR_STEVENSMUSTACHE_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

@@ -37,13 +37,6 @@ English: Dust Cloud
 简体中文: 尘土
 
 
-`OBJECT_DUSTCLOUD_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `OBJECT_RATBOMB_NAME`
 
@@ -67,26 +60,12 @@ English: Rock
 简体中文: 石头
 
 
-`OBJECT_ROCK_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `OBJECT_JUNK_NAME`
 
 English: Junk
 
 简体中文: 废品
-
-
-`OBJECT_JUNK_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -97,26 +76,12 @@ English: Dead Angel
 简体中文: 死​天​使
 
 
-`OBJECT_ANGELJUNK_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `OBJECT_TUMOR_NAME`
 
 English: Tumor
 
 简体中文: 肿瘤
-
-
-`OBJECT_TUMOR_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -302,26 +267,12 @@ English: Gas Can
 简体中文: 油桶
 
 
-`OBJECT_GASCAN_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `OBJECT_POOP_NAME`
 
 English: Poop
 
 简体中文: 便​便
-
-
-`OBJECT_POOP_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -332,26 +283,12 @@ English: Fire Hydrant
 简体中文: 消防​栓
 
 
-`OBJECT_FIREHYDRANT_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `OBJECT_FOUNTAIN_NAME`
 
 English: Fountain
 
 简体中文: 喷泉
-
-
-`OBJECT_FOUNTAIN_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -437,26 +374,12 @@ English: Spiky Rock
 简体中文: 带刺​石头
 
 
-`OBJECT_SPIKYROCK_DESC`
-
-English: —
-
-简体中文: —
-
-
 ----
 `OBJECT_SPIKYCACTUS_NAME`
 
 English: Spiky Cactus
 
 简体中文: 带刺仙人​球
-
-
-`OBJECT_SPIKYCACTUS_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -541,13 +464,6 @@ English: Drains mana from units when they end their turn.
 English: Cactus
 
 简体中文: 仙人​球
-
-
-`OBJECT_CACTUS_DESC`
-
-English: —
-
-简体中文: —
 
 
 ----

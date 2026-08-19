@@ -48,30 +48,6 @@ English: {catname} bites into the artery and a dark red liquid gushes out. The c
 
 
 ----
-`QEVENT_THROBBINGARTERY_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_THROBBINGARTERY_REW2`
 
 English: {catname} bites into the throbbing artery and is bathed in a warm liquid. {His} body twists as a strange sensation washes over {catname}, healing {his} injuries but leaving {him} forever mutilated...
@@ -80,59 +56,11 @@ English: {catname} bites into the throbbing artery and is bathed in a warm liqui
 
 
 ----
-`QEVENT_THROBBINGARTERY_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_THROBBINGARTERY_REW3`
 
 English: {catname} tears into the tough flesh of the artery, and an inky black fluid sprays out onto {him}! {He} tries to jump back but the thick fluid splashes onto {catname}, deforming {him}!
 
 简体中文: {catname}​撕​开​包​着​血管​的​那层​韧肉，​一​股​墨​黑色​的​液体​喷​涌​出来，​溅​了​{him}​一​身！​{catname}​慌​忙往​后​跳，​可身上​还是​沾染上​了​黏糊糊​的​液体，​整​只​猫​当场​就​变形​了！
-
-
-----
-`QEVENT_THROBBINGARTERY_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -152,59 +80,11 @@ English: {Catname} places {his} head near the throbbing artery. The putrid leech
 
 
 ----
-`QEVENT_THROBBINGARTERY_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_THROBBINGARTERY_REW6`
 
 English: {Catname} places {his} head near the throbbing artery. The putrid leech detaches from {his} head and latches onto the artery. The arteries and veins shrivel up, revealing the fleshy earth beneath. It seems impenetrable.
 
 简体中文: {Catname}​把​脑袋​凑到​搏动​的​动脉​旁。​那​条​烂​臭水蛭​从​{his}​头​上​下来，​一口​咬住​了​动脉。​动脉​和​静脉​随即​干瘪下去，​露出​了​底下​那​层​肉乎乎​的​土。​看​着​结实​得​很，​根本​钻​不过去。
-
-
-----
-`QEVENT_THROBBINGARTERY_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -216,59 +96,11 @@ English: {Catname} ignores the strange veiny mound.
 
 
 ----
-`QEVENT_THROBBINGARTERY_REW_IGNORE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW_IGNORE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY_REW_IGNORE_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_THROBBINGARTERY2_REW_IGNORE`
 
 English: {Catname} ignores the mound of earthy flesh.
 
 简体中文: {Catname}​没有​理会​这​团​土​褐色​的​肉疙瘩。
-
-
-----
-`QEVENT_THROBBINGARTERY2_REW_IGNORE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY2_REW_IGNORE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THROBBINGARTERY2_REW_IGNORE_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -296,59 +128,11 @@ English: A giant wall of flesh and pulsating veins blocks the way before {catnam
 
 
 ----
-`QEVENT_WALLOFFLESH_QUES1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_QUES1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_QUES1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_WALLOFFLESH_QUES2`
 
 English: A giant wall of flesh blocks the way before {catname}. Where once there might have been large throbbing veins, they now appear to be shriveled up.{He} notices there is a strange cube shaped indent in the wall.
 
 简体中文: 一​堵​巨大​的​血肉​墙​挡住​了​{catname}​的​去路。​墙上​原本​有​几​条​跳动​着​的​大血管，​现在​却​全​都​干瘪​了​下去。{He}​注意到，​墙上​有​一​个​古怪​的​方形​凹槽。
-
-
-----
-`QEVENT_WALLOFFLESH_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_QUES2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -376,59 +160,11 @@ English: {catname} tears off a hunk of soft flesh... It tastes great!
 
 
 ----
-`QEVENT_WALLOFFLESH_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_WALLOFFLESH_REW2`
 
 English: {catname} tears into the soft flesh of the wall, devouring it. It tastes delicious but {catname} feels a strange twisting sensation as {his} body deforms...
 
 简体中文: {catname}​撕​开墙​上​那​层​软肉，​大口​吞​了​下去。​味道​是​真香，​可​没​一​会儿，​{catname}​就​感觉​不​太​对劲，​{his}​身体​开始​变形​了​……
-
-
-----
-`QEVENT_WALLOFFLESH_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -440,59 +176,11 @@ English: {catname} tries to bite into the fleshy wall, but it tastes gross!
 
 
 ----
-`QEVENT_WALLOFFLESH_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_WALLOFFLESH_REW4`
 
 English: {catname} tries to wrestle a hunk of flesh off the wall with {his} teeth, but instead one of {his} items gets pried off by the thick veins!
 
 简体中文: {catname}​用​牙​一​咬，​想​从​墙上​扯​块​肉​下来，​结果​肉​没​拽​下来，​反而​被​墙上​的​大血管​卷走​了​身上​的​一​件​东西！
-
-
-----
-`QEVENT_WALLOFFLESH_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -512,59 +200,11 @@ English: {Catname} places the throbbing gristle into the cube shaped hole. The f
 
 
 ----
-`QEVENT_WALLOFFLESH_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_WALLOFFLESH_REW6`
 
 English: {Catname} places the throbbing gristle into the cube shaped hole. The flesh shrivels and retracts, but the veins remain, seemingly impenetrable.
 
 简体中文: {Catname}​把​那块​搏动​的​软骨​塞​进方​形​凹槽。​墙上​的​肉随即​干瘪​收缩，​可​那些​血管​还​在，​看样子​是​过​不​去​了。
-
-
-----
-`QEVENT_WALLOFFLESH_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -576,59 +216,11 @@ English: {Catname} ignores the wall of flesh.
 
 
 ----
-`QEVENT_WALLOFFLESH_REW_IGNORE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW_IGNORE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW_IGNORE_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_WALLOFFLESH2_REW_IGNORE`
 
 English: {Catname} ignores the wall of veins.
 
 简体中文: {Catname}​没理会​那​堵​血管墙。
-
-
-----
-`QEVENT_WALLOFFLESH2_REW_IGNORE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH2_REW_IGNORE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH2_REW_IGNORE_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -648,59 +240,11 @@ English: {catname} bites into the soft veins and a warm liquid gushes out. It ta
 
 
 ----
-`QEVENT_WALLOFFLESH_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW7_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_WALLOFFLESH_REW8`
 
 English: {catname} tears into the wall of veins with {his} teeth and laps up the warm liquid that pours from the wound.{catname} feels a strange twisting sensation as {his} body deforms...
 
 简体中文: {catname}​用​牙撕​开血​管墙，​温热​的​液体​顺​着​伤口​流​出来，​{catname}​大口舔​了​起来。没​一​会儿，​{He}​就​感到​身上​一​阵​诡异​的​扭动，​{his}​身体​开始​变形​了​……
-
-
-----
-`QEVENT_WALLOFFLESH_REW8_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW8_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW8_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -712,59 +256,11 @@ English: {catname} tries to bite into the wall of veins, but they are too tough 
 
 
 ----
-`QEVENT_WALLOFFLESH_REW9_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW9_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW9_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_WALLOFFLESH_REW10`
 
 English: {catname} gets twisted in the veins while trying to bite into them and barely manages to wriggle free!A toxic black liquid from the veins pours over {him}!
 
 简体中文: {catname}​咬血管墙​的​时候​被​血管​缠住，​挣扎​半​天​才​勉​强脱​身！血管​流出​的​黑色​毒​液浇​了​{him}​一​身！
-
-
-----
-`QEVENT_WALLOFFLESH_REW10_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW10_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_WALLOFFLESH_REW10_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -784,59 +280,11 @@ English: Before {catname} is a large altar made of veins and flesh. It demands s
 
 
 ----
-`QEVENT_MEATALTAR_QUES1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_QUES1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_QUES1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_MEATALTAR_SACRIFICE_ANSW`
 
 English: Sacrifice {Catname}
 
 简体中文: 献祭​{Catname}
-
-
-----
-`QEVENT_MEATALTAR_SACRIFICE_ANSW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_SACRIFICE_ANSW_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_SACRIFICE_ANSW_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -848,59 +296,11 @@ English: {Catname} lies upon the sacrificial slab, and the room starts to rumble
 
 
 ----
-`QEVENT_MEATALTAR_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_MEATALTAR_REW2`
 
 English: {Catname} lies sacrificed on top of the altar. The altar is pleased, but not satisfied. It desires something specific... The remaining cats feel strengthened, and one of them begrudgingly pulls on {catname}'s corpse, salvaging it for useful parts.
 
 简体中文: {Catname}​被​当​做​祭品，​躺​在​了​祭坛​上。​祭坛心情​不错，​但​还​没​到​心满意足​的​程度。​它​想要​的​是​某​个​特定​的​东西​……剩下​的​猫猫​感觉​自己​更​强​大​了，​其中​一​只​满心​不​情愿​地​扯​过​{catname}​的​尸体，​从​里面​扒拉​还​能​接​着​用​的​东西。
-
-
-----
-`QEVENT_MEATALTAR_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -912,59 +312,11 @@ English: {Catname} lies sacrificed on top of the altar. The altar is pleased, bu
 
 
 ----
-`QEVENT_MEATALTAR_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_MEATALTAR_REW4`
 
 English: {Catname} is dead.For a long moment no one moves or speaks...They made it all this way together, and now {catname} will not be returning home.
 
 简体中文: {Catname}​死​了。过​了​好长​一​段​时间，​猫猫们​一动​不动，​一言​不​发​……大家​一​路​同​甘​共​苦走​了​这么​远，​可​{catname}​再​也​回不​了家​了。
-
-
-----
-`QEVENT_MEATALTAR_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -976,59 +328,11 @@ English: {catname}'s last breath barely escapes {his} mouth before {his} corpse 
 
 
 ----
-`QEVENT_MEATALTAR_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_MEATALTAR_REW_IGNORE`
 
 English: {Catname} ignores the altar.
 
 简体中文: {Catname}​没理会​那​座​祭坛。
-
-
-----
-`QEVENT_MEATALTAR_REW_IGNORE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW_IGNORE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_MEATALTAR_REW_IGNORE_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1053,30 +357,6 @@ English: A large obelisk extends from the ground. In the reflection of the obeli
 English: A large obelisk extends from the ground. It emanates a powerful glowing energy, and on its polished surface {catname} can see another identical obelisk glowing!
 
 简体中文: 一​座​巨大​的​方碑​拔地​而​起，​浑身散​发出​能量​的​光。​{catname}​从​它​光滑​的​碑面​上，​能​看​见​另​一​座​一​模​一样​的​方碑，​也​在​发光！
-
-
-----
-`QEVENT_OBELISK_QUES3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_QUES3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_QUES3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1152,51 +432,11 @@ English: Pyrophina activates the obelisk.  It rises up out of the ground and sha
 
 
 ----
-`QEVENT_OBELISK_MOON_REW_PYRO3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_MOON_REW_PYRO3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_MOON_REW_PYRO3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_OBELISK_REW1`
 
 English: {catname} touches the obelisk. {He} feels {his} body mutate!
 
 简体中文: {catname}​碰​了​碰方碑。​{He}​感觉​身体​突变​了！
-
-
-----
-`QEVENT_OBELISK_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1216,30 +456,6 @@ English: As {catname} touches the obelisk, {his} whole body convulses as a stran
 
 
 ----
-`QEVENT_OBELISK_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_OBELISK_REW3`
 
 English: {catname} places {his} paw on the obelisk but nothing happens.
@@ -1248,51 +464,11 @@ English: {catname} places {his} paw on the obelisk but nothing happens.
 
 
 ----
-`QEVENT_OBELISK_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_OBELISK_REW4`
 
 English: {catname} pushes {his} paw onto the obelisk. {He} lets out a cry as searing pain courses up {his} arm!
 
 简体中文: {catname}​伸爪​使​劲按​在​方碑​上。​一​阵​灼痛顺​着​胳膊​直​窜​上来，​痛得​{He}​惨叫​一​声！
-
-
-----
-`QEVENT_OBELISK_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1376,59 +552,11 @@ English: Zaratana activates the obelisk. It rises up out of the ground and shatt
 
 
 ----
-`QEVENT_OBELISK_CORE_REW_ZARA3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_CORE_REW_ZARA3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_CORE_REW_ZARA3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_OBELISK_IGNORE`
 
 English: {Catname} ignores the obelisk.
 
 简体中文: {Catname}​没有​理会​那​座​方碑。
-
-
-----
-`QEVENT_OBELISK_IGNORE_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_IGNORE_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_OBELISK_IGNORE_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1445,30 +573,6 @@ English: The Rift
 English: A tear in the fabric of spacetime lies beyond. {catname} sees strange and wild things moving about on the other side of the rift!
 
 简体中文: 时​空​被​撕裂​了​一​道​口子。​{catname}​看见​裂隙​的​那​一​边​有些​诡异​的​东西​在​游荡！
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_QUES_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1504,51 +608,11 @@ English: Curious as to what an interdimensional portal would taste like, {catnam
 
 
 ----
-`QEVENT_DIMENSIONXPORTAL_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_DIMENSIONXPORTAL_REW2`
 
 English: Images from the mind of an unfathomable creature flash through {catname}'s mind as {his} tongue exists simultaneously across two dimensions.When {catname} returns to {his} senses, {he} finds {his} body has become twisted and deformed.
 
 简体中文: {catname}​的​舌头​同时​存​在​于​两​个​次​元​时，​某​个​不​可​名状​的​生物​脑​中​的​画面，​一下子​全​闪进​了​{his}​脑子。等​{catname}​回​过​神来，​就​发现​自己​的​身子​已经​扭曲​变形，​不​成样子​了。
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1568,30 +632,6 @@ English: {catname} is not the smartest cat that ever lived. Far from it in fact.
 
 
 ----
-`QEVENT_DIMENSIONXPORTAL_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_DIMENSIONXPORTAL_REW4`
 
 English: Unspeakable horrors from between space and time flash in {catname}'s eyes as {his} tongue makes contact with the rift.
@@ -1600,51 +640,11 @@ English: Unspeakable horrors from between space and time flash in {catname}'s ey
 
 
 ----
-`QEVENT_DIMENSIONXPORTAL_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_DIMENSIONXPORTAL_IGNORE_ANSW`
 
 English: {Catname} ignores the rift. {He}'s had a long enough day as it is already.
 
 简体中文: {Catname}​没理会​那道​裂隙。​{He}​今天​已经​够累​的​了，​不​打算​折腾​了。
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_IGNORE_ANSW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DIMENSIONXPORTAL_IGNORE_ANSW_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1672,51 +672,11 @@ English: Guts spilled out onto the ground, the corpse of The Fetal Creator lies 
 
 
 ----
-`QEVENT_DEADGOD_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADGOD_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADGOD_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_DEADGOD_REW1`
 
 English: {catname} reaches down and rips apart the creator's body.Inside {he} finds a legendary item!
 
 简体中文: {catname}​俯​下身，​一​把​扯开​胎儿​的​尸体。然后​{he}​居然​从​里头​发现​了​一​件​传​说​东西！
-
-
-----
-`QEVENT_DEADGOD_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADGOD_REW1_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1736,59 +696,11 @@ English: {catname} reaches down to examine the Creator's body...{His} body shudd
 
 
 ----
-`QEVENT_DEADGOD_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADGOD_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADGOD_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_DEADGOD_REW3`
 
 English: Wary from the insanity of what {he} just experienced, {catname} opts to not tempt fate and leaves the divine corpse alone.
 
 简体中文: 刚才​的​经历​让​{catname}​心​有​余悸，​{he}​不​敢​再​作死，​于是​撇​下神​的​尸体，​直接​离开​了。
-
-
-----
-`QEVENT_DEADGOD_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADGOD_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADGOD_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1808,30 +720,6 @@ English: The corpse of the Throbbing King lies before {catname}, his blood and o
 
 
 ----
-`QEVENT_DEADKING_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_DEADKING_LOOTCORPSE_ANSW`
 
 English: Loot Corpse
@@ -1848,51 +736,11 @@ English: {catname} tears open the chest of the Throbbing King and withdraws a le
 
 
 ----
-`QEVENT_DEADKING_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_DEADKING_REW2`
 
 English: {catname} reaches down and touches the corpse of the Throbbing King...The chest of the body explodes, showering {catname} in bloody debris.{catname}'s blood boils and {his} body turns inside out as {he} collapses into a gruesome mound of flesh and dies.
 
 简体中文: {catname}​俯​下身，​伸爪碰​了​碰​那​具​尸体​……尸体​的​胸膛​猛​地​炸开，​血肉​碎渣​劈头​盖​脸溅​了​{catname}​一身。{catname}​浑身​的​血一下子​沸腾​起来，​五脏​六​腑​全​翻到​了​外头，​最后​瘫成​一​堆​稀烂​的​血肉，​没气​了。
-
-
-----
-`QEVENT_DEADKING_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -1920,30 +768,6 @@ English: {catname} rips out the King's throbbing heart and stores it safely insi
 
 
 ----
-`QEVENT_DEADKING_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_DEADKING_DRAINBLOOD_ANSW`
 
 English: Drain Blood
@@ -1960,59 +784,11 @@ English: {catname} drains the King's blood into {his} jar.
 
 
 ----
-`QEVENT_DEADKING_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_DEADKING_REW5`
 
 English: {catname} ignores the corpse.
 
 简体中文: {catname}​没​去理会​那​具​尸体。
-
-
-----
-`QEVENT_DEADKING_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_DEADKING_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2032,30 +808,6 @@ English: The grotesque head of The Chaos God floats before {catname}.
 
 
 ----
-`QEVENT_THEHEAD_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_THEHEAD_REW1`
 
 English: {catname} rips the tongue of the head out and reaches down its throat, pulling out a legendary item!
@@ -2064,59 +816,11 @@ English: {catname} rips the tongue of the head out and reaches down its throat, 
 
 
 ----
-`QEVENT_THEHEAD_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_THEHEAD_REW2`
 
 English: {catname} touches the floating head and is cursed by the Chaos God!{His} body contorts into terrifying shapes and {catname} screams in terror before collapsing into an inanimate, silent heap of flesh and fur.
 
 简体中文: {catname}​碰​了​碰​那​颗​悬浮​的​头，​结果​被​混沌​之​神下​了​诅咒！{catname}​身体​扭曲​成​各​种​诡异​的​形状，​惨叫​不止，​最后​瘫软下去，​只剩​一​堆​皮肉​和​毛，​一动​不动，​没​了​声息。
-
-
-----
-`QEVENT_THEHEAD_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2136,59 +840,11 @@ English: {catname} installs the signal amplifier into the head's skull.The time 
 
 
 ----
-`QEVENT_THEHEAD_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_THEHEAD_REW4`
 
 English: {catname} installs the signal amplifier into the head's skull.The signal is not yet complete.
 
 简体中文: {catname}​把​信号​放​大器​装进​了​那​颗头​的​颅骨。信号​还​没​接通。
-
-
-----
-`QEVENT_THEHEAD_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2208,59 +864,11 @@ English: {catname} rips some flesh off of the Chaos God and places it into {his}
 
 
 ----
-`QEVENT_THEHEAD_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_THEHEAD_REW6`
 
 English: {catname} leaves the head alone.
 
 简体中文: {catname}​没​去​碰​那​颗头。
-
-
-----
-`QEVENT_THEHEAD_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_THEHEAD_REW6_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2280,59 +888,11 @@ English: A strange machine stands before {catname}. {catname} recalls Dr. Beanie
 
 
 ----
-`QEVENT_BROKENTIMEMACHINE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_BROKENTIMEMACHINE_REW1`
 
 English: {catname} extracts an empty Cryogenic Time Chamber from the time machine. {catname} believes Dr. Beanies should know what to do with it.
 
 简体中文: {catname}​从​时间​机器​里​取出​了​一​个​空​的​低温​时间​舱。{catname}​觉得，​比尼斯​博士​应该​知道​这​东西​怎么​用。
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2344,59 +904,11 @@ English: {catname} examines the machine. It does not appear to be working. {catn
 
 
 ----
-`QEVENT_BROKENTIMEMACHINE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_BROKENTIMEMACHINE_REW3`
 
 English: {catname} tries to repair the machine but it looks like {he}'ll need a device of some kind.{catname} should come back with the right item to fix the machine.
 
 简体中文: {catname}​想​把​这​台​机器​修好，​但​还​缺​了​个​关键​的​装置。{catname}​得​找到​那个​东西​带​过来，​才​能​修好​机器。
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2408,59 +920,11 @@ English: {Catname} inserts the Cryogenic Time Chamber back into the sub-quantum 
 
 
 ----
-`QEVENT_BROKENTIMEMACHINE_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW4_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_BROKENTIMEMACHINE_REW5`
 
 English: {catname} ignores the strange machine.
 
 简体中文: {Catname}​没​搭理​那​台​奇怪​的​机器。
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_BROKENTIMEMACHINE_REW5_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2480,30 +944,6 @@ English: {catname} approaches the time machine. It hums with energy!What should 
 
 
 ----
-`QEVENT_TIMEMACHINE_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_TIMEMACHINE_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_TIMEMACHINE_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_TIMEMACHINE_PAST_ANSW`
 
 English: Go to The Past
@@ -2517,30 +957,6 @@ English: Go to The Past
 English: {catname} and the cats enter the time machine and pull the "BACKWARD" lever...The machine whirs to life and they are transported into the past!
 
 简体中文: {catname}​带​着​猫猫们​钻进​时间​机器，​一​把​扳下​“​倒退​”​的​拉杆​……机器​嗡​地​一​声转​了​起来，​几​只​猫猫​一下子​就​被​甩回​了​过去！
-
-
-----
-`QEVENT_TIMEMACHINE_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_TIMEMACHINE_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_TIMEMACHINE_REW1_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2560,59 +976,11 @@ English: {catname} and the cats enter the time machine and pull the "FORWARD" le
 
 
 ----
-`QEVENT_TIMEMACHINE_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_TIMEMACHINE_REW2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_TIMEMACHINE_REW2_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_TIMEMACHINE_REW3`
 
 English: {catname} ignores the time machine.
 
 简体中文: {catname}​没理会​那​台​时间​机器。
-
-
-----
-`QEVENT_TIMEMACHINE_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_TIMEMACHINE_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_TIMEMACHINE_REW3_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2768,59 +1136,11 @@ English: {catname} climbs to the top of the active volcano.{He} looks down into 
 
 
 ----
-`QEVENT_VOLCANO_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_VOLCANO_QUES2`
 
 English: {catname} climbs to the top of the active volcano.At the summit {he} finds a receiver antenna.
 
 简体中文: {catname}​爬​上​了​那​座​活​火山。在​山顶​上，​{he}​找到​了​一​个​接收​天线。
-
-
-----
-`QEVENT_VOLCANO_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_QUES2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2832,30 +1152,6 @@ English: Sacrifice {Catname}
 
 
 ----
-`QEVENT_VOLCANO_SACRIFICE_ANSW_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_SACRIFICE_ANSW_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_SACRIFICE_ANSW_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_VOLCANO_REW1`
 
 English: {catname} leaps into the volcano and perishes in the hot depths below.The ancient gods smile down favorably on the cats, pleased with {catname}'s brave sacrifice.
@@ -2864,51 +1160,11 @@ English: {catname} leaps into the volcano and perishes in the hot depths below.T
 
 
 ----
-`QEVENT_VOLCANO_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_VOLCANO_REW2`
 
 English: {catname} dives into the volcano!Moments later {he} is catapulted back up from the depths below, having received a blessing from the ancient gods!
 
 简体中文: {catname}​一头​扎进​了​火山！没​过​一​会​儿，​{he}​又​从底下​被​猛​地弹​了​回来，​而且​得到​了​古老​神明​的​一​份​福佑！
-
-
-----
-`QEVENT_VOLCANO_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -2928,51 +1184,11 @@ English: {catname} leaps into the volcano!The party hears distant screams as {ca
 
 
 ----
-`QEVENT_VOLCANO_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_VOLCANO_REW4`
 
 English: {catname} and all the items {he} was carrying are lost!
 
 简体中文: {catname}​连同​{he}​身​上​带着​的​所有​东西，​全​没​了！
-
-
-----
-`QEVENT_VOLCANO_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW4_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3000,30 +1216,6 @@ English: {Catname} places the antenna atop the volcano.The time signal is comple
 
 
 ----
-`QEVENT_VOLCANO_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_VOLCANO_REW6`
 
 English: {Catname} carefully sets up the antenna atop the volcano.The signal is not yet complete.
@@ -3032,59 +1224,11 @@ English: {Catname} carefully sets up the antenna atop the volcano.The signal is 
 
 
 ----
-`QEVENT_VOLCANO_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_VOLCANO_REW7`
 
 English: {Catname} ignores the volcano and climbs back down.
 
 简体中文: {Catname}​没理会​这​座​火山，​爬下​去​了。
-
-
-----
-`QEVENT_VOLCANO_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_VOLCANO_REW7_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3104,59 +1248,11 @@ English: {catname} gazes up in awe at the brilliant light of the orb.It radiates
 
 
 ----
-`QEVENT_GLOWINGORB_QUES_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_QUES_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_QUES_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_GLOWINGORB_QUES2`
 
 English: {catname} gazes in awe at the large glowing orb at the end of time.Next to the orb a transmitter has been set up.
 
 简体中文: {catname}​怔​怔望​着​时间​尽头​那​颗​巨大​的​光球。球​的​旁边，​架​着​一​台​发射器。
-
-
-----
-`QEVENT_GLOWINGORB_QUES2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_QUES2_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_QUES2_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3176,51 +1272,11 @@ English: {catname} approaches the orb and licks it...Hot energy from the orb pul
 
 
 ----
-`QEVENT_GLOWINGORB_REW1_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW1_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW1_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_GLOWINGORB_REW2`
 
 English: As {catname} licks the orb, {his} mind is overwhelmed with knowledge about all things.{catname}'s body shifts as {he} grows a human head and enters an evolved state of being!
 
 简体中文: {catname}​舔​着​那​颗球，​一​瞬​间​脑子​灌满​了​世间​万物​的​知识。{catname}​的​身体​开始​变形，​然后​居然​长出​了​一​颗​人头，​就​此​迈入​了​进化​的​更高​形态！
-
-
-----
-`QEVENT_GLOWINGORB_REW2_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW2_F`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3240,59 +1296,11 @@ English: {catname} approaches the orb and licks it...Hot radiation blasts {catna
 
 
 ----
-`QEVENT_GLOWINGORB_REW3_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW3_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW3_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_GLOWINGORB_REW4`
 
 English: In a blinding flash of intense heat, the orb explodes, eradicating everything around it, instantly vaporizing {catname}!
 
 简体中文: 一道​灼热​刺眼​的​光闪​过，​那​颗​球猛​地​炸开，​抹掉​了​周围​的​一切，​{catname}​被​汽化​得​干​干净净！
-
-
-----
-`QEVENT_GLOWINGORB_REW4_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW4_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW4_N`
-
-English: —
-
-简体中文: —
 
 
 ----
@@ -3312,30 +1320,6 @@ English: {Catname} sets up the antenna on the orb.The time signal is complete! T
 
 
 ----
-`QEVENT_GLOWINGORB_REW5_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW5_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW5_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_GLOWINGORB_REW6`
 
 English: {Catname} attaches the antenna to the orb.The signal is not yet complete.
@@ -3344,56 +1328,8 @@ English: {Catname} attaches the antenna to the orb.The signal is not yet complet
 
 
 ----
-`QEVENT_GLOWINGORB_REW6_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW6_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW6_N`
-
-English: —
-
-简体中文: —
-
-
-----
 `QEVENT_GLOWINGORB_REW7`
 
 English: {Catname} basks in the warm light of the orb for a few moments before leaving.
 
 简体中文: {Catname}​在​光球​那​暖​烘烘​的​光里待​了​好​一​会​儿，​才动​身​离开。
-
-
-----
-`QEVENT_GLOWINGORB_REW7_M`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW7_F`
-
-English: —
-
-简体中文: —
-
-
-----
-`QEVENT_GLOWINGORB_REW7_N`
-
-English: —
-
-简体中文: —
