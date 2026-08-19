@@ -4,7 +4,7 @@
 
 English: {name}.{desc}
 
-简体中文: {name}​。{desc}
+简体中文: {name}。{desc}
 
 
 ----
@@ -12,14 +12,14 @@ English: {name}.{desc}
 
 English: [m:default]Hey, looking to buy something?
 
-简体中文: [m:default]​嗨，​买点​什么？
+简体中文: [m:default]嗨，买点什么？
 
 
 `NPC_TRACY_SHOP_WELCOME_2`
 
 English: Just make it snappy, I gotta get back to P Mart soon...
 
-简体中文: 赶紧​决定，​我​还​得​回喵尔玛​呢​……
+简体中文: 赶紧决定，我还得回喵尔玛呢……
 
 
 ----
@@ -27,7 +27,7 @@ English: Just make it snappy, I gotta get back to P Mart soon...
 
 English: [m:winking]Thirsty? Desperate? I got some water still, but it's gonna cost you...
 
-简体中文: [m:winking]​渴​了？​特别​渴​吧？​我​这里​还​有​水，​不过​得​花​钱​买​……
+简体中文: [m:winking]渴了？特别渴吧？我这里还有水，不过得花钱买……
 
 
 ----
@@ -35,7 +35,7 @@ English: [m:winking]Thirsty? Desperate? I got some water still, but it's gonna c
 
 English: [m:happy]Pretty hot out there ain't it?Well I got just the thing...
 
-简体中文: [m:happy]​外头​挺热​的​吧？我​这里​有​你​想要​的​……
+简体中文: [m:happy]外头挺热的吧？我这里有你想要的……
 
 
 ----
@@ -43,14 +43,14 @@ English: [m:happy]Pretty hot out there ain't it?Well I got just the thing...
 
 English: What's that smell?... Oh it's you.
 
-简体中文: 什么​味道？​……​噢，​是​你​啊。
+简体中文: 什么味道？……噢，是你啊。
 
 
 `NPC_TRACY_SHOP_WELCOME_SEWERS_2`
 
 English: You gonna buy something or what?
 
-简体中文: 你​是​买​还是​不​买？
+简体中文: 你是买还是不买？
 
 
 ----
@@ -58,7 +58,7 @@ English: You gonna buy something or what?
 
 English: I hear you like junk? Well boy are you are in luck!
 
-简体中文: 听​说​你​喜欢​破烂？​那​你​可来​对​地方​了！
+简体中文: 听说你喜欢破烂？那你可来对地方了！
 
 
 ----
@@ -66,14 +66,14 @@ English: I hear you like junk? Well boy are you are in luck!
 
 English: Oh it's you again, hard to see down here...
 
-简体中文: 是​你​啊，​这里头​光线​不​好，​看​不​清脸​……
+简体中文: 是你啊，这里头光线不好，看不清脸……
 
 
 `NPC_TRACY_SHOP_WELCOME_CAVES_2`
 
 English: Wanna buy something? All proceeds go to exploited animals.
 
-简体中文: 买点​什么？​所有​收益​都​会​捐​给​受​剥削​的​小动物。
+简体中文: 买点什么？所有收益都会捐给受剥削的小动物。
 
 
 ----
@@ -81,14 +81,14 @@ English: Wanna buy something? All proceeds go to exploited animals.
 
 English: Why are you here!?
 
-简体中文: 你​来​这里​干​嘛！？
+简体中文: 你来这里干嘛！？
 
 
 `NPC_TRACY_SHOP_WELCOME_BONEYARD_2`
 
 English: Ugh, whatever.. buy something will ya?
 
-简体中文: 啧，​随便​吧​……​买点​东西​呗？
+简体中文: 啧，随便吧……买点东西呗？
 
 
 ----
@@ -96,7 +96,7 @@ English: Ugh, whatever.. buy something will ya?
 
 English: Hot enough for ya? Heh heh heh...
 
-简体中文: 热​得​够​呛​吧？​嘿嘿嘿​……
+简体中文: 热得够呛吧？嘿嘿嘿……
 
 
 ----
@@ -104,14 +104,14 @@ English: Hot enough for ya? Heh heh heh...
 
 English: What odd weather we are having...
 
-简体中文: 这​什么​鬼​天​气​……
+简体中文: 这什么鬼天气……
 
 
 `NPC_TRACY_SHOP_WELCOME_CRATER_2`
 
 English: THANKS CAPITALISM!
 
-简体中文: 感谢​资本主义！
+简体中文: 感谢资本主义！
 
 
 ----
@@ -119,21 +119,21 @@ English: THANKS CAPITALISM!
 
 English: Wow there sure are a lot of neurodivergent individuals down here...
 
-简体中文: 哇，​这​下面​的​神经​多样性​人士​还​真不少​啊​……
+简体中文: 哇，这下面的神经多样性人士还真不少啊……
 
 
 `NPC_TRACY_SHOP_WELCOME_BUNKER_2`
 
 English: Not like thats a bad thing, just making an observation! Don't get me wrong...
 
-简体中文: 我​不​是​说​这样​不​好​啊，​只是​随口​一​说！​别误会​……
+简体中文: 我不是说这样不好啊，只是随口一说！别误会……
 
 
 `NPC_TRACY_SHOP_WELCOME_BUNKER_3`
 
 English: In fact, I offer them all discounts! Anyway, you wanna buy something?
 
-简体中文: 他们​来​跟​我​买​东西，​我​还​给​打折​呢。​对​了，​你​要​买​什么？
+简体中文: 他们来跟我买东西，我还给打折呢。对了，你要买什么？
 
 
 ----
@@ -149,7 +149,7 @@ English: ...
 
 English: I had a feeling I'd catch you down here...
 
-简体中文: 我​就​知道​会​在​这​儿​见​到​你​……
+简体中文: 我就知道会在这儿见到你……
 
 
 ----
@@ -157,14 +157,14 @@ English: I had a feeling I'd catch you down here...
 
 English: [m:angry]Are you seeing all this!? HORRIFIC!
 
-简体中文: [m:angry]​你​看见​这些​东西​了​吧！？​太​可怕​了！
+简体中文: [m:angry]你看见这些东西了吧！？太可怕了！
 
 
 `NPC_TRACY_SHOP_WELCOME_LAB_2`
 
 English: Anyway, you gonna buy something or what?
 
-简体中文: 不​说​这个。​你​到​底买​不​买​东西？
+简体中文: 不说这个。你到底买不买东西？
 
 
 ----
@@ -179,7 +179,7 @@ English: Unga bunga!?
 
 English: Toog Gunta?
 
-简体中文: 图咕​冈​塔？
+简体中文: 图咕冈塔？
 
 
 ----
@@ -187,7 +187,7 @@ English: Toog Gunta?
 
 English: [m:happy]Purchase, consume and be happy!*Beep Boop*
 
-简体中文: [m:happy]​买​买买，​花花花，​嗨嗨​嗨！*​哔啵​*
+简体中文: [m:happy]买买买，花花花，嗨嗨嗨！*哔啵*
 
 
 ----
@@ -195,14 +195,14 @@ English: [m:happy]Purchase, consume and be happy!*Beep Boop*
 
 English: Uuugggg oof unga!
 
-简体中文: 呜噶​噢呜呜嘎！
+简体中文: 呜噶噢呜呜嘎！
 
 
 `NPC_TRACY_SHOP_WELCOME_JURASSIC_2`
 
 English: Ga ga foof!?
 
-简体中文: 嘎​嘎福​夫！？
+简体中文: 嘎嘎福夫！？
 
 
 ----
@@ -210,14 +210,14 @@ English: Ga ga foof!?
 
 English: Oh my God! A friend!?
 
-简体中文: 我​的​上帝​啊！​朋友来​了！？
+简体中文: 我的上帝啊！朋友来了！？
 
 
 `NPC_TRACY_SHOP_WELCOME_THEEND_2`
 
 English: Wanna buy some of my stuff!?
 
-简体中文: 要​买​东西​吗！？
+简体中文: 要买东西吗！？
 
 
 ----
@@ -225,7 +225,7 @@ English: Wanna buy some of my stuff!?
 
 English: [m:bored]Thanks I guess...
 
-简体中文: [m:bored]​谢啦​……
+简体中文: [m:bored]谢啦……
 
 
 ----
@@ -233,7 +233,7 @@ English: [m:bored]Thanks I guess...
 
 English: [m:bored]Wow, what a consumer you are!
 
-简体中文: [m:bored]​哇，​神仙​顾客​呢！
+简体中文: [m:bored]哇，神仙顾客呢！
 
 
 ----
@@ -241,7 +241,7 @@ English: [m:bored]Wow, what a consumer you are!
 
 English: [m:bored]Great...
 
-简体中文: [m:bored]​真棒​……
+简体中文: [m:bored]真棒……
 
 
 ----
@@ -249,7 +249,7 @@ English: [m:bored]Great...
 
 English: [m:bored]Yeah, whatever...
 
-简体中文: [m:bored]​行​吧，​随便​……
+简体中文: [m:bored]行吧，随便……
 
 
 ----
@@ -257,7 +257,7 @@ English: [m:bored]Yeah, whatever...
 
 English: [m:angry]You don't have enough money...
 
-简体中文: [m:angry]​你​钱​不​够​……
+简体中文: [m:angry]你钱不够……
 
 
 ----
@@ -265,7 +265,7 @@ English: [m:angry]You don't have enough money...
 
 English: [m:angry]You can't buy that!
 
-简体中文: [m:angry]​这个​你​买​不​起！
+简体中文: [m:angry]这个你买不起！
 
 
 ----
@@ -273,7 +273,7 @@ English: [m:angry]You can't buy that!
 
 English: [m:angry]Nope, not enough cash...
 
-简体中文: [m:angry]​不行，​钱​不​够​……
+简体中文: [m:angry]不行，钱不够……
 
 
 ----
@@ -281,7 +281,7 @@ English: [m:angry]Nope, not enough cash...
 
 English: [m:angry]Go make more money!
 
-简体中文: [m:angry]​多​挣点钱​吧！
+简体中文: [m:angry]多挣点钱吧！
 
 
 ----
@@ -297,7 +297,7 @@ English: ...
 
 English: [m:angry]!
 
-简体中文: [m:angry]​！
+简体中文: [m:angry]！
 
 
 ----
@@ -313,7 +313,7 @@ English: Ogga!
 
 English: [m:angry]NU BOOGA!
 
-简体中文: [m:angry]​努​布嘎！
+简体中文: [m:angry]努布嘎！
 
 
 ----
@@ -329,7 +329,7 @@ English: Guf
 
 English: [m:angry]UG!
 
-简体中文: [m:angry]​呃！
+简体中文: [m:angry]呃！
 
 
 ----
@@ -337,7 +337,7 @@ English: [m:angry]UG!
 
 English: [m:happy]Nice purchase, buddy!
 
-简体中文: [m:happy]​挺会​买​啊​朋友！
+简体中文: [m:happy]挺会买啊朋友！
 
 
 ----
@@ -345,4 +345,4 @@ English: [m:happy]Nice purchase, buddy!
 
 English: Aw, I'd let you borrow some cash, but I'm all out myself...
 
-简体中文: 唉，​我​也​想​借​你，​可​我​自己​都​没​钱​了​……
+简体中文: 唉，我也想借你，可我自己都没钱了……

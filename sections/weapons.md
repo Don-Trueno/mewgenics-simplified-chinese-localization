@@ -4,14 +4,14 @@
 
 English: .22 Rifle
 
-简体中文: .​22步​枪
+简体中文: .22步枪
 
 
 `ITEM_22RIFLE_DESC`
 
 English: Use: Fire a shot anywhere within your line of sight.
 
-简体中文: 使用：​向​你​视线​之内​的​任意​位​置​开枪。
+简体中文: 使用：向你视线之内的任意位置开枪。
 
 
 ----
@@ -19,14 +19,14 @@ English: Use: Fire a shot anywhere within your line of sight.
 
 English: Alien Blaster
 
-简体中文: 外星​爆能​枪
+简体中文: 外星爆能枪
 
 
 `ITEM_ALIENBLASTER_DESC`
 
 English: Use: A laser attack. Gains +1 damage for the rest of the battle each time it's used.
 
-简体中文: 使用：​激光​攻击。​本场​战​斗​期间，​每​用​一​次，​它​就​伤害​+​1。
+简体中文: 使用：激光攻击。本场战斗期间，每用一次，它就伤害+1。
 
 
 ----
@@ -34,14 +34,14 @@ English: Use: A laser attack. Gains +1 damage for the rest of the battle each ti
 
 English: Alien Tech
 
-简体中文: 外星​科技
+简体中文: 外星科技
 
 
 `ITEM_ALIENTECH_DESC`
 
 English: Use: Target an area. Unleash a hyper beam attack in that area at the start of your next turn.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​选​中​1片​区域。​你​下​个​回合​开始​时，​对​这​片​区域​发动​一​次​超能​光束​攻击。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：选中1片区域。你下个回合开始时，对这片区域发动一次超能光束攻击。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -49,14 +49,14 @@ English: Use: Target an area. Unleash a hyper beam attack in that area at the st
 
 English: American Flag
 
-简体中文: 星​条旗
+简体中文: 星条旗
 
 
 `ITEM_AMERICANFLAG_DESC`
 
 English: Use: Force a unit to attack one of its enemies.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​强迫​1​个​单位​攻击​它​的​1个​敌人。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：强迫1个单位攻击它的1个敌人。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -64,14 +64,14 @@ English: Use: Force a unit to attack one of its enemies.[s:.7](Usable once per b
 
 English: Anarchist Cookbook
 
-简体中文: 无​政府主义者​食谱
+简体中文: 无政府主义者食谱
 
 
 `ITEM_ANARCHISTCOOKBOOK_DESC`
 
 English: Use: Summon 3-5 grenades that explode at the end of the round or when destroyed.
 
-简体中文: 使用：​召唤​3​到​5​枚手​榴弹，​会​在​一​轮​结束​或​摧毁时​爆炸。
+简体中文: 使用：召唤3到5枚手榴弹，会在一轮结束或摧毁时爆炸。
 
 
 ----
@@ -86,7 +86,7 @@ English: Anointing Oil
 
 English: Use: Cleanse debuffs from an adjacent unit or yourself.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​清除​自身​或​前后​左右​相邻​的​1个​单位​身上​的​减益。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：清除自身或前后左右相邻的1个单位身上的减益。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -94,14 +94,14 @@ English: Use: Cleanse debuffs from an adjacent unit or yourself.[s:.7](Usable on
 
 English: Bag Of Chum
 
-简体中文: 一​袋​鱼杂
+简体中文: 一袋鱼杂
 
 
 `ITEM_BAGOFCHUM_DESC`
 
 English: Use: Spawn a Charmed Maggot.
 
-简体中文: 使用：​生成​一​个​【洗​脑】​的​蛆。
+简体中文: 使用：生成一个【洗脑】的蛆。
 
 
 ----
@@ -109,14 +109,14 @@ English: Use: Spawn a Charmed Maggot.
 
 English: Bag o' Glass
 
-简体中文: 一​袋​玻璃​碴
+简体中文: 一袋玻璃碴
 
 
 `ITEM_BAGOFGLASS_DESC`
 
 English: Use: Spawn Glass on an adjacent tile.5% chance to break when used.
 
-简体中文: 使用：​在​前​后​左右​相邻​的​1个​方格生成​玻璃。使用​时​有​5%​的​几率​损坏。
+简体中文: 使用：在前后左右相邻的1个方格生成玻璃。使用时有5%的几率损坏。
 
 
 ----
@@ -124,14 +124,14 @@ English: Use: Spawn Glass on an adjacent tile.5% chance to break when used.
 
 English: Bag o' Glitter
 
-简体中文: 一​袋​亮粉
+简体中文: 一袋亮粉
 
 
 `ITEM_BAGOFGLITTER_DESC`
 
 English: Use: Inflict Blind 2 on an adjacent unit.5% chance to break when used.
 
-简体中文: 使用：​对​前​后​左右​相邻​的​1个​单位​施加2层【瞎​眼】。使用​时​有​5%​的​几率​损坏。
+简体中文: 使用：对前后左右相邻的1个单位施加2层【瞎眼】。使用时有5%的几率损坏。
 
 
 ----
@@ -139,14 +139,14 @@ English: Use: Inflict Blind 2 on an adjacent unit.5% chance to break when used.
 
 English: Bag o' Meat
 
-简体中文: 一​袋​肉
+简体中文: 一袋肉
 
 
 `ITEM_BAGOFMEAT_DESC`
 
 English: Use: Spawn Meat on an adjacent tile.5% chance to break when used.
 
-简体中文: 使用：​在​前​后​左右​相邻​的​1个​方格生​成肉。使用​时​有​5%​的​几率​损坏。
+简体中文: 使用：在前后左右相邻的1个方格生成肉。使用时有5%的几率损坏。
 
 
 ----
@@ -154,14 +154,14 @@ English: Use: Spawn Meat on an adjacent tile.5% chance to break when used.
 
 English: Bag of Rocks
 
-简体中文: 一​袋​石头
+简体中文: 一袋石头
 
 
 `ITEM_BAGOFROCKS_DESC`
 
 English: Use: A melee attack that inflicts Bruise.
 
-简体中文: 使用：​近身​攻击，​会施​加【瘀​伤】。
+简体中文: 使用：近身攻击，会施加【瘀伤】。
 
 
 ----
@@ -169,14 +169,14 @@ English: Use: A melee attack that inflicts Bruise.
 
 English: Bag o' Stuff
 
-简体中文: 一​袋​杂物
+简体中文: 一袋杂物
 
 
 `ITEM_BAGOFSTUFF_DESC`
 
 English: Use: Spawn a random pickup on an adjacent tile.5% chance to break when used.
 
-简体中文: 使用：​在​前​后​左右​相邻​的​1个​方格​随机生​成​1件​可以​捡起​的​物品。使用​时​有​5%​的​几率​损坏。
+简体中文: 使用：在前后左右相邻的1个方格随机生成1件可以捡起的物品。使用时有5%的几率损坏。
 
 
 ----
@@ -184,14 +184,14 @@ English: Use: Spawn a random pickup on an adjacent tile.5% chance to break when 
 
 English: Ball-Peen Hammer
 
-简体中文: 圆头​锤
+简体中文: 圆头锤
 
 
 `ITEM_BALLPEENHAMMER_DESC`
 
 English: Use: A melee attack. If used on an ally, give +1 use to all of their items instead of dealing damage.5% chance to break when used to repair items.
 
-简体中文: 使用：​近身​攻击。​如果​对​友方​使用，​那么​不​造成​伤害，​改为​令​对​方所有​物品​的​使用​次​数​+​1。用​它​修物品时​有​5%​的​几率​损坏。
+简体中文: 使用：近身攻击。如果对友方使用，那么不造成伤害，改为令对方所有物品的使用次数+1。用它修物品时有5%的几率损坏。
 
 
 ----
@@ -199,14 +199,14 @@ English: Use: A melee attack. If used on an ally, give +1 use to all of their it
 
 English: Barbed Paw
 
-简体中文: 倒刺​爪子
+简体中文: 倒刺爪子
 
 
 `ITEM_BARBEDPAW_DESC`
 
 English: Use: A melee attack that inflicts Bleed 1.Passive: +1 Thorns.
 
-简体中文: 使用：​近身​攻击，​会施​加1层【出​血】。被​动：​【尖​刺】​+​1。
+简体中文: 使用：近身攻击，会施加1层【出血】。被动：【尖刺】+1。
 
 
 ----
@@ -221,7 +221,7 @@ English: Battery
 
 English: Use: A ranged lightning attack with a 10% chance to Stun.
 
-简体中文: 使用：​远程​闪​电​攻击，​有​10%​的​几率​施​加【眩​晕】。
+简体中文: 使用：远程闪电攻击，有10%的几率施加【眩晕】。
 
 
 ----
@@ -236,7 +236,7 @@ English: Battle Axe
 
 English: Use: A melee spin attack.This uses up both your movement and attack action.
 
-简体中文: 使用：​近​身旋​转​攻击。会​耗尽​你​的​移动​行动​和​攻击​行动。
+简体中文: 使用：近身旋转攻击。会耗尽你的移动行动和攻击行动。
 
 
 ----
@@ -251,7 +251,7 @@ English: Bear Traps
 
 English: Use: Place a Bear Trap.
 
-简体中文: 使用：​设置​捕​兽夹。
+简体中文: 使用：设置捕兽夹。
 
 
 ----
@@ -259,14 +259,14 @@ English: Use: Place a Bear Trap.
 
 English: Bent Spoon
 
-简体中文: 弯​勺子
+简体中文: 弯勺子
 
 
 `ITEM_BENTSPOON_DESC`
 
 English: Use: Pull any unit 1 tile toward you and deal 1 damage to it.
 
-简体中文: 使用：​把场​上任​一​单位​向​你​拉近​1格，​同时​对​其​造成​1点​伤害。
+简体中文: 使用：把场上任一单位向你拉近1格，同时对其造成1点伤害。
 
 
 ----
@@ -281,7 +281,7 @@ English: The Bible
 
 English: Use: Cleanse one stack of a random debuff from a unit at melee range. Passive: Your heals heal for 1 extra.
 
-简体中文: 使用：​随机​清除​近身范​围​1​个​单位​身上​的​1层​减益。被​动：​你​的​治疗​效果​+​1。
+简体中文: 使用：随机清除近身范围1个单位身上的1层减益。被动：你的治疗效果+1。
 
 
 ----
@@ -289,14 +289,14 @@ English: Use: Cleanse one stack of a random debuff from a unit at melee range. P
 
 English: Biggest Stick
 
-简体中文: 超大​树枝
+简体中文: 超大树枝
 
 
 `ITEM_BIGGESTSTICK_DESC`
 
 English: Use: A melee attack with +3 reach.
 
-简体中文: 使用：​近身​攻击，​近身​距​离​+​3。
+简体中文: 使用：近身攻击，近身距离+3。
 
 
 ----
@@ -311,7 +311,7 @@ English: Big Spring
 
 English: Use: Throw an adjacent unit to a tile.
 
-简体中文: 使用：​把​前​后​左右​相邻​的​1个​单位​弹到​其他​方格。
+简体中文: 使用：把前后左右相邻的1个单位弹到其他方格。
 
 
 ----
@@ -326,7 +326,7 @@ English: Big Stick
 
 English: Use: A melee attack with +2 reach.
 
-简体中文: 使用：​近身​攻击，​近身​距​离​+​2。
+简体中文: 使用：近身攻击，近身距离+2。
 
 
 ----
@@ -334,14 +334,14 @@ English: Use: A melee attack with +2 reach.
 
 English: Blackjack
 
-简体中文: 皮头​警棍
+简体中文: 皮头警棍
 
 
 `ITEM_BLACKJACK_DESC`
 
 English: Use: A melee attack with a 5% chance to Stun.Automatically use this when you stop next to an enemy or an enemy stops next to you.
 
-简体中文: 使用：​近身​攻击，​有5​%​的​几率​施​加【眩​晕】。你​停​在​敌人​旁边​或​敌人​停​在​你​旁边​时，​自动​使用​这​件​物品。
+简体中文: 使用：近身攻击，有5%的几率施加【眩晕】。你停在敌人旁边或敌人停在你旁边时，自动使用这件物品。
 
 
 ----
@@ -356,7 +356,7 @@ English: Black Mushroom
 
 English: Use: A ranged attack that inflicts Weakness 2.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​远程​攻击，​会施​加2层【虚​弱】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：远程攻击，会施加2层【虚弱】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -364,14 +364,14 @@ English: Use: A ranged attack that inflicts Weakness 2.[s:.7](Usable once per ba
 
 English: Blessed Anointing Oil
 
-简体中文: 福佑​膏油
+简体中文: 福佑膏油
 
 
 `ITEM_BLESSEDANOINTINGOIL_DESC`
 
 English: Use: Cleanse debuffs and heal an adjacent unit or yourself.
 
-简体中文: 使用：​清除​减益，​同时​治疗​你​自己​或​前后​左右​相邻​的​1个​单位。
+简体中文: 使用：清除减益，同时治疗你自己或前后左右相邻的1个单位。
 
 
 ----
@@ -386,7 +386,7 @@ English: Blood Bucket
 
 English: Use: A lobbed attack that creates a creep puddle.
 
-简体中文: 使用：​抛射​攻击，​生成​一​滩​黏液。
+简体中文: 使用：抛射攻击，生成一滩黏液。
 
 
 ----
@@ -394,14 +394,14 @@ English: Use: A lobbed attack that creates a creep puddle.
 
 English: Bloody Bag of Glass
 
-简体中文: 带血​的​一​袋​玻璃
+简体中文: 带血的一袋玻璃
 
 
 `ITEM_BLOODYBAGOFGLASS_DESC`
 
 English: Use: Throw a projectile that creates glass.
 
-简体中文: 使用：​扔出​投​射物，​会生成​玻璃。
+简体中文: 使用：扔出投射物，会生成玻璃。
 
 
 ----
@@ -409,14 +409,14 @@ English: Use: Throw a projectile that creates glass.
 
 English: Bloody Bear Traps
 
-简体中文: 带血​的​捕兽​夹
+简体中文: 带血的捕兽夹
 
 
 `ITEM_BLOODYBEARTRAPS_DESC`
 
 English: Use: Place a Bear Trap.
 
-简体中文: 使用：​设置​捕​兽夹。
+简体中文: 使用：设置捕兽夹。
 
 
 ----
@@ -424,14 +424,14 @@ English: Use: Place a Bear Trap.
 
 English: Bloody Knife
 
-简体中文: 带血​的​刀
+简体中文: 带血的刀
 
 
 `ITEM_BLOODYBUTTERFLYKNIFE_DESC`
 
 English: Use: A multi-hit melee attack with Lifesteal that inflicts Bleed.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​多​段​近​身​攻击，​带【​吸血】，​会施​加【​出​血】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：多段近身攻击，带【吸血】，会施加【出血】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -439,14 +439,14 @@ English: Use: A multi-hit melee attack with Lifesteal that inflicts Bleed.[s:.7]
 
 English: Bloody Meat Hook
 
-简体中文: 带血​的​肉钩
+简体中文: 带血的肉钩
 
 
 `ITEM_BLOODYMEATHOOK_DESC`
 
 English: Use: Pull a unit towards you, Cleaving and inflicting Bleed 1.
 
-简体中文: 使用：​把​1​个​单位​拉到​自己​身边，​狠剁，​同时​施​加1层【出​血】。
+简体中文: 使用：把1个单位拉到自己身边，狠剁，同时施加1层【出血】。
 
 
 ----
@@ -454,14 +454,14 @@ English: Use: Pull a unit towards you, Cleaving and inflicting Bleed 1.
 
 English: Bloody Soul Claw
 
-简体中文: 带血​的​魂爪
+简体中文: 带血的魂爪
 
 
 `ITEM_BLOODYSOULCLAW_DESC`
 
 English: Use: A melee attack that deals damage equal to the number of uses this has left.When this weapon kills a unit, it gains +2 uses and you heal 5 HP.
 
-简体中文: 使用：​近身​攻击，​伤害​等于​它​剩余​的​使用​次​数。这个​武器击杀​单位​时，​它​使用​次​数​+​2，​你​恢复​5点​生命。
+简体中文: 使用：近身攻击，伤害等于它剩余的使用次数。这个武器击杀单位时，它使用次数+2，你恢复5点生命。
 
 
 ----
@@ -469,14 +469,14 @@ English: Use: A melee attack that deals damage equal to the number of uses this 
 
 English: Bloody Spikes
 
-简体中文: 带血​的​刺钉
+简体中文: 带血的刺钉
 
 
 `ITEM_BLOODYSPIKES_DESC`
 
 English: +1 Thorns.Use: A ranged attack.
 
-简体中文: 【尖刺】​+​1。使用：​远程​攻击。
+简体中文: 【尖刺】+1。使用：远程攻击。
 
 
 ----
@@ -484,14 +484,14 @@ English: +1 Thorns.Use: A ranged attack.
 
 English: Bloody Stick
 
-简体中文: 带血​的​树枝
+简体中文: 带血的树枝
 
 
 `ITEM_BLOODYSTICK_DESC`
 
 English: +1 Health Regen.Use: A melee attack with +1 reach.
 
-简体中文: 生命​自然​恢复​+​1。使用：​近身​攻击，​近身​距​离​+​1。
+简体中文: 生命自然恢复+1。使用：近身攻击，近身距离+1。
 
 
 ----
@@ -499,14 +499,14 @@ English: +1 Health Regen.Use: A melee attack with +1 reach.
 
 English: Bo
 
-简体中文: 长​棍
+简体中文: 长棍
 
 
 `ITEM_BO_DESC`
 
 English: Use: A melee attack. On hit, jump forward 2 tiles.
 
-简体中文: 使用：​近身​攻击。​命中​时，​向​前跳​2格。
+简体中文: 使用：近身攻击。命中时，向前跳2格。
 
 
 ----
@@ -521,7 +521,7 @@ English: Bomb
 
 English: Use: Throw a bomb that explodes.
 
-简体中文: 使用：​扔出​1​枚会​爆炸​的​炸弹。
+简体中文: 使用：扔出1枚会爆炸的炸弹。
 
 
 ----
@@ -529,14 +529,14 @@ English: Use: Throw a bomb that explodes.
 
 English: Bone Club
 
-简体中文: 骨头​棒
+简体中文: 骨头棒
 
 
 `ITEM_BONECLUB_DESC`
 
 English: Use: A melee attack.This weapon has a 15% chance to break each time it's used.
 
-简体中文: 使用：​近身​攻击。这个​武器​每​次​使用​有​15%​的​几率​损坏。
+简体中文: 使用：近身攻击。这个武器每次使用有15%的几率损坏。
 
 
 ----
@@ -544,14 +544,14 @@ English: Use: A melee attack.This weapon has a 15% chance to break each time it'
 
 English: Book Of Belial
 
-简体中文: 彼列​之​书
+简体中文: 彼列之书
 
 
 `ITEM_BOOKOFBELIAL_DESC`
 
 English: Use: Gain +3 Damage.RELOAD: Kill an enemy.
 
-简体中文: 使用：​伤害​+​3。冷​却​结束：​击杀​一​个​敌人。
+简体中文: 使用：伤害+3。冷却结束：击杀一个敌人。
 
 
 ----
@@ -566,7 +566,7 @@ English: Bottles
 
 English: Use: A lobbed attack that spawns a glass tile.
 
-简体中文: 使用：​抛射​攻击，​生成​一​个​玻璃​方格。
+简体中文: 使用：抛射攻击，生成一个玻璃方格。
 
 
 ----
@@ -581,7 +581,7 @@ English: Bottles of Blood
 
 English: Use: A lobbed attack that creates glass tiles in an area.
 
-简体中文: 使用：​抛射​攻击，​在​1片​区域​生成​玻璃​方格。
+简体中文: 使用：抛射攻击，在1片区域生成玻璃方格。
 
 
 ----
@@ -596,7 +596,7 @@ English: Bricks
 
 English: Use: A lobbed attack that inflicts Stun.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​抛射​攻击，​施加【眩​晕】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：抛射攻击，施加【眩晕】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -611,7 +611,7 @@ English: Vial of Acid
 
 English: Use: A melee attack that inflicts random status effects.
 
-简体中文: 使用：​近身​攻击，​随机施加状态​效果。
+简体中文: 使用：近身攻击，随机施加状态效果。
 
 
 ----
@@ -619,14 +619,14 @@ English: Use: A melee attack that inflicts random status effects.
 
 English: Bucket of Blood
 
-简体中文: 一​桶​血
+简体中文: 一桶血
 
 
 `ITEM_BUCKETOFBLOOD_DESC`
 
 English: Use: Gain +2 [img:con] and -1 [img:spd], then heal 4 HP.
 
-简体中文: 使用：​[img:con]+​2、​[img:spd]-​1，​然后​恢复​4点​生命。
+简体中文: 使用：[img:con]+2、[img:spd]-1，然后恢复4点生命。
 
 
 ----
@@ -634,14 +634,14 @@ English: Use: Gain +2 [img:con] and -1 [img:spd], then heal 4 HP.
 
 English: Bucket of Lard
 
-简体中文: 桶装​猪油
+简体中文: 桶装猪油
 
 
 `ITEM_BUCKETOFLARD_DESC`
 
 English: Use: Gain +2 [img:con] and -1 [img:spd], then heal 4 HP.
 
-简体中文: 使用：​[img:con]+​2、​[img:spd]-​1，​然后​恢复​4点​生命。
+简体中文: 使用：[img:con]+2、[img:spd]-1，然后恢复4点生命。
 
 
 ----
@@ -656,7 +656,7 @@ English: Bug
 
 English: Your basic attack is Metronome.Use: Cast a random spell.
 
-简体中文: 你​的​普通​攻击​变成​节​拍器。使用：​随机施​放​1​个​法术。
+简体中文: 你的普通攻击变成节拍器。使用：随机施放1个法术。
 
 
 ----
@@ -664,14 +664,14 @@ English: Your basic attack is Metronome.Use: Cast a random spell.
 
 English: Bunga's Bone
 
-简体中文: 邦加​的​骨头
+简体中文: 邦加的骨头
 
 
 `ITEM_BUNGASBONE_DESC`
 
 English: Use: A melee attack with Knockback 5.
 
-简体中文: 使用：​近身​攻击，​击退​5格。
+简体中文: 使用：近身攻击，击退5格。
 
 
 ----
@@ -679,14 +679,14 @@ English: Use: A melee attack with Knockback 5.
 
 English: Burning Coals
 
-简体中文: 烧红​的​煤块
+简体中文: 烧红的煤块
 
 
 `ITEM_BURNINGCOAL_DESC`
 
 English: Use: A lobbed attack that inflicts Burn 2 and +2 [img:spd].Passive: Gain Burn 1 and +2 [img:spd] at the start of each turn.
 
-简体中文: 使用：​抛射​攻击，​施加2层【灼​烧】，​同时​[img:spd]+​2。被​动：​每​个​回合​开始​时，​你​获得​1层【灼​烧】，​[img:spd]+​2。
+简体中文: 使用：抛射攻击，施加2层【灼烧】，同时[img:spd]+2。被动：每个回合开始时，你获得1层【灼烧】，[img:spd]+2。
 
 
 ----
@@ -701,7 +701,7 @@ English: Butcher's Cleaver
 
 English: Use: A melee attack with Cleave that can hit diagonally.
 
-简体中文: 使用：​近身​攻击，​狠剁，​可以​对​角线​攻击。
+简体中文: 使用：近身攻击，狠剁，可以对角线攻击。
 
 
 ----
@@ -709,14 +709,14 @@ English: Use: A melee attack with Cleave that can hit diagonally.
 
 English: Butterfly Knife
 
-简体中文: 蝴​蝶刀
+简体中文: 蝴蝶刀
 
 
 `ITEM_BUTTERFLYKNIFE_DESC`
 
 English: Use: A multi-hit melee attack that inflicts Bleed.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​多​段​近​身​攻击，​可以​施加【​出​血】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：多段近身攻击，可以施加【出血】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -724,14 +724,14 @@ English: Use: A multi-hit melee attack that inflicts Bleed.[s:.7](Usable once pe
 
 English: Car Battery
 
-简体中文: 车​载​电池
+简体中文: 车载电池
 
 
 `ITEM_CARBATTERY_DESC`
 
 English: Use: An electric melee attack that has a 50% chance to chain to another enemy within 3 tiles. Can only be used while at full mana.
 
-简体中文: 使用：​电系​近身​攻击，​有50​%​的​几率​连锁​电击​3格​之内​的​另​一​个​敌人。​只​能​在​满魔​能​时​使用。
+简体中文: 使用：电系近身攻击，有50%的几率连锁电击3格之内的另一个敌人。只能在满魔能时使用。
 
 
 ----
@@ -746,7 +746,7 @@ English: Cat Paw
 
 English: Use: A melee attack that has a 25% chance to refresh itself when used.
 
-简体中文: 使用：​近身​攻击，​使用​时​有​25%​的​几率​立​刻​刷新。
+简体中文: 使用：近身攻击，使用时有25%的几率立刻刷新。
 
 
 ----
@@ -761,7 +761,7 @@ English: Chainsaw
 
 English: Use: A multi-hit melee attack with a 25% chance to Cleave.[s:.7](Usable once per battle.)[/s]Passive: +2 Thorns.
 
-简体中文: 使用：​多​段​近​身​攻击，​有​25%​的​几率​狠剁。[s:.7]​（每场​战斗​可以​用​1次）​[/s]被​动：​【尖​刺】​+​2。
+简体中文: 使用：多段近身攻击，有25%的几率狠剁。[s:.7]（每场战斗可以用1次）[/s]被动：【尖刺】+2。
 
 
 ----
@@ -776,7 +776,7 @@ English: Cheese
 
 English: Use: Gain +1 [img:con] and heal 2 HP.
 
-简体中文: 使用：​[img:con]+​1，​恢复​2点​生命。
+简体中文: 使用：[img:con]+1，恢复2点生命。
 
 
 ----
@@ -791,7 +791,7 @@ English: Chum Bucket
 
 English: Use: A lobbed attack that creates a creep puddle.
 
-简体中文: 使用：​抛射​攻击，​生成​一​滩​黏液。
+简体中文: 使用：抛射攻击，生成一滩黏液。
 
 
 ----
@@ -799,14 +799,14 @@ English: Use: A lobbed attack that creates a creep puddle.
 
 English: Creepy Photo
 
-简体中文: 诡异​的​照片
+简体中文: 诡异的照片
 
 
 `ITEM_CREEPYPHOTO_DESC`
 
 English: Use: A melee attack that inflicts Fear 1.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1层【害​怕】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【害怕】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -814,14 +814,14 @@ English: Use: A melee attack that inflicts Fear 1.[s:.7](Usable once per battle.
 
 English: Crisp Paper
 
-简体中文: 硬挺​纸片
+简体中文: 硬挺纸片
 
 
 `ITEM_CRISPPAPER_DESC`
 
 English: Use: A ranged attack that inflicts Bleed 3.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​远程​攻击，​施加3层【出​血】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：远程攻击，施加3层【出血】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -836,7 +836,7 @@ English: Crossbow
 
 English: Use: A ranged attack that ignores shield and inflicts Bleed 1.
 
-简体中文: 使用：​远程​攻击，​无视​护盾，​施加1层【出​血】。
+简体中文: 使用：远程攻击，无视护盾，施加1层【出血】。
 
 
 ----
@@ -851,7 +851,7 @@ English: Crowbar
 
 English: Use: A melee attack that destroys trash bags and crates, scattering extra pickups.
 
-简体中文: 使用：​近身​攻击，​可以​摧毁​垃​圾袋​和​木箱，​掉出​更​多​可以​捡起​的​物品。
+简体中文: 使用：近身攻击，可以摧毁垃圾袋和木箱，掉出更多可以捡起的物品。
 
 
 ----
@@ -859,14 +859,14 @@ English: Use: A melee attack that destroys trash bags and crates, scattering ext
 
 English: Deathbot
 
-简体中文: 死亡机器​人
+简体中文: 死亡机器人
 
 
 `ITEM_DEATHBOT_DESC`
 
 English: Use: Spawn a Deathbot with a flamethrower.
 
-简体中文: 使用：​召唤​一​个​有​喷​火器​的​死亡​机器​人。
+简体中文: 使用：召唤一个有喷火器的死亡机器人。
 
 
 ----
@@ -874,14 +874,14 @@ English: Use: Spawn a Deathbot with a flamethrower.
 
 English: Death's Scythe
 
-简体中文: 死​神​镰刀
+简体中文: 死神镰刀
 
 
 `ITEM_DEATHSSCYTHE_DESC`
 
 English: Use: A spin attack. After using this, die at the end of your turn.
 
-简体中文: 使用：​旋转​攻击。​用完​之后，​会​在​你​的​回合​结束​时​死亡。
+简体中文: 使用：旋转攻击。用完之后，会在你的回合结束时死亡。
 
 
 ----
@@ -889,14 +889,14 @@ English: Use: A spin attack. After using this, die at the end of your turn.
 
 English: Demon Core
 
-简体中文: 恶魔​核心
+简体中文: 恶魔核心
 
 
 `ITEM_DEMONCORE_DESC`
 
 English: Start each battle with Poison 5. Inflict All Stats Down 2 on bosses and minibosses at the start of the battle.Use: A melee attack that causes a unit to die at the end of its next turn. Bosses fall asleep at the end of their next turn instead.
 
-简体中文: 每场​战斗​开始​时，​自带5​层【​中​毒】。​战斗​开始​时，​对头目​和​小头​目施​加【​所有​属性​-​2】。使用：​近身​攻击，​令​单位​在​它​下​个​回合​结束​时​死亡。​如果​目标​是​头目，​那么​改为​在​它​下​个​回合​结束​时入睡。
+简体中文: 每场战斗开始时，自带5层【中毒】。战斗开始时，对头目和小头目施加【所有属性-2】。使用：近身攻击，令单位在它下个回合结束时死亡。如果目标是头目，那么改为在它下个回合结束时入睡。
 
 
 ----
@@ -911,7 +911,7 @@ English: Dry Ice
 
 English: Use: An Ice Element melee attack that inflicts Slow.
 
-简体中文: 使用：​冰系近​身​攻击，​施加【迟​缓】。
+简体中文: 使用：冰系近身攻击，施加【迟缓】。
 
 
 ----
@@ -919,14 +919,14 @@ English: Use: An Ice Element melee attack that inflicts Slow.
 
 English: Energy Drink
 
-简体中文: 能量​饮料
+简体中文: 能量饮料
 
 
 `ITEM_ENERGYDRINK_DESC`
 
 English: Use: Gain +1 [img:dex] and +1 [img:spd].
 
-简体中文: 使用：​[img:dex]+​1，​[img:spd]+​1。
+简体中文: 使用：[img:dex]+1，[img:spd]+1。
 
 
 ----
@@ -934,14 +934,14 @@ English: Use: Gain +1 [img:dex] and +1 [img:spd].
 
 English: Ether Soaked Rag
 
-简体中文: 浸​了​乙醚​的​布
+简体中文: 浸了乙醚的布
 
 
 `ITEM_ETHERSOAKEDRAG_DESC`
 
 English: Use: Put an adjacent unit or yourself to sleep. That unit gets +5 Health Regen and +5 Mana Regen until it wakes up.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​令​你​自身​或​前后​左右​相邻​的​1个​单位​入睡。​这个​单位​在​醒来​之前，​生命​自然​恢复​+​5、​魔能​自然​恢复​+​5。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：令你自身或前后左右相邻的1个单位入睡。这个单位在醒来之前，生命自然恢复+5、魔能自然恢复+5。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -949,14 +949,14 @@ English: Use: Put an adjacent unit or yourself to sleep. That unit gets +5 Healt
 
 English: Extra Limb
 
-简体中文: 额​外​的​爪子
+简体中文: 额外的爪子
 
 
 `ITEM_EXTRALIMB_DESC`
 
 English: Use: An attack that copies your basic attack.
 
-简体中文: 使用：​发动​一​次​攻击，​效果​和​你​的​普通​攻击​相同。
+简体中文: 使用：发动一次攻击，效果和你的普通攻击相同。
 
 
 ----
@@ -964,14 +964,14 @@ English: Use: An attack that copies your basic attack.
 
 English: Fate
 
-简体中文: 命​运
+简体中文: 命运
 
 
 `ITEM_FATE_DESC`
 
 English: Use: Summon meteors that hit random tiles everywhere. These meteors have a chance to stun, spawn fires, or leave rocks behind.
 
-简体中文: 使用：​召唤​陨​石雨，​随机​到​处落下。​这些​陨石​有​一定​几率​【眩晕】​目标、​点燃​地面​或​留下​石头。
+简体中文: 使用：召唤陨石雨，随机到处落下。这些陨石有一定几率【眩晕】目标、点燃地面或留下石头。
 
 
 ----
@@ -979,14 +979,14 @@ English: Use: Summon meteors that hit random tiles everywhere. These meteors hav
 
 English: Feather Darts
 
-简体中文: 羽毛​飞镖
+简体中文: 羽毛飞镖
 
 
 `ITEM_FEATHERDARTS_DESC`
 
 English: Use: A ranged attack that can hit any unit in your line of sight.Can be used 3 times per turn.
 
-简体中文: 使用：​远程​攻击，​可以​命中​你​视线​之内​的​任一​单位。每​个​回合​可以​用​3次。
+简体中文: 使用：远程攻击，可以命中你视线之内的任一单位。每个回合可以用3次。
 
 
 ----
@@ -1001,7 +1001,7 @@ English: Feathered Wing
 
 English: Use: A wide wind attack with Knockback 3.
 
-简体中文: 使用：​大范围​风系​攻击，​击退​3格。
+简体中文: 使用：大范围风系攻击，击退3格。
 
 
 ----
@@ -1016,7 +1016,7 @@ English: Finger Bone
 
 English: Use: A straight ranged attack that inflicts Immobile 3.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​直线​远程​攻击，​施加3层【​移动​受限】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：直线远程攻击，施加3层【移动受限】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1024,14 +1024,14 @@ English: Use: A straight ranged attack that inflicts Immobile 3.[s:.7](Usable on
 
 English: Fire Flower
 
-简体中文: 火之​花
+简体中文: 火之花
 
 
 `ITEM_FIREFLOWER_DESC`
 
 English: Use: Shoot a fireball that inflicts Burn 2 in an area.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​发射​火球，​对​1片​区域施​加2层【灼​烧】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：发射火球，对1片区域施加2层【灼烧】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1039,14 +1039,14 @@ English: Use: Shoot a fireball that inflicts Burn 2 in an area.[s:.7](Usable onc
 
 English: Flower Mix
 
-简体中文: 混合​花​种
+简体中文: 混合花种
 
 
 `ITEM_FLOWERMIX_DESC`
 
 English: Use: Plant flowers in a large area. [s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​在​大片​区域​种​花。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：在大片区域种花。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1054,14 +1054,14 @@ English: Use: Plant flowers in a large area. [s:.7](Usable once per battle.)[/s]
 
 English: Frayed Wires
 
-简体中文: 裸露​电线
+简体中文: 裸露电线
 
 
 `ITEM_FREYEDWIRES_DESC`
 
 English: Use: An electric melee attack that can chain through adjacent units.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​电系​近身​攻击，​可以​在​前后​左右​相邻​的​单位​之间​连锁。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：电系近身攻击，可以在前后左右相邻的单位之间连锁。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1069,14 +1069,14 @@ English: Use: An electric melee attack that can chain through adjacent units.[s:
 
 English: Gambit's Dice
 
-简体中文: 博弈​的​骰子
+简体中文: 博弈的骰子
 
 
 `ITEM_GAMBITSDICE_DESC`
 
 English: Use: Throw a projectile that deals 1-6 damage at random.RELOAD: Cast a spell that costs exactly 6 mana.
 
-简体中文: 使用：​扔出​投​射物，​造成​1​到​6点​伤害，​数值​随机。冷​却​结束：​施放​一​个​刚好​耗费​6点​魔能​的​法术。
+简体中文: 使用：扔出投射物，造成1到6点伤害，数值随机。冷却结束：施放一个刚好耗费6点魔能的法术。
 
 
 ----
@@ -1091,7 +1091,7 @@ English: Garbage
 
 English: Use: A lobbed attack that inflicts Poison 1.
 
-简体中文: 使用：​抛射​攻击，​施加1​层【​中​毒】。
+简体中文: 使用：抛射攻击，施加1层【中毒】。
 
 
 ----
@@ -1099,14 +1099,14 @@ English: Use: A lobbed attack that inflicts Poison 1.
 
 English: Geode
 
-简体中文: 晶洞​石
+简体中文: 晶洞石
 
 
 `ITEM_GEODE_DESC`
 
 English: Use: A melee attack with a 5% chance to break when used.When it breaks, gain 15-30 coins.
 
-简体中文: 使用：​近身​攻击。​使用​时​有​5%​的​几率​损坏。损坏​时，​获得​15​到​30​块钱。
+简体中文: 使用：近身攻击。使用时有5%的几率损坏。损坏时，获得15到30块钱。
 
 
 ----
@@ -1121,7 +1121,7 @@ English: Girder
 
 English: Use: A melee attack with Knockback 10 and Chain Knockback.[s:.7](Usable once per battle.)[/s]Passive: +1 Brace while this weapon is usable.
 
-简体中文: 使用：​近身​攻击，​击​退10格，​可以​连​锁击退。[s:.7]​（每场​战斗​可以​用​1次）​[/s]被​动：​这个​武器​能​用​的​时候，​你​【招架】​+​1。
+简体中文: 使用：近身攻击，击退10格，可以连锁击退。[s:.7]（每场战斗可以用1次）[/s]被动：这个武器能用的时候，你【招架】+1。
 
 
 ----
@@ -1129,7 +1129,7 @@ English: Use: A melee attack with Knockback 10 and Chain Knockback.[s:.7](Usable
 
 English: Glowing Bone
 
-简体中文: 发光​的​骨头
+简体中文: 发光的骨头
 
 
 `ITEM_GLOWINGBONE_DESC`
@@ -1144,14 +1144,14 @@ English: - {str_aux_active_name} -{str_aux_active_desc}
 
 English: Gnarled Claw
 
-简体中文: 粗糙​的​爪子
+简体中文: 粗糙的爪子
 
 
 `ITEM_GNARLEDCLAW_DESC`
 
 English: Use: A melee attack.This weapon gains +1 damage and +1 use when it gets a kill.Damage resets at the end of the adventure.
 
-简体中文: 使用：​近身​攻击。这个​武器击杀​单位​时，​自身​伤害​+​1、​使用​次​数​+​1。冒险​结束​时，​伤害会​重置。
+简体中文: 使用：近身攻击。这个武器击杀单位时，自身伤害+1、使用次数+1。冒险结束时，伤害会重置。
 
 
 ----
@@ -1166,7 +1166,7 @@ English: Golden Pickaxe
 
 English: Use: A melee attack that ignores shield.If used on static or inanimate objects it destroys them and spawns a Coin.Spawn a coin on a random tile at the end of each turn.
 
-简体中文: 使用：​近身​攻击，​无视​护盾。如果​对​静止​或​没有​生命​的​物体​使用，​会​把​目标摧毁，​然后​生成​1​块钱。每​个​回合​结束​时，​随机​在​1个​方格​再​生成​1​块钱。
+简体中文: 使用：近身攻击，无视护盾。如果对静止或没有生命的物体使用，会把目标摧毁，然后生成1块钱。每个回合结束时，随机在1个方格再生成1块钱。
 
 
 ----
@@ -1181,7 +1181,7 @@ English: Grappling Hook
 
 English: Use: Pull yourself toward a unit or object.
 
-简体中文: 使用：​把​你​自己​拉向​1个​单位​或​物体。
+简体中文: 使用：把你自己拉向1个单位或物体。
 
 
 ----
@@ -1196,7 +1196,7 @@ English: Grenade
 
 English: Use: Throw a grenade that explodes and shreds 5 stacks of random buffs off of whatever it hits.
 
-简体中文: 使用：​扔1​枚​爆炸​的​手榴弹，​命中​的​目标会​被​随机​炸​掉5层​增益。
+简体中文: 使用：扔1枚爆炸的手榴弹，命中的目标会被随机炸掉5层增益。
 
 
 ----
@@ -1211,7 +1211,7 @@ English: Grip Trainer
 
 English: Use: Gain +1 [img:str].
 
-简体中文: 使用：​[img:str]+​1。
+简体中文: 使用：[img:str]+1。
 
 
 ----
@@ -1219,14 +1219,14 @@ English: Use: Gain +1 [img:str].
 
 English: Harpy's Claw
 
-简体中文: 鹰​身女​妖​爪子
+简体中文: 鹰身女妖爪子
 
 
 `ITEM_HARPYSCLAW_DESC`
 
 English: Use: A melee attack that inflicts Poison 1, Bleed 1, Confusion 1, Weakness 1, and Slow 1.
 
-简体中文: 使用：​近身​攻击，​施加1​层【​中​毒】、​1层​【出​血】、​1层【混​乱】、​1层​【虚​弱】、​1层​【迟​缓】。
+简体中文: 使用：近身攻击，施加1层【中毒】、1层【出血】、1层【混乱】、1层【虚弱】、1层【迟缓】。
 
 
 ----
@@ -1234,14 +1234,14 @@ English: Use: A melee attack that inflicts Poison 1, Bleed 1, Confusion 1, Weakn
 
 English: Heavy Mace
 
-简体中文: 重页​锤
+简体中文: 重页锤
 
 
 `ITEM_HEAVYMACE_DESC`
 
 English: Use: A melee attack with Knockback 2 that deals damage equal to your [img:str].Cleaves and deals double damage to units with [img:shield].
 
-简体中文: 使用：​近身​攻击，​击退​2格，​伤害​数值​等于​自身​的​[img:str]​。狠剁，​对​有​[img:shield]​的​单位​伤害​翻​倍。
+简体中文: 使用：近身攻击，击退2格，伤害数值等于自身的[img:str]。狠剁，对有[img:shield]的单位伤害翻倍。
 
 
 ----
@@ -1249,14 +1249,14 @@ English: Use: A melee attack with Knockback 2 that deals damage equal to your [i
 
 English: Hell Hook
 
-简体中文: 地​狱​钩子
+简体中文: 地狱钩子
 
 
 `ITEM_HELLHOOK_DESC`
 
 English: Use: Pull a unit toward you.
 
-简体中文: 使用：​把​1​个​单位​拉到​你​身边。
+简体中文: 使用：把1个单位拉到你身边。
 
 
 ----
@@ -1264,14 +1264,14 @@ English: Use: Pull a unit toward you.
 
 English: Hitler's Pistol
 
-简体中文: 希​特勒​的​手枪
+简体中文: 希特勒的手枪
 
 
 `ITEM_HITLERSPISTOL_DESC`
 
 English: Use: Fire a shot in a straight line.
 
-简体中文: 使用：​直线​射击。
+简体中文: 使用：直线射击。
 
 
 ----
@@ -1286,7 +1286,7 @@ English: Holy Grail
 
 English: Use: Heal an adjacent unit or yourself for 5 HP.
 
-简体中文: 使用：​为​你​自身​或​前后​左右​相邻​的​1个​单位​恢复​5点​生命。
+简体中文: 使用：为你自身或前后左右相邻的1个单位恢复5点生命。
 
 
 ----
@@ -1294,14 +1294,14 @@ English: Use: Heal an adjacent unit or yourself for 5 HP.
 
 English: Ice Cubes
 
-简体中文: 冰​块
+简体中文: 冰块
 
 
 `ITEM_ICECUBES_DESC`
 
 English: Use: A lobbed attack that Freezes units.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​抛射​攻击，​【冻​住】​单位。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：抛射攻击，【冻住】单位。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1309,14 +1309,14 @@ English: Use: A lobbed attack that Freezes units.[s:.7](Usable once per battle.)
 
 English: Arrow of Infinity
 
-简体中文: 无限​之​箭
+简体中文: 无限之箭
 
 
 `ITEM_INFINITYARROW_DESC`
 
 English: Use: Your next basic attack has +5 range, +100% Crit Chance, ignores shield and can't miss.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​你​下​一​次​普通​攻击​的​范围​+​5、​暴击​几率​+100%​、​无视​护盾、​不​会​落空。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：你下一次普通攻击的范围+5、暴击几率+100%、无视护盾、不会落空。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1324,7 +1324,7 @@ English: Use: Your next basic attack has +5 range, +100% Crit Chance, ignores sh
 
 English: Irradiated Object
 
-简体中文: 辐​射物体
+简体中文: 辐射物体
 
 
 `ITEM_IRRADIATEDOBJECT_DESC`
@@ -1339,7 +1339,7 @@ English: {str_aux_item_desc}
 
 English: Use: A melee attack that inflicts Bleed 1.{str_aux_item_desc}[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1层【出​血】。{str_aux_item_desc}[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【出血】。{str_aux_item_desc}[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1347,7 +1347,7 @@ English: Use: A melee attack that inflicts Bleed 1.{str_aux_item_desc}[s:.7](Usa
 
 English: Use: A melee attack that inflicts Bruise 1.{str_aux_item_desc}[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1层​【瘀​伤】。{str_aux_item_desc}[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【瘀伤】。{str_aux_item_desc}[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1355,7 +1355,7 @@ English: Use: A melee attack that inflicts Bruise 1.{str_aux_item_desc}[s:.7](Us
 
 English: Use: A melee attack that inflicts Burn 1.{str_aux_item_desc}[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1层【灼​烧】。{str_aux_item_desc}[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【灼烧】。{str_aux_item_desc}[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1363,7 +1363,7 @@ English: Use: A melee attack that inflicts Burn 1.{str_aux_item_desc}[s:.7](Usab
 
 English: Use: A melee attack that inflicts Charmed 1.{str_aux_item_desc}[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1层【洗​脑】。{str_aux_item_desc}[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【洗脑】。{str_aux_item_desc}[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1371,7 +1371,7 @@ English: Use: A melee attack that inflicts Charmed 1.{str_aux_item_desc}[s:.7](U
 
 English: Use: A melee attack that inflicts Confusion 1.{str_aux_item_desc}[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1层【混​乱】。{str_aux_item_desc}[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【混乱】。{str_aux_item_desc}[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1379,7 +1379,7 @@ English: Use: A melee attack that inflicts Confusion 1.{str_aux_item_desc}[s:.7]
 
 English: Use: A melee attack that inflicts Fear 1.{str_aux_item_desc}[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1层【害​怕】。{str_aux_item_desc}[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【害怕】。{str_aux_item_desc}[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1387,7 +1387,7 @@ English: Use: A melee attack that inflicts Fear 1.{str_aux_item_desc}[s:.7](Usab
 
 English: Use: A melee attack that inflicts Poison 1.{str_aux_item_desc}[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1​层【​中​毒】。{str_aux_item_desc}[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【中毒】。{str_aux_item_desc}[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1395,7 +1395,7 @@ English: Use: A melee attack that inflicts Poison 1.{str_aux_item_desc}[s:.7](Us
 
 English: Use: A melee attack that inflicts Sleep 1.{str_aux_item_desc}[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1层【睡​着​】。{str_aux_item_desc}[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【睡着】。{str_aux_item_desc}[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1403,7 +1403,7 @@ English: Use: A melee attack that inflicts Sleep 1.{str_aux_item_desc}[s:.7](Usa
 
 English: Use: A melee attack that inflicts Stun 1.{str_aux_item_desc}[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1层【眩​晕】。{str_aux_item_desc}[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【眩晕】。{str_aux_item_desc}[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1411,7 +1411,7 @@ English: Use: A melee attack that inflicts Stun 1.{str_aux_item_desc}[s:.7](Usab
 
 English: Use: A melee attack that inflicts Weakness 1.{str_aux_item_desc}[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加1层【虚​弱】。{str_aux_item_desc}[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加1层【虚弱】。{str_aux_item_desc}[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1426,7 +1426,7 @@ English: Jitte
 
 English: Use: A melee attack that deals damage equal to half your [img:str] rounded up, inflicts Weakness 1, and gives you +1 [img:str] and +1 HP on hit.
 
-简体中文: 使用：​近身​攻击，​造成​的​伤害​等于​自身​[img:str]​的​一​半​（向​上​取整），​施加1层【虚​弱】。​命中​时，​你​[img:str]+​1，​恢复​1点​生命。
+简体中文: 使用：近身攻击，造成的伤害等于自身[img:str]的一半（向上取整），施加1层【虚弱】。命中时，你[img:str]+1，恢复1点生命。
 
 
 ----
@@ -1434,14 +1434,14 @@ English: Use: A melee attack that deals damage equal to half your [img:str] roun
 
 English: Johnny's Stool
 
-简体中文: 强尼​的​凳子
+简体中文: 强尼的凳子
 
 
 `ITEM_JOHNNYSSTOOL_DESC`
 
 English: Use: A melee attack with Knockback 2.If you end your turn with a unused movement actions, heal 3 HP and gain 3 Charge.
 
-简体中文: 使用：​近身​攻击，​击退​2格。回合​结束​时，​如果​你​还​有​移动​行动​没有​使用，​那么​恢复​3点​生命，​同时​【蓄​能​】​+​3。
+简体中文: 使用：近身攻击，击退2格。回合结束时，如果你还有移动行动没有使用，那么恢复3点生命，同时【蓄能】+3。
 
 
 ----
@@ -1449,14 +1449,14 @@ English: Use: A melee attack with Knockback 2.If you end your turn with a unused
 
 English: The Kandarian
 
-简体中文: 坎达​里​安
+简体中文: 坎达里安
 
 
 `ITEM_KANDARIAN_DESC`
 
 English: Use: A melee attack that always crits and inflicts Bleed 10.
 
-简体中文: 使用：​近身​攻击，​一定​暴击，​同时​施​加10层​【出​血】。
+简体中文: 使用：近身攻击，一定暴击，同时施加10层【出血】。
 
 
 ----
@@ -1471,7 +1471,7 @@ English: Kebab
 
 English: Use: A melee attack with +1 reach that penetrates through units.
 
-简体中文: 使用：​近身​攻击，​近身​距​离​+​1，​可以​贯穿。
+简体中文: 使用：近身攻击，近身距离+1，可以贯穿。
 
 
 ----
@@ -1486,7 +1486,7 @@ English: Laced Needle
 
 English: Use: A melee attack that inflicts Poison 1.Can be used 3 times per turn.
 
-简体中文: 使用：​近身​攻击，​施加1​层【​中​毒】。每​个​回合​可以​用​3次。
+简体中文: 使用：近身攻击，施加1层【中毒】。每个回合可以用3次。
 
 
 ----
@@ -1501,7 +1501,7 @@ English: Lighter
 
 English: Use: Inflict Burn 1 on an adjacent unit.
 
-简体中文: 使用：​对​前​后​左右​相邻​的​1个​单位​施加1层【灼​烧】。
+简体中文: 使用：对前后左右相邻的1个单位施加1层【灼烧】。
 
 
 ----
@@ -1516,7 +1516,7 @@ English: Lil' Kitty
 
 English: Use: Spawn a Flea familiar.
 
-简体中文: 使用：​召唤​1​个​跳蚤​跟班。
+简体中文: 使用：召唤1个跳蚤跟班。
 
 
 ----
@@ -1524,14 +1524,14 @@ English: Use: Spawn a Flea familiar.
 
 English: Lil' Slugger
 
-简体中文: 小​棒子
+简体中文: 小棒子
 
 
 `ITEM_LILSLUGGER_DESC`
 
 English: Use: Knock back a unit 5 tiles.
 
-简体中文: 使用：​把​1​个​单位​击退​5格。
+简体中文: 使用：把1个单位击退5格。
 
 
 ----
@@ -1546,7 +1546,7 @@ English: Lip Filler
 
 English: Use: Gain +1 [img:cha] and 2 mana.
 
-简体中文: 使用：​[img:cha]+​1，​获得​2点​魔能。
+简体中文: 使用：[img:cha]+1，获得2点魔能。
 
 
 ----
@@ -1561,7 +1561,7 @@ English: Log
 
 English: Use: A wide attack that hits all units in an area.
 
-简体中文: 使用：​范围​攻击，​命​中​1片​区域​内​所有​单位。
+简体中文: 使用：范围攻击，命中1片区域内所有单位。
 
 
 ----
@@ -1576,7 +1576,7 @@ English: Mammoth Tusk
 
 English: Use: A melee attack that inflicts Bruise 2 and Confusion. Become Drowsy after use.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​施加【混乱】​和​2层​【瘀​伤】。​用完​之后​会​【昏​昏欲​睡】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，施加【混乱】和2层【瘀伤】。用完之后会【昏昏欲睡】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1591,7 +1591,7 @@ English: Manhole Cover
 
 English: Brace 2.Use: A ranged attack with Knockback 2 that passes through units and returns to you.
 
-简体中文: 2点【招​架】。使用：​远程​攻击，​击退​2格，​可以​穿过​单位，​会​回到​你​手上。
+简体中文: 2点【招架】。使用：远程攻击，击退2格，可以穿过单位，会回到你手上。
 
 
 ----
@@ -1606,7 +1606,7 @@ English: Meat Bomb
 
 English: Use: Throw a bomb that explodes.
 
-简体中文: 使用：​扔出​1​枚会​爆炸​的​炸弹。
+简体中文: 使用：扔出1枚会爆炸的炸弹。
 
 
 ----
@@ -1614,14 +1614,14 @@ English: Use: Throw a bomb that explodes.
 
 English: Meat Cleaver
 
-简体中文: 剁​肉刀
+简体中文: 剁肉刀
 
 
 `ITEM_MEATCLEAVER_DESC`
 
 English: Use: A melee attack with Cleave that deals damage equal to half the target's current HP.Bosses take 1/6th of their current HP in damage instead.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​带狠剁，​造成​的​伤害​等​于​目标​当​前​生命​的​一​半。头​目受到​的​伤害​改为​自身​当​前​生命​的​1/​6。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，带狠剁，造成的伤害等于目标当前生命的一半。头目受到的伤害改为自身当前生命的1/6。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1629,14 +1629,14 @@ English: Use: A melee attack with Cleave that deals damage equal to half the tar
 
 English: Meat Slugger
 
-简体中文: 肉​棒子
+简体中文: 肉棒子
 
 
 `ITEM_MEATSLUGGER_DESC`
 
 English: Use: A melee attack with Knockback 10 that inflicts Bruise.
 
-简体中文: 使用：​近身​攻击，​击​退10格，​同时​施​加【瘀​伤】。
+简体中文: 使用：近身攻击，击退10格，同时施加【瘀伤】。
 
 
 ----
@@ -1644,14 +1644,14 @@ English: Use: A melee attack with Knockback 10 that inflicts Bruise.
 
 English: Mega Alien Blaster
 
-简体中文: 超级​外星​爆能​枪
+简体中文: 超级外星爆能枪
 
 
 `ITEM_MEGAALIENBLASTER_DESC`
 
 English: Use: A laser attack. Gains +5 damage for the rest of the battle each time it's used.Take 5 damage when used.
 
-简体中文: 使用：​激光​攻击。​本场​战​斗​期间，​每​用​一​次，​它​就​伤害​+​5。使用​时，​受到​5点​伤害。
+简体中文: 使用：激光攻击。本场战斗期间，每用一次，它就伤害+5。使用时，受到5点伤害。
 
 
 ----
@@ -1659,14 +1659,14 @@ English: Use: A laser attack. Gains +5 damage for the rest of the battle each ti
 
 English: Melon Baller
 
-简体中文: 挖球​勺
+简体中文: 挖球勺
 
 
 `ITEM_MELONBALLER_DESC`
 
 English: Use: A melee attack that inflicts Blind 3 and gives you a random eye trinket if you don't have a trinket equipped.
 
-简体中文: 使用：​近身​攻击，​施加3层【瞎​眼】。​如果​你​没有​装备​小​玩意儿，​那么​随机​获得​一​个​眼球​小​玩意儿。
+简体中文: 使用：近身攻击，施加3层【瞎眼】。如果你没有装备小玩意儿，那么随机获得一个眼球小玩意儿。
 
 
 ----
@@ -1674,14 +1674,14 @@ English: Use: A melee attack that inflicts Blind 3 and gives you a random eye tr
 
 English: Mini Jetpack
 
-简体中文: 迷​你​喷气背​包
+简体中文: 迷你喷气背包
 
 
 `ITEM_MINIJETPACK_DESC`
 
 English: Use: Fly to a random tile within a target area. If you land on a unit, explode dealing 5 damage in an area (including to yourself).
 
-简体中文: 使用：​随机​飞​到​目标区​域内​的​一格。​如果​落​在​单位​身上，​那么​爆炸，​对​1片​区域​（包括​你​自己）​造成​5点​伤害。
+简体中文: 使用：随机飞到目标区域内的一格。如果落在单位身上，那么爆炸，对1片区域（包括你自己）造成5点伤害。
 
 
 ----
@@ -1689,14 +1689,14 @@ English: Use: Fly to a random tile within a target area. If you land on a unit, 
 
 English: Mini Nuke
 
-简体中文: 迷​你​核弹
+简体中文: 迷你核弹
 
 
 `ITEM_MININUKE_DESC`
 
 English: Use: Throw a mini nuke that makes a HUGE explosion that spawns toxic sludge.
 
-简体中文: 使用：​扔出​1​枚迷​你​核弹，​引发巨型​爆炸，​生成​有毒​的​淤泥。
+简体中文: 使用：扔出1枚迷你核弹，引发巨型爆炸，生成有毒的淤泥。
 
 
 ----
@@ -1704,14 +1704,14 @@ English: Use: Throw a mini nuke that makes a HUGE explosion that spawns toxic sl
 
 English: Mjolnir
 
-简体中文: 雷神​之​锤
+简体中文: 雷神之锤
 
 
 `ITEM_MJOLNIR_DESC`
 
 English: Use: A ranged attack that passes through units and returns to you after you throw it. At its apex, it deals electric damage.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​远程​攻击；​可以​穿过​单位，​投出​后​会​飞回​你​手​上。​飞到​最远​时​会​造成​电系​伤害。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：远程攻击；可以穿过单位，投出后会飞回你手上。飞到最远时会造成电系伤害。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1719,14 +1719,14 @@ English: Use: A ranged attack that passes through units and returns to you after
 
 English: Modded Hairspray
 
-简体中文: 改装​发胶
+简体中文: 改装发胶
 
 
 `ITEM_MODDEDHAIRSPRAY_DESC`
 
 English: Use: Deal fire damage in a cone.
 
-简体中文: 使用：​对​1片​扇形​区域​造成​火系​伤害。
+简体中文: 使用：对1片扇形区域造成火系伤害。
 
 
 ----
@@ -1742,7 +1742,7 @@ English: Modeling Clay
 
 English: Use: A lobbed attack.
 
-简体中文: 使用：​抛射​攻击。
+简体中文: 使用：抛射攻击。
 
 
 ----
@@ -1750,7 +1750,7 @@ English: Use: A lobbed attack.
 
 English: {str_aux_item_desc}[s:.7](This changes into a different weapon each time it's used.)[/s]
 
-简体中文: {str_aux_item_desc}[s:.7]​（每​次​用​完会​变成​其他​武器）​[/s]
+简体中文: {str_aux_item_desc}[s:.7]（每次用完会变成其他武器）[/s]
 
 
 ----
@@ -1765,7 +1765,7 @@ English: Molars
 
 English: Use: A low-damage lobbed attack.
 
-简体中文: 使用：​低​伤害​的​抛射​攻击。
+简体中文: 使用：低伤害的抛射攻击。
 
 
 ----
@@ -1773,14 +1773,14 @@ English: Use: A low-damage lobbed attack.
 
 English: Mom's Knife
 
-简体中文: 妈妈​的​菜刀
+简体中文: 妈妈的菜刀
 
 
 `ITEM_MOMSKNIFE_DESC`
 
 English: Use: Throw a penetrating projectile that returns to you.
 
-简体中文: 使用：​扔出​一​个​可以​贯穿​的​投射物，​会​飞回​你​手上。
+简体中文: 使用：扔出一个可以贯穿的投射物，会飞回你手上。
 
 
 ----
@@ -1788,14 +1788,14 @@ English: Use: Throw a penetrating projectile that returns to you.
 
 English: Mom's Toenail
 
-简体中文: 妈妈​的​脚趾​甲
+简体中文: 妈妈的脚趾甲
 
 
 `ITEM_MOMSTOENAIL_DESC`
 
 English: Use: A melee attack.
 
-简体中文: 使用：​近身​攻击。
+简体中文: 使用：近身攻击。
 
 
 ----
@@ -1803,14 +1803,14 @@ English: Use: A melee attack.
 
 English: Money Bag
 
-简体中文: 钱​袋
+简体中文: 钱袋
 
 
 `ITEM_MONEYBAG_HUGE_DESC`
 
 English: Becomes {aux} coins when you return home.Use: A melee attack.
 
-简体中文: 回​到​家​时，​会​变成​{aux}​块钱。使用：​近身​攻击。
+简体中文: 回到家时，会变成{aux}块钱。使用：近身攻击。
 
 
 ----
@@ -1818,14 +1818,14 @@ English: Becomes {aux} coins when you return home.Use: A melee attack.
 
 English: Money Bag
 
-简体中文: 钱​袋
+简体中文: 钱袋
 
 
 `ITEM_MONEYBAG_LARGE_DESC`
 
 English: Becomes {aux} coins when you return home.Use: A melee attack.
 
-简体中文: 回​到​家​时，​会​变成​{aux}​块钱。使用：​近身​攻击。
+简体中文: 回到家时，会变成{aux}块钱。使用：近身攻击。
 
 
 ----
@@ -1833,14 +1833,14 @@ English: Becomes {aux} coins when you return home.Use: A melee attack.
 
 English: Money Bag
 
-简体中文: 钱​袋
+简体中文: 钱袋
 
 
 `ITEM_MONEYBAG_MEDIUM_DESC`
 
 English: Becomes {aux} coins when you return home.Use: A melee attack.
 
-简体中文: 回​到​家​时，​会​变成​{aux}​块钱。使用：​近身​攻击。
+简体中文: 回到家时，会变成{aux}块钱。使用：近身攻击。
 
 
 ----
@@ -1848,14 +1848,14 @@ English: Becomes {aux} coins when you return home.Use: A melee attack.
 
 English: Money Bag
 
-简体中文: 钱​袋
+简体中文: 钱袋
 
 
 `ITEM_MONEYBAG_SMALL_DESC`
 
 English: Becomes {aux} coins when you return home.Use: A melee attack.
 
-简体中文: 回​到​家​时，​会​变成​{aux}​块钱。使用：​近身​攻击。
+简体中文: 回到家时，会变成{aux}块钱。使用：近身攻击。
 
 
 ----
@@ -1863,14 +1863,14 @@ English: Becomes {aux} coins when you return home.Use: A melee attack.
 
 English: Mysterious Bone
 
-简体中文: 神秘​的​骨头
+简体中文: 神秘的骨头
 
 
 `ITEM_MYSTERIOUSBONE_DESC`
 
 English: Use: A melee attack with a 25% chance to inflict Charm.
 
-简体中文: 使用：​近身​攻击，​有​25%​的​几率​施​加【洗脑】。
+简体中文: 使用：近身攻击，有25%的几率施加【洗脑】。
 
 
 ----
@@ -1878,14 +1878,14 @@ English: Use: A melee attack with a 25% chance to inflict Charm.
 
 English: Nail Board
 
-简体中文: 带钉​木板
+简体中文: 带钉木板
 
 
 `ITEM_NAILBOARD_DESC`
 
 English: Use: A wide melee attack.
 
-简体中文: 使用：​近身​范围​攻击。
+简体中文: 使用：近身范围攻击。
 
 
 ----
@@ -1900,7 +1900,7 @@ English: Nail Gun
 
 English: Use: Fire a shot in a straight line that inflicts +1 Thorns.
 
-简体中文: 使用：​直线​射击，​施加【尖刺】​+​1。
+简体中文: 使用：直线射击，施加【尖刺】+1。
 
 
 ----
@@ -1908,14 +1908,14 @@ English: Use: Fire a shot in a straight line that inflicts +1 Thorns.
 
 English: Necronomicon
 
-简体中文: 死灵​之​书
+简体中文: 死灵之书
 
 
 `ITEM_NECRONOMICON_DESC`
 
 English: Use: Unearth 5 zombies. These zombies have a 33% chance of having Madness.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​挖出​5​个​僵尸。​这些​僵尸​有​33%​的​几率​带【​癫​狂】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：挖出5个僵尸。这些僵尸有33%的几率带【癫狂】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1923,14 +1923,14 @@ English: Use: Unearth 5 zombies. These zombies have a 33% chance of having Madne
 
 English: Obsidian Chunk
 
-简体中文: 黑曜石​块
+简体中文: 黑曜石块
 
 
 `ITEM_OBSIDIANCHUNK_DESC`
 
 English: Use: A melee attack.This weapon gains +2 damage each time it's used.Damage resets at the end of the adventure.
 
-简体中文: 使用：​近身​攻击。这个​武器​每​用​一​次，​伤害​+​2。冒险​结束​时，​伤害​重置。
+简体中文: 使用：近身攻击。这个武器每用一次，伤害+2。冒险结束时，伤害重置。
 
 
 ----
@@ -1945,7 +1945,7 @@ English: Ocarina
 
 English: Use: Cast a random musical spell.
 
-简体中文: 使用：​随机施​放​1​个​音乐​法术。
+简体中文: 使用：随机施放1个音乐法术。
 
 
 ----
@@ -1953,14 +1953,14 @@ English: Use: Cast a random musical spell.
 
 English: Odd Remote
 
-简体中文: 奇怪​的​遥控器
+简体中文: 奇怪的遥控器
 
 
 `ITEM_ODDREMOTE_DESC`
 
 English: Use: Cast a random spell.
 
-简体中文: 使用：​随机施​放​1​个​法术。
+简体中文: 使用：随机施放1个法术。
 
 
 ----
@@ -1968,14 +1968,14 @@ English: Use: Cast a random spell.
 
 English: Old Extinguisher
 
-简体中文: 旧​灭火器
+简体中文: 旧灭火器
 
 
 `ITEM_OLDEXTINGUISHER_DESC`
 
 English: Use: Extinguishes fires in a cone with Knockback 5.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​扑灭​1片​扇形​区域​的​火焰，​击退​5格。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：扑灭1片扇形区域的火焰，击退5格。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1983,14 +1983,14 @@ English: Use: Extinguishes fires in a cone with Knockback 5.[s:.7](Usable once p
 
 English: Old Hose
 
-简体中文: 旧​龙头
+简体中文: 旧龙头
 
 
 `ITEM_OLDHOSE_DESC`
 
 English: Use: A water attack that hits an entire line with Knockback 1.
 
-简体中文: 使用：​水系​攻击，​命​中​一​整​条​直线，​击退​1格。
+简体中文: 使用：水系攻击，命中一整条直线，击退1格。
 
 
 ----
@@ -1998,14 +1998,14 @@ English: Use: A water attack that hits an entire line with Knockback 1.
 
 English: Pharaoh's Staff
 
-简体中文: 法​老权​杖
+简体中文: 法老权杖
 
 
 `ITEM_PHARAOHSTAFF_DESC`
 
 English: Use: Summon a swarm of charmed flies.When you destroy a corpse, restore this weapon's use.
 
-简体中文: 使用：​召唤​一​群​【洗​脑】​的​苍蝇。你​摧毁​尸体​时，​这个​武器​的​使用​次​数​恢复。
+简体中文: 使用：召唤一群【洗脑】的苍蝇。你摧毁尸体时，这个武器的使用次数恢复。
 
 
 ----
@@ -2020,7 +2020,7 @@ English: Pickaxe
 
 English: Use: A melee attack that ignores shield.If used on static or inanimate objects it destroys them and spawns a Rock. Restore 1 use when used this way.
 
-简体中文: 使用：​近身​攻击，​无视​护盾。如果​对​静止​或​没有​生命​的​物体​使用，​会​把​它​摧毁，​同时​生成​一​块​石头。​这​种​方式​使用​时，​使用​次​数会​恢复1。
+简体中文: 使用：近身攻击，无视护盾。如果对静止或没有生命的物体使用，会把它摧毁，同时生成一块石头。这种方式使用时，使用次数会恢复1。
 
 
 ----
@@ -2035,7 +2035,7 @@ English: Pinwheel
 
 English: Use: A melee wind attack with Knockback 1.Can be used 3 times per turn.
 
-简体中文: 使用：​近​身风系​攻击，​击退​1格。每​个​回合​可以​用​3次。
+简体中文: 使用：近身风系攻击，击退1格。每个回合可以用3次。
 
 
 ----
@@ -2050,7 +2050,7 @@ English: Pipe
 
 English: Use: A melee attack with a 10% chance to inflict Stun.
 
-简体中文: 使用：​近身​攻击，​有​10%​的​几率​施​加【眩​晕】。
+简体中文: 使用：近身攻击，有10%的几率施加【眩晕】。
 
 
 ----
@@ -2065,7 +2065,7 @@ English: Pliers
 
 English: Use: A melee attack that inflicts Weakness 3.
 
-简体中文: 使用：​近身​攻击，​施加3层【虚​弱】。
+简体中文: 使用：近身攻击，施加3层【虚弱】。
 
 
 ----
@@ -2073,14 +2073,14 @@ English: Use: A melee attack that inflicts Weakness 3.
 
 English: Pogo Stick
 
-简体中文: 跳​跳​杆
+简体中文: 跳跳杆
 
 
 `ITEM_POGOSTICK_DESC`
 
 English: Use: Jump to a tile and damage units you land on.
 
-简体中文: 使用：​跳到​1个​方格，​对​那个​方格​的​单位​造成​伤害。
+简体中文: 使用：跳到1个方格，对那个方格的单位造成伤害。
 
 
 ----
@@ -2095,7 +2095,7 @@ English: Les Toxin
 
 English: Use: A ranged attack that inflicts Poison 2.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​远程​攻击，​施加2层【​中​毒】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：远程攻击，施加2层【中毒】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2103,14 +2103,14 @@ English: Use: A ranged attack that inflicts Poison 2.[s:.7](Usable once per batt
 
 English: Polymorph Remote
 
-简体中文: 变形​遥控器
+简体中文: 变形遥控器
 
 
 `ITEM_POLYMORPHREMOTE_DESC`
 
 English: Use: Transform a non-boss enemy into another random enemy from the same chapter.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​把​非头​目敌​人​随机​变​成​同​一​章节​的​其他​敌人。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：把非头目敌人随机变成同一章节的其他敌人。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2125,7 +2125,7 @@ English: Pop Cap
 
 English: Use: A lobbed attack with Knockback 1.
 
-简体中文: 使用：​抛射​攻击，​击退​1格。
+简体中文: 使用：抛射攻击，击退1格。
 
 
 ----
@@ -2140,7 +2140,7 @@ English: Purple Mushroom
 
 English: Use: A ranged attack that inflicts Confusion 2.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​远程​攻击，​施加2层【混​乱】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：远程攻击，施加2层【混乱】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2148,14 +2148,14 @@ English: Use: A ranged attack that inflicts Confusion 2.[s:.7](Usable once per b
 
 English: Puzzle Box
 
-简体中文: 魔方​盒子
+简体中文: 魔方盒子
 
 
 `ITEM_PUZZLEBOX_DESC`
 
 English: Use: Shoot hooks in 8 directions that inflict Bleed 1 and pull units towards you.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​向​8​个​方向​射出​钩子，​施加1层【出​血】，​把​单位​拉到​自己​身边。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：向8个方向射出钩子，施加1层【出血】，把单位拉到自己身边。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2163,14 +2163,14 @@ English: Use: Shoot hooks in 8 directions that inflict Bleed 1 and pull units to
 
 English: Railroad Spikes
 
-简体中文: 铁​路道​钉
+简体中文: 铁路道钉
 
 
 `ITEM_RAILROADSPIKE_DESC`
 
 English: Use: A ranged attack.
 
-简体中文: 使用：​远程​攻击。
+简体中文: 使用：远程攻击。
 
 
 ----
@@ -2178,14 +2178,14 @@ English: Use: A ranged attack.
 
 English: Rainbow Remote
 
-简体中文: 彩虹​遥控器
+简体中文: 彩虹遥控器
 
 
 `ITEM_RAINBOWREMOTE_DESC`
 
 English: Use: Cast a targeted random spell.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​对​目标随​机施​放​1​个​法术。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：对目标随机施放1个法术。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2193,14 +2193,14 @@ English: Use: Cast a targeted random spell.[s:.7](Usable once per battle.)[/s]
 
 English: Rain Staff
 
-简体中文: 雨云​之​杖
+简体中文: 雨云之杖
 
 
 `ITEM_RAINSTAFF_DESC`
 
 English: Use: Spawn a large puddle of water anywhere.
 
-简体中文: 使用：​随便​生成​一​大​片​水洼。
+简体中文: 使用：随便生成一大片水洼。
 
 
 ----
@@ -2208,14 +2208,14 @@ English: Use: Spawn a large puddle of water anywhere.
 
 English: Rat Bomb
 
-简体中文: 老鼠​炸弹
+简体中文: 老鼠炸弹
 
 
 `ITEM_RATBOMB_DESC`
 
 English: Use: Toss a Bomb that explodes at the end of the round.
 
-简体中文: 使用：​扔出​1​枚​炸弹，​会​在​本轮​结束​时​爆炸。
+简体中文: 使用：扔出1枚炸弹，会在本轮结束时爆炸。
 
 
 ----
@@ -2230,7 +2230,7 @@ English: Red Mushroom
 
 English: Use: A ranged attack that inflicts Charm 3.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​远程​攻击，​施加3层【洗​脑】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：远程攻击，施加3层【洗脑】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2238,14 +2238,14 @@ English: Use: A ranged attack that inflicts Charm 3.[s:.7](Usable once per battl
 
 English: Revolver
 
-简体中文: 左​轮​手枪
+简体中文: 左轮手枪
 
 
 `ITEM_REVOLVER_DESC`
 
 English: Use: Fire a shot in a straight line that instakills units and deals 25 damage to bosses.
 
-简体中文: 使用：​直线​射击，​秒杀​普通​单位，​对头​目造成​25点​伤害。
+简体中文: 使用：直线射击，秒杀普通单位，对头目造成25点伤害。
 
 
 ----
@@ -2253,14 +2253,14 @@ English: Use: Fire a shot in a straight line that instakills units and deals 25 
 
 English: Robotic Arm
 
-简体中文: 机械​臂
+简体中文: 机械臂
 
 
 `ITEM_ROBOTICARM_DESC`
 
 English: Use: A melee attack with a chance to repeat. Gains 1 damage for the rest of the battle each time it's used. Refreshes when affected by Electric element.
 
-简体中文: 使用：​近身​攻击，​有​一定​几率​再次​攻击。​每​用​一​次，​它​在​本场​战​斗​期间​的​伤害​就​+​1。​受到​电元​素​影响​时​会​刷新。
+简体中文: 使用：近身攻击，有一定几率再次攻击。每用一次，它在本场战斗期间的伤害就+1。受到电元素影响时会刷新。
 
 
 ----
@@ -2268,14 +2268,14 @@ English: Use: A melee attack with a chance to repeat. Gains 1 damage for the res
 
 English: Rocket Launcher
 
-简体中文: 火箭​发射器
+简体中文: 火箭发射器
 
 
 `ITEM_ROCKETLAUNCHER_DESC`
 
 English: Use: Fire a rocket anywhere that explodes.
 
-简体中文: 使用：​可以​向场​上任​一​位​置​发射​1​枚会​爆炸​的​火箭弹。
+简体中文: 使用：可以向场上任一位置发射1枚会爆炸的火箭弹。
 
 
 ----
@@ -2290,7 +2290,7 @@ English: Rocks
 
 English: Use: A lobbed attack.
 
-简体中文: 使用：​抛射​攻击。
+简体中文: 使用：抛射攻击。
 
 
 ----
@@ -2298,14 +2298,14 @@ English: Use: A lobbed attack.
 
 English: Roll of Pennies
 
-简体中文: 一​卷​分币
+简体中文: 一卷分币
 
 
 `ITEM_ROLLOFPENNIES_DESC`
 
 English: Use: A weak melee attack that has a 50% chance to spawn a coin. 5% chance to break when used.Gain a lot of coins when it breaks.
 
-简体中文: 使用：​低​伤害​的​近身​攻击，​有50​%​的​几率​生​成​1​块钱。使用​时​有​5%​的​几率​损坏。损坏时​会​获得​大量​钱。
+简体中文: 使用：低伤害的近身攻击，有50%的几率生成1块钱。使用时有5%的几率损坏。损坏时会获得大量钱。
 
 
 ----
@@ -2313,14 +2313,14 @@ English: Use: A weak melee attack that has a 50% chance to spawn a coin. 5% chan
 
 English: Rubber Bat
 
-简体中文: 橡胶球​棒
+简体中文: 橡胶球棒
 
 
 `ITEM_RUBBERBAT_DESC`
 
 English: Use: A melee attack that inflicts Confusion 1 and turns the unit to the right.
 
-简体中文: 使用：​近身​攻击，​施加1层【混​乱】，​同时​令​目标向​右转。
+简体中文: 使用：近身攻击，施加1层【混乱】，同时令目标向右转。
 
 
 ----
@@ -2328,14 +2328,14 @@ English: Use: A melee attack that inflicts Confusion 1 and turns the unit to the
 
 English: Rubber Fist
 
-简体中文: 橡胶​拳头
+简体中文: 橡胶拳头
 
 
 `ITEM_RUBBERFIST_DESC`
 
 English: Use: A melee attack with Knockback 1 that inflicts Confusion.
 
-简体中文: 使用：​近身​攻击，​击退​1格，​同时​施​加【混​乱】。
+简体中文: 使用：近身攻击，击退1格，同时施加【混乱】。
 
 
 ----
@@ -2343,14 +2343,14 @@ English: Use: A melee attack with Knockback 1 that inflicts Confusion.
 
 English: Rusted Rod
 
-简体中文: 生锈​的​铁棒
+简体中文: 生锈的铁棒
 
 
 `ITEM_RUSTEDROD_DESC`
 
 English: Use: A melee attack with damage equal to uses.
 
-简体中文: 使用：​近身​攻击，​伤害​等于​使用​次​数。
+简体中文: 使用：近身攻击，伤害等于使用次数。
 
 
 ----
@@ -2358,14 +2358,14 @@ English: Use: A melee attack with damage equal to uses.
 
 English: Rusty Razor
 
-简体中文: 生锈​的​剃刀
+简体中文: 生锈的剃刀
 
 
 `ITEM_RUSTYRAZOR_DESC`
 
 English: Use: A melee attack that inflicts Poison 1 and Bleed 1.
 
-简体中文: 使用：​近身​攻击，​施加1​层【​中​毒】​和​1层​【出​血】。
+简体中文: 使用：近身攻击，施加1层【中毒】和1层【出血】。
 
 
 ----
@@ -2380,7 +2380,7 @@ English: Sawblades
 
 English: Use: Throw a blade in a straight line that inflicts Bleed 1 and passes through units.
 
-简体中文: 使用：​直线​扔出​一​个​锯片，​施加1层【出​血】，​可以​穿过​单位。
+简体中文: 使用：直线扔出一个锯片，施加1层【出血】，可以穿过单位。
 
 
 ----
@@ -2388,14 +2388,14 @@ English: Use: Throw a blade in a straight line that inflicts Bleed 1 and passes 
 
 English: Seed Bombs
 
-简体中文: 种子炸​弹
+简体中文: 种子炸弹
 
 
 `ITEM_SEEDBOMBS_DESC`
 
 English: Use: A lobbed projectile that spawns tall grass.
 
-简体中文: 使用：​抛射​投​射物，​生成​草丛。
+简体中文: 使用：抛射投射物，生成草丛。
 
 
 ----
@@ -2403,14 +2403,14 @@ English: Use: A lobbed projectile that spawns tall grass.
 
 English: Shard of Glass
 
-简体中文: 玻璃​碎片
+简体中文: 玻璃碎片
 
 
 `ITEM_SHARDOFGLASS_DESC`
 
 English: Use: A melee attack that inflicts Bleed.
 
-简体中文: 使用：​近身​攻击，​施加【​出​血】。
+简体中文: 使用：近身攻击，施加【出血】。
 
 
 ----
@@ -2418,14 +2418,14 @@ English: Use: A melee attack that inflicts Bleed.
 
 English: Sharp Straw
 
-简体中文: 尖​吸管
+简体中文: 尖吸管
 
 
 `ITEM_SHARPSTRAW_DESC`
 
 English: Use: A weak melee attack.If it kills a unit, heal 10 HP.
 
-简体中文: 使用：​低​伤害​的​近身​攻击。如果​击杀​了​单位，​恢复​10点​生命。
+简体中文: 使用：低伤害的近身攻击。如果击杀了单位，恢复10点生命。
 
 
 ----
@@ -2440,7 +2440,7 @@ English: Shoe Horn
 
 English: Use: Gain +2 [img:spd].
 
-简体中文: 使用：​[img:spd]+​2。
+简体中文: 使用：[img:spd]+2。
 
 
 ----
@@ -2455,7 +2455,7 @@ English: Shotgun
 
 English: Use: Fires 5 projectiles in a cone.
 
-简体中文: 使用：​向​1片​扇形​区域​发射5发​投​射物。
+简体中文: 使用：向1片扇形区域发射5发投射物。
 
 
 ----
@@ -2470,7 +2470,7 @@ English: Shovel
 
 English: Use: A melee attack that lobs a unit back 2 tiles and digs up a corpse.
 
-简体中文: 使用：​近身​攻击，​把​单位​向​后抛​2格，​同时​挖​出​1​具​尸体。
+简体中文: 使用：近身攻击，把单位向后抛2格，同时挖出1具尸体。
 
 
 ----
@@ -2478,14 +2478,14 @@ English: Use: A melee attack that lobs a unit back 2 tiles and digs up a corpse.
 
 English: Six Pack
 
-简体中文: 六​罐装
+简体中文: 六罐装
 
 
 `ITEM_SIXPACK_DESC`
 
 English: Use: A lobbed water attack that deals splash damage.
 
-简体中文: 使用：​水系​抛射​攻击，​造成​溅射​伤害。
+简体中文: 使用：水系抛射攻击，造成溅射伤害。
 
 
 ----
@@ -2493,14 +2493,14 @@ English: Use: A lobbed water attack that deals splash damage.
 
 English: Slag Might
 
-简体中文: 石​·​笋
+简体中文: 石·笋
 
 
 `ITEM_SLAGMIGHT_DESC`
 
 English: Use: A melee attack with Bruise 1 and Knockback 5.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​近身​攻击，​带1​层​【瘀​伤】，​击退​5格。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：近身攻击，带1层【瘀伤】，击退5格。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2515,7 +2515,7 @@ English: Slingshot
 
 English: Use: A ranged attack with a 33% chance to inflict Blind 2.
 
-简体中文: 使用：​远程​攻击，​有​33%​的​几率​施​加2层【瞎​眼】。
+简体中文: 使用：远程攻击，有33%的几率施加2层【瞎眼】。
 
 
 ----
@@ -2523,14 +2523,14 @@ English: Use: A ranged attack with a 33% chance to inflict Blind 2.
 
 English: Small Bomb
 
-简体中文: 小​炸弹
+简体中文: 小炸弹
 
 
 `ITEM_SMALLBOMB_DESC`
 
 English: Use: Throw a bomb that explodes.
 
-简体中文: 使用：​扔出​1​枚会​爆炸​的​炸弹。
+简体中文: 使用：扔出1枚会爆炸的炸弹。
 
 
 ----
@@ -2553,14 +2553,14 @@ English: - {str_aux_active_name} -{str_aux_active_desc}
 
 English: Sniper Rifle
 
-简体中文: 狙击​步枪
+简体中文: 狙击步枪
 
 
 `ITEM_SNIPERRIFLE_DESC`
 
 English: Use: Fire a shot that instakills units and deals 25 damage to bosses.
 
-简体中文: 使用：​开枪，​秒杀​普通​单位，​对头​目造成​25点​伤害。
+简体中文: 使用：开枪，秒杀普通单位，对头目造成25点伤害。
 
 
 ----
@@ -2575,7 +2575,7 @@ English: Soul Claw
 
 English: Use: A melee attack that deals damage equal to the number of uses this has left.When this weapon kills a unit, it gains +2 uses.
 
-简体中文: 使用：​近身​攻击，​伤害​等于​它​剩余​的​使用​次​数。这个​武器击杀​单位​时，​它​的​使用​次​数​+​2。
+简体中文: 使用：近身攻击，伤害等于它剩余的使用次数。这个武器击杀单位时，它的使用次数+2。
 
 
 ----
@@ -2583,14 +2583,14 @@ English: Use: A melee attack that deals damage equal to the number of uses this 
 
 English: Spear of Destiny
 
-简体中文: 命运之​矛
+简体中文: 命运之矛
 
 
 `ITEM_SPEAROFDESTINY_DESC`
 
 English: Use: A melee attack with +1 reach that penetrates through units.RELOAD: Collect a blessing pickup or get hit by a Holy Element spell.
 
-简体中文: 使用：​近身​攻击，​近身​距​离​+​1，​可以​贯穿。冷​却​结束：​捡起​一​个​祝福，​或​被​神圣系​法术​击​中。
+简体中文: 使用：近身攻击，近身距离+1，可以贯穿。冷却结束：捡起一个祝福，或被神圣系法术击中。
 
 
 ----
@@ -2605,7 +2605,7 @@ English: Spinnerets
 
 English: Use: A ranged attack that inflicts Webbed.
 
-简体中文: 使用：​远程​攻击，​施加【​网住】。
+简体中文: 使用：远程攻击，施加【网住】。
 
 
 ----
@@ -2613,14 +2613,14 @@ English: Use: A ranged attack that inflicts Webbed.
 
 English: Spitball
 
-简体中文: 口​水球
+简体中文: 口水球
 
 
 `ITEM_SPITBALL_DESC`
 
 English: Use: A ranged attack that inflicts Slow.
 
-简体中文: 使用：​远程​攻击，​施加【迟​缓】。
+简体中文: 使用：远程攻击，施加【迟缓】。
 
 
 ----
@@ -2635,7 +2635,7 @@ English: Spring Board
 
 English: Use: A melee attack that lobs a unit back 3 tiles.
 
-简体中文: 使用：​近身​攻击，​把​单位​向​后抛​3格。
+简体中文: 使用：近身攻击，把单位向后抛3格。
 
 
 ----
@@ -2643,14 +2643,14 @@ English: Use: A melee attack that lobs a unit back 3 tiles.
 
 English: Stacy 100
 
-简体中文: 史黛​西100
+简体中文: 史黛西100
 
 
 `ITEM_STACY100_DESC`
 
 English: Use: Spawn a Stacy.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​生成​1​个​史黛西。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：生成1个史黛西。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2665,7 +2665,7 @@ English: Staff of Flame
 
 English: Use: A fire attack that inflicts Burn 5.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​火系​攻击，​施加5层【灼​烧】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：火系攻击，施加5层【灼烧】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2680,7 +2680,7 @@ English: Steel Ball
 
 English: Use: Summon an invulnerable Fly familiar.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​召唤​1​个​无敌​的​苍蝇​跟班。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：召唤1个无敌的苍蝇跟班。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2688,14 +2688,14 @@ English: Use: Summon an invulnerable Fly familiar.[s:.7](Usable once per battle.
 
 English: Steven's Bag of Rocks
 
-简体中文: 史​蒂文​的​一​袋子​石头
+简体中文: 史蒂文的一袋子石头
 
 
 `ITEM_STEVENSBAGOFROCKS_DESC`
 
 English: Use: A melee attack with a chance to repeat that inflicts Bruise.
 
-简体中文: 使用：​近身​攻击，​有​一定​几率​再次​攻击，​同时​施​加【瘀​伤】。
+简体中文: 使用：近身攻击，有一定几率再次攻击，同时施加【瘀伤】。
 
 
 ----
@@ -2703,14 +2703,14 @@ English: Use: A melee attack with a chance to repeat that inflicts Bruise.
 
 English: Steven's Bottle
 
-简体中文: 史​蒂文​的​瓶子
+简体中文: 史蒂文的瓶子
 
 
 `ITEM_STEVENSBOTTLE_DESC`
 
 English: Use: A ranged attack that creates a Tar tile.
 
-简体中文: 使用：​远程​攻击，​生成​1​个​焦油​方格。
+简体中文: 使用：远程攻击，生成1个焦油方格。
 
 
 ----
@@ -2718,14 +2718,14 @@ English: Use: A ranged attack that creates a Tar tile.
 
 English: Steven's Gristle
 
-简体中文: 史​蒂文​的​软骨
+简体中文: 史蒂文的软骨
 
 
 `ITEM_STEVENSGRISTLE_DESC`
 
 English: Units don't leave corpses.Use: A melee attack.This weapon gains +1 damage and +1 use when it gets a kill.Damage resets at the end of the adventure.
 
-简体中文: 单位​不​会​留下​尸体。使用：​近身​攻击。这个​武器击杀​单位​时，​伤害​+​1、​使用​次​数​+​1。冒险​结束​时，​伤害​重置。
+简体中文: 单位不会留下尸体。使用：近身攻击。这个武器击杀单位时，伤害+1、使用次数+1。冒险结束时，伤害重置。
 
 
 ----
@@ -2733,14 +2733,14 @@ English: Units don't leave corpses.Use: A melee attack.This weapon gains +1 dama
 
 English: Steven's Shotgun
 
-简体中文: 史​蒂文​的​霰弹​枪
+简体中文: 史蒂文的霰弹枪
 
 
 `ITEM_STEVENSSHOTGUN_DESC`
 
 English: Use: Fires 5 projectiles in a cone. Using this recoils you 10 tiles backwards and Confuses you.
 
-简体中文: 使用：​向​1片​扇形​区域​发射5发​投​射物。​后​座力​会​令​你​后​退10​个​方格，​还​会​令​你​【混​乱】。
+简体中文: 使用：向1片扇形区域发射5发投射物。后座力会令你后退10个方格，还会令你【混乱】。
 
 
 ----
@@ -2755,7 +2755,7 @@ English: Steven
 
 English: Use: A melee attack. If this hits an allied cat, spawn a quarter-sized copy of them with 25% of their stats. The copy is AI controlled.RELOAD: An allied cat dies.
 
-简体中文: 使用：​近身​攻击。​如果​这个​命中​了​友方​的​猫，​那么​生成​它​四分之一​大小​的​复制体​（属性​是​它​的​25%​），​受​AI​控制。冷​却​结束：​友方​的​一​个​猫​死亡。
+简体中文: 使用：近身攻击。如果这个命中了友方的猫，那么生成它四分之一大小的复制体（属性是它的25%），受AI控制。冷却结束：友方的一个猫死亡。
 
 
 `ITEM_STEVENWEAPON2_NAME`
@@ -2769,7 +2769,7 @@ English: Steven
 
 English: Use: A lobbed attack that inflicts Petrify.RELOAD: Kill a rock.
 
-简体中文: 使用：​抛射​攻击，​施加【石化】。冷​却​结束：​击杀​一​块​石头。
+简体中文: 使用：抛射攻击，施加【石化】。冷却结束：击杀一块石头。
 
 
 ----
@@ -2784,7 +2784,7 @@ English: Stick
 
 English: Use: A melee attack with +1 reach.
 
-简体中文: 使用：​近身​攻击，​近身​距​离​+​1。
+简体中文: 使用：近身攻击，近身距离+1。
 
 
 ----
@@ -2792,14 +2792,14 @@ English: Use: A melee attack with +1 reach.
 
 English: Strong Magnet
 
-简体中文: 强磁​铁
+简体中文: 强磁铁
 
 
 `ITEM_STRONGMAGNET_DESC`
 
 English: Use: Pull a unit 2 tiles toward you.
 
-简体中文: 使用：​把​1​个​单位​朝​你​的​方向​拉2格。
+简体中文: 使用：把1个单位朝你的方向拉2格。
 
 
 ----
@@ -2807,14 +2807,14 @@ English: Use: Pull a unit 2 tiles toward you.
 
 English: Stun Gun
 
-简体中文: 电击​器
+简体中文: 电击器
 
 
 `ITEM_STUNGUN_DESC`
 
 English: Use: An electric melee attack with a 50% chance to inflict Stun.
 
-简体中文: 使用：​近身​电系​攻击，​有50​%​的​几率​施​加【眩​晕】。
+简体中文: 使用：近身电系攻击，有50%的几率施加【眩晕】。
 
 
 ----
@@ -2822,14 +2822,14 @@ English: Use: An electric melee attack with a 50% chance to inflict Stun.
 
 English: Zapper
 
-简体中文: 电击​枪
+简体中文: 电击枪
 
 
 `ITEM_TASER_DESC`
 
 English: Use: A ranged electric attack that inflicts Stun.
 
-简体中文: 使用：​远程​电系​攻击，​施加【眩​晕】。
+简体中文: 使用：远程电系攻击，施加【眩晕】。
 
 
 ----
@@ -2844,7 +2844,7 @@ English: Tesla Cannon
 
 English: Use: Fire a ranged electric shot that passes through units in a straight line with a 50% chance to Stun.
 
-简体中文: 使用：​发射​一道​远程​电击，​直线​穿​过​单位，​有​50%​的​几率​施​加【眩​晕】。
+简体中文: 使用：发射一道远程电击，直线穿过单位，有50%的几率施加【眩晕】。
 
 
 ----
@@ -2852,14 +2852,14 @@ English: Use: Fire a ranged electric shot that passes through units in a straigh
 
 English: Textbook
 
-简体中文: 教​科书
+简体中文: 教科书
 
 
 `ITEM_TEXTBOOK_DESC`
 
 English: Use: Gain +1 [img:int] for the rest of the battle.
 
-简体中文: 使用：​本场​战​斗​期间​[img:int]+​1。
+简体中文: 使用：本场战斗期间[img:int]+1。
 
 
 ----
@@ -2867,14 +2867,14 @@ English: Use: Gain +1 [img:int] for the rest of the battle.
 
 English: Tina's Larynx
 
-简体中文: 泰娜​的​喉咙
+简体中文: 泰娜的喉咙
 
 
 `ITEM_TINASLARYNX_DESC`
 
 English: Use: Inflict Fear on all enemies.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​对​所有​敌人​施​加【害​怕】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：对所有敌人施加【害怕】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2882,14 +2882,14 @@ English: Use: Inflict Fear on all enemies.[s:.7](Usable once per battle.)[/s]
 
 English: Toy Gun
 
-简体中文: 玩​具枪
+简体中文: 玩具枪
 
 
 `ITEM_TOYGUN_DESC`
 
 English: Use: A melee attack with Knockback 10 and Chain Knockback that inflicts Bruise.
 
-简体中文: 使用：​近身​攻击，​击​退10格，​可以​连​锁击退，​施加【瘀​伤】。
+简体中文: 使用：近身攻击，击退10格，可以连锁击退，施加【瘀伤】。
 
 
 ----
@@ -2897,14 +2897,14 @@ English: Use: A melee attack with Knockback 10 and Chain Knockback that inflicts
 
 English: Tractor Beam
 
-简体中文: 牵​引光​束
+简体中文: 牵引光束
 
 
 `ITEM_TRACTORBEAM_DESC`
 
 English: Use: Pull a unit within 3 tiles all the way towards you. Requires line of sight.
 
-简体中文: 使用：​把​3格​之内​的​1个​单位​拉到​自己​身边。​需要​它​在​你​的​视线内。
+简体中文: 使用：把3格之内的1个单位拉到自己身边。需要它在你的视线内。
 
 
 ----
@@ -2919,7 +2919,7 @@ English: Trash Can Lid
 
 English: Use: A melee attack with Knockback 1.
 
-简体中文: 使用：​近身​攻击，​击退​1格。
+简体中文: 使用：近身攻击，击退1格。
 
 
 ----
@@ -2927,14 +2927,14 @@ English: Use: A melee attack with Knockback 1.
 
 English: Trowel
 
-简体中文: 小​铲子
+简体中文: 小铲子
 
 
 `ITEM_TROWEL_DESC`
 
 English: Use: A melee attack with Knockback 1 that spawns a rock.
 
-简体中文: 使用：​近身​攻击，​击退​1格，​生成​1​块​石头。
+简体中文: 使用：近身攻击，击退1格，生成1块石头。
 
 
 ----
@@ -2942,14 +2942,14 @@ English: Use: A melee attack with Knockback 1 that spawns a rock.
 
 English: Staff of the Underworld
 
-简体中文: 冥界​法杖
+简体中文: 冥界法杖
 
 
 `ITEM_UNDERWORLDSTAFF_DESC`
 
 English: Use: A melee attack with Knockback 1.Passive: Start each battle with a Zombie Cat familiar.
 
-简体中文: 使用：​近身​攻击，​击退​1格。被​动：​每场​战斗​开始​时，​自带​1​个​僵尸​猫​跟班。
+简体中文: 使用：近身攻击，击退1格。被动：每场战斗开始时，自带1个僵尸猫跟班。
 
 
 ----
@@ -2964,7 +2964,7 @@ English: Uranium Rod
 
 English: Use: A melee attack that inflicts -1 [img:con], Poison 2 and Weakness 1.At the end of each battle, if you are downed, gain a random mutation.
 
-简体中文: 使用：​近身​攻击，​施加​[img:con]-​1、​2层​【​中​毒】​和​1层​【虚​弱】。每场​战斗​结束​时，​如果​你​倒地​了，​那么​随机​获得​1​项​突变。
+简体中文: 使用：近身攻击，施加[img:con]-1、2层【中毒】和1层【虚弱】。每场战斗结束时，如果你倒地了，那么随机获得1项突变。
 
 
 ----
@@ -2972,14 +2972,14 @@ English: Use: A melee attack that inflicts -1 [img:con], Poison 2 and Weakness 1
 
 English: USA Shield
 
-简体中文: 美队​盾牌
+简体中文: 美队盾牌
 
 
 `ITEM_USASHIELD_DESC`
 
 English: Use: A ranged attack that inflicts Stun.[s:.7](Usable once per battle.)[/s]Passive: +2 Brace while this weapon is usable.
 
-简体中文: 使用：​远程​攻击，​施加【眩​晕】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]被​动：​这个​武器​能​用​的​时候，​你​【招架】​+​2。
+简体中文: 使用：远程攻击，施加【眩晕】。[s:.7]（每场战斗可以用1次）[/s]被动：这个武器能用的时候，你【招架】+2。
 
 
 ----
@@ -2987,14 +2987,14 @@ English: Use: A ranged attack that inflicts Stun.[s:.7](Usable once per battle.)
 
 English: Submachine Gun
 
-简体中文: 冲锋​枪
+简体中文: 冲锋枪
 
 
 `ITEM_UZI_DESC`
 
 English: Use: Fire 5 shots in a straight line.
 
-简体中文: 使用：​直线​连​开​5枪。
+简体中文: 使用：直线连开5枪。
 
 
 ----
@@ -3002,14 +3002,14 @@ English: Use: Fire 5 shots in a straight line.
 
 English: Whetstone
 
-简体中文: 磨刀​石
+简体中文: 磨刀石
 
 
 `ITEM_WHETSTONE_DESC`
 
 English: Use: Gain +1 Damage for the rest of the battle.
 
-简体中文: 使用：​本场​战​斗​期间​伤害​+​1。
+简体中文: 使用：本场战斗期间伤害+1。
 
 
 ----
@@ -3017,14 +3017,14 @@ English: Use: Gain +1 Damage for the rest of the battle.
 
 English: Zodiac's Six Shooter
 
-简体中文: 黄道十二​宫​杀手​的​六发​左​轮
+简体中文: 黄道十二宫杀手的六发左轮
 
 
 `ITEM_ZODIACSSIXSHOOTER_DESC`
 
 English: Use: Fire a shot anywhere within your line of sight.Automatically use this whenever an enemy ends movement within your line of sight.Reloads at the end of each battle.
 
-简体中文: 使用：​向​你​视线之​内任​意​位​置​开枪。如果​敌人​停​在​你​的​视线​之​内，​自动​使用​这个​攻击。每场​战斗​结束​时冷​却​结束。
+简体中文: 使用：向你视线之内任意位置开枪。如果敌人停在你的视线之内，自动使用这个攻击。每场战斗结束时冷却结束。
 
 
 ----
@@ -3039,7 +3039,7 @@ English: The Pact
 
 English: Use: Permanently lose 1 [img:con] to gain +1 [img:str], +2 [img:dex] and +2 [img:spd] for the rest of the battle.
 
-简体中文: 使用：​永久失​去​1点​[img:con]​，​换来​本场​战​斗​期间​[img:str]+​1、​[img:dex]+​2、​[img:spd]+​2。
+简体中文: 使用：永久失去1点[img:con]，换来本场战斗期间[img:str]+1、[img:dex]+2、[img:spd]+2。
 
 
 ----
@@ -3054,4 +3054,4 @@ English: Probe
 
 English: Use: Inflict Charm 3. Can only hit from behind.
 
-简体中文: 使用：​施加3层【洗​脑】。​只​能​从​身后​命中。
+简体中文: 使用：施加3层【洗脑】。只能从身后命中。

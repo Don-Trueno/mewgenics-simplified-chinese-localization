@@ -11,7 +11,7 @@ English: Tom Tom
 
 English: It's slow, but has a wide melee attack.
 
-简体中文: 动​作​很​慢，​但是​近身​攻击​范围​大。
+简体中文: 动作很慢，但是近身攻击范围大。
 
 
 ----
@@ -26,7 +26,7 @@ English: Mangy
 
 English: Its ranged attack may inflict Poison.Spawns maggots when damaged.
 
-简体中文: 远程​攻击​可能​施​加【​中​毒】。受到​伤害时​会​产生蛆。
+简体中文: 远程攻击可能施加【中毒】。受到伤害时会产生蛆。
 
 
 ----
@@ -41,7 +41,7 @@ English: Kitten
 
 English: Runs away when damaged.
 
-简体中文: 受到​伤害时​会​逃跑。
+简体中文: 受到伤害时会逃跑。
 
 
 ----
@@ -56,7 +56,7 @@ English: Cat Caller
 
 English: Slows units.Counterattacks when hit.
 
-简体中文: 会​令​单位​【迟​缓】。被​命中​时会​反击。
+简体中文: 会令单位【迟缓】。被命中时会反击。
 
 
 ----
@@ -64,7 +64,7 @@ English: Slows units.Counterattacks when hit.
 
 English: Multicat
 
-简体中文: 多头​猫
+简体中文: 多头猫
 
 
 ----
@@ -72,14 +72,14 @@ English: Multicat
 
 English: Glass Spitter
 
-简体中文: 吐​玻璃​猫
+简体中文: 吐玻璃猫
 
 
 `ENEMY_GLASSSPITTER_DESC`
 
 English: Its ranged attack spawns glass and inflicts Bleed.
 
-简体中文: 远程​攻击​会​生成​玻璃，​同时​施​加【​出​血】。
+简体中文: 远程攻击会生成玻璃，同时施加【出血】。
 
 
 ----
@@ -94,7 +94,7 @@ English: Siren
 
 English: Calls its enemies towards it and heals its adjacent allies.
 
-简体中文: 会​把​敌人​叫到​自己​旁边，​而且​治疗​前​后​左右​相邻​的​友方。
+简体中文: 会把敌人叫到自己旁边，而且治疗前后左右相邻的友方。
 
 
 ----
@@ -109,7 +109,7 @@ English: Jekyll
 
 English: It will evolve in several turns.
 
-简体中文: 几​回​合​之后​会​进化。
+简体中文: 几回合之后会进化。
 
 
 ----
@@ -124,7 +124,7 @@ English: Hyde
 
 English: Its melee attack can hit multiple times!
 
-简体中文: 近​身​攻击​可能​命​中​多​次！
+简体中文: 近身攻击可能命中多次！
 
 
 ----
@@ -139,7 +139,7 @@ English: Spiked Cat
 
 English: Be careful of its Thorns!
 
-简体中文: 当心​它​的​刺！
+简体中文: 当心它的刺！
 
 
 ----
@@ -154,7 +154,7 @@ English: Popeye
 
 English: Has a dash attack with knockback.
 
-简体中文: 突进​攻击，​可以​击退。
+简体中文: 突进攻击，可以击退。
 
 
 ----
@@ -169,7 +169,7 @@ English: Gassy
 
 English: Its farts inflict Poison 3.Farts and projects itself forward when damaged.
 
-简体中文: 放屁​会​施​加3​层【​中​毒】。受到​伤害时​会​放屁，​把​自己​向​前​推进​几格。
+简体中文: 放屁会施加3层【中毒】。受到伤害时会放屁，把自己向前推进几格。
 
 
 ----
@@ -184,7 +184,7 @@ English: Sharky
 
 English: Its bite inflicts Bleed.Takes bonus turns for each bleeding unit.Focuses on bleeding units.
 
-简体中文: 会​施加【​出​血】。场​上​每​有​1​个​【出​血】​单位，​就​会​获得​奖励​回合。专门​攻击​【出​血】​的​单位。
+简体中文: 会施加【出血】。场上每有1个【出血】单位，就会获得奖励回合。专门攻击【出血】的单位。
 
 
 ----
@@ -199,7 +199,7 @@ English: Boomer
 
 English: Explodes when killed, damaging all nearby units.
 
-简体中文: 被​击杀时​会​爆炸，​伤害​附近​所有​单位。
+简体中文: 被击杀时会爆炸，伤害附近所有单位。
 
 
 ----
@@ -207,14 +207,14 @@ English: Explodes when killed, damaging all nearby units.
 
 English: Water Kitten
 
-简体中文: 水​小​猫
+简体中文: 水小猫
 
 
 `ENEMY_WATERKITTEN_DESC`
 
 English: Moves away when damaged.May be hiding in water...
 
-简体中文: 受到​伤害​时会​拉开​距离。有​可能​藏​在​水里​……
+简体中文: 受到伤害时会拉开距离。有可能藏在水里……
 
 
 ----
@@ -222,14 +222,14 @@ English: Moves away when damaged.May be hiding in water...
 
 English: Albino Tom Tom
 
-简体中文: 白化​浪浪
+简体中文: 白化浪浪
 
 
 `ENEMY_ALBINOTOMTOM_DESC`
 
 English: Its wide melee attacks have Knockback 2.
 
-简体中文: 近​身范围​攻击​可以​击退​2格。
+简体中文: 近身范围攻击可以击退2格。
 
 
 ----
@@ -237,14 +237,14 @@ English: Its wide melee attacks have Knockback 2.
 
 English: Spider Kitten
 
-简体中文: 蜘蛛​小猫
+简体中文: 蜘蛛小猫
 
 
 `ENEMY_SPIDERKITTEN_DESC`
 
 English: Will Web units, then drain their HP.Immune to Webs.
 
-简体中文: 会​网住​单位，​然后​吸取​生命。免​疫蛛网。
+简体中文: 会网住单位，然后吸取生命。免疫蛛网。
 
 
 ----
@@ -259,7 +259,7 @@ English: Spider Cat
 
 English: Its melee attack has Lifesteal.Will move away after it attacks.Immune to tile effects.
 
-简体中文: 近​身​攻击​带【​吸血】。攻击​后​会​拉开​距离。免​疫方格​效果。
+简体中文: 近身攻击带【吸血】。攻击后会拉开距离。免疫方格效果。
 
 
 ----
@@ -267,14 +267,14 @@ English: Its melee attack has Lifesteal.Will move away after it attacks.Immune t
 
 English: Toadie
 
-简体中文: 马屁​精
+简体中文: 马屁精
 
 
 `ENEMY_TOADIE_DESC`
 
 English: Disguises itself as inanimate objects.While disguised, ambushes enemies that walk past it, causing Fear.
 
-简体中文: 会​伪装成​没有​生命​的​物体。伪装​状态下，​会​埋​伏身边​经过​的​敌人，​造成​对​方【害​怕】。
+简体中文: 会伪装成没有生命的物体。伪装状态下，会埋伏身边经过的敌人，造成对方【害怕】。
 
 
 ----
@@ -289,7 +289,7 @@ English: Zombie Cat
 
 English: Eats corpses and becomes stronger!Taking damage weakens it and spawns poison food.Undead.
 
-简体中文: 会​吃​尸体​变​强！它​受到​伤害会​变弱，​同时​生成​有​毒​食物。亡灵。
+简体中文: 会吃尸体变强！它受到伤害会变弱，同时生成有毒食物。亡灵。
 
 
 ----
@@ -304,7 +304,7 @@ English: Skeleton Cat
 
 English: Comes back from the dead if its body isn't destroyed!Undead.
 
-简体中文: 只要​尸体​没有​摧毁，​就​会​起​死​回生！亡灵。
+简体中文: 只要尸体没有摧毁，就会起死回生！亡灵。
 
 
 ----
@@ -312,7 +312,7 @@ English: Comes back from the dead if its body isn't destroyed!Undead.
 
 English: Will come back from the dead next turn!Undead.
 
-简体中文: 下​个​回合​就​要​爬​起来​啦！亡灵。
+简体中文: 下个回合就要爬起来啦！亡灵。
 
 
 ----
@@ -320,14 +320,14 @@ English: Will come back from the dead next turn!Undead.
 
 English: Tall Skeleton Cat
 
-简体中文: 高​个子​骷髅猫
+简体中文: 高个子骷髅猫
 
 
 `ENEMY_TALLSKELETONCAT_DESC`
 
 English: Its ranged attack can also give [img:shield] to its allies.Will come back from the dead if its body isn't destroyed!Undead.
 
-简体中文: 远程​攻击​还​会​令​友​方​获得​[img:shield]​。只要​尸体​没​摧毁，​就​能​再​爬​起来！亡灵。
+简体中文: 远程攻击还会令友方获得[img:shield]。只要尸体没摧毁，就能再爬起来！亡灵。
 
 
 ----
@@ -335,7 +335,7 @@ English: Its ranged attack can also give [img:shield] to its allies.Will come ba
 
 English: Will come back from the dead next turn!Undead.
 
-简体中文: 下​个​回合​就​要​爬​起来​啦！亡灵。
+简体中文: 下个回合就要爬起来啦！亡灵。
 
 
 ----
@@ -350,7 +350,7 @@ English: Werecat
 
 English: Can use both its dash attack and its leap attack in the same turn.
 
-简体中文: 同​一​回合既​能​突进​也​能​跳扑​攻击。
+简体中文: 同一回合既能突进也能跳扑攻击。
 
 
 ----
@@ -358,14 +358,14 @@ English: Can use both its dash attack and its leap attack in the same turn.
 
 English: Golem
 
-简体中文: 魔​像
+简体中文: 魔像
 
 
 `ENEMY_GOLEM_DESC`
 
 English: Invulnerable. Dies when all of its allies are dead.
 
-简体中文: 无敌。​友方​全部​死亡​时，​才​会​死亡。
+简体中文: 无敌。友方全部死亡时，才会死亡。
 
 
 ----
@@ -380,7 +380,7 @@ English: Scorpion Cat
 
 English: Its melee attacks can Poison or Immobilize.
 
-简体中文: 近​身​攻击​能够​施​加【​中毒】​或​【移动​受限】。
+简体中文: 近身攻击能够施加【中毒】或【移动受限】。
 
 
 ----
@@ -388,14 +388,14 @@ English: Its melee attacks can Poison or Immobilize.
 
 English: Mummified Mangy
 
-简体中文: 木乃​伊大癞
+简体中文: 木乃伊大癞
 
 
 `ENEMY_MUMMIFIEDMANGY_DESC`
 
 English: Its ranged attack may inflict Poison.Spawns Maggots when damaged.Becomes a Carcass when killed.
 
-简体中文: 远程​攻击​可能​施​加【​中​毒】。受到​伤害时​会​产生蛆。被​击杀时​会​变成​尸骸。
+简体中文: 远程攻击可能施加【中毒】。受到伤害时会产生蛆。被击杀时会变成尸骸。
 
 
 ----
@@ -410,7 +410,7 @@ English: Bounty Hunter
 
 English: Can shoot anywhere within its line of sight. Prefers long shots.
 
-简体中文: 能​向​视线​之内​的​任​一​位​置​射击。​偏好​远​距离​射击。
+简体中文: 能向视线之内的任一位置射击。偏好远距离射击。
 
 
 ----
@@ -425,7 +425,7 @@ English: Horny Cat
 
 English: Its ranged attack inflicts Blind.
 
-简体中文: 远程​攻击​会​施​加【瞎​眼】。
+简体中文: 远程攻击会施加【瞎眼】。
 
 
 ----
@@ -433,14 +433,14 @@ English: Its ranged attack inflicts Blind.
 
 English: Infested Kitten
 
-简体中文: 生​虫​小猫
+简体中文: 生虫小猫
 
 
 `ENEMY_INFESTEDKITTEN_DESC`
 
 English: Its melee attack inflicts Possessed.Moves away when damaged.
 
-简体中文: 近​身​攻击​会​施​加【​上​身】。受到​伤害​时会​拉开​距离。
+简体中文: 近身攻击会施加【上身】。受到伤害时会拉开距离。
 
 
 ----
@@ -448,14 +448,14 @@ English: Its melee attack inflicts Possessed.Moves away when damaged.
 
 English: Rock Head
 
-简体中文: 石头​脑袋
+简体中文: 石头脑袋
 
 
 `ENEMY_ROCKHEAD_DESC`
 
 English: Has a spin attack and a dash attack with Trample.Blind.
 
-简体中文: 可以​旋转​攻击，​也​可以​横​冲直​撞突进​攻击。【瞎​眼】。
+简体中文: 可以旋转攻击，也可以横冲直撞突进攻击。【瞎眼】。
 
 
 ----
@@ -470,7 +470,7 @@ English: Headless
 
 English: Has a spin attack.Shoots a Poison shot when damaged.Blind.
 
-简体中文: 旋转​攻击。受到​伤害时​会​喷毒。【瞎​眼】。
+简体中文: 旋转攻击。受到伤害时会喷毒。【瞎眼】。
 
 
 ----
@@ -478,14 +478,14 @@ English: Has a spin attack.Shoots a Poison shot when damaged.Blind.
 
 English: Atomic Kitten
 
-简体中文: 原子​小猫
+简体中文: 原子小猫
 
 
 `ENEMY_ATOMICKITTEN_DESC`
 
 English: Emits a burst of radiation at the start of its turn.Teleports away when damaged.Explodes when killed.
 
-简体中文: 它​在​回合​开始​时，​会​突然​放出​一​波​辐射。受到​伤害时​会​传送​离开。被​击杀时​会​爆炸。
+简体中文: 它在回合开始时，会突然放出一波辐射。受到伤害时会传送离开。被击杀时会爆炸。
 
 
 ----
@@ -493,14 +493,14 @@ English: Emits a burst of radiation at the start of its turn.Teleports away when
 
 English: Robo-Cat
 
-简体中文: 机械​猫
+简体中文: 机械猫
 
 
 `ENEMY_ROBOCAT_DESC`
 
 English: Its wide melee attacks have Knockback 10.
 
-简体中文: 近​身范围​攻击，​击​退10格。
+简体中文: 近身范围攻击，击退10格。
 
 
 ----
@@ -508,14 +508,14 @@ English: Its wide melee attacks have Knockback 10.
 
 English: Cat Cultist
 
-简体中文: 邪​教猫
+简体中文: 邪教猫
 
 
 `ENEMY_CATCULTIST_DESC`
 
 English: Melee attacker. Increases the amount of times it can attack each turn whenever it takes damage.
 
-简体中文: 近​身​攻击​单位。​每​次​受到​伤害​时，​它​每​个​回合​的​攻击​次​数​都​会​增加。
+简体中文: 近身攻击单位。每次受到伤害时，它每个回合的攻击次数都会增加。
 
 
 ----
@@ -530,7 +530,7 @@ English: Chain Demon
 
 English: Will hook and pull units toward itself.Immune to fire.
 
-简体中文: 会​用​锁链​勾住​单位，​拉向​自己。免​疫火焰。
+简体中文: 会用锁链勾住单位，拉向自己。免疫火焰。
 
 
 ----
@@ -545,7 +545,7 @@ English: Belcher
 
 English: Its ranged attack inflicts Burn and creates a lava tile.Immune to fire.
 
-简体中文: 远程​攻击​会​施​加【灼​烧】，​同时​产生​岩浆​方格。免​疫火焰。
+简体中文: 远程攻击会施加【灼烧】，同时产生岩浆方格。免疫火焰。
 
 
 ----
@@ -560,7 +560,7 @@ English: Tumor Cat
 
 English: Will dash forward 10 tiles with Trample when damaged.Blind.
 
-简体中文: 受到​伤害时​会​向​前​横​冲直​撞突​进10格。【瞎​眼】。
+简体中文: 受到伤害时会向前横冲直撞突进10格。【瞎眼】。
 
 
 ----
@@ -575,7 +575,7 @@ English: Rover
 
 English: Has a chaining dash attack.
 
-简体中文: 有​连锁突进​攻击。
+简体中文: 有连锁突进攻击。
 
 
 ----
@@ -583,14 +583,14 @@ English: Has a chaining dash attack.
 
 English: Astronaut
 
-简体中文: 宇​航员
+简体中文: 宇航员
 
 
 `ENEMY_ASTRONAUT_DESC`
 
 English: Its melee attack has a high chance to inflict Stun.
 
-简体中文: 近​身​攻击​有​很​高​的​几率​施​加【眩​晕】。
+简体中文: 近身攻击有很高的几率施加【眩晕】。
 
 
 ----
@@ -598,14 +598,14 @@ English: Its melee attack has a high chance to inflict Stun.
 
 English: Dr. Cat
 
-简体中文: 猫​博士
+简体中文: 猫博士
 
 
 `ENEMY_DRCAT_DESC`
 
 English: Will randomly cast one of 6 spells.
 
-简体中文: 会​施放​6​种​法术，​每​次​随机施​放​1种。
+简体中文: 会施放6种法术，每次随机施放1种。
 
 
 ----
@@ -613,14 +613,14 @@ English: Will randomly cast one of 6 spells.
 
 English: Infested
 
-简体中文: 生​虫​猫
+简体中文: 生虫猫
 
 
 `ENEMY_INFESTED_DESC`
 
 English: Its ranged attack has a chance to break equipment and attach a parasite.Spawns a Gamete when killed.
 
-简体中文: 远程​攻击​有​一定​几率​损坏目标​装备，​同时​附上​寄​生体。被​击杀时​会​生成​配子。
+简体中文: 远程攻击有一定几率损坏目标装备，同时附上寄生体。被击杀时会生成配子。
 
 
 ----
@@ -635,7 +635,7 @@ English: Spun Cat
 
 English: Has a random class basic attack that inflicts a randomly assigned debuff.
 
-简体中文: 会​随机​使用​某​个​职业​的​普通​攻击，​同时​随机施​加1​个​减益。
+简体中文: 会随机使用某个职业的普通攻击，同时随机施加1个减益。
 
 
 ----
@@ -643,14 +643,14 @@ English: Has a random class basic attack that inflicts a randomly assigned debuf
 
 English: Stacy #{stacy_number}
 
-简体中文: {stacy_number}​号​史黛西
+简体中文: {stacy_number}号史黛西
 
 
 `ENEMY_STACYNO_DESC`
 
 English: Its melee attack inflicts Charm.Can heal and grant All Stats Up to its allies.
 
-简体中文: 近​身​攻击​会​施​加【洗脑】。能​治疗​友方，​同时​令​对​方​所有​属性​提升。
+简体中文: 近身攻击会施加【洗脑】。能治疗友方，同时令对方所有属性提升。
 
 
 ----
@@ -665,7 +665,7 @@ English: Raptor
 
 English: Its melee attack hits a random amount of times.Pack hunter.
 
-简体中文: 近​身​攻击，​命​中​次​数​随机。结群​狩猎。
+简体中文: 近身攻击，命中次数随机。结群狩猎。
 
 
 ----
@@ -673,14 +673,14 @@ English: Its melee attack hits a random amount of times.Pack hunter.
 
 English: Raptor Kitten
 
-简体中文: 迅猛​小猫
+简体中文: 迅猛小猫
 
 
 `ENEMY_RAPTORKITTEN_DESC`
 
 English: Its melee attack inflicts bleed. Moves far away after attacking.
 
-简体中文: 近​身​攻击​会​施加【​出​血】。​攻击​后​会​跑​到​远处。
+简体中文: 近身攻击会施加【出血】。攻击后会跑到远处。
 
 
 ----
@@ -695,7 +695,7 @@ English: Ankylosaurus
 
 English: Has a wide melee attack with Knockback 10 and a chance to inflict Stun.Does a spin attack when it takes damage.
 
-简体中文: 近​身范围​攻击，​击​退10格，​有​一定​几率​施​加【眩​晕】。受到​伤害时​会​旋转​攻击。
+简体中文: 近身范围攻击，击退10格，有一定几率施加【眩晕】。受到伤害时会旋转攻击。
 
 
 ----
@@ -703,14 +703,14 @@ English: Has a wide melee attack with Knockback 10 and a chance to inflict Stun.
 
 English: Maelestes
 
-简体中文: 蒙​美掠兽
+简体中文: 蒙美掠兽
 
 
 `ENEMY_MAELESTES_DESC`
 
 English: Steals equipment from cats.Collects pickups.
 
-简体中文: 会​偷猫​的​装备。会​捡起​物品。
+简体中文: 会偷猫的装备。会捡起物品。
 
 
 ----
@@ -725,7 +725,7 @@ English: Parasaurolophus
 
 English: Its attacks always crit against Wet units.Tries to toss units into water.
 
-简体中文: 攻击​潮湿​的​单位​一定​暴击。会​试图​把​单位​丢进​水里。
+简体中文: 攻击潮湿的单位一定暴击。会试图把单位丢进水里。
 
 
 ----
@@ -740,7 +740,7 @@ English: Yeti Cat
 
 English: Its ranged ice attack inflicts Slow and has a chance to inflict Freeze.Counter attacks melee attackers.
 
-简体中文: 远程​冰系​攻击​会​施​加【迟​缓】，​同时​有​一定​几率​【冻​住】。受到​近身​攻击​时会​反击。
+简体中文: 远程冰系攻击会施加【迟缓】，同时有一定几率【冻住】。受到近身攻击时会反击。
 
 
 ----
@@ -755,7 +755,7 @@ English: Sabertooth Cat
 
 English: Pounces on units.Does a double-hit melee attack that inflicts bleed at the start of its turn if any enemies are adjacent.Hates Cavemen!
 
-简体中文: 会​扑向​单位。如果​前​后​左右​相邻​的​方格​有​敌人，​那么​它​在​回合​开始​时，​会​进行​2段近​身​攻击，​施加【​出​血】。讨厌​穴居人！
+简体中文: 会扑向单位。如果前后左右相邻的方格有敌人，那么它在回合开始时，会进行2段近身攻击，施加【出血】。讨厌穴居人！
 
 
 ----
@@ -763,14 +763,14 @@ English: Pounces on units.Does a double-hit melee attack that inflicts bleed at 
 
 English: Sabertooth Kitten
 
-简体中文: 剑齿​小猫
+简体中文: 剑齿小猫
 
 
 `ENEMY_SABERTOOTHKITTEN_DESC`
 
 English: Has a multi hit melee attack that inflicts Bleed.Can heal its allies.Hates Cavemen!
 
-简体中文: 多​段近​身​攻击​会​施加【​出​血】。能​治疗​友方。讨厌​穴居人！
+简体中文: 多段近身攻击会施加【出血】。能治疗友方。讨厌穴居人！
 
 
 ----
@@ -785,7 +785,7 @@ English: Mammoth Kitten
 
 English: Its melee attack knocks units into the air.Bruises and knocks back adjacent units at the start of its turn.Trample.
 
-简体中文: 近​身​攻击会​把​单位​打飞。它​在​回合​开始​时，​会​对​前​后​左右​相邻​的​单位​施加【瘀伤】​并击退。横​冲​直撞。
+简体中文: 近身攻击会把单位打飞。它在回合开始时，会对前后左右相邻的单位施加【瘀伤】并击退。横冲直撞。
 
 
 ----
@@ -793,14 +793,14 @@ English: Its melee attack knocks units into the air.Bruises and knocks back adja
 
 English: Skinned
 
-简体中文: 没​皮
+简体中文: 没皮
 
 
 `ENEMY_SKINNED_DESC`
 
 English: Does 3 dash attacks in a row with Knockback.
 
-简体中文: 会​连续​3​次​突进​攻击，​可以​击退。
+简体中文: 会连续3次突进攻击，可以击退。
 
 
 ----
@@ -815,7 +815,7 @@ English: Stem Cat
 
 English: Melee attacker.Spawns a Clot when it takes damage.
 
-简体中文: 近​身​攻击​单位。受到​伤害时​会​生成​血块。
+简体中文: 近身攻击单位。受到伤害时会生成血块。
 
 
 ----
@@ -830,7 +830,7 @@ English: Katzebot
 
 English: Melee attacker. Focuses its lowest health enemy. Will Suplex others out of the way.
 
-简体中文: 近​身​攻击​单位。​专门​攻击​生命​最少​的​敌人。​会​把​其他​敌人​背摔​到​一边。
+简体中文: 近身攻击单位。专门攻击生命最少的敌人。会把其他敌人背摔到一边。
 
 
 ----
@@ -838,14 +838,14 @@ English: Melee attacker. Focuses its lowest health enemy. Will Suplex others out
 
 English: Übercat
 
-简体中文: 于​伯卡​特
+简体中文: 于伯卡特
 
 
 `ENEMY_FATCAT_DESC`
 
 English: Has a leap attack that does knockback in an area.Reflects Projectiles. Uncapped HP.
 
-简体中文: 跳扑​攻击​可以​击​退​1片​区域​的​目标。会​【​反弹】​投​射物。​生命​没有​上限。
+简体中文: 跳扑攻击可以击退1片区域的目标。会【反弹】投射物。生命没有上限。
 
 
 ----
@@ -860,7 +860,7 @@ English: Cancer Cat
 
 English: Its melee attack causes cats it hits to lose 1 [img:con] permanently and has a chance to give them cancer.Explodes after 3 turns.
 
-简体中文: 近​身​攻击命​中时​会​令​目标永久​[img:con]-​1，​同时​有​一定​几率​令​其​得​癌症。3​回合​之后​会​爆炸。
+简体中文: 近身攻击命中时会令目标永久[img:con]-1，同时有一定几率令其得癌症。3回合之后会爆炸。
 
 
 ----
@@ -875,7 +875,7 @@ English: The Collective
 
 English: Has a spin attack.Counterattacks when hit.Mimics the attacks and counters of all other cats in The Collective.
 
-简体中文: 旋转​攻击。被​命中​时会​反击。会​模仿集合体​其他​猫​的​攻击​和​反击。
+简体中文: 旋转攻击。被命中时会反击。会模仿集合体其他猫的攻击和反击。
 
 
 ----
@@ -890,7 +890,7 @@ English: Shade Cat
 
 English: Melee attacker. Teleports behind a random one of its enemies when damaged.Its backstabs cause Fear and always crit.
 
-简体中文: 近​身​攻击​单位。​受到​伤害时​会​随机​传送​到​1​个​敌人​身后。背刺​会​施​加【害​怕】​而且​一定​暴击。
+简体中文: 近身攻击单位。受到伤害时会随机传送到1个敌人身后。背刺会施加【害怕】而且一定暴击。
 
 
 ----
@@ -898,7 +898,7 @@ English: Melee attacker. Teleports behind a random one of its enemies when damag
 
 English: Poop Cat
 
-简体中文: 便​便​猫
+简体中文: 便便猫
 
 
 `ENEMY_POOPCAT_DESC`
@@ -920,7 +920,7 @@ English: Jack
 
 English: Protects his allies.
 
-简体中文: 会​保护​友方。
+简体中文: 会保护友方。
 
 
 ----
@@ -935,7 +935,7 @@ English: Chaos Stacy
 
 English: Its melee attack inflicts Scrambled.Reflects projectiles and knocks back units that contact.
 
-简体中文: 近​身​攻击​会​施加【乱七八​糟】。会​【​反弹】​投​射物，​也​会​击​退​跟​它​接触​的​单位。
+简体中文: 近身攻击会施加【乱七八糟】。会【反弹】投射物，也会击退跟它接触的单位。
 
 
 ----
@@ -943,14 +943,14 @@ English: Its melee attack inflicts Scrambled.Reflects projectiles and knocks bac
 
 English: Angelic Cat
 
-简体中文: 天​使​猫
+简体中文: 天使猫
 
 
 `ENEMY_ANGELICCAT_DESC`
 
 English: Has a Holy Wind area attack.Gains 1 [img:divineshield] at the end of its turn.Immune to Holy. Gains All Stats Up when struck with Holy Element.
 
-简体中文: 有​圣风​区域​攻击。它​在​回合​结束​时，​[img:divineshield]+​1。免​疫神圣​元素。​被​神圣​元​素命​中​时，​所有​属性​提升。
+简体中文: 有圣风区域攻击。它在回合结束时，[img:divineshield]+1。免疫神圣元素。被神圣元素命中时，所有属性提升。
 
 
 ----
@@ -965,4 +965,4 @@ English: Loan Shark
 
 English: Its bite inflicts Bleed.Takes bonus turns for each bleeding unit.Focuses on bleeding units.
 
-简体中文: 会​施加【​出​血】。场​上​每​有​1​个​【出​血】​单位，​就​会​获得​奖励​回合。专门​攻击​【出​血】​的​单位。
+简体中文: 会施加【出血】。场上每有1个【出血】单位，就会获得奖励回合。专门攻击【出血】的单位。

@@ -4,21 +4,21 @@
 
 English: v2.0
 
-简体中文: 2.0​版本
+简体中文: 2.0版本
 
 
 `PASSIVE_VERSIONTWO_DESC`
 
 English: Start with 1 Tech.Your Tech can't drop below 1.
 
-简体中文: 每场​战斗​开始​时，​自带​1点【​科技】。你​的​【科技​】​不​会​低于​1。
+简体中文: 每场战斗开始时，自带1点【科技】。你的【科技】不会低于1。
 
 
 `PASSIVE_VERSIONTWO2_DESC`
 
 English: Start with 1 Tech.Your Tech can't drop below 1.Your Tech isn't removed when you craft.
 
-简体中文: 每场​战斗​开始​时，​自带​1点【​科技】。你​的​【科技​】​不​会​低于​1。你​制作物品​不​耗费【​科技】。
+简体中文: 每场战斗开始时，自带1点【科技】。你的【科技】不会低于1。你制作物品不耗费【科技】。
 
 
 ----
@@ -26,21 +26,21 @@ English: Start with 1 Tech.Your Tech can't drop below 1.Your Tech isn't removed 
 
 English: Weapon Proficiency
 
-简体中文: 武器​精通
+简体中文: 武器精通
 
 
 `PASSIVE_WEAPONPROFICIENCY_DESC`
 
 English: Your weapon damage scales with your stats and counts as a basic attack.
 
-简体中文: 你​武器​的​伤害​会​随​你​的​属性​提高，​而且​算​作​普通​攻击。
+简体中文: 你武器的伤害会随你的属性提高，而且算作普通攻击。
 
 
 `PASSIVE_WEAPONPROFICIENCY2_DESC`
 
 English: Your weapon damage scales with your stats and counts as a basic attack.You can use your weapon an extra time each turn.
 
-简体中文: 你​武器​的​伤害​会​随​你​的​属性​提高，​而且​算​作​普通​攻击。你​的​武器​每​个​回合​可以​额​外​使用​1次。
+简体中文: 你武器的伤害会随你的属性提高，而且算作普通攻击。你的武器每个回合可以额外使用1次。
 
 
 ----
@@ -48,21 +48,21 @@ English: Your weapon damage scales with your stats and counts as a basic attack.
 
 English: Living Battery
 
-简体中文: 活体​电池
+简体中文: 活体电池
 
 
 `PASSIVE_LIVINGBATTERY_DESC`
 
 English: When an adjacent ally spends mana, gain that much mana.
 
-简体中文: 前​后​左右​相邻​的​友方​耗费​魔​能​时，​你​获得​等量​的​魔能。
+简体中文: 前后左右相邻的友方耗费魔能时，你获得等量的魔能。
 
 
 `PASSIVE_LIVINGBATTERY2_DESC`
 
 English: When an adjacent ally spends mana, gain that much mana. You have no mana cap.
 
-简体中文: 前​后​左右​相邻​的​友方​耗费​魔​能​时，​你​获得​等量​的​魔能。​你​的​魔能​没有​上限。
+简体中文: 前后左右相邻的友方耗费魔能时，你获得等量的魔能。你的魔能没有上限。
 
 
 ----
@@ -77,14 +77,14 @@ English: Fuzzy Feet
 
 English: When you end your movement, deal 1 Electric Damage to all adjacent units for each tile you moved.
 
-简体中文: 你​结束​移动​时，​对​前​后​左右​相邻​的​所有​单位​分别​造成​电系​伤害，​移动​了​几格，​就​造成​几​点​伤害。
+简体中文: 你结束移动时，对前后左右相邻的所有单位分别造成电系伤害，移动了几格，就造成几点伤害。
 
 
 `PASSIVE_FUZZYFEET2_DESC`
 
 English: When you end your movement, deal 1 Electric Damage to all adjacent units for each tile you moved. This damage has a chance to inflict Stun.
 
-简体中文: 你​结束​移动​时，​对​前​后​左右​相邻​的​所有​单位​分别​造成​电系​伤害，​移动​了​几格，​就​造成​几​点​伤害。​这个​伤害​有​一定​几率​造成​【眩​晕】。
+简体中文: 你结束移动时，对前后左右相邻的所有单位分别造成电系伤害，移动了几格，就造成几点伤害。这个伤害有一定几率造成【眩晕】。
 
 
 ----
@@ -92,21 +92,21 @@ English: When you end your movement, deal 1 Electric Damage to all adjacent unit
 
 English: Armor Specialist
 
-简体中文: 防护​专家
+简体中文: 防护专家
 
 
 `PASSIVE_ARMORSPECIALIST_DESC`
 
 English: Your equipment passive effects are doubled.
 
-简体中文: 你​的​装备​被动​效果​翻​倍。
+简体中文: 你的装备被动效果翻倍。
 
 
 `PASSIVE_ARMORSPECIALIST2_DESC`
 
 English: Your equipment passive and active effects are doubled.
 
-简体中文: 你​的​装备主、​被动​效果​翻​倍。
+简体中文: 你的装备主、被动效果翻倍。
 
 
 ----
@@ -114,21 +114,21 @@ English: Your equipment passive and active effects are doubled.
 
 English: EMP
 
-简体中文: 电磁​脉​冲
+简体中文: 电磁脉冲
 
 
 `PASSIVE_EMP_DESC`
 
 English: Your explosions are Electric element and deal +2 damage.Instead of knockback, explosions have a chance to inflict Stun.+2 Blast Resistance.
 
-简体中文: 你​的​爆炸​属于​电元​素，​而且​伤害​+​2。爆炸​不​再​击退，​而​是​有​一定​几率​施​加【眩​晕】。冲击​抗性​+​2。
+简体中文: 你的爆炸属于电元素，而且伤害+2。爆炸不再击退，而是有一定几率施加【眩晕】。冲击抗性+2。
 
 
 `PASSIVE_EMP2_DESC`
 
 English: Your explosions are Electric element and deal +4 damage.Instead of knockback, explosions have a chance to inflict Stun. Your explosions don't affect allies.+4 Blast Resistance.
 
-简体中文: 你​的​爆炸​属于​电元​素，​并且​伤害​+​4。爆炸​不​再​击退，​而​是​有​一定​几率​造成​【眩​晕】。​你​的​爆炸​不​会​影响​友方。冲击​抗性​+​4。
+简体中文: 你的爆炸属于电元素，并且伤害+4。爆炸不再击退，而是有一定几率造成【眩晕】。你的爆炸不会影响友方。冲击抗性+4。
 
 
 ----
@@ -136,21 +136,21 @@ English: Your explosions are Electric element and deal +4 damage.Instead of knoc
 
 English: Mr. Mega
 
-简体中文: 大爆弹​先生
+简体中文: 大爆弹先生
 
 
 `PASSIVE_MRMEGA_DESC`
 
 English: Your explosions are larger and deal +3 damage.+3 Blast Resistance.
 
-简体中文: 你​的​爆炸​范围​更​大，​伤害​+​3。冲击​抗性​+​3。
+简体中文: 你的爆炸范围更大，伤害+3。冲击抗性+3。
 
 
 `PASSIVE_MRMEGA2_DESC`
 
 English: Your explosions are larger and deal +6 damage.You have explosion immunity.
 
-简体中文: 你​的​爆炸​范围​更​大，​伤害​+​6。你​免​疫爆炸。
+简体中文: 你的爆炸范围更大，伤害+6。你免疫爆炸。
 
 
 ----
@@ -165,14 +165,14 @@ English: Escape Sequence
 
 English: When you take damage, explode and get launched to a random tile. This explosion doesn't damage you.
 
-简体中文: 你​受到​伤害时​会​爆炸，​然后​随机​飞​到​1个​方格。​这​次​爆炸​不​会​对​你​造成​伤害。
+简体中文: 你受到伤害时会爆炸，然后随机飞到1个方格。这次爆炸不会对你造成伤害。
 
 
 `PASSIVE_ESCAPESEQUENCE2_DESC`
 
 English: When you take damage, explode with a large blast radius and get launched to a random tile. This explosion doesn't damage you.
 
-简体中文: 你​受到​伤害时​会​造成​大​爆炸，​然后​随机​飞​到​1个​方格。​这​次​爆炸​不​会​对​你​造成​伤害。
+简体中文: 你受到伤害时会造成大爆炸，然后随机飞到1个方格。这次爆炸不会对你造成伤害。
 
 
 ----
@@ -180,21 +180,21 @@ English: When you take damage, explode with a large blast radius and get launche
 
 English: Item Proxy
 
-简体中文: 套​装代​打
+简体中文: 套装代打
 
 
 `PASSIVE_ITEMPROXY_DESC`
 
 English: You need one fewer piece of equipment to get set bonuses.
 
-简体中文: 你​触​发套​装加成​所​需​的​装备​数量​-​1。
+简体中文: 你触发套装加成所需的装备数量-1。
 
 
 `PASSIVE_ITEMPROXY2_DESC`
 
 English: You need two fewer pieces of equipment to get set bonuses.
 
-简体中文: 你​触​发套​装加成​所​需​的​装备​数量​-​2。
+简体中文: 你触发套装加成所需的装备数量-2。
 
 
 ----
@@ -209,14 +209,14 @@ English: Lightning Rod
 
 English: You have Electric immunity and are conductive.Electric damage you deal is increased by 1. Gain 1 Tech when you are hit with electric damage.
 
-简体中文: 你​免疫​电击，​但是​可以​导电。你​造成​的​电击​伤害​+​1。​你​被​电系​伤害命​中​时，​获得​1点【​科技】。
+简体中文: 你免疫电击，但是可以导电。你造成的电击伤害+1。你被电系伤害命中时，获得1点【科技】。
 
 
 `PASSIVE_LIGHTNINGROD2_DESC`
 
 English: You have Electric immunity and are conductive.Electric damage you deal is increased by 2. Gain 1 Tech and become Energized when you are hit with electric damage.
 
-简体中文: 你​免疫​电击，​但是​可以​导电。你​造成​的​电击​伤害​+​2。​你​被​电系​伤害命​中​时，​获得​1点【​科技】，​同时​【​活力​迸​发】。
+简体中文: 你免疫电击，但是可以导电。你造成的电击伤害+2。你被电系伤害命中时，获得1点【科技】，同时【活力迸发】。
 
 
 ----
@@ -224,21 +224,21 @@ English: You have Electric immunity and are conductive.Electric damage you deal 
 
 English: IT'S ALIVE!
 
-简体中文: 它​活​了！
+简体中文: 它活了！
 
 
 `PASSIVE_ITSALIVE_DESC`
 
 English: Hitting a body with electric damage revives it with 1 HP. The revived corpse is charmed and takes an extra turn, then dies.
 
-简体中文: 用​电系​伤害命​中​尸体​会​令​它​以​1点​生命​复活。​复活​的​尸体​会​被​【洗​脑】，​获得​1​个额​外​回合，​然后​死亡。
+简体中文: 用电系伤害命中尸体会令它以1点生命复活。复活的尸体会被【洗脑】，获得1个额外回合，然后死亡。
 
 
 `PASSIVE_ITSALIVE2_DESC`
 
 English: Hitting a body with electric damage revives it with 1 HP, +8 [img:spd], and +2 Damage. The revived corpse is charmed and takes an extra turn, then dies.
 
-简体中文: 用​电系​伤害命​中​尸体​会​令​它​以​1点​生命复活、​[img:spd]+​8、​伤害​+​2。​复活​的​尸体​会​被​【洗​脑】，​获得​1​个额​外​回合，​然后​死亡。
+简体中文: 用电系伤害命中尸体会令它以1点生命复活、[img:spd]+8、伤害+2。复活的尸体会被【洗脑】，获得1个额外回合，然后死亡。
 
 
 ----
@@ -246,21 +246,21 @@ English: Hitting a body with electric damage revives it with 1 HP, +8 [img:spd],
 
 English: Energizer
 
-简体中文: 蓄​能​器
+简体中文: 蓄能器
 
 
 `PASSIVE_ENERGIZER_DESC`
 
 English: When you cast a spell, your weapon gets +1 Damage.
 
-简体中文: 你​施放​法术​时，​你​武器​的​伤害​+​1。
+简体中文: 你施放法术时，你武器的伤害+1。
 
 
 `PASSIVE_ENERGIZER2_DESC`
 
 English: When you cast a spell, your weapon gets +1 Damage.Every third spell you cast, repair 1 use to your weapon.
 
-简体中文: 你​施放​法术​时，​你​武器​的​伤害​+​1。你​每​施​放​3​个​法术，​就​令​武器​的​使用​次​数​恢​复1。
+简体中文: 你施放法术时，你武器的伤害+1。你每施放3个法术，就令武器的使用次数恢复1。
 
 
 ----
@@ -268,21 +268,21 @@ English: When you cast a spell, your weapon gets +1 Damage.Every third spell you
 
 English: Reactive Armor
 
-简体中文: 反应装​甲
+简体中文: 反应装甲
 
 
 `PASSIVE_REACTIVEARMOR_DESC`
 
 English: When you take damage, craft a Tinkerer weapon or armor piece and equip it in an empty slot.
 
-简体中文: 你​受到​伤害​时，​制作​1件​工匠​武器​或​防具，​然后​装备​到​空​的​栏位。
+简体中文: 你受到伤害时，制作1件工匠武器或防具，然后装备到空的栏位。
 
 
 `PASSIVE_REACTIVEARMOR2_DESC`
 
 English: When you take damage, craft a Tinkerer weapon or armor piece and equip it in an empty slot and gain +1 [img:shield].
 
-简体中文: 你​受到​伤害​时，​制作​1件​工匠​武器​或​防具，​然后​装备​到​空​的​栏位，​同时​[img:shield]+​1。
+简体中文: 你受到伤害时，制作1件工匠武器或防具，然后装备到空的栏位，同时[img:shield]+1。
 
 
 ----
@@ -290,21 +290,21 @@ English: When you take damage, craft a Tinkerer weapon or armor piece and equip 
 
 English: Nanobots
 
-简体中文: 纳​米机器​人
+简体中文: 纳米机器人
 
 
 `PASSIVE_NANOBOTS_DESC`
 
 English: Gain +2 Diminishing Health Regeneration every time you take damage from an attack or spell.
 
-简体中文: 你​每​次​受到​攻击​或​法术​的​伤害​时，​获得​2层​递减​的​生命​自然​恢复。
+简体中文: 你每次受到攻击或法术的伤害时，获得2层递减的生命自然恢复。
 
 
 `PASSIVE_NANOBOTS2_DESC`
 
 English: Gain +2 Diminishing Health Regeneration every time you take damage from an attack or spell and +1 Diminishing Health Regeneration each time you take damage from any other source.
 
-简体中文: 你​每​次​受到​攻击​或​法术​的​伤害​时，​获得​2层​递减​的​生命​自然​恢复。​你​每​次​受到​其他​来源​的​伤害​时，​获得​1层​递减​的​生命​自然​恢复。
+简体中文: 你每次受到攻击或法术的伤害时，获得2层递减的生命自然恢复。你每次受到其他来源的伤害时，获得1层递减的生命自然恢复。
 
 
 ----
@@ -312,21 +312,21 @@ English: Gain +2 Diminishing Health Regeneration every time you take damage from
 
 English: Scrapper
 
-简体中文: 破烂​王
+简体中文: 破烂王
 
 
 `PASSIVE_SCRAPPER_DESC`
 
 English: Find an extra consumable item at the end of each battle.When you use up a consumable or trinket, equip a new consumable from your inventory if you have any.
 
-简体中文: 每场​战斗​结束​时，​额​外​获得​1​个​消​耗品。你​用​光1​个​消耗品​或​小玩意儿​时，​如果​背​包里​还​有​消​耗品，​就​自动​再​装备​1个。
+简体中文: 每场战斗结束时，额外获得1个消耗品。你用光1个消耗品或小玩意儿时，如果背包里还有消耗品，就自动再装备1个。
 
 
 `PASSIVE_SCRAPPER2_DESC`
 
 English: Find an extra item at the end of each battle.When you use up a consumable or trinket, equip a new consumable from your inventory if you have any.
 
-简体中文: 每场​战斗​结束​时，​额​外​获得​1件​物品。你​用​光1​个​消耗品​或​小玩意儿​时，​如果​背​包里​还​有​消​耗品，​就​自动​再​装备​1个。
+简体中文: 每场战斗结束时，额外获得1件物品。你用光1个消耗品或小玩意儿时，如果背包里还有消耗品，就自动再装备1个。
 
 
 ----
@@ -334,21 +334,21 @@ English: Find an extra item at the end of each battle.When you use up a consumab
 
 English: Demo Man
 
-简体中文: 爆破​手
+简体中文: 爆破手
 
 
 `PASSIVE_DEMOMAN_DESC`
 
 English: Always craft a bomb at Tech 1 or less.+2 Blast Resistance.
 
-简体中文: 【​科技​】​小于​等于​1时，​每​次​都​会​制作​炸弹。冲击​抗性​+​2。
+简体中文: 【科技】小于等于1时，每次都会制作炸弹。冲击抗性+2。
 
 
 `PASSIVE_DEMOMAN2_DESC`
 
 English: Always craft a bomb at Tech 1 or less. You can use your basic action an additional time on each of your turns.+3 Blast Resistance.
 
-简体中文: 【​科技​】​小于​等于​1时，​每​次​都​会​制作​炸弹。​你​每​个​回合​可以​额​外​使用​一​次​基础​行动。冲击​抗性​+​3。
+简体中文: 【科技】小于等于1时，每次都会制作炸弹。你每个回合可以额外使用一次基础行动。冲击抗性+3。
 
 
 ----
@@ -356,21 +356,21 @@ English: Always craft a bomb at Tech 1 or less. You can use your basic action an
 
 English: Duct Tape
 
-简体中文: 防水胶​带
+简体中文: 防水胶带
 
 
 `PASSIVE_DUCTTAPE_DESC`
 
 English: Items you craft stay with you between battles, but become cursed.
 
-简体中文: 战斗​结束​时，​你​制作​的​物品会​保留，​但​会​受到​诅咒。
+简体中文: 战斗结束时，你制作的物品会保留，但会受到诅咒。
 
 
 `PASSIVE_DUCTTAPE2_DESC`
 
 English: Items you craft stay with you between battles.
 
-简体中文: 战斗​结束​时，​你​制作​的​物品会​保留。
+简体中文: 战斗结束时，你制作的物品会保留。
 
 
 ----
@@ -385,14 +385,14 @@ English: Armored Plating
 
 English: Robots you spawn gain the stats and [img:shield] of your equipped armor.
 
-简体中文: 你​生成​的​机器​人​会​获得​属性​和​[img:shield]​，​和​你​所​装备​的​防具​相同。
+简体中文: 你生成的机器人会获得属性和[img:shield]，和你所装备的防具相同。
 
 
 `PASSIVE_ARMOREDPLATING2_DESC`
 
 English: Robots you spawn gain the stats, [img:shield] and passive effects of your equipped armor.
 
-简体中文: 你​生成​的​机器​人​会​获得​属性、​[img:shield]​和​被动​效果，​和​你​所​装备​的​防具​相同。
+简体中文: 你生成的机器人会获得属性、[img:shield]和被动效果，和你所装备的防具相同。
 
 
 ----
@@ -407,14 +407,14 @@ English: Booby Trap
 
 English: When an item you have equipped breaks, it explodes!
 
-简体中文: 你​装备​的​物品​损坏时​会​爆炸！
+简体中文: 你装备的物品损坏时会爆炸！
 
 
 `PASSIVE_BOOBYTRAP2_DESC`
 
 English: When an item you have equipped breaks, it explodes with bonus damage!
 
-简体中文: 你​装备​的​物品​损坏时​会​爆炸，​爆炸​伤害​增加！
+简体中文: 你装备的物品损坏时会爆炸，爆炸伤害增加！
 
 
 ----
@@ -422,21 +422,21 @@ English: When an item you have equipped breaks, it explodes with bonus damage!
 
 English: Robot Arms
 
-简体中文: 机械​臂
+简体中文: 机械臂
 
 
 `PASSIVE_ROBOTARMS_DESC`
 
 English: You can use your weapon an additional time each turn.
 
-简体中文: 你​的​武器​每​个​回合​可以​额​外​使用​1次。
+简体中文: 你的武器每个回合可以额外使用1次。
 
 
 `PASSIVE_ROBOTARMS2_DESC`
 
 English: You can use your weapon and trinket an additional time each turn.Whenever you equip a new item during battle it gains +1 use.
 
-简体中文: 你​的​武器​和​小玩意儿​每​个​回合​可以​额​外​使用​1次。战​斗​期间，​每​当​你​装备​1​个​新​物品，​它​的​使用​次​数​就​+​1。
+简体中文: 你的武器和小玩意儿每个回合可以额外使用1次。战斗期间，每当你装备1个新物品，它的使用次数就+1。
 
 
 ----
@@ -451,14 +451,14 @@ English: Conductor
 
 English: Electric damage you deal is increased by 2 for each piece of metal armor you have equipped.If you are wearing metal, your weapon deals electric damage.
 
-简体中文: 你​每​装备​了​1件​金属​防具，​你​造成​的​电击​伤害​就​+​2。如果​你​装备​了​金属​防具，​那么​你​的​武器​会​造成​电系​伤害。
+简体中文: 你每装备了1件金属防具，你造成的电击伤害就+2。如果你装备了金属防具，那么你的武器会造成电系伤害。
 
 
 `PASSIVE_CONDUCTOR2_DESC`
 
 English: Electric damage you deal is increased by 2 for each piece of metal armor you have equipped. You have +2 Mana Regeneration for each piece of metal armor.If you are wearing metal, your weapon deals electric damage.
 
-简体中文: 你​每​装备​了​1件​金属​防具，​你​造成​的​电击​伤害​就​+​2。​你​每​装备​了​1件​金属​防具，​魔能​自然​恢复​就​+​2。如果​你​装备​了​金属​防具，​那么​你​的​武器​会​造成​电系​伤害。
+简体中文: 你每装备了1件金属防具，你造成的电击伤害就+2。你每装备了1件金属防具，魔能自然恢复就+2。如果你装备了金属防具，那么你的武器会造成电系伤害。
 
 
 ----
@@ -466,21 +466,21 @@ English: Electric damage you deal is increased by 2 for each piece of metal armo
 
 English: Napalm
 
-简体中文: 凝固​汽油弹
+简体中文: 凝固汽油弹
 
 
 `PASSIVE_NAPALM_DESC`
 
 English: Your explosions inflict Burn 3 and light tiles on fire.+2 Blast Resistance.
 
-简体中文: 你​的​爆炸​会​施​加3层​灼烧，​同时​点燃​方格。冲击​抗性​+​2。
+简体中文: 你的爆炸会施加3层灼烧，同时点燃方格。冲击抗性+2。
 
 
 `PASSIVE_NAPALM2_DESC`
 
 English: Your explosions inflict Burn 6 and light tiles on fire.+3 Blast Resistance.
 
-简体中文: 你​的​爆炸​会​施​加6层​灼烧，​同时​点燃​方格。冲击​抗性​+​3。
+简体中文: 你的爆炸会施加6层灼烧，同时点燃方格。冲击抗性+3。
 
 
 ----
@@ -488,21 +488,21 @@ English: Your explosions inflict Burn 6 and light tiles on fire.+3 Blast Resista
 
 English: Ingenuity
 
-简体中文: 心​灵手巧
+简体中文: 心灵手巧
 
 
 `PASSIVE_INGENUITY_DESC`
 
 English: Pickups give you +1 Tech in addition to their other effects.
 
-简体中文: 捡起​的​物品除了​原本​的​效果，​还​会​令​你​【科技​】​+​1。
+简体中文: 捡起的物品除了原本的效果，还会令你【科技】+1。
 
 
 `PASSIVE_INGENUITY2_DESC`
 
 English: Pickups give you +1 Tech in addition to their other effects.10 extra pickups spawn at the start of each battle.
 
-简体中文: 捡起​的​物品除了​原本​的​效果，​还​会​令​你​【科技​】​+​1。每场​战斗​开始​时，​额​外生​成10件​可以​捡起​的​物品。
+简体中文: 捡起的物品除了原本的效果，还会令你【科技】+1。每场战斗开始时，额外生成10件可以捡起的物品。
 
 
 ----
@@ -517,7 +517,7 @@ English: Shrapnel
 
 English: When you break an item, gain +1 Thorns.
 
-简体中文: 你​有​物品​损坏​时，​【尖​刺】​+​1。
+简体中文: 你有物品损坏时，【尖刺】+1。
 
 
 ----
@@ -525,7 +525,7 @@ English: When you break an item, gain +1 Thorns.
 
 English: When you break an item, gain +2 Thorns and +3 [img:shield].
 
-简体中文: 你​有​物品​损坏​时，​【尖​刺】​+​2，​同时​[img:shield]+​3。
+简体中文: 你有物品损坏时，【尖刺】+2，同时[img:shield]+3。
 
 
 ----
@@ -540,11 +540,11 @@ English: Blacksmith
 
 English: If you have a weapon, your basic attack becomes Hone.
 
-简体中文: 如果​你​有​武器，​那么​你​的​普通​攻击​变成​【锤​炼】。
+简体中文: 如果你有武器，那么你的普通攻击变成【锤炼】。
 
 
 `PASSIVE_BLACKSMITH2_DESC`
 
 English: If you have a weapon, your basic attack becomes Hone+.
 
-简体中文: 如果​你​有​武器，​那么​你​的​普通​攻击​变成​【锤​炼​+​】。
+简体中文: 如果你有武器，那么你的普通攻击变成【锤炼+】。

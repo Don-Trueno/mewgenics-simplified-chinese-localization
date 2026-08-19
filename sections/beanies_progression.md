@@ -4,7 +4,7 @@
 
 English: [m:angry]Who let you back here!? Leave!
 
-简体中文: [m:angry]​谁​让​你​回来​的？！​出去！
+简体中文: [m:angry]谁让你回来的？！出去！
 
 
 ----
@@ -12,14 +12,14 @@ English: [m:angry]Who let you back here!? Leave!
 
 English: [m:veryangry]Where is your warrant!?
 
-简体中文: [m:veryangry]​你​的​搜查令​呢？！
+简体中文: [m:veryangry]你的搜查令呢？！
 
 
 `NPC_BEANIES_UNPROMPTED2_2`
 
 English: [m:default]Oh, it's you... [m:angry]GO AWAY!
 
-简体中文: [m:default]​哦，​是​你​……[m:angry]​出​去！
+简体中文: [m:default]哦，是你……[m:angry]出去！
 
 
 ----
@@ -27,21 +27,21 @@ English: [m:default]Oh, it's you... [m:angry]GO AWAY!
 
 English: [m:veryangry]I HAVE A GUN!
 
-简体中文: [m:veryangry]​我​有​枪！
+简体中文: [m:veryangry]我有枪！
 
 
 `NPC_BEANIES_UNPROMPTED3_2`
 
 English: [m:scared]Jesus, I thought you were a Nazi from the future...
 
-简体中文: [m:scared]​耶稣​啊，​还​以​为​你​是​未来​穿​越​过来​的​纳粹​……
+简体中文: [m:scared]耶稣啊，还以为你是未来穿越过来的纳粹……
 
 
 `NPC_BEANIES_UNPROMPTED3_3`
 
 English: [m:angry]Leave...
 
-简体中文: [m:angry]​出​去​……
+简体中文: [m:angry]出去……
 
 
 ----
@@ -49,7 +49,7 @@ English: [m:angry]Leave...
 
 English: [m:angry]If I wanted you here I would have called you... Go back home.
 
-简体中文: [m:angry]​我​要​是​想​让​你​过来，​会​跟​你​联系​……​回家​去。
+简体中文: [m:angry]我要是想让你过来，会跟你联系……回家去。
 
 
 ----
@@ -57,14 +57,14 @@ English: [m:angry]If I wanted you here I would have called you... Go back home.
 
 English: [m:veryangry]I TOLD YOU ALREADY I HAVE NO IDEA WHERE THOSE KIDS ARE!
 
-简体中文: [m:veryangry]​我​都​说​了，​我​不​知道​那些​小孩​在​哪儿！
+简体中文: [m:veryangry]我都说了，我不知道那些小孩在哪儿！
 
 
 `NPC_BEANIES_UNPROMPTED5_2`
 
 English: [m:questioning]Oh... it's you. Please leave.
 
-简体中文: [m:questioning]​哦​……​是​你。​麻烦​出去。
+简体中文: [m:questioning]哦……是你。麻烦出去。
 
 
 ----
@@ -72,21 +72,21 @@ English: [m:questioning]Oh... it's you. Please leave.
 
 English: [m:happy]Like what you see? ... [m:shocked]Hey you aren't the girl from the photo!?
 
-简体中文: [m:happy]​喜欢​这些​……​？​[m:shocked]​诶，​你​不​是​照片​里边​的​那个​女孩？！
+简体中文: [m:happy]喜欢这些……？[m:shocked]诶，你不是照片里边的那个女孩？！
 
 
 `NPC_BEANIES_UNPROMPTED6_2`
 
 English: [m:sad][s:.7]I knew it was too good to be true...[/s]
 
-简体中文: [m:sad][s:.7]​我​就​知道​没​这么​好​的​事​……[/s]
+简体中文: [m:sad][s:.7]我就知道没这么好的事……[/s]
 
 
 `NPC_BEANIES_UNPROMPTED6_3`
 
 English: [m:angry]Get out of my lab!
 
-简体中文: [m:angry]​给​我​出去！
+简体中文: [m:angry]给我出去！
 
 
 ----
@@ -94,7 +94,7 @@ English: [m:angry]Get out of my lab!
 
 English: Also...
 
-简体中文: 另外​……
+简体中文: 另外……
 
 
 ----
@@ -102,49 +102,49 @@ English: Also...
 
 English: [m:default]Hey, remember me?Dr. Beanies.
 
-简体中文: [m:default]​诶，​还​记得​我​吗？比尼斯​博士。
+简体中文: [m:default]诶，还记得我吗？比尼斯博士。
 
 
 `NPC_BEANIES_BEANIES_BEGIN_ACCEPTING_CATS_2`
 
 English: [m:questioning]The guy who brought you back to life and kick-started your cat hoarding career?
 
-简体中文: [m:questioning]​就​是​我​把​你​救活​了，​让​你​开启​了​囤猫​生涯，​记得​吗？
+简体中文: [m:questioning]就是我把你救活了，让你开启了囤猫生涯，记得吗？
 
 
 `NPC_BEANIES_BEANIES_BEGIN_ACCEPTING_CATS_3`
 
 English: [m:angry]The man who you owe your very existence to!? Remember!?
 
-简体中文: [m:angry]​你​能​存在，​都​是​多亏​了​我，​想​起来​没有？！
+简体中文: [m:angry]你能存在，都是多亏了我，想起来没有？！
 
 
 `NPC_BEANIES_BEANIES_BEGIN_ACCEPTING_CATS_4`
 
 English: [m:happy]Good, because it's time to pay the piper!See, I kinda need your help...
 
-简体中文: [m:happy]​那​就​好，​因为​该​来​报答​我​了！是​这样，​有​点​事情​需要​你​帮忙​……
+简体中文: [m:happy]那就好，因为该来报答我了！是这样，有点事情需要你帮忙……
 
 
 `NPC_BEANIES_BEANIES_BEGIN_ACCEPTING_CATS_5`
 
 English: [m:pondering]But I need some more science to get there...
 
-简体中文: [m:pondering]​不过，​我​首先​需要​更​多​科学​……
+简体中文: [m:pondering]不过，我首先需要更多科学……
 
 
 `NPC_BEANIES_BEANIES_BEGIN_ACCEPTING_CATS_6`
 
 English: [m:questioning]Were you aware that cats with disorders or mutations also contain ungodly amounts of science?
 
-简体中文: [m:questioning]​那些​有​毛病​或​突变​的​猫，​体内​的​科学​含量​也​是​大到​惊天​地​泣​鬼神，​你​知​不​知道？
+简体中文: [m:questioning]那些有毛病或突变的猫，体内的科学含量也是大到惊天地泣鬼神，你知不知道？
 
 
 `NPC_BEANIES_BEANIES_BEGIN_ACCEPTING_CATS_7`
 
 English: [m:happy]Well you are now!Send me a specimen like that and I may have a little "Side Quest" for ya...
 
-简体中文: [m:happy]​反正​现在​知道​了！送​一​个​那样​的​猫过​来，​我​说​不定​会​给​你​派​个​小小​的​“​支线​任务​”……
+简体中文: [m:happy]反正现在知道了！送一个那样的猫过来，我说不定会给你派个小小的“支线任务”……
 
 
 ----
@@ -152,28 +152,28 @@ English: [m:happy]Well you are now!Send me a specimen like that and I may have a
 
 English: [m:happy]Ok, check this out..While I was condensing that cat you sent into grease...I had this amazing idea!
 
-简体中文: [m:happy]​行，​我​跟​你​说​啊​……你​送来​的​那个​猫，​我​为了​浓缩成​油脂，​费​了​不少​工夫​……就​是​那个​时候，​我​想到​个​绝妙​的​点子！
+简体中文: [m:happy]行，我跟你说啊……你送来的那个猫，我为了浓缩成油脂，费了不少工夫……就是那个时候，我想到个绝妙的点子！
 
 
 `NPC_BEANIES_BEANIES_QUESTS_INTRO_2`
 
 English: [m:veryhappy]IT'S A NEW INVENTION!
 
-简体中文: [m:veryhappy]​是​个​全​新​的​发明！
+简体中文: [m:veryhappy]是个全新的发明！
 
 
 `NPC_BEANIES_BEANIES_QUESTS_INTRO_3`
 
 English: [m:mocking]And you are the perfect person to test it out!
 
-简体中文: [m:mocking]​你​呢，​正好​是​最​完美​的​测试​对​象！
+简体中文: [m:mocking]你呢，正好是最完美的测试对象！
 
 
 `NPC_BEANIES_BEANIES_QUESTS_INTRO_4`
 
 English: [m:default]Take a look...
 
-简体中文: [m:default]​来​看​看​……
+简体中文: [m:default]来看看……
 
 
 ----
@@ -181,21 +181,21 @@ English: [m:default]Take a look...
 
 English: [m:veryhappy]I'VE DONE IT AGAIN! A NEW INVENTION APPEARS!
 
-简体中文: [m:veryhappy]​我​又​成功​了！​全​新​发明​登场！
+简体中文: [m:veryhappy]我又成功了！全新发明登场！
 
 
 `NPC_BEANIES_BEANIES_QUESTS_REPEAT_2`
 
 English: [m:veryhappy]This one will seriously change the world and make me a billionaire!
 
-简体中文: [m:veryhappy]​这​一​个​真的​可以​改变​世界，​让​我​变成亿万​富翁！
+简体中文: [m:veryhappy]这一个真的可以改变世界，让我变成亿万富翁！
 
 
 `NPC_BEANIES_BEANIES_QUESTS_REPEAT_3`
 
 English: [m:happy]Now listen up!
 
-简体中文: [m:happy]​呐，​听好​了！
+简体中文: [m:happy]呐，听好了！
 
 
 ----
@@ -203,49 +203,49 @@ English: [m:happy]Now listen up!
 
 English: [m:happy]I call it,The [b]Persuasion Device![/b]
 
-简体中文: [m:happy]​我​给​它​起​了​个​名字，​叫​——[b]​说​服​装置！​[/b]
+简体中文: [m:happy]我给它起了个名字，叫——[b]说服装置！[/b]
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSUASIONDEVICE_2`
 
 English: [m:default]Simply smash something with it and that thing will believe you guys are best friends.
 
-简体中文: [m:default]​只要​把​它​往​谁​身上​狠狠​一​拍，​谁​就​会​觉得​自己​跟​你​是​最​好​的​朋友。
+简体中文: [m:default]只要把它往谁身上狠狠一拍，谁就会觉得自己跟你是最好的朋友。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSUASIONDEVICE_3`
 
 English: [m:scared]Do you remember it?...
 
-简体中文: [m:scared]​这个​你​还​有​印象​吗​……​？
+简体中文: [m:scared]这个你还有印象吗……？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSUASIONDEVICE_4`
 
 English: [m:happy]Good! ... [m:pondering]What was I saying?
 
-简体中文: [m:happy]​好​……​！​[m:pondering]​说​到​哪儿​了​来​着？
+简体中文: [m:happy]好……！[m:pondering]说到哪儿了来着？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSUASIONDEVICE_5`
 
 English: [m:default]Oh yeah, so take the Persuasion Device and fiddle with it on an adventure.
 
-简体中文: [m:default]​哦​对，​带上​这个​说服​装置，​出门​冒险​的​时候​试试。
+简体中文: [m:default]哦对，带上这个说服装置，出门冒险的时候试试。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSUASIONDEVICE_6`
 
 English: Finish {questdestination} and when you are done just report back and we can go from there.
 
-简体中文: 打通​{questdestination}​，​回来​汇报，​后面​的​事情​后​面​再​说。
+简体中文: 打通{questdestination}，回来汇报，后面的事情后面再说。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSUASIONDEVICE_7`
 
 English: [m:happy]Godspeed!
 
-简体中文: [m:happy]​一路​顺风！
+简体中文: [m:happy]一路顺风！
 
 
 ----
@@ -253,35 +253,35 @@ English: [m:happy]Godspeed!
 
 English: [m:veryhappy]The [b]Persuasion Device[/b] works! I'M A GENIUS!
 
-简体中文: [m:veryhappy][b]​说​服​装置​[/b]​有​效果！​我​是​大天​才！
+简体中文: [m:veryhappy][b]说服装置[/b]有效果！我是大天才！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PERSUASIONDEVICE_2`
 
 English: [m:default]I polished it up a bit and as a bonus you can keep it!
 
-简体中文: [m:default]​我​稍微给​它​升级​了​一下，​送​给​你​了！
+简体中文: [m:default]我稍微给它升级了一下，送给你了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PERSUASIONDEVICE_3`
 
 English: Oh also, here's {questreward} coins for your time.[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: 哦​对，​还​有​{questreward}​块钱，​给​你​的​辛苦费。​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: 哦对，还有{questreward}块钱，给你的辛苦费。[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PERSUASIONDEVICE_4`
 
 English: [m:happy]There is more where that came from, just keep entertaining my morally grey requests!
 
-简体中文: [m:happy]​以后​还​有​好​东西，​只要​继续​满足​我​这些​说不​清​是​对​是​错​的​要求​就​行！
+简体中文: [m:happy]以后还有好东西，只要继续满足我这些说不清是对是错的要求就行！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PERSUASIONDEVICE_5`
 
 English: [m:default]Send more cats!
 
-简体中文: [m:default]​继续​送猫来！
+简体中文: [m:default]继续送猫来！
 
 
 ----
@@ -289,49 +289,49 @@ English: [m:default]Send more cats!
 
 English: [m:angry]You lost the[b]Persuasion Device?![/b]
 
-简体中文: [m:angry]​你​把[b]​说​服​装置​[/b]​弄丢​了？！
+简体中文: [m:angry]你把[b]说服装置[/b]弄丢了？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSUASIONDEVICE_2`
 
 English: [m:veryangry]Do you have any idea how many skulls I had to crack to calibrate that thing!?
 
-简体中文: [m:veryangry]​知道​我​为了​校准​那个​玩意砸​了​多少​脑袋​吗？！
+简体中文: [m:veryangry]知道我为了校准那个玩意砸了多少脑袋吗？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSUASIONDEVICE_3`
 
 English: [m:angry]I got a damn UCL tear from all that manual bashing...
 
-简体中文: [m:angry]​我​用​手​一​个​一​个​砸​的，​特么​尺侧​副韧带​都​撕裂​了​……
+简体中文: [m:angry]我用手一个一个砸的，特么尺侧副韧带都撕裂了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSUASIONDEVICE_4`
 
 English: [m:veryangry]Do you have any clue how long those take to heal!!?
 
-简体中文: [m:veryangry]​知道​这​地方​要​多长​时间​才​能​恢复​吗？！！
+简体中文: [m:veryangry]知道这地方要多长时间才能恢复吗？！！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSUASIONDEVICE_5`
 
 English: [m:angry][s:.7]I should have known someone like you would just screw it up...[/s]
 
-简体中文: [m:angry][s:.7]​我​就​该​预料​到，​你​这样​的​人​肯定​会​出​岔子​……[/s]
+简体中文: [m:angry][s:.7]我就该预料到，你这样的人肯定会出岔子……[/s]
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSUASIONDEVICE_6`
 
 English: [m:sad]But I'll be honest, I've burnt all my bridges, you are my only hope.
 
-简体中文: [m:sad]​不过，​跟​你​说​实话，​我​已经​没​退路​了，​你​是​我​唯一​的​希望。
+简体中文: [m:sad]不过，跟你说实话，我已经没退路了，你是我唯一的希望。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSUASIONDEVICE_7`
 
 English: [m:sad]Send me more cats and I will try something else I guess...
 
-简体中文: [m:sad]​继续​给​我​送​猫来，​我​再​琢磨琢​磨别​的​……
+简体中文: [m:sad]继续给我送猫来，我再琢磨琢磨别的……
 
 
 ----
@@ -339,63 +339,63 @@ English: [m:sad]Send me more cats and I will try something else I guess...
 
 English: [m:veryhappy]I'VE DONE IT AGAIN!
 
-简体中文: [m:veryhappy]​我​又​成功​了！
+简体中文: [m:veryhappy]我又成功了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MAGICMIRROR_2`
 
 English: BEST INVENTION EVER!!
 
-简体中文: 有​史​以来​最​好​的​发明！！
+简体中文: 有史以来最好的发明！！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MAGICMIRROR_3`
 
 English: [m:questioning]So you know that thing where if you break a mirror your family dies or whatever?
 
-简体中文: [m:questioning]​打碎​了​镜子，​家里人​会​倒霉、​没命​什么​的，​知道​这个​说法​吗？
+简体中文: [m:questioning]打碎了镜子，家里人会倒霉、没命什么的，知道这个说法吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MAGICMIRROR_4`
 
 English: [m:happy]Its like that but with more science! I call it the MAGIC MIRROR!
 
-简体中文: [m:happy]​我​这​发明​跟​那个​差不​多，​但​科学​含量​更​高！​我​给​它​起​了​个​名字，​叫​“​魔镜​”​！
+简体中文: [m:happy]我这发明跟那个差不多，但科学含量更高！我给它起了个名字，叫“魔镜”！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MAGICMIRROR_5`
 
 English: You wear it on your face and it just makes your life hell!
 
-简体中文: 戴​在​脸上，​就​能​让​你​过​得​生​不​如​死！
+简体中文: 戴在脸上，就能让你过得生不如死！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MAGICMIRROR_6`
 
 English: [m:default]Pretty cool, huh?
 
-简体中文: [m:default]​是​不​是​很​厉害？
+简体中文: [m:default]是不是很厉害？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MAGICMIRROR_7`
 
 English: So just pop it on a cat and then have them finish {questdestination}.
 
-简体中文: 找​个​猫戴​上​这个，​然后​让​猫​打通​{questdestination}​。
+简体中文: 找个猫戴上这个，然后让猫打通{questdestination}。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MAGICMIRROR_8`
 
 English: [m:whispering][s:.7]Like that will ever happen...[/s]
 
-简体中文: [m:whispering][s:.7]​反正​也​不​可能​完成​……[/s]
+简体中文: [m:whispering][s:.7]反正也不可能完成……[/s]
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MAGICMIRROR_9`
 
 English: [m:happy]Have fun!
 
-简体中文: [m:happy]​祝​你​玩得​开心！
+简体中文: [m:happy]祝你玩得开心！
 
 
 ----
@@ -403,42 +403,42 @@ English: [m:happy]Have fun!
 
 English: [m:shocked]Wait, you did it?
 
-简体中文: [m:shocked]​什么，​任务​完成​了？
+简体中文: [m:shocked]什么，任务完成了？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MAGICMIRROR_2`
 
 English: [m:confused]Honestly I didn't think that was even possible...
 
-简体中文: [m:confused]​实话​实​说，​我​本来​以​为​根本​不​可能​……
+简体中文: [m:confused]实话实说，我本来以为根本不可能……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MAGICMIRROR_3`
 
 English: [m:pondering]hmmm..The mirror appears to have fixed itself.
 
-简体中文: [m:pondering]​唔​……镜子​看样子​把​自己​补好​了。
+简体中文: [m:pondering]唔……镜子看样子把自己补好了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MAGICMIRROR_4`
 
 English: [m:shocked]And a soul is trapped inside it!
 
-简体中文: [m:shocked]​里面​还​困​了​一​个​灵魂！
+简体中文: [m:shocked]里面还困了一个灵魂！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MAGICMIRROR_5`
 
 English: [m:veryhappy]I'm a freakin' genius!
 
-简体中文: [m:veryhappy]​我​特么​真​是​个​天​才！
+简体中文: [m:veryhappy]我特么真是个天才！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MAGICMIRROR_6`
 
 English: [m:default]well you can have it I guess. Oh yeah and the {questreward} coins too.[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​行​吧，​那​就​给​你​了。​对​了，​还​有​{questreward}​块钱。​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]行吧，那就给你了。对了，还有{questreward}块钱。[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -446,42 +446,42 @@ English: [m:default]well you can have it I guess. Oh yeah and the {questreward} 
 
 English: [m:default]Yeah, well that was expected...
 
-简体中文: [m:default]​嗯，​倒​也​是​意料​之​中​……
+简体中文: [m:default]嗯，倒也是意料之中……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MAGICMIRROR_2`
 
 English: [m:questioning]That's just how science is sometimes...
 
-简体中文: [m:questioning]​科学​嘛，​有时候​就​这样​……
+简体中文: [m:questioning]科学嘛，有时候就这样……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MAGICMIRROR_3`
 
 English: [m:default]Listen, I'm not gonna bawl you out about a broken mirror...
 
-简体中文: [m:default]​那​什么，​我​不​会​因为​一​块​破​镜子​跟​你​大​发雷​霆​……
+简体中文: [m:default]那什么，我不会因为一块破镜子跟你大发雷霆……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MAGICMIRROR_4`
 
 English: I got a ton more sticking into things in the back...
 
-简体中文: 我​仓库​里面​多​的​是，​都​插​在​各​种​东西​上面​……
+简体中文: 我仓库里面多的是，都插在各种东西上面……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MAGICMIRROR_5`
 
 English: [m:pondering]But let's try something different next time.
 
-简体中文: [m:pondering]​不过，​我们​下​一​次​换​个​方向。
+简体中文: [m:pondering]不过，我们下一次换个方向。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MAGICMIRROR_6`
 
 English: [m:happy]Come back after you send more cats!
 
-简体中文: [m:happy]​再​多​给​我​送几​只​猫​来！
+简体中文: [m:happy]再多给我送几只猫来！
 
 
 ----
@@ -489,49 +489,49 @@ English: [m:happy]Come back after you send more cats!
 
 English: [m:happy]I GOT ANOTHER ONE!
 
-简体中文: [m:happy]​又​有​新​东西​了！
+简体中文: [m:happy]又有新东西了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHAOSDEVICE_2`
 
 English: This invention may be my best yet!
 
-简体中文: 这个​可能​是​我​目前​为止​最​强​大​的​发明！
+简体中文: 这个可能是我目前为止最强大的发明！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHAOSDEVICE_3`
 
 English: [m:default]I found these old knitting needles in your house before I revived you.
 
-简体中文: [m:default]​我​让​你​复活​之前，​在​你​家​找到​了​这​几​根​老​毛线针。
+简体中文: [m:default]我让你复活之前，在你家找到了这几根老毛线针。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHAOSDEVICE_4`
 
 English: [m:pondering]I'm pretty sure if you stab these things into the right areas of a brain...
 
-简体中文: [m:pondering]​只要​针能​插进​大脑​正确​的​位置​……
+简体中文: [m:pondering]只要针能插进大脑正确的位置……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHAOSDEVICE_5`
 
 English: [m:default]The user can access past lives!
 
-简体中文: [m:default]​使用者​就​能​回忆​起​前​世！
+简体中文: [m:default]使用者就能回忆起前世！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHAOSDEVICE_6`
 
 English: [m:questioning]It's currently just theoretical... but we all know I'm never wrong.
 
-简体中文: [m:questioning]​目前​还​只​是​理论​阶段​……​但​我们​都​知道，​我​的​判断​从​来​不​会​错。
+简体中文: [m:questioning]目前还只是理论阶段……但我们都知道，我的判断从来不会错。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHAOSDEVICE_7`
 
 English: [m:default]Give it a test run. Just stab them in a cat's head and get them to finish {questdestination}.
 
-简体中文: [m:default]​拿着​去​测​试​一下。​插进哪​个​猫​的​脑袋，​让​它​打通​{questdestination}​。
+简体中文: [m:default]拿着去测试一下。插进哪个猫的脑袋，让它打通{questdestination}。
 
 
 ----
@@ -539,21 +539,21 @@ English: [m:default]Give it a test run. Just stab them in a cat's head and get t
 
 English: [m:happy]So, how was it?Did the subject access their ancestor's ancient abilities?
 
-简体中文: [m:happy]​怎么样？实验​体用​上​古代​先辈​的​能力​了​吗？
+简体中文: [m:happy]怎么样？实验体用上古代先辈的能力了吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_CHAOSDEVICE_2`
 
 English: [m:default]Told ya!Anyway I found a much cleaner set of needles and refined the item a bit.
 
-简体中文: [m:default]​我​说​了​吧！我​后来​找到​一​套​更​干净​的​针，​还​改良​了​一下。
+简体中文: [m:default]我说了吧！我后来找到一套更干净的针，还改良了一下。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_CHAOSDEVICE_3`
 
 English: Take it. Oh, and here are those {questreward} coins I promised![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: 给​你​了。​哦，​还​有​说​好​的​{questreward}​块​钱！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: 给你了。哦，还有说好的{questreward}块钱！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -561,28 +561,28 @@ English: Take it. Oh, and here are those {questreward} coins I promised![sfx:Pic
 
 English: [m:angry]Well this sure as hell wasn't my fault!
 
-简体中文: [m:angry]​噢，​这​肯定​不​是​我​的​错​啊！
+简体中文: [m:angry]噢，这肯定不是我的错啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHAOSDEVICE_2`
 
 English: Obviously you pushed the needles in too far or something...
 
-简体中文: 明显​是​你​针插​得​太​深​了​还是​怎么​回事​……
+简体中文: 明显是你针插得太深了还是怎么回事……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHAOSDEVICE_3`
 
 English: [m:veryangry]And you better not report this to the county!
 
-简体中文: [m:veryangry]​这​件​事情​你​最​好​不​要​跟县​里​举报！
+简体中文: [m:veryangry]这件事情你最好不要跟县里举报！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHAOSDEVICE_4`
 
 English: [m:paranoid]I'm already being monitored by the feds about my human cloning operation...
 
-简体中文: [m:paranoid]​联邦​因为​我​的​人类​克隆​项目，​已经​在​盯着​我​了​……
+简体中文: [m:paranoid]联邦因为我的人类克隆项目，已经在盯着我了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHAOSDEVICE_5`
@@ -596,7 +596,7 @@ English: [m:shocked]...
 
 English: [m:default]Whatever, I forgive you.
 
-简体中文: [m:default]​算​了，​我​原谅​你。
+简体中文: [m:default]算了，我原谅你。
 
 
 ----
@@ -604,35 +604,35 @@ English: [m:default]Whatever, I forgive you.
 
 English: [m:veryhappy]IT'S TIME TO UNVEIL THE "ME STONE!"
 
-简体中文: [m:veryhappy]​是​时候​揭​开​“​自​我​之​石​”​的​真面​目​了！
+简体中文: [m:veryhappy]是时候揭开“自我之石”的真面目了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MESTONE_2`
 
 English: [m:default]This invention will literally suck the successes of others and funnel it straight into the owner!
 
-简体中文: [m:default]​这个​发明​能​吸走​——​字面意思​——​别人​的​成功，​全​部​导进​石头​主人​的​体内！
+简体中文: [m:default]这个发明能吸走——字面意思——别人的成功，全部导进石头主人的体内！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MESTONE_3`
 
 English: [m:happy]Best part is, if everyone else is a failure, you look like an even bigger winner compared to them!
 
-简体中文: [m:happy]​这​东西​最妙​的​地方​在​于，​如果​别人​都​失败​了，​有​他们​衬托，​那​就​更​显得​你​成功​了！
+简体中文: [m:happy]这东西最妙的地方在于，如果别人都失败了，有他们衬托，那就更显得你成功了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MESTONE_4`
 
 English: [m:default]Go test it out.Uh, try taking it through {questdestination} this time.
 
-简体中文: [m:default]​带着​去测​试​测试。呃，​这​次​看看​能​不​能​带着​它​在​{questdestination}​走​到底。
+简体中文: [m:default]带着去测试测试。呃，这次看看能不能带着它在{questdestination}走到底。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MESTONE_5`
 
 English: Let me know how it goes!
 
-简体中文: 记​得​告诉​我​结果！
+简体中文: 记得告诉我结果！
 
 
 ----
@@ -640,49 +640,49 @@ English: Let me know how it goes!
 
 English: [m:default]Nice!Guess it all worked out fine.
 
-简体中文: [m:default]​不​错！看​来​一切​顺利。
+简体中文: [m:default]不错！看来一切顺利。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MESTONE_2`
 
 English: [m:whispering]Now let me let you in on a little secret...
 
-简体中文: [m:whispering]​现在​告诉​你​个​小秘密​……
+简体中文: [m:whispering]现在告诉你个小秘密……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MESTONE_3`
 
 English: [m:paranoid]That stone not only removed the success of your other cats...
 
-简体中文: [m:paranoid]​那​块​石头​不仅​吸走​了​你​其他​猫​的​成功​……
+简体中文: [m:paranoid]那块石头不仅吸走了你其他猫的成功……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MESTONE_4`
 
 English: [m:happy]But it also drained their joy! It's all right there in the stone now!
 
-简体中文: [m:happy]​也​抽干​了​它们​的​快乐！​现在​全​都​存在​那个​石头​里边​了！
+简体中文: [m:happy]也抽干了它们的快乐！现在全都存在那个石头里边了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MESTONE_5`
 
 English: [m:happy]Pretty clever huh?
 
-简体中文: [m:happy]​是​不​是​很​妙？
+简体中文: [m:happy]是不是很妙？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MESTONE_6`
 
 English: [m:questioning]And by the looks of the stone, those cats are running on empty!
 
-简体中文: [m:questioning]​而且​看​石头​这个​样子，​那些​猫​应该​已经​被​抽干​了！
+简体中文: [m:questioning]而且看石头这个样子，那些猫应该已经被抽干了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MESTONE_7`
 
 English: [m:default]Anyway, you can have it and the {questreward} coin reward.[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​反正，​这个​石头​归​你​了，​再​给​你​{questreward}​块钱。​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]反正，这个石头归你了，再给你{questreward}块钱。[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -690,21 +690,21 @@ English: [m:default]Anyway, you can have it and the {questreward} coin reward.[s
 
 English: [m:angry]Well look who's back!It's the idiot!The idiot who can't even use a simple rock!
 
-简体中文: [m:angry]​哟，​看看​谁​回来​了！白痴​回来​了​啊！白痴连​块​石头​都​不​会​用！
+简体中文: [m:angry]哟，看看谁回来了！白痴回来了啊！白痴连块石头都不会用！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MESTONE_2`
 
 English: [m:veryangry]SHAME! SHAME DOUBLE SHAME!
 
-简体中文: [m:veryangry]​耻辱​啊！​耻辱！​双​倍​耻辱！
+简体中文: [m:veryangry]耻辱啊！耻辱！双倍耻辱！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MESTONE_3`
 
 English: NOW LEAVE!
 
-简体中文: 滚​吧！
+简体中文: 滚吧！
 
 
 ----
@@ -712,28 +712,28 @@ English: NOW LEAVE!
 
 English: [m:default]Check out this mask I made.  I've been working with paper mache in my downtime.
 
-简体中文: [m:default]​看看​我​做​的​这个​面具。​我​最近​研究​之余​在​做纸​糊​手工。
+简体中文: [m:default]看看我做的这个面具。我最近研究之余在做纸糊手工。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANGRYFACE_2`
 
 English: [m:pondering]Actually.. wanna test it out?
 
-简体中文: [m:pondering]​其实​……​想​试试​吗？
+简体中文: [m:pondering]其实……想试试吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANGRYFACE_3`
 
 English: [m:default]I drew an angry face on it, so obviously it will turn the cat that wears it into a total psycho.
 
-简体中文: [m:default]​我​在​上面画​了​张生气​的​脸，​所以​猫戴​上​了​应该​就​会​变成​彻彻底底​的​疯子。
+简体中文: [m:default]我在上面画了张生气的脸，所以猫戴上了应该就会变成彻彻底底的疯子。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANGRYFACE_4`
 
 English: If you can get the cat wearing it to the end of {questdestination}, I'll hook you up.
 
-简体中文: 要​是​你​能​让​猫​戴​着​它​打通​{questdestination}​，​我​就​给​你​点儿​好处。
+简体中文: 要是你能让猫戴着它打通{questdestination}，我就给你点儿好处。
 
 
 ----
@@ -741,35 +741,35 @@ English: If you can get the cat wearing it to the end of {questdestination}, I'l
 
 English: [m:happy]Very nice work!Look at us doing science together!
 
-简体中文: [m:happy]​漂​亮极​了！你​看看，​我们​一起​做​科研！
+简体中文: [m:happy]漂亮极了！你看看，我们一起做科研！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANGRYFACE_2`
 
 English: [m:default]But check this out, while you were gone I made another mask!
 
-简体中文: [m:default]​不过，​看​这个，​你​不​在​的​时候​我​又​做​了​张面​具！
+简体中文: [m:default]不过，看这个，你不在的时候我又做了张面具！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANGRYFACE_3`
 
 English: [m:happy]This time I did a happy face.
 
-简体中文: [m:happy]​这​次​画​的​是​开心脸。
+简体中文: [m:happy]这次画的是开心脸。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANGRYFACE_4`
 
 English: [m:winking]That is the emotion you feel when you make money.
 
-简体中文: [m:winking]​这​种​表情​一般​就​是​赚​钱​了。
+简体中文: [m:winking]这种表情一般就是赚钱了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANGRYFACE_5`
 
 English: [m:default]And speaking of, here are {questreward} pieces of pure joy![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​说​到​赚钱，​给​你​{questreward}​份​纯粹​的​快乐！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]说到赚钱，给你{questreward}份纯粹的快乐！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -777,28 +777,28 @@ English: [m:default]And speaking of, here are {questreward} pieces of pure joy![
 
 English: [m:shocked]Where is the mask?!
 
-简体中文: [m:shocked]​面具​呢？！
+简体中文: [m:shocked]面具呢？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_ANGRYFACE_2`
 
 English: [m:veryangry]Do you know how long I spent on that thing!?
 
-简体中文: [m:veryangry]​知道​我​糊​它​花​了​多少​时间​吗？！
+简体中文: [m:veryangry]知道我糊它花了多少时间吗？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_ANGRYFACE_3`
 
 English: [m:angry]Those eyebrows took ages to get just right!
 
-简体中文: [m:angry]​连​个​眉毛​我​调​了​不​知道​几​天​才​贴好！
+简体中文: [m:angry]连个眉毛我调了不知道几天才贴好！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_ANGRYFACE_4`
 
 English: [m:veryangry]GAAAAH!
 
-简体中文: [m:veryangry]​啊​啊​啊​啊！
+简体中文: [m:veryangry]啊啊啊啊！
 
 
 ----
@@ -806,49 +806,49 @@ English: [m:veryangry]GAAAAH!
 
 English: [m:happy]Fart Face!
 
-简体中文: [m:happy]​屁股​（脸）​蛋！
+简体中文: [m:happy]屁股（脸）蛋！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FARTFACE_2`
 
 English: Yep,I've invented "Fart Face"!
 
-简体中文: 对，我​发明​了​“​屁股​（脸）​蛋​”​！
+简体中文: 对，我发明了“屁股（脸）蛋”！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FARTFACE_3`
 
 English: [m:default]It's a living human ass that you can graft over a cat's muzzle.
 
-简体中文: [m:default]​这​是​活人​屁股，​可以​嫁接​到​猫口鼻​的​位置。
+简体中文: [m:default]这是活人屁股，可以嫁接到猫口鼻的位置。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FARTFACE_4`
 
 English: [m:mocking]...it's full of farts!
 
-简体中文: [m:mocking]……​里面​都​是​屁！
+简体中文: [m:mocking]……里面都是屁！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FARTFACE_5`
 
 English: [m:veryhappy]HAHAHAHA!
 
-简体中文: [m:veryhappy]​哈哈哈哈！
+简体中文: [m:veryhappy]哈哈哈哈！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FARTFACE_6`
 
 English: [m:happy]It's so nasty, Stacy was dry heaving the whole night I was making it!
 
-简体中文: [m:happy]​特别​恶心，​我​做​它​的​时候，​史黛西​干呕​了​整整​一​晚上！
+简体中文: [m:happy]特别恶心，我做它的时候，史黛西干呕了整整一晚上！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FARTFACE_7`
 
 English: [m:default]Take it to the end of {questdestination}, it will be funny!
 
-简体中文: [m:default]​带​着​它​打通​{questdestination}​，​绝​对​搞笑！
+简体中文: [m:default]带着它打通{questdestination}，绝对搞笑！
 
 
 ----
@@ -856,42 +856,42 @@ English: [m:default]Take it to the end of {questdestination}, it will be funny!
 
 English: [m:veryhappy]HAHAHA!!!!You actually did it!?
 
-简体中文: [m:veryhappy]​哈哈哈！！！你​还​真​打通​了？！
+简体中文: [m:veryhappy]哈哈哈！！！你还真打通了？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FARTFACE_2`
 
 English: [m:mocking]That was a joke! I didn't really expect you to do it...
 
-简体中文: [m:mocking]​跟​你​开玩笑​的​啊！​谁​想到​你​还​真去​了​……
+简体中文: [m:mocking]跟你开玩笑的啊！谁想到你还真去了……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FARTFACE_3`
 
 English: [m:happy]Whatever, good work I guess?
 
-简体中文: [m:happy]​无​所​谓​了，​给​你​点​个​赞？
+简体中文: [m:happy]无所谓了，给你点个赞？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FARTFACE_4`
 
 English: [m:default]Here is {questreward} coins for your time.[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​给​你​{questreward}​块​钱​辛苦费。​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]给你{questreward}块钱辛苦费。[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FARTFACE_5`
 
 English: And since you are so into posteriors, you can have this robo ass I designed.
 
-简体中文: 另外，​既然​你​这么​喜欢​后​方，​我​设计​的​这个​机器​屁​股​可以​送​给​你。
+简体中文: 另外，既然你这么喜欢后方，我设计的这个机器屁股可以送给你。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FARTFACE_6`
 
 English: [m:happy]I'm not using it anymore, it's all yours!
 
-简体中文: [m:happy]​我​不用​了，​归​你​啦！
+简体中文: [m:happy]我不用了，归你啦！
 
 
 ----
@@ -899,28 +899,28 @@ English: [m:happy]I'm not using it anymore, it's all yours!
 
 English: [m:happy]Hahaha!Well someone needs a class on social cues...
 
-简体中文: [m:happy]​哈哈哈！看来​有​人​得​补​一​补​社交​常识​了​……
+简体中文: [m:happy]哈哈哈！看来有人得补一补社交常识了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_FARTFACE_2`
 
 English: I was obviously joking about that little side quest...
 
-简体中文: 我​当时​说​那​个​支线​小​任务，​明显​是​在​开玩笑​啊​……
+简体中文: 我当时说那个支线小任务，明显是在开玩笑啊……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_FARTFACE_3`
 
 English: [m:mocking]It was called Fart Face...How could you think I was serious?
 
-简体中文: [m:mocking]​都​叫​“​屁股​（脸）​蛋​”​了​……你​怎么​会​觉得​我​是​认真​的？！
+简体中文: [m:mocking]都叫“屁股（脸）蛋”了……你怎么会觉得我是认真的？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_FARTFACE_4`
 
 English: [m:angry]I'm a scientist doing real science stuff, not some street walker with a fart fetish!
 
-简体中文: [m:angry]​我​是​搞​正​经​科学​的​科研​人士，​不​是​什么​痴迷​臭屁​的​站街​的​！
+简体中文: [m:angry]我是搞正经科学的科研人士，不是什么痴迷臭屁的站街的！
 
 
 ----
@@ -928,56 +928,56 @@ English: [m:angry]I'm a scientist doing real science stuff, not some street walk
 
 English: [m:happy]INVENTION TIME!
 
-简体中文: [m:happy]​发明​时间​到！
+简体中文: [m:happy]发明时间到！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_SPIDERINJECTOR_2`
 
 English: [m:questioning]You know those tiny spiders you've seen on adventures?
 
-简体中文: [m:questioning]​你​冒险​的​时候​见​过​那​种​小蜘​蛛​吧？
+简体中文: [m:questioning]你冒险的时候见过那种小蜘蛛吧？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_SPIDERINJECTOR_3`
 
 English: [m:default]I found a way to put them into a tube thing, that injects 'em straight into your brain!
 
-简体中文: [m:default]​我​想​了​个​办法，​把​它们​塞进​了​一​根​管子，​可以​直接​像​打针​一样​打进​大脑！
+简体中文: [m:default]我想了个办法，把它们塞进了一根管子，可以直接像打针一样打进大脑！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_SPIDERINJECTOR_4`
 
 English: [m:pondering]My theory is you can gain super powers from their bites!
 
-简体中文: [m:pondering]​我​推断​被​它们​咬​了​就​能​获得​超​能​力！
+简体中文: [m:pondering]我推断被它们咬了就能获得超能力！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_SPIDERINJECTOR_5`
 
 English: [m:default]I got the idea from that guy that the kids go nuts for, he dresses in a costume and shoots sticky stuff...
 
-简体中文: [m:default]​你​问​我​哪儿来​的​这个​想法？​不​是​有​个​家​伙​嘛，​小孩儿​都​迷​他，​穿紧​身衣，​还​会​喷黏​糊糊​的​东西​……
+简体中文: [m:default]你问我哪儿来的这个想法？不是有个家伙嘛，小孩儿都迷他，穿紧身衣，还会喷黏糊糊的东西……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_SPIDERINJECTOR_6`
 
 English: [m:pondering]What's his name again?... Something Jackson?
 
-简体中文: [m:pondering]​叫​什么​来​着​……​？​什么​杰克逊？
+简体中文: [m:pondering]叫什么来着……？什么杰克逊？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_SPIDERINJECTOR_7`
 
 English: [m:default]Doesn't matter. Just at least finish {questdestination} so they have time to hatch!
 
-简体中文: [m:default]​不​重要。​只要​能​打​通​{questdestination}​就​行，​让​它们​有​时间​孵化！
+简体中文: [m:default]不重要。只要能打通{questdestination}就行，让它们有时间孵化！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_SPIDERINJECTOR_8`
 
 English: [m:happy]So excited about this one!
 
-简体中文: [m:happy]​我​太期待​这个​东西​的​效果​了！
+简体中文: [m:happy]我太期待这个东西的效果了！
 
 
 ----
@@ -985,49 +985,49 @@ English: [m:happy]So excited about this one!
 
 English: [m:veryhappy]SUCCESS!
 
-简体中文: [m:veryhappy]​成功​了！
+简体中文: [m:veryhappy]成功了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_SPIDERINJECTOR_2`
 
 English: [m:happy]You did great out there!
 
-简体中文: [m:happy]​干​得​好​啊！
+简体中文: [m:happy]干得好啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_SPIDERINJECTOR_3`
 
 English: [m:default]Your cats will all no doubt perish from infection, but it's for the betterment of humanity as a whole.
 
-简体中文: [m:default]​你​猫​肯定​都​会​死于​感染，​不过​这​是​为了​造福​全​人类。
+简体中文: [m:default]你猫肯定都会死于感染，不过这是为了造福全人类。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_SPIDERINJECTOR_4`
 
 English: Because now we know spiders living in your brain isn't a good thing.
 
-简体中文: 因为​现在​我们​知道​了，​脑子​里​不​适合养​蜘蛛。
+简体中文: 因为现在我们知道了，脑子里不适合养蜘蛛。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_SPIDERINJECTOR_5`
 
 English: [m:pondering]Well I mean, it might work if it were fleas... Yeah, or maggots?
 
-简体中文: [m:pondering]​不过，​是​不​是​可以​换成​跳蚤​……​或者蛆？
+简体中文: [m:pondering]不过，是不是可以换成跳蚤……或者蛆？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_SPIDERINJECTOR_6`
 
 English: [m:questioning]...Gotta find something to write this down on.
 
-简体中文: [m:questioning]……得​找​个​地方​记​下来。
+简体中文: [m:questioning]……得找个地方记下来。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_SPIDERINJECTOR_7`
 
 English: [m:default]Oh, before you go here's {questreward} coins, and you can keep the brain spiders...They are on the house![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​噢，​先​别走，​这​{questreward}​块​钱​给​你，​脑子​蜘蛛​你​也​可以​留​着​……送​你​了！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]噢，先别走，这{questreward}块钱给你，脑子蜘蛛你也可以留着……送你了！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -1035,21 +1035,21 @@ English: [m:default]Oh, before you go here's {questreward} coins, and you can ke
 
 English: [m:angry]Damn it, now how will we know what spider bite brain infections will yield in the long term?!
 
-简体中文: [m:angry]​要​命​了！​那​我们​还​怎么​了解​蜘​蛛咬​伤​导致​的​脑部​感染会​有​什么​长期​结果？！
+简体中文: [m:angry]要命了！那我们还怎么了解蜘蛛咬伤导致的脑部感染会有什么长期结果？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_SPIDERINJECTOR_2`
 
 English: I'm starting to think this science stuff is just way over your head...
 
-简体中文: 我​现在​有点​怀疑​对​你​来​说，​这个​科学​是​不​是​有点​太​复杂​了​……
+简体中文: 我现在有点怀疑对你来说，这个科学是不是有点太复杂了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_SPIDERINJECTOR_3`
 
 English: [m:shocked]Are you even listening to me?!
 
-简体中文: [m:shocked]​你​到​底​有​没​有​听​我​说话？！
+简体中文: [m:shocked]你到底有没有听我说话？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_SPIDERINJECTOR_4`
@@ -1063,21 +1063,21 @@ English: [m:angry]...
 
 English: You are lucky I installed that chip in your brain...
 
-简体中文: 你​该​庆幸​我​把​那个​芯片​装​你​脑子​里​了​……
+简体中文: 你该庆幸我把那个芯片装你脑子里了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_SPIDERINJECTOR_6`
 
 English: Imagine if I just ate it instead, you'd be as dumb as dirt!
 
-简体中文: 假如​我​当时​把​它​吃下​去​了，​你​现在​就​是​个​猪头​了！
+简体中文: 假如我当时把它吃下去了，你现在就是个猪头了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_SPIDERINJECTOR_7`
 
 English: [m:veryangry]GO!
 
-简体中文: [m:veryangry]​滚！
+简体中文: [m:veryangry]滚！
 
 
 ----
@@ -1085,28 +1085,28 @@ English: [m:veryangry]GO!
 
 English: [m:happy]Guess whosebirthday it is?
 
-简体中文: [m:happy]​猜猜​今天​谁生日？
+简体中文: [m:happy]猜猜今天谁生日？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTYDETONATOR_2`
 
 English: [m:veryhappy]STACY!
 
-简体中文: [m:veryhappy]​史黛西！
+简体中文: [m:veryhappy]史黛西！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTYDETONATOR_3`
 
 English: [m:pondering]Well technicallyStacy 34284.
 
-简体中文: [m:pondering]​准确说​是34284号​史​黛西。
+简体中文: [m:pondering]准确说是34284号史黛西。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTYDETONATOR_4`
 
 English: [m:default]The original Stacy was born on August 19th...
 
-简体中文: [m:default]​原版史​黛西​是​8月​19日​出生​的​……
+简体中文: [m:default]原版史黛西是8月19日出生的……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTYDETONATOR_5`
@@ -1120,35 +1120,35 @@ English: [m:sad]...
 
 English: [m:confused]No, no...That is in the past... [m:happy]Today we celebrate!
 
-简体中文: [m:confused]​不​说​那个​……那​都​是​过去式​了​…… [m:happy]​今天​是​开心​的​日子！
+简体中文: [m:confused]不说那个……那都是过去式了…… [m:happy]今天是开心的日子！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTYDETONATOR_7`
 
 English: See this device? I call it the "Party Detonator"!
 
-简体中文: 看到​这个​装置​没？​我​叫​它​“​派​对​引爆器​”​！
+简体中文: 看到这个装置没？我叫它“派对引爆器”！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTYDETONATOR_8`
 
 English: It causes anything that is downed to explode into a festive poof of colored confetti!
 
-简体中文: 不论​什么​倒地​了，​它​能​“​砰​”​地​一下​炸成​彩色​纸屑！
+简体中文: 不论什么倒地了，它能“砰”地一下炸成彩色纸屑！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTYDETONATOR_9`
 
 English: [m:default]Bring the party all the way through {questdestination} then come back for some cake!
 
-简体中文: [m:default]​带​着​队伍​打进​{questdestination}​，​一​路派​对​开到底，​然后​回来​吃蛋糕！
+简体中文: [m:default]带着队伍打进{questdestination}，一路派对开到底，然后回来吃蛋糕！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTYDETONATOR_10`
 
 English: [m:happy]It's gonna be great!
 
-简体中文: [m:happy]​肯定​超级​爽！
+简体中文: [m:happy]肯定超级爽！
 
 
 ----
@@ -1156,63 +1156,63 @@ English: [m:happy]It's gonna be great!
 
 English: [m:veryhappy]Happy birthday dear Staaaaaccccccccy 34284!!
 
-简体中文: [m:veryhappy]​祝​你​生日​快乐，​亲爱​的​34​284号​史黛​——​西​——​！！
+简体中文: [m:veryhappy]祝你生日快乐，亲爱的34284号史黛——西——！！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTYDETONATOR_2`
 
 English: Happy birthday to yoooooouuuuuu!
 
-简体中文: 祝​你​生日​快​——​乐​——​！
+简体中文: 祝你生日快——乐——！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTYDETONATOR_3`
 
 English: [m:paranoid]Sorry, I already ate the cake. I had just assumed you'd fail this one.
 
-简体中文: [m:paranoid]​对​不起，​蛋糕​我​已经​吃​了，​本来​以​为​你​这​次​肯定​成功​不​了。
+简体中文: [m:paranoid]对不起，蛋糕我已经吃了，本来以为你这次肯定成功不了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTYDETONATOR_4`
 
 English: [m:default]But I still have those {questreward} coins I owe you.[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​不过，​欠​你​的​{questreward}​块​钱​我​还​留着。​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]不过，欠你的{questreward}块钱我还留着。[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTYDETONATOR_5`
 
 English: And I modded that detonator into something a bit more functional, you can have it too.
 
-简体中文: 那个​引爆器​我​改​了​一下，​更​实用​了，​也​送​给​你。
+简体中文: 那个引爆器我改了一下，更实用了，也送给你。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTYDETONATOR_6`
 
 English: [m:veryhappy]Now it's time to spank Stacy!
 
-简体中文: [m:veryhappy]​现在​该​去​打史​黛西​的​屁股​了！
+简体中文: [m:veryhappy]现在该去打史黛西的屁股了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTYDETONATOR_7`
 
 English: [m:whispering]I've modified her DNA so technically she's somewhere around 136 years old.
 
-简体中文: [m:whispering]​我​改​了​她​的​基因，​所以​准确来​说​她​差不​多​是​136​岁。
+简体中文: [m:whispering]我改了她的基因，所以准确来说她差不多是136岁。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTYDETONATOR_8`
 
 English: [m:sad]I doubt she will survive this... But traditions are traditions!
 
-简体中文: [m:sad]​我​估计​她​撑​不​到​最后​……​但​传统​就​是​传统，​不​能​变！
+简体中文: [m:sad]我估计她撑不到最后……但传统就是传统，不能变！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTYDETONATOR_9`
 
 English: [m:veryhappy]Let the spanking commence!
 
-简体中文: [m:veryhappy]​开始​打屁股​吧！
+简体中文: [m:veryhappy]开始打屁股吧！
 
 
 ----
@@ -1220,28 +1220,28 @@ English: [m:veryhappy]Let the spanking commence!
 
 English: [m:veryangry]Well I hope you are happy!
 
-简体中文: [m:veryangry]​希望​你​满意​了！
+简体中文: [m:veryangry]希望你满意了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTYDETONATOR_2`
 
 English: You ruined Stacy 34284's birthday party!
 
-简体中文: 你​搅黄​了​34​284号​史​黛西​的​生日派​对！
+简体中文: 你搅黄了34284号史黛西的生日派对！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTYDETONATOR_3`
 
 English: [m:angry]She was so upset she crawled into a hole and died!
 
-简体中文: [m:angry]​她​气死​了，​钻进​了​一​个​洞里，​真的​死​在​那儿​了！
+简体中文: [m:angry]她气死了，钻进了一个洞里，真的死在那儿了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTYDETONATOR_4`
 
 English: [m:veryangry]And that is on YOU my friend!
 
-简体中文: [m:veryangry]​我​的​朋友，​都​怪​你​啊！
+简体中文: [m:veryangry]我的朋友，都怪你啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTYDETONATOR_5`
@@ -1255,14 +1255,14 @@ English: [m:shocked]...
 
 English: Oh this thing?[m:happy]This is Stacy 36127 obviously.
 
-简体中文: 哦，​你​说​这个？[m:happy]​这​是​36​127号​史黛西​啊。
+简体中文: 哦，你说这个？[m:happy]这是36127号史黛西啊。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTYDETONATOR_7`
 
 English: [m:whispering]Her birthday isn't for a few days...
 
-简体中文: [m:whispering]​她​生日​还​得​再​过​几​天​……
+简体中文: [m:whispering]她生日还得再过几天……
 
 
 ----
@@ -1270,42 +1270,42 @@ English: [m:whispering]Her birthday isn't for a few days...
 
 English: [m:pondering]So I'm testing a theory with this horn...
 
-简体中文: [m:pondering]​这个​喇叭​我​有​一​个​推论​……
+简体中文: [m:pondering]这个喇叭我有一个推论……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AIRHORN_2`
 
 English: [m:default]My theory is, if you are constantly alerting the enemy to where you are...
 
-简体中文: [m:default]​就​是，​如果​一直​用​它​暴露​自己​的​位置​……
+简体中文: [m:default]就是，如果一直用它暴露自己的位置……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AIRHORN_3`
 
 English: [m:shocked]They will ambush and kill you faster!
 
-简体中文: [m:shocked]​敌人​就​会​更​快​地​埋​伏​你、​要​了​你​的​命！
+简体中文: [m:shocked]敌人就会更快地埋伏你、要了你的命！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AIRHORN_4`
 
 English: [m:happy]It's just a theory mind you, we need it tested and proven so I can officially take credit for it.
 
-简体中文: [m:happy]​当然​这​只​是​个​理论，​需要​通过​测试，​我​才​能​把​功​劳​名​正言顺地​揽​下来。
+简体中文: [m:happy]当然这只是个理论，需要通过测试，我才能把功劳名正言顺地揽下来。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AIRHORN_5`
 
 English: [m:winking]So uh, here, take this air horn! It's audible for miles, and annoying as hell!
 
-简体中文: [m:winking]​所以​呢，​给，​这个​气喇叭​你​带好！​声音​能​传好​几​英​里，​吵得​要​命！
+简体中文: [m:winking]所以呢，给，这个气喇叭你带好！声音能传好几英里，吵得要命！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AIRHORN_6`
 
 English: [m:happy]Oh, and make sure the cat with the horn survives!
 
-简体中文: [m:happy]​对​了，​千万​要​让​拿喇叭​的​猫活​下来！
+简体中文: [m:happy]对了，千万要让拿喇叭的猫活下来！
 
 
 ----
@@ -1313,70 +1313,70 @@ English: [m:happy]Oh, and make sure the cat with the horn survives!
 
 English: [m:happy]I knew it! I knew my theory was correct!
 
-简体中文: [m:happy]​果然！​我​就​知道​我​的​推论​没​问题！
+简体中文: [m:happy]果然！我就知道我的推论没问题！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AIRHORN_2`
 
 English: [m:winking]You know I came up with that theory when I was screaming at Stacy 3265...
 
-简体中文: [m:winking]​你​不​知道，​这个​推论​是​我​吼3​265号​史​黛西​的​时候​想到​的​……
+简体中文: [m:winking]你不知道，这个推论是我吼3265号史黛西的时候想到的……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AIRHORN_3`
 
 English: [m:default]I was just unloading on her, my screeching was deafening.
 
-简体中文: [m:default]​我​当时​暴跳​如雷，​吼得​震​天响。
+简体中文: [m:default]我当时暴跳如雷，吼得震天响。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AIRHORN_4`
 
 English: [m:shocked]Stacy 3146 was so annoyed she freakin' attacked me!
 
-简体中文: [m:shocked]​结果​吵得​3146号​史​黛西​特么​直接​来​攻击​我！
+简体中文: [m:shocked]结果吵得3146号史黛西特么直接来攻击我！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AIRHORN_5`
 
 English: [m:questioning]But how did she know where I was!?
 
-简体中文: [m:questioning]​可​她​是​怎么​知道​我​在​哪儿​的？！
+简体中文: [m:questioning]可她是怎么知道我在哪儿的？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AIRHORN_6`
 
 English: [m:happy]That's when I came up with the theory that sounds can alert others to your whereabouts!
 
-简体中文: [m:happy]​我​就​是​那个​时候​有​了​这个​推论，​判断​声音会​暴露​你​的​方位！
+简体中文: [m:happy]我就是那个时候有了这个推论，判断声音会暴露你的方位！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AIRHORN_7`
 
 English: [m:winking]Pretty interesting right? Science is like that sometimes!
 
-简体中文: [m:winking]​挺​有​意思​吧？​科学​有时​就​是​这样！
+简体中文: [m:winking]挺有意思吧？科学有时就是这样！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AIRHORN_8`
 
 English: [m:happy]Anyway, I'm having a very hard time hearing you right now because I've been working on a NEW air horn.
 
-简体中文: [m:happy]​我​现在​听不​太清​你​说啥，​在​研究​新​的​气喇叭。
+简体中文: [m:happy]我现在听不太清你说啥，在研究新的气喇叭。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AIRHORN_9`
 
 English: [m:veryhappy]I call it theSuper Airhorn!
 
-简体中文: [m:veryhappy]​我​管​它​叫超级​气喇叭！
+简体中文: [m:veryhappy]我管它叫超级气喇叭！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AIRHORN_10`
 
 English: [m:happy]It's REALLY annoying!Here, take it.[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:happy]​非常​非常​吵！给，​拿着。​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:happy]非常非常吵！给，拿着。[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -1384,91 +1384,91 @@ English: [m:happy]It's REALLY annoying!Here, take it.[sfx:PickupCoin][pause:1][s
 
 English: [m:shocked]They all died!?
 
-简体中文: [m:shocked]​都​死​了？！
+简体中文: [m:shocked]都死了？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_2`
 
 English: [m:pondering]Well my theory was correct then...
 
-简体中文: [m:pondering]​那​看​来​让​我​说​对​了​……
+简体中文: [m:pondering]那看来让我说对了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_3`
 
 English: [m:default]But if you can't return the air horn, I can't consider this theory solved.
 
-简体中文: [m:default]​可是​气喇叭​你​没​带​回来，​这个​理论​也​不​能​算确​实验​证​了。
+简体中文: [m:default]可是气喇叭你没带回来，这个理论也不能算确实验证了。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_4`
 
 English: [m:questioning]I mean, how do I know you didn't just kill the cats yourself for the reward, right?
 
-简体中文: [m:questioning]​谁​知道​会​不​会​是​为了​奖励，​自己​直接​把​猫杀​了​呢？
+简体中文: [m:questioning]谁知道会不会是为了奖励，自己直接把猫杀了呢？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_5`
 
 English: [m:bored]Listen, I'm a scientist,We have rules.
 
-简体中文: [m:bored]​我​是​科学家，我们​要​守​规矩。
+简体中文: [m:bored]我是科学家，我们要守规矩。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_6`
 
 English: [m:angry]No fudging outcomes!All theories must be tested and proven!
 
-简体中文: [m:angry]​结果​不​能​造假！推论​都​必须​经过​测​试验​证！
+简体中文: [m:angry]结果不能造假！推论都必须经过测试验证！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_7`
 
 English: [m:pondering]We also have this other rule "First, do no harm".
 
-简体中文: [m:pondering]​我们​还​有​条​规则：​“​首先，​不​要​伤害。​”
+简体中文: [m:pondering]我们还有条规则：“首先，不要伤害。”
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_8`
 
 English: [m:angry]But that one is very outdated, and pretty damn stupid in my opinion...
 
-简体中文: [m:angry]​不过​这​条​是​老掉牙​的​道理​了，​我​是​觉得​根本​就​是​狗屁​……
+简体中文: [m:angry]不过这条是老掉牙的道理了，我是觉得根本就是狗屁……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_9`
 
 English: [m:veryangry]Like, what if the whole point of my testing IS to do harm!?
 
-简体中文: [m:veryangry]​比如​说，​万一​我​测试​的​目的​就​是​要​伤害​呢？！
+简体中文: [m:veryangry]比如说，万一我测试的目的就是要伤害呢？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_10`
 
 English: [m:angry]I didn't major in robotics to NOT make tiny robots that collect the genitals of living organisms!
 
-简体中文: [m:angry]​我​修机器​人学​专业，​就​是​为了​设计​那​种​小机器​人​采集​生物​的​生殖器​官！
+简体中文: [m:angry]我修机器人学专业，就是为了设计那种小机器人采集生物的生殖器官！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_11`
 
 English: [m:veryangry]It's totally insane!Who even made that dumb rule up!?Some old dead man, that's who!
 
-简体中文: [m:veryangry]​简直​就​是​荒唐！破​规矩​谁定​的？！肯定​是​哪​个​死​了​不​知道​多​少年​的​老头！
+简体中文: [m:veryangry]简直就是荒唐！破规矩谁定的？！肯定是哪个死了不知道多少年的老头！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_12`
 
 English: [m:angry]I'm so pissed at you for screwing this up!
 
-简体中文: [m:angry]​这个​事情​你​搞成​这样，​我​很​火大！
+简体中文: [m:angry]这个事情你搞成这样，我很火大！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_13`
 
 English: You better get your shit together ASAP unless you wanna wake up tomorrow with missing genitals!
 
-简体中文: 抓紧​把​状态​给​我​调整好，​不然​你​明​天醒​的​时候，​生殖器​就​没​了！
+简体中文: 抓紧把状态给我调整好，不然你明天醒的时候，生殖器就没了！
 
 
 ----
@@ -1476,49 +1476,49 @@ English: You better get your shit together ASAP unless you wanna wake up tomorro
 
 English: [m:happy]Oh man this one's super cool!
 
-简体中文: [m:happy]​啊​哈，​这个​特别​厉害！
+简体中文: [m:happy]啊哈，这个特别厉害！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NUCLEARKNIFE_2`
 
 English: [m:questioning]You know how nuclear power works right? Well, I made a knife that converts time into pure atomic energy!
 
-简体中文: [m:questioning]​知道​核能​是​怎么​回事​吧？​我​做​了​把刀，​能​把​时间​转化​成​原子​能！
+简体中文: [m:questioning]知道核能是怎么回事吧？我做了把刀，能把时间转化成原子能！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NUCLEARKNIFE_3`
 
 English: [m:veryhappy]So you can just kick back and watch its power grow!
 
-简体中文: [m:veryhappy]​什么​都​不​用​管，​它​的​威力​就​能​越来越​大！
+简体中文: [m:veryhappy]什么都不用管，它的威力就能越来越大！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NUCLEARKNIFE_4`
 
 English: [m:paranoid]...But listen, you gotta let it kill stuff or it will turn on you.
 
-简体中文: [m:paranoid]……不过​注意​了，​你​有​事​没​事​得​让​它​杀​个​什么，​不然​它​憋​的​时间​长​了，​会害​死​你。
+简体中文: [m:paranoid]……不过注意了，你有事没事得让它杀个什么，不然它憋的时间长了，会害死你。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NUCLEARKNIFE_5`
 
 English: [m:winking]Nuclear power is a fickle mistress. Only the souls of the living can calm her fury!
 
-简体中文: [m:winking]​核能​就​像​喜怒​无常​的​情人，​只有​活体​的​灵魂​能​平息​她​的​火气！
+简体中文: [m:winking]核能就像喜怒无常的情人，只有活体的灵魂能平息她的火气！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NUCLEARKNIFE_6`
 
 English: [m:pondering]So make sure you feed it, or it will probably explode or something.
 
-简体中文: [m:pondering]​务必​把​它​喂饱，​否则​就​会​爆炸​还​是​怎么​的。
+简体中文: [m:pondering]务必把它喂饱，否则就会爆炸还是怎么的。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NUCLEARKNIFE_7`
 
 English: [m:bored]...That's bad.
 
-简体中文: [m:bored]……那样​就​麻烦​了。
+简体中文: [m:bored]……那样就麻烦了。
 
 
 ----
@@ -1526,63 +1526,63 @@ English: [m:bored]...That's bad.
 
 English: [m:veryhappy]YESSS!
 
-简体中文: [m:veryhappy]​好极​了！
+简体中文: [m:veryhappy]好极了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NUCLEARKNIFE_2`
 
 English: [m:happy]Oh man, this invention will put us 50 years into the future!
 
-简体中文: [m:happy]​哈​呀，​有​了​这​项​发明，​我们​直接​进步​了​五十​年！
+简体中文: [m:happy]哈呀，有了这项发明，我们直接进步了五十年！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NUCLEARKNIFE_3`
 
 English: [m:pondering]I can hear it now, the Nobel Peace Prize goes to....
 
-简体中文: [m:pondering]​我​已经​听到​了，​“​诺贝尔​和平奖​的​得主​是​……”
+简体中文: [m:pondering]我已经听到了，“诺贝尔和平奖的得主是……”
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NUCLEARKNIFE_4`
 
 English: [m:veryangry][s:1.3]BOOM![/s] [s:1.1]Dead![/s]Everything dead!
 
-简体中文: [m:veryangry][s:1.3]​砰！​[/s] [s:1.1]死​啦！​[/s]死​光光！
+简体中文: [m:veryangry][s:1.3]砰！[/s] [s:1.1]死啦！[/s]死光光！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NUCLEARKNIFE_5`
 
 English: [m:veryhappy]Hahaha!!Hahaha!
 
-简体中文: [m:veryhappy]​哈哈哈！！哈哈哈哈！
+简体中文: [m:veryhappy]哈哈哈！！哈哈哈哈！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NUCLEARKNIFE_6`
 
 English: [m:happy]Sorry, I just can't get that visual out of my head...
 
-简体中文: [m:happy]​不​好意思，​我​满​脑子​都​是​那个​画面​……
+简体中文: [m:happy]不好意思，我满脑子都是那个画面……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NUCLEARKNIFE_7`
 
 English: [m:veryhappy][s:1.3]BOOM![/s]ONLY ASHES REMAIN!
 
-简体中文: [m:veryhappy][s:1.3]​砰！​[/s]只​剩火灰！
+简体中文: [m:veryhappy][s:1.3]砰！[/s]只剩火灰！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NUCLEARKNIFE_8`
 
 English: [m:happy]Heh...Guess you had to be there.
 
-简体中文: [m:happy]​嗐​……得​亲眼​看见​才​明白。
+简体中文: [m:happy]嗐……得亲眼看见才明白。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NUCLEARKNIFE_9`
 
 English: [m:default]Here,I made a gun with the same tech!I call it Nuclear Gun!Pretty neat huh?[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​给，我​用​同样​的​技术​做​了​门炮！我​管​它​叫核​能​炮！是​不​是​很​牛逼？​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]给，我用同样的技术做了门炮！我管它叫核能炮！是不是很牛逼？[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -1590,63 +1590,63 @@ English: [m:default]Here,I made a gun with the same tech!I call it Nuclear Gun!P
 
 English: [m:angry]Oh you really messed up this time!
 
-简体中文: [m:angry]​噢，​你​这​次​闯​大祸​了！
+简体中文: [m:angry]噢，你这次闯大祸了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NUCLEARKNIFE_2`
 
 English: Now there is a goddamn hungry knife lying around somewhere ready to go off!
 
-简体中文: 现在​不​知道​什么​地方​有​把​饿​着​肚子​的​刀，​随时​可能​爆炸！
+简体中文: 现在不知道什么地方有把饿着肚子的刀，随时可能爆炸！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NUCLEARKNIFE_3`
 
 English: [m:veryangry]That's like leaving a loaded gun with a baby!
 
-简体中文: [m:veryangry]​这​不​等于​把​上膛​的​枪交​给​婴儿？！
+简体中文: [m:veryangry]这不等于把上膛的枪交给婴儿？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NUCLEARKNIFE_4`
 
 English: [m:pondering]Except the gun is really cool and the baby is some kind of robot Nazi!
 
-简体中文: [m:pondering]​只​不过​枪​很​牛逼，​然后​婴儿​是​个​什么​纳粹​机器​人！
+简体中文: [m:pondering]只不过枪很牛逼，然后婴儿是个什么纳粹机器人！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NUCLEARKNIFE_5`
 
 English: [m:questioning]No wait, the baby is Hitler and the gun is ... like a train or something?
 
-简体中文: [m:questioning]​不​对，​婴儿​是​希特勒，​枪​是​……​类​似​火车​之类​的​东西？
+简体中文: [m:questioning]不对，婴儿是希特勒，枪是……类似火车之类的东西？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NUCLEARKNIFE_6`
 
 English: [m:angry]Hey listen I'm a doctor, not some idiot poet loser who leaves a nuclear knife just laying around!
 
-简体中文: [m:angry]​诶，​我​跟​你​说，​我​是​博士，​不​是​什么​白痴​诗人，​不​会​乱丢​核​能​匕​首！
+简体中文: [m:angry]诶，我跟你说，我是博士，不是什么白痴诗人，不会乱丢核能匕首！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NUCLEARKNIFE_7`
 
 English: [m:veryangry]Irresponsible!
 
-简体中文: [m:veryangry]​太​不​负责​了！
+简体中文: [m:veryangry]太不负责了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NUCLEARKNIFE_8`
 
 English: You irresponsible, dimwitted cluck!
 
-简体中文: 你​个​不​负​责任、​没​脑子​的​草包！
+简体中文: 你个不负责任、没脑子的草包！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NUCLEARKNIFE_9`
 
 English: [m:angry]GAH!
 
-简体中文: [m:angry]​啊​啊​啊​啊！！
+简体中文: [m:angry]啊啊啊啊！！
 
 
 ----
@@ -1654,56 +1654,56 @@ English: [m:angry]GAH!
 
 English: [m:questioning]You know how I cut the hands off of all the animals i catch stealing food?
 
-简体中文: [m:questioning]​我​只要​看到​动物​偷​食物，​就​会​把​它​的​手剁​下来，​这​你​知道​吗？
+简体中文: [m:questioning]我只要看到动物偷食物，就会把它的手剁下来，这你知道吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANIMALHANDS_2`
 
 English: [m:happy]Well my newest invention puts my hand collection to good use!I call it Animal Hands!
 
-简体中文: [m:happy]​我​收藏​了​那么​些​手，​这​次​终于​能派​上​用场​了！​最​新​的​这个​发明，我​管​它​叫​“​动物​之​手​”​！
+简体中文: [m:happy]我收藏了那么些手，这次终于能派上用场了！最新的这个发明，我管它叫“动物之手”！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANIMALHANDS_3`
 
 English: [m:questioning]You know that come hither motion you do with your finger? That's called sign language. A universal language to both animal and man!
 
-简体中文: [m:questioning]​你​知道​用手​指招​呼​过来​的​那个​动作​吧？​那​叫​手语，​是​人​和​动物​通用​的​语言！
+简体中文: [m:questioning]你知道用手指招呼过来的那个动作吧？那叫手语，是人和动物通用的语言！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANIMALHANDS_4`
 
 English: [m:default]I rigged up all these animal hands to do that motion when you pull this cord here...
 
-简体中文: [m:default]​我​把​那些​动物​的​手​改造​了​一下，​现在​一拉​这​根​绳子，​它们​就​会​做​那​个​手势​……
+简体中文: [m:default]我把那些动物的手改造了一下，现在一拉这根绳子，它们就会做那个手势……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANIMALHANDS_5`
 
 English: [m:pondering]My theory is that at least one animal will understand and just waddle on over to you when you use it...
 
-简体中文: [m:pondering]​我​推断，​你​要​是​用​这个​东西​的话，​至少​会​有​一​种​动物​看懂，​晃晃​悠悠​走​过来。
+简体中文: [m:pondering]我推断，你要是用这个东西的话，至少会有一种动物看懂，晃晃悠悠走过来。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANIMALHANDS_6`
 
 English: [m:paranoid]Oh, but they do replace your own hands...Still working out the kinks.
 
-简体中文: [m:paranoid]​哦​对，​不过​这​种​手会​顶掉​你​自己​的​手​……这个​问题​还​在​解决。
+简体中文: [m:paranoid]哦对，不过这种手会顶掉你自己的手……这个问题还在解决。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANIMALHANDS_7`
 
 English: [m:happy]Eh, you'll figure it out!
 
-简体中文: [m:happy]​嗐，​你​自己​肯定​有​办法！
+简体中文: [m:happy]嗐，你自己肯定有办法！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANIMALHANDS_8`
 
 English: [m:winking]Good luck!
 
-简体中文: [m:winking]​祝​你​好​运！
+简体中文: [m:winking]祝你好运！
 
 
 ----
@@ -1711,70 +1711,70 @@ English: [m:winking]Good luck!
 
 English: [m:shocked]Oh, you did it huh? Honestly not what I expected...
 
-简体中文: [m:shocked]​哦，​你​真办到​了？​其实​完全​在​我​意料​之外​……
+简体中文: [m:shocked]哦，你真办到了？其实完全在我意料之外……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANIMALHANDS_2`
 
 English: [m:questioning]Well if you want a reward, all I got are these remaining animal hands...
 
-简体中文: [m:questioning]​呃，​想​要​奖励​的话，​我​这​儿​只​有​剩下​的​这些​动物手​了​……
+简体中文: [m:questioning]呃，想要奖励的话，我这儿只有剩下的这些动物手了……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANIMALHANDS_3`
 
 English: [m:default]Let me just tape these things together and...
 
-简体中文: [m:default]​我​用​胶带​把​它们​粘​起来，​然后​……
+简体中文: [m:default]我用胶带把它们粘起来，然后……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANIMALHANDS_4`
 
 English: [m:veryhappy]Voila,Super Animal Hands![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:veryhappy]​锵锵！超级​动物​之​手！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:veryhappy]锵锵！超级动物之手！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANIMALHANDS_5`
 
 English: [m:happy]What a Handy invention!
 
-简体中文: [m:happy]​有​了​这个，​以后​不​是​手拿​把​掐！
+简体中文: [m:happy]有了这个，以后不是手拿把掐！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANIMALHANDS_6`
 
 English: [m:winking]I know you're always looking for a Hand out?Well this one is a bit of a Hand-me-down!
 
-简体中文: [m:winking]​我​知道​你​喜欢​伸手​要​东西。可​这个​基本上​等于​是​个​二​手货​了！
+简体中文: [m:winking]我知道你喜欢伸手要东西。可这个基本上等于是个二手货了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANIMALHANDS_7`
 
 English: [m:veryhappy]Hand crafted,by yours truly. Don't worry, you're in good Hands!
 
-简体中文: [m:veryhappy]​手工​打造，出​自本人​之手。​放心​了，​你​现在​是​一​把​好手​了！
+简体中文: [m:veryhappy]手工打造，出自本人之手。放心了，你现在是一把好手了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANIMALHANDS_8`
 
 English: [m:happy]Now Let me give you a Hand with showing yourself out...No wait, I think you've got that covered!
 
-简体中文: [m:happy]​现在​我​可以​给​你​搭​把​手，​把​你​送出​去​……哦​不​对，​你​自己​应该​就​有手。
+简体中文: [m:happy]现在我可以给你搭把手，把你送出去……哦不对，你自己应该就有手。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANIMALHANDS_9`
 
 English: [m:angry]What, are you Hand-icapped!?Don't you know how to exit a room!?
 
-简体中文: [m:angry]​怎么，​手残​了​吗？！不​知道​怎么​出门​吗？！
+简体中文: [m:angry]怎么，手残了吗？！不知道怎么出门吗？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ANIMALHANDS_10`
 
 English: [m:veryangry]GET THE HELL OUT OF HERE!
 
-简体中文: [m:veryangry]​给​我​滚出​去！
+简体中文: [m:veryangry]给我滚出去！
 
 
 ----
@@ -1782,21 +1782,21 @@ English: [m:veryangry]GET THE HELL OUT OF HERE!
 
 English: [m:bored]Yeah whatever, I wasn't super married to the idea anyway...
 
-简体中文: [m:bored]​行​吧，​反正​我​也​不​是​特别​在乎​这个​创意​……
+简体中文: [m:bored]行吧，反正我也不是特别在乎这个创意……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_ANIMALHANDS_2`
 
 English: [m:questioning]I mostly wanted to clear out that barrel of hands I had in the back.
 
-简体中文: [m:questioning]​当时​主要​是​想​把​仓库​的​那​一​桶手​处理​了。
+简体中文: [m:questioning]当时主要是想把仓库的那一桶手处理了。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_ANIMALHANDS_3`
 
 English: [m:grossedout]That room reeks!
 
-简体中文: [m:grossedout]​那​边​气味​大​得​马上​就​能​熏​死人​了！
+简体中文: [m:grossedout]那边气味大得马上就能熏死人了！
 
 
 ----
@@ -1804,28 +1804,28 @@ English: [m:grossedout]That room reeks!
 
 English: [m:pondering]Ever just want to be alone?
 
-简体中文: [m:pondering]​有​没​有​想​过​自己​单独​生活？
+简体中文: [m:pondering]有没有想过自己单独生活？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THELONER_2`
 
 English: [m:winking]Well I got a foolproof invention to solve that problem!
 
-简体中文: [m:winking]​我​发明​了​个​绝​对​靠谱​的​东西，​可以​满足​这个​愿望！
+简体中文: [m:winking]我发明了个绝对靠谱的东西，可以满足这个愿望！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THELONER_3`
 
 English: [m:happy]I'd explain what it does, but I think it's more fun if you just test it out and see how it works for yourself.
 
-简体中文: [m:happy]​效果​我​就​不​解释​了，​你​自己​直接​上​手试试​应该​更​有​意思。
+简体中文: [m:happy]效果我就不解释了，你自己直接上手试试应该更有意思。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THELONER_4`
 
 English: Tell me how it goes!
 
-简体中文: 记得​回来​跟​我​说​效果​怎么样！
+简体中文: 记得回来跟我说效果怎么样！
 
 
 ----
@@ -1833,56 +1833,56 @@ English: Tell me how it goes!
 
 English: [m:happy]Isn't being single so refreshing?
 
-简体中文: [m:happy]​单身​是​不​是​神清气爽？
+简体中文: [m:happy]单身是不是神清气爽？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THELONER_2`
 
 English: Pretty neat invention, right?Well check this out...
 
-简体中文: 这个​发明​不​错​吧？那​你​看看​这个​……
+简体中文: 这个发明不错吧？那你看看这个……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THELONER_3`
 
 English: [m:pondering]Now if we just rub the serial number off the bottom...
 
-简体中文: [m:pondering]​把​底​下序列号​磨掉​……
+简体中文: [m:pondering]把底下序列号磨掉……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THELONER_4`
 
 English: [m:questioning]And draw a little II on the side...
 
-简体中文: [m:questioning]​再​在​侧面​写​个​小小​的​II……
+简体中文: [m:questioning]再在侧面写个小小的II……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THELONER_5`
 
 English: [m:veryhappy]We get The Loner II!
 
-简体中文: [m:veryhappy]​这样​就​成清净​2号​了！
+简体中文: [m:veryhappy]这样就成清净2号了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THELONER_6`
 
 English: [m:winking]Cooler looking, lightweight and totally untraceable!
 
-简体中文: [m:winking]​线条​更​流畅、​重量​更​轻，​而且​完全​无法​溯源！
+简体中文: [m:winking]线条更流畅、重量更轻，而且完全无法溯源！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THELONER_7`
 
 English: [m:happy]Got one myself.Carry it on me 24/7...
 
-简体中文: [m:happy]​我​自己​有​一​把，24​小时​带​着​……
+简体中文: [m:happy]我自己有一把，24小时带着……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THELONER_8`
 
 English: [m:angry]Maybe I'll show it to you one day.
 
-简体中文: [m:angry]​哪​天​有​机会​给​你​看看。
+简体中文: [m:angry]哪天有机会给你看看。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THELONER_9`
@@ -1897,42 +1897,42 @@ English: [m:bored]...[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:Pick
 
 English: [m:shocked]You lost the gun...?
 
-简体中文: [m:shocked]​你​把​枪弄丢​了​……​？
+简体中文: [m:shocked]你把枪弄丢了……？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THELONER_2`
 
 English: [m:paranoid]Listen, I don't even know who you are, let alone anything about a gun!
 
-简体中文: [m:paranoid]​那​什么，​我​根本​都​不​认识​你，​也​不​知道​什么​枪​不​枪​的。
+简体中文: [m:paranoid]那什么，我根本都不认识你，也不知道什么枪不枪的。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THELONER_3`
 
 English: [m:angry]I don't deal in guns, bombs or anything else illegal for that matter!
 
-简体中文: [m:angry]​我​根本​就​没​碰​过枪​啊、​炸弹​这​类​违禁​物品！
+简体中文: [m:angry]我根本就没碰过枪啊、炸弹这类违禁物品！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THELONER_4`
 
 English: [m:scared]I'm here all alone and you're really scaring me!
 
-简体中文: [m:scared]​我​本来​在​这​儿​清清​静静​的，​你​是​要​干​什么！
+简体中文: [m:scared]我本来在这儿清清静静的，你是要干什么！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THELONER_5`
 
 English: [m:veryangry]SOMEONE HELP! A CRAZY FAT LADY IS THREATENING ME!
 
-简体中文: [m:veryangry]​来人​啊！​救命​啊！​这边​有​个​胖女​人​发疯​了，​说​要​要​我​的​命！
+简体中文: [m:veryangry]来人啊！救命啊！这边有个胖女人发疯了，说要要我的命！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THELONER_6`
 
 English: SHE'S A LIAR! SHE'S GONE INSANE AND SHE'S TRYING TO BREAK INTO MY LAB!
 
-简体中文: 她​一​嘴​谎话！​她​精神​失常！​她​想​强闯​我​的​实验室！
+简体中文: 她一嘴谎话！她精神失常！她想强闯我的实验室！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THELONER_7`
@@ -1946,14 +1946,14 @@ English: [m:bored]...
 
 English: [m:paranoid]Listen, you better leave fast! The cops around here are total psychos!
 
-简体中文: [m:paranoid]​我​劝​你​赶紧​走！​这边​的​警察​下手​没有​轻重！
+简体中文: [m:paranoid]我劝你赶紧走！这边的警察下手没有轻重！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THELONER_9`
 
 English: [m:shocked]I saw them beat the hell out of a guy last week so bad he crapped his pants!
 
-简体中文: [m:shocked]​上​礼拜​看到​他们​把​一​个​人​打得​直接拉裤子​里​了！
+简体中文: [m:shocked]上礼拜看到他们把一个人打得直接拉裤子里了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THELONER_10`
@@ -1967,14 +1967,14 @@ English: [m:sad]...
 
 English: [m:questioning]Also get this, were you aware that smearing feces on a police officer is a felony!?
 
-简体中文: [m:questioning]​而且，​知不​知道​往​警察身上​抹粪便​是​重罪？！
+简体中文: [m:questioning]而且，知不知道往警察身上抹粪便是重罪？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THELONER_12`
 
 English: [m:angry]LEAVE!
 
-简体中文: [m:angry]​快滚！
+简体中文: [m:angry]快滚！
 
 
 ----
@@ -1982,28 +1982,28 @@ English: [m:angry]LEAVE!
 
 English: [m:questioning]You know those t-shirt cannons people use at sporting events?
 
-简体中文: [m:questioning]​你​知道​体育​比赛​现场​发射​T​恤​的​那​种​炮​吗？
+简体中文: [m:questioning]你知道体育比赛现场发射T恤的那种炮吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_GLASSCANNON_2`
 
 English: [m:happy]I made one that shoots glass! I call it,The Glass Cannon!
 
-简体中文: [m:happy]​我​做​了​个​射​玻璃​的​！​叫​——玻璃​大炮！
+简体中文: [m:happy]我做了个射玻璃的！叫——玻璃大炮！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_GLASSCANNON_3`
 
 English: [m:pondering]This one's a bit faulty, it's kinda just spraying glass shards out willy nilly...But I still need it tested.
 
-简体中文: [m:pondering]​这​一​门​有点​问题，​玻璃​碴子​喷​得到​处​都​是​……不过​我​还​是​需要​给​它​测试​一下。
+简体中文: [m:pondering]这一门有点问题，玻璃碴子喷得到处都是……不过我还是需要给它测试一下。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_GLASSCANNON_4`
 
 English: [m:questioning]You wear shoes, right?
 
-简体中文: [m:questioning]​你​穿鞋​了​吧？
+简体中文: [m:questioning]你穿鞋了吧？
 
 
 ----
@@ -2011,42 +2011,42 @@ English: [m:questioning]You wear shoes, right?
 
 English: [m:happy]Damn, that was like that movie Die Hard!
 
-简体中文: [m:happy]​我​靠，​跟​《虎胆​龙威》​里​边演​的​一样！
+简体中文: [m:happy]我靠，跟《虎胆龙威》里边演的一样！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_GLASSCANNON_2`
 
 English: Those paws must look like ground beef!
 
-简体中文: 那些​爪子​肯定​都​成牛​肉糜​了！
+简体中文: 那些爪子肯定都成牛肉糜了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_GLASSCANNON_3`
 
 English: [m:veryhappy]Worth it!
 
-简体中文: [m:veryhappy]​值​了！
+简体中文: [m:veryhappy]值了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_GLASSCANNON_4`
 
 English: [m:winking]Because, check this out!I fixed the cannon...
 
-简体中文: [m:winking]​因为，​你​看​这个！大炮​我​修好​了​……
+简体中文: [m:winking]因为，你看这个！大炮我修好了……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_GLASSCANNON_5`
 
 English: [m:bored]Turns out the fire button was just stuck down with dried blood...
 
-简体中文: [m:bored]​原来​只​是​发射​键​被​干​了​的​血粘住​了​……
+简体中文: [m:bored]原来只是发射键被干了的血粘住了……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_GLASSCANNON_6`
 
 English: [m:default]Anyway, I marked it Fixed. Take it![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​总之，​我​给​它​标上​“​修好​”​了。​拿去​吧！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]总之，我给它标上“修好”了。拿去吧！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -2054,42 +2054,42 @@ English: [m:default]Anyway, I marked it Fixed. Take it![sfx:PickupCoin][pause:1]
 
 English: [m:angry]Oh look, it's the loser!
 
-简体中文: [m:angry]​哦吼，​废物​回来​啦！
+简体中文: [m:angry]哦吼，废物回来啦！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_GLASSCANNON_2`
 
 English: [m:veryangry]The loser who lost my cannon!
 
-简体中文: [m:veryangry]​把​我​大炮​弄丢​了！
+简体中文: [m:veryangry]把我大炮弄丢了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_GLASSCANNON_3`
 
 English: [m:angry]How can you lose an adventure when you have a freakin' cannon!?
 
-简体中文: [m:angry]​你​特么​带​了​一​门​炮出去​冒险，​还​能​输？！
+简体中文: [m:angry]你特么带了一门炮出去冒险，还能输？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_GLASSCANNON_4`
 
 English: [m:questioning]Were you just snorting the glass or something?
 
-简体中文: [m:questioning]​你​不​会​是​磕玻璃​磕嗨​了​吧？
+简体中文: [m:questioning]你不会是磕玻璃磕嗨了吧？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_GLASSCANNON_5`
 
 English: [m:veryangry]UGH, why am I always stuck with the idiots!?
 
-简体中文: [m:veryangry]​呃​啊，​我​怎么​成​天碰​上​白痴​啊？！
+简体中文: [m:veryangry]呃啊，我怎么成天碰上白痴啊？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_GLASSCANNON_6`
 
 English: [m:angry]Come back when you grow out that pinhead of yours!
 
-简体中文: [m:angry]​请​等​你​脑子​发育​完全​再​来​找​我！
+简体中文: [m:angry]请等你脑子发育完全再来找我！
 
 
 ----
@@ -2097,42 +2097,42 @@ English: [m:angry]Come back when you grow out that pinhead of yours!
 
 English: [m:paranoid]You know what time it is?
 
-简体中文: [m:paranoid]​知道​现在​是​什么​时候​吗？
+简体中文: [m:paranoid]知道现在是什么时候吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_STOPWATCH_2`
 
 English: [m:winking]Time to get a new watch!
 
-简体中文: [m:winking]​是​换块​新表​的​时候！
+简体中文: [m:winking]是换块新表的时候！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_STOPWATCH_3`
 
 English: [m:happy]Here, take mine!I call it,The Stopwatch!
 
-简体中文: [m:happy]​来，​我​的​送​你​！这个​我​叫​它​——秒表！
+简体中文: [m:happy]来，我的送你！这个我叫它——秒表！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_STOPWATCH_4`
 
 English: [m:default]It's a little timer I invented to keep you on task!
 
-简体中文: [m:default]​我​发明​这个​小计​时器，​是​想​让​你​专心​做​事！
+简体中文: [m:default]我发明这个小计时器，是想让你专心做事！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_STOPWATCH_5`
 
 English: [m:happy]It gives you 5 seconds to do something, and if you don't, it just takes over your brain!
 
-简体中文: [m:happy]​它​每​次​会​给​你​5秒​时间​行动，​不动​的话​就​直接​接管​你​大脑！
+简体中文: [m:happy]它每次会给你5秒时间行动，不动的话就直接接管你大脑！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_STOPWATCH_6`
 
 English: [m:default]I think it will be very helpful!Give it a try!
 
-简体中文: [m:default]​我​觉得​非常​实用！去​试试！
+简体中文: [m:default]我觉得非常实用！去试试！
 
 
 ----
@@ -2140,35 +2140,35 @@ English: [m:default]I think it will be very helpful!Give it a try!
 
 English: [m:shocked]Wow, you look frazzled! What happened?
 
-简体中文: [m:shocked]​嚯，​我​看​你​快崩溃​了！​出​什么​事​了？
+简体中文: [m:shocked]嚯，我看你快崩溃了！出什么事了？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_STOPWATCH_2`
 
 English: [m:pondering]Oh yeah the stopwatch thing. Well I guess you tested it out then?
 
-简体中文: [m:pondering]​哦​对，​你​带​了​那个​秒表。​看样子​你​测试​过​了？
+简体中文: [m:pondering]哦对，你带了那个秒表。看样子你测试过了？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_STOPWATCH_3`
 
 English: [m:default]While you were gone, I discovered that if you just hold it upside down and click it...
 
-简体中文: [m:default]​你​不​在​的​时候，​我​发现​如果​倒​着​拿它，​然后​按​一下​……
+简体中文: [m:default]你不在的时候，我发现如果倒着拿它，然后按一下……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_STOPWATCH_4`
 
 English: [m:shocked]It actually causes a time stutter! [m:winking]That's science talk for an extra turn!
 
-简体中文: [m:shocked]​它​居然​能​造成​时间​卡顿！​[m:winking]大​白话​就​是​给​一​个额​外​回​合！
+简体中文: [m:shocked]它居然能造成时间卡顿！[m:winking]大白话就是给一个额外回合！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_STOPWATCH_5`
 
 English: [m:default]It still has its issues but never look a gift horse in the mouth, right!?[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​虽然​还​有​一点​问题，​但​白送​的​东西​还​有​什么​好挑​的，​你​说​是​吧？！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]虽然还有一点问题，但白送的东西还有什么好挑的，你说是吧？！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -2176,42 +2176,42 @@ English: [m:default]It still has its issues but never look a gift horse in the m
 
 English: [m:veryangry]YOU BROKE IT!I NEEDED THAT STOPWATCH!
 
-简体中文: [m:veryangry]​你​把​它​弄坏​了！那​块​表​我​还​要​用​啊！
+简体中文: [m:veryangry]你把它弄坏了！那块表我还要用啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STOPWATCH_2`
 
 English: HOW WILL I TIME MY MANUAL COITUS EXERCISES!
 
-简体中文: 那​我​手动​交媾​练习​的​时候​还​怎么​计时​啊！
+简体中文: 那我手动交媾练习的时候还怎么计时啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STOPWATCH_3`
 
 English: [m:paranoid]Guinness is going to be so disappointed when they get here next week!
 
-简体中文: [m:paranoid]​吉尼斯​的​人​下​礼​拜来​了，​肯定​会​非常​失望！
+简体中文: [m:paranoid]吉尼斯的人下礼拜来了，肯定会非常失望！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STOPWATCH_4`
 
 English: [m:veryangry]ARE YOU GOING OUT OF YOUR WAY TO MAKE ME LOOK BAD!?
 
-简体中文: [m:veryangry]​你​费​了​这么​大​的​劲，​是​不​是​故意​想​让​我​难堪？！
+简体中文: [m:veryangry]你费了这么大的劲，是不是故意想让我难堪？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STOPWATCH_5`
 
 English: NOW I GOTTA COUNT OUT LOUD LIKE A DAMN CAVEMAN!
 
-简体中文: 我​只​能​像​穴居人​一样​大声​数数​了！
+简体中文: 我只能像穴居人一样大声数数了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STOPWATCH_6`
 
 English: LEAVE!
 
-简体中文: 给​我​滚！
+简体中文: 给我滚！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STOPWATCH_7`
@@ -2226,49 +2226,49 @@ English: [m:sad]1... 2... 3...
 
 English: [m:veryhappy]I INVENTED THE FIG LEAF!
 
-简体中文: [m:veryhappy]​我​发明​了​无​花果​叶！
+简体中文: [m:veryhappy]我发明了无花果叶！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FIGLEAF_2`
 
 English: [m:winking]Put this baby on, and everyone's clothes just melt off!
 
-简体中文: [m:winking]​戴上​这个​宝贝，​大家​的​衣服​会​直接融化！
+简体中文: [m:winking]戴上这个宝贝，大家的衣服会直接融化！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FIGLEAF_3`
 
 English: [m:happy]As naked as the day you were born!Just like God intended!
 
-简体中文: [m:happy]​光​溜溜​的​像​你​出生​那​天！正合​上帝​的​意思！
+简体中文: [m:happy]光溜溜的像你出生那天！正合上帝的意思！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FIGLEAF_4`
 
 English: [m:pondering]Now my theory is, if you fight in the buff, like the Greeks, all your soft parts will take a real beating!
 
-简体中文: [m:pondering]​我​有​个​推断，​就​是​如果​你​像​希腊人​那样​光​着​打架，​那么​身上​所有​柔软​的​部位​都​会​遭罪！
+简体中文: [m:pondering]我有个推断，就是如果你像希腊人那样光着打架，那么身上所有柔软的部位都会遭罪！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FIGLEAF_5`
 
 English: [m:question]I've always assumed those hangy bits would get snagged on something when exposed during combat...
 
-简体中文: [m:question]​我​一直​觉得​战斗​的​时候，​晃来​晃去​的​那些​地方​肯定​会​被​什么​尖​的​东西​挂​到​……
+简体中文: [m:question]我一直觉得战斗的时候，晃来晃去的那些地方肯定会被什么尖的东西挂到……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FIGLEAF_6`
 
 English: [m:happy]And I set out to prove that theory!With your help of course!
 
-简体中文: [m:happy]​我​决定​验证​这个​理论！当然​了，​需要​你​的​协助！
+简体中文: [m:happy]我决定验证这个理论！当然了，需要你的协助！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_FIGLEAF_7`
 
 English: [m:default]Do a nude run to {questdestination} and update me on how it goes, OK?!
 
-简体中文: [m:default]​裸奔​打通​{questdestination}​，​然后​回来​告诉​我​结果，​可以​吗？！
+简体中文: [m:default]裸奔打通{questdestination}，然后回来告诉我结果，可以吗？！
 
 
 ----
@@ -2276,49 +2276,49 @@ English: [m:default]Do a nude run to {questdestination} and update me on how it 
 
 English: [m:winking]Well look at you, you nasty old thing!
 
-简体中文: [m:winking]​啊​唷，​你​看​你，​不​要​脸​的​老东西！
+简体中文: [m:winking]啊唷，你看你，不要脸的老东西！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FIGLEAF_2`
 
 English: [m:happy]Haha, just giving you a hard time!
 
-简体中文: [m:happy]​哈哈，​跟​你​说​着​玩​的！
+简体中文: [m:happy]哈哈，跟你说着玩的！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FIGLEAF_3`
 
 English: [m:winking]Walking around like that, I assume everyone in town is having a hard time, if you get what I mean!
 
-简体中文: [m:winking]​就​那个​样子​到​处乱晃，​我​估计​大家​是​不​是​都​立​起来​了，​懂​我​什么​意思​吧！
+简体中文: [m:winking]就那个样子到处乱晃，我估计大家是不是都立起来了，懂我什么意思吧！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FIGLEAF_4`
 
 English: [m:veryhappy]Hahaha!
 
-简体中文: [m:veryhappy]​哈哈哈哈！
+简体中文: [m:veryhappy]哈哈哈哈！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FIGLEAF_5`
 
 English: [m:winking]Pervert!
 
-简体中文: [m:winking]​变态​啊！
+简体中文: [m:winking]变态啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FIGLEAF_6`
 
 English: [m:default]Here, I found a pair of old jeans I had in the back![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​呐，​我​在​仓库​翻出​一​条​旧​牛​仔裤，​穿着​吧！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]呐，我在仓库翻出一条旧牛仔裤，穿着吧！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FIGLEAF_7`
 
 English: [m:paranoid]You're gonna get me put on some kinda watch list! Cover those things up!
 
-简体中文: [m:paranoid]​你​是​想​让​我​上​什么​黑​名​单吗？！​赶紧​捂​住！
+简体中文: [m:paranoid]你是想让我上什么黑名单吗？！赶紧捂住！
 
 
 ----
@@ -2326,21 +2326,21 @@ English: [m:paranoid]You're gonna get me put on some kinda watch list! Cover tho
 
 English: [m:angry]Good, I'm glad you failed, you pervert!
 
-简体中文: [m:angry]​好，​还​好​你​个​变态​失败​了！
+简体中文: [m:angry]好，还好你个变态失败了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_FIGLEAF_2`
 
 English: Indecent exposure is a misdemeanor in this state... but for people like you I assume it's a felony!
 
-简体中文: 这个​州​不​雅​暴露​是​轻罪​……​但​像​你​这样​的，​估计​得​按重​罪算！
+简体中文: 这个州不雅暴露是轻罪……但像你这样的，估计得按重罪算！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_FIGLEAF_3`
 
 English: [m:veryangry]Listen, I consider my office a judgemet free zone... but seriously, you can't just go pushing your lifestyle in everyone's faces!
 
-简体中文: [m:veryangry]​那​什么，​我​这个​办公室​里​没​人​会​对​别人​指​指点点​……​可是，​说​正​经​的，​你​也​不​能​强迫​别人​接受​你​生活​的​方式​啊！
+简体中文: [m:veryangry]那什么，我这个办公室里没人会对别人指指点点……可是，说正经的，你也不能强迫别人接受你生活的方式啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_FIGLEAF_4`
@@ -2354,21 +2354,21 @@ English: [m:shocked]...
 
 English: [m:veryangry]Hey I didn't TELL you to do anything!
 
-简体中文: [m:veryangry]​诶，​我​可​没​“​让​你​”​干​什么！
+简体中文: [m:veryangry]诶，我可没“让你”干什么！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_FIGLEAF_6`
 
 English: [m:angry]I asked!
 
-简体中文: [m:angry]​我​是​“​问​”​你​可​不​可以！
+简体中文: [m:angry]我是“问”你可不可以！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_FIGLEAF_7`
 
 English: [m:veryangry]NOW LEAVE!
 
-简体中文: [m:veryangry]​立刻给​我​出去！
+简体中文: [m:veryangry]立刻给我出去！
 
 
 ----
@@ -2376,49 +2376,49 @@ English: [m:veryangry]NOW LEAVE!
 
 English: [m:happy]Looky what I got for you!
 
-简体中文: [m:happy]​看​看​给​你​整​了​什么！
+简体中文: [m:happy]看看给你整了什么！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DISEASEJAR_2`
 
 English: [m:winking]It's a jar of diseases!Almost all of 'em I think...
 
-简体中文: [m:winking]​一​罐子​病菌！基本​上​全​在​里头​了​应该​……
+简体中文: [m:winking]一罐子病菌！基本上全在里头了应该……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DISEASEJAR_3`
 
 English: [m:default]And by the way those organisms are crawling all over each other, there's gotta be a few new ones in there too!
 
-简体中文: [m:default]​看​这些​东西​互​相蹭​来​蹭去，​肯定​又​多​了​几​种​新​的​！
+简体中文: [m:default]看这些东西互相蹭来蹭去，肯定又多了几种新的！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DISEASEJAR_4`
 
 English: [m:questioning]Now I just need you to hold on to it for a bit, at least 'till my rash clears up.
 
-简体中文: [m:questioning]​我​需要​你​帮​忙带​一​阵子，​起码​撑​到​我​的​疹子​消下去。
+简体中文: [m:questioning]我需要你帮忙带一阵子，起码撑到我的疹子消下去。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DISEASEJAR_5`
 
 English: [m:pondering]Just take it to {questdestination}, or whatever.
 
-简体中文: [m:pondering]​可以​带​{questdestination}​去，​或者​……​随​你​便​吧。
+简体中文: [m:pondering]可以带{questdestination}去，或者……随你便吧。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DISEASEJAR_6`
 
 English: [m:veryhappy]By the time you are back it should be filled to the brim with pustulating plagues!
 
-简体中文: [m:veryhappy]​等​你​再​来​的​时候，​里边​肯定​是​满满​一​罐子​流脓​的​疫病​了！
+简体中文: [m:veryhappy]等你再来的时候，里边肯定是满满一罐子流脓的疫病了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DISEASEJAR_7`
 
 English: [m:happy]So exciting!
 
-简体中文: [m:happy]​非常​期​待！
+简体中文: [m:happy]非常期待！
 
 
 ----
@@ -2426,35 +2426,35 @@ English: [m:happy]So exciting!
 
 English: [m:inlove]Oh my baby is back!And look how big he's gotten!
 
-简体中文: [m:inlove]​哎​呀，​我​的​宝贝​回来​啦！你​看​他​都​长​这么​大​了！
+简体中文: [m:inlove]哎呀，我的宝贝回来啦！你看他都长这么大了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DISEASEJAR_2`
 
 English: [m:veryhappy]Why he's brimming with contagion! I'm such a proud papa!
 
-简体中文: [m:veryhappy]​哎哟，​满满​当​当全​是​传染源！​我​这个​爸爸​太​欣慰​了！
+简体中文: [m:veryhappy]哎哟，满满当当全是传染源！我这个爸爸太欣慰了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DISEASEJAR_3`
 
 English: [m:default]As far as payment goes, here is the cash we agreed upon...
 
-简体中文: [m:default]​至于​报酬​嘛，​这​是​我们​说好​的​现金​……
+简体中文: [m:default]至于报酬嘛，这是我们说好的现金……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DISEASEJAR_4`
 
 English: [m:winking]and a little jar of diseases just for you!
 
-简体中文: [m:winking]​另外​送​你​一​小​罐​病菌，​专门​给​你​的！
+简体中文: [m:winking]另外送你一小罐病菌，专门给你的！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DISEASEJAR_5`
 
 English: [m:happy]Pleasure doing business with you![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:happy]​合作​愉​快！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:happy]合作愉快！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -2462,63 +2462,63 @@ English: [m:happy]Pleasure doing business with you![sfx:PickupCoin][pause:1][sfx
 
 English: [m:scared]NOOOOO!NO NO NO!
 
-简体中文: [m:scared]​什​——​么！！啊​呀​啊​呀​啊​呀！！
+简体中文: [m:scared]什——么！！啊呀啊呀啊呀！！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DISEASEJAR_2`
 
 English: [m:shocked]NOOOOOOOOOOOOOOOOOO!
 
-简体中文: [m:shocked]​啊​————​呀​——————————​！！
+简体中文: [m:shocked]啊————呀——————————！！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DISEASEJAR_3`
 
 English: MY JAR OF DISEASES! MY BABIES!
 
-简体中文: 我​的​一​罐子​病菌！​我​的​孩子们​啊！
+简体中文: 我的一罐子病菌！我的孩子们啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DISEASEJAR_4`
 
 English: [m:veryangry]YOU KILLED MY BABIES!
 
-简体中文: [m:veryangry]​你​害死​了​我​的​孩子！
+简体中文: [m:veryangry]你害死了我的孩子！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DISEASEJAR_5`
 
 English: [m:sad]Why... why?!
 
-简体中文: [m:sad]​为什么​……​为什么？！
+简体中文: [m:sad]为什么……为什么？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DISEASEJAR_6`
 
 English: How could you do this to me!? I've raised those diseases since they were children!
 
-简体中文: 你​怎么​能​干​这​种​事情？！​这些​病菌​都​是​我​从​小带​到​大​的​啊！
+简体中文: 你怎么能干这种事情？！这些病菌都是我从小带到大的啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DISEASEJAR_7`
 
 English: [m:angry]I should have known someone like you should never be in charge of a child!
 
-简体中文: [m:angry]​我​就​应该​想到，​就​不​该​让​你​这样​的​人​带孩子！
+简体中文: [m:angry]我就应该想到，就不该让你这样的人带孩子！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DISEASEJAR_8`
 
 English: Especially someone with your history!
 
-简体中文: 尤其​你​是​这​种​有​前科​的​！
+简体中文: 尤其你是这种有前科的！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DISEASEJAR_9`
 
 English: [m:veryangry]LEAVE MY SIGHT IMMEDIATELY!
 
-简体中文: [m:veryangry]​立刻​从​我​眼​前​消失！
+简体中文: [m:veryangry]立刻从我眼前消失！
 
 
 ----
@@ -2526,42 +2526,42 @@ English: [m:veryangry]LEAVE MY SIGHT IMMEDIATELY!
 
 English: [m:shocked]Look what I found at a random truck stop!
 
-简体中文: [m:shocked]​看​我​在​有​个​司机​之​家​发现​什么​了！
+简体中文: [m:shocked]看我在有个司机之家发现什么了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HARDPILL_2`
 
 English: [m:questioning]It's all in Spanish but I'm pretty sure the word in all caps means HARD.
 
-简体中文: [m:questioning]​上面​全​都​是​西班​牙语，​不过​全​大写​的​那个​词​我​可以​确定​意思​是​“​硬​”​。
+简体中文: [m:questioning]上面全都是西班牙语，不过全大写的那个词我可以确定意思是“硬”。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HARDPILL_3`
 
 English: [m:pondering]And that word is all over the packaging so I assume it's going to make things quite hard for you!
 
-简体中文: [m:pondering]​整​个​包装​印​的​都​是​这个​词，​所以​我​估计​这个​东西​能​让​你​很​硬气！
+简体中文: [m:pondering]整个包装印的都是这个词，所以我估计这个东西能让你很硬气！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HARDPILL_4`
 
 English: [m:happy]But I know you are up for a challenge! Go ahead and take that mysterious pill to {questdestination}.
 
-简体中文: [m:happy]​不过，​我​知道​你​喜欢​接受​挑​战！​那​就​带着​这​粒​神秘胶囊​去​{questdestination}​吧。
+简体中文: [m:happy]不过，我知道你喜欢接受挑战！那就带着这粒神秘胶囊去{questdestination}吧。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HARDPILL_5`
 
 English: [m:default]Report back and let me know how hard things get for you!
 
-简体中文: [m:default]​回来​的​时候​跟​我​汇报，​看看​你​能​硬气​到​什么​程度！
+简体中文: [m:default]回来的时候跟我汇报，看看你能硬气到什么程度！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HARDPILL_6`
 
 English: [m:pondering][s:.6]And if I should head back to that truck stop myself...[/s]
 
-简体中文: [m:pondering][s:.6]​我​也​好​知道​要​不​要​亲自再​去​一​趟​那​个​司机​之​家​……[/s]
+简体中文: [m:pondering][s:.6]我也好知道要不要亲自再去一趟那个司机之家……[/s]
 
 
 ----
@@ -2569,35 +2569,35 @@ English: [m:pondering][s:.6]And if I should head back to that truck stop myself.
 
 English: [m:shocked]Wow, that pill really made things harder huh!?
 
-简体中文: [m:shocked]​嚯，​这个​药​是​不​是​让​你​硬气多​了？！
+简体中文: [m:shocked]嚯，这个药是不是让你硬气多了？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_HARDPILL_2`
 
 English: [m:happy]Well good work. Now that I fully understand how that pill affects things, I can incorporate it into my other experiments!
 
-简体中文: [m:happy]​干得​不错。​我​现在​完全​明白​它​的​药效​了，​就​能​用​在​别​的​实验​里​了！
+简体中文: [m:happy]干得不错。我现在完全明白它的药效了，就能用在别的实验里了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_HARDPILL_3`
 
 English: [m:pondering]You know what...
 
-简体中文: [m:pondering]​这样​吧​……
+简体中文: [m:pondering]这样吧……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_HARDPILL_4`
 
 English: [m:happy]Here... you can take the pill!I don't really need it.
 
-简体中文: [m:happy]​给​……​这个​药给​你​了！我​其实​用​不​上。
+简体中文: [m:happy]给……这个药给你了！我其实用不上。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_HARDPILL_5`
 
 English: [m:winking]Use at your own risk kiddo![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:winking]​孩子，​用​了​后果​自负喔！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:winking]孩子，用了后果自负喔！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -2605,42 +2605,42 @@ English: [m:winking]Use at your own risk kiddo![sfx:PickupCoin][pause:1][sfx:Pic
 
 English: [m:bored]You lost the pill huh...
 
-简体中文: [m:bored]​胶囊​弄丢​了​啊​……
+简体中文: [m:bored]胶囊弄丢了啊……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_HARDPILL_2`
 
 English: [m:question]Whatever, I didn't need it anyway!
 
-简体中文: [m:question]​无​所谓，​我​也​用​不​着！
+简体中文: [m:question]无所谓，我也用不着！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_HARDPILL_3`
 
 English: [m:angry]And don't you go spreading any rumors about me either!
 
-简体中文: [m:angry]​另外，​你​也​别到​处给​我​造谣​啊！
+简体中文: [m:angry]另外，你也别到处给我造谣啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_HARDPILL_4`
 
 English: [m:bored]All I need is for the few remaining women around here to find out that the most eligible bachelor in town is poppin' truck stop vitamin V...
 
-简体中文: [m:bored]​我​不​希望​周边仅​有​的​几​个​女​人​知道​这边​最​优质​的​单身汉​在​用卡车​服务区​的​维生​素伟​……
+简体中文: [m:bored]我不希望周边仅有的几个女人知道这边最优质的单身汉在用卡车服务区的维生素伟……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_HARDPILL_5`
 
 English: [m:veryangry]So keep your fat mouth shut!
 
-简体中文: [m:veryangry]​所以​把​你​那​张肥嘴​给​我​闭紧​了！
+简体中文: [m:veryangry]所以把你那张肥嘴给我闭紧了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_HARDPILL_6`
 
 English: [m:angry]I'm watching you!
 
-简体中文: [m:angry]​我​会​盯​着​你！
+简体中文: [m:angry]我会盯着你！
 
 
 ----
@@ -2648,49 +2648,49 @@ English: [m:angry]I'm watching you!
 
 English: [m:happy]That's right,I got another one!
 
-简体中文: [m:happy]​对咯，我​又​有​发明​了！
+简体中文: [m:happy]对咯，我又有发明了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DIMENSIONALDIVIDER_2`
 
 English: [m:veryhappy]The Dimensional Divider!
 
-简体中文: [m:veryhappy]​维度​分割器！
+简体中文: [m:veryhappy]维度分割器！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DIMENSIONALDIVIDER_3`
 
 English: [m:default]This handy dandy little device actually divides reality into pieces!
 
-简体中文: [m:default]​这个​设备​小巧​趁手，​能​把​现实​世界​切成​一​块​一块​的​！
+简体中文: [m:default]这个设备小巧趁手，能把现实世界切成一块一块的！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DIMENSIONALDIVIDER_4`
 
 English: [m:happy]Basically only one enemy will exist at a time!
 
-简体中文: [m:happy]​也​就​是​说，​同一​时间​只​会​存在​一​个​敌人！
+简体中文: [m:happy]也就是说，同一时间只会存在一个敌人！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DIMENSIONALDIVIDER_5`
 
 English: [m:pondering]Well that's the goal anyway. Right now all enemies exist but you can only interact with one...
 
-简体中文: [m:pondering]​呃，​是​想​实现​这样​的​效果。​现在​是​敌人​都​还​存在，​但​你​只​能​跟​一​个​互动​……
+简体中文: [m:pondering]呃，是想实现这样的效果。现在是敌人都还存在，但你只能跟一个互动……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DIMENSIONALDIVIDER_6`
 
 English: [m:winking]But with some testing, I'm sure we can crack this baby wide open!
 
-简体中文: [m:winking]​不过​多​测​试​测试，​我们​肯定​就​能​让​这个​宝贝服服帖帖！
+简体中文: [m:winking]不过多测试测试，我们肯定就能让这个宝贝服服帖帖！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_DIMENSIONALDIVIDER_7`
 
 English: [m:happy]Now get to it!
 
-简体中文: [m:happy]​好，​开干​吧！
+简体中文: [m:happy]好，开干吧！
 
 
 ----
@@ -2698,56 +2698,56 @@ English: [m:happy]Now get to it!
 
 English: [m:happy]Oh man, this is so awesome!
 
-简体中文: [m:happy]​我​的​天呐，​太爽​了！
+简体中文: [m:happy]我的天呐，太爽了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DIMENSIONALDIVIDER_2`
 
 English: [m:veryhappy]Controlling dimensional divides...Imagine the possibilities!
 
-简体中文: [m:veryhappy]​掌控​维度​的​分隔​……还​有​什么​干​不​了​的！
+简体中文: [m:veryhappy]掌控维度的分隔……还有什么干不了的！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DIMENSIONALDIVIDER_3`
 
 English: [m:paranoid]Oh, but this is a tech I need to keep for myself.
 
-简体中文: [m:paranoid]​不过​这个​东西​我​得​自己​留着。
+简体中文: [m:paranoid]不过这个东西我得自己留着。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DIMENSIONALDIVIDER_4`
 
 English: [m:pondering]So, uhhh...
 
-简体中文: [m:pondering]​所以​呃​……
+简体中文: [m:pondering]所以呃……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DIMENSIONALDIVIDER_5`
 
 English: hmm...
 
-简体中文: 嗯​……
+简体中文: 嗯……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DIMENSIONALDIVIDER_6`
 
 English: [m:happy]Here, have this piece of candy!
 
-简体中文: [m:happy]​这​块​糖​给​你​了！
+简体中文: [m:happy]这块糖给你了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DIMENSIONALDIVIDER_7`
 
 English: [m:winking]It's all yours![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:winking]​全​都​归​你​！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:winking]全都归你！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DIMENSIONALDIVIDER_8`
 
 English: [m:happy]Good work!
 
-简体中文: [m:happy]​干得​漂亮！
+简体中文: [m:happy]干得漂亮！
 
 
 ----
@@ -2755,42 +2755,42 @@ English: [m:happy]Good work!
 
 English: [m:angry]You lost my calculator!
 
-简体中文: [m:angry]​你​把​我​计算器​弄丢​了！
+简体中文: [m:angry]你把我计算器弄丢了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DIMENSIONALDIVIDER_2`
 
 English: [m:veryangry][s:1.2]Goddamn it![/s]Why do I bother trusting you with all these tasks!?
 
-简体中文: [m:veryangry][s:1.2]​我​特马！​[/s]我​为什么​要​把​这些​事情​都​交给​你​去​办​啊？！
+简体中文: [m:veryangry][s:1.2]我特马！[/s]我为什么要把这些事情都交给你去办啊？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DIMENSIONALDIVIDER_3`
 
 English: Why can't you follow simple instructions!?
 
-简体中文: 指示​都​这么​简单​了，​你​就​不​能​照​做​吗？！
+简体中文: 指示都这么简单了，你就不能照做吗？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DIMENSIONALDIVIDER_4`
 
 English: [m:angry]Too much Deja Vu in the 60s or something!?
 
-简体中文: [m:angry]​是​60年代​既​视​感​太​多​还​是​怎么​回事？！
+简体中文: [m:angry]是60年代既视感太多还是怎么回事？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DIMENSIONALDIVIDER_5`
 
 English: [m:veryangry]Well you just set science back 30 years...Good work!
 
-简体中文: [m:veryangry]​好​吧，​你​直接​让​科学​倒退​了​30​年​……干​得​好！
+简体中文: [m:veryangry]好吧，你直接让科学倒退了30年……干得好！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_DIMENSIONALDIVIDER_6`
 
 English: NOW, GO!
 
-简体中文: 给​我、​滚！
+简体中文: 给我、滚！
 
 
 ----
@@ -2798,49 +2798,49 @@ English: NOW, GO!
 
 English: [m:happy]Are you ready for TrapFest99!
 
-简体中文: [m:happy]​准备​好​迎接99陷​阱节​了​吗！
+简体中文: [m:happy]准备好迎接99陷阱节了吗！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_TRAPFEST99_2`
 
 English: TrapFest99 is an all-you-can-eat festival that lasts a full week!
 
-简体中文: 99陷阱节​前​后​整整​一​个​礼拜，​想​吃​多​少​吃​多​少！
+简体中文: 99陷阱节前后整整一个礼拜，想吃多少吃多少！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_TRAPFEST99_3`
 
 English: [m:winking]Eat as many bear traps as you want! Gobble 'em up! Perfect for those of us with an iron deficiency!
 
-简体中文: [m:winking]​捕兽​夹子​随​你​吃，​管饱！​放开肚​皮尽管​来！​特别​适合​我们​这些​缺铁​的​！
+简体中文: [m:winking]捕兽夹子随你吃，管饱！放开肚皮尽管来！特别适合我们这些缺铁的！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_TRAPFEST99_4`
 
 English: [m:scared]There is one side effect... The worst shits you'll ever experience in your life!
 
-简体中文: [m:scared]​有​一​个​副作用​……​会​让​你​体验​到​前​所​未​有​的​痛苦​便​秘！
+简体中文: [m:scared]有一个副作用……会让你体验到前所未有的痛苦便秘！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_TRAPFEST99_5`
 
 English: [m:happy]But it's totally worth it!I got an order of bottomless buffalo traps just for you!
 
-简体中文: [m:happy]​但​绝​对值！我​专门​给​你​点​了​一​份​无​限续​的​布法​罗辣酱水牛​夹子！
+简体中文: [m:happy]但绝对值！我专门给你点了一份无限续的布法罗辣酱水牛夹子！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_TRAPFEST99_6`
 
 English: [m:winking]Being sponsored by TrapFest99 sure has its perks!
 
-简体中文: [m:winking]​有​99陷阱节​赞助，​肯定​有​好处！
+简体中文: [m:winking]有99陷阱节赞助，肯定有好处！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_TRAPFEST99_7`
 
 English: [m:happy]Enjoy!
 
-简体中文: [m:happy]​吃​吧！
+简体中文: [m:happy]吃吧！
 
 
 ----
@@ -2848,42 +2848,42 @@ English: [m:happy]Enjoy!
 
 English: [m:happy]Pretty spicy experience right!?
 
-简体中文: [m:happy]​是​不​是​辣到​想​喷火？！
+简体中文: [m:happy]是不是辣到想喷火？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_TRAPFEST99_2`
 
 English: I personally love me some Trapfest! Glad you could enjoy the festivities with me!
 
-简体中文: 我​个人​喜欢​陷​阱节！​你​能​跟​我​一起​过​节​真​好！
+简体中文: 我个人喜欢陷阱节！你能跟我一起过节真好！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_TRAPFEST99_3`
 
 English: [m:pondering]I did have some leftovers, you can have 'em...
 
-简体中文: [m:pondering]​我​这边​还​有​吃剩​的，​想​吃​就​拿​……
+简体中文: [m:pondering]我这边还有吃剩的，想吃就拿……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_TRAPFEST99_4`
 
 English: [m:questioning]It's just a 4-piece buffalo traps, but it's still something.
 
-简体中文: [m:questioning]​就​一​份​四​件​装​的​辣酱​水​牛夹，​不过​也​够​意思​了。
+简体中文: [m:questioning]就一份四件装的辣酱水牛夹，不过也够意思了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_TRAPFEST99_5`
 
 English: [m:happy]Oh, and here is your payment too![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:happy]​哦​对，​还​有​给​你​的​报酬！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:happy]哦对，还有给你的报酬！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_TRAPFEST99_6`
 
 English: See ya!
 
-简体中文: 回头​见！
+简体中文: 回头见！
 
 
 ----
@@ -2891,21 +2891,21 @@ English: See ya!
 
 English: [m:angry]What a waste of good traps!
 
-简体中文: [m:angry]​浪费​了​一​副好夹子！
+简体中文: [m:angry]浪费了一副好夹子！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_TRAPFEST99_2`
 
 English: That's the last damn time I invite you to participate in something fun with me!
 
-简体中文: 我​特么​以后​绝​对​不​带​你​一起​玩​了！
+简体中文: 我特么以后绝对不带你一起玩了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_TRAPFEST99_3`
 
 English: [m:veryangry]So embarrassing...
 
-简体中文: [m:veryangry]​太​丢人​了​……
+简体中文: [m:veryangry]太丢人了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_TRAPFEST99_4`
@@ -2920,42 +2920,42 @@ English: GO!
 
 English: [m:happy]Check out what I found!
 
-简体中文: [m:happy]​看​我​找到​什么​了！
+简体中文: [m:happy]看我找到什么了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSDICE_2`
 
 English: [m:pondering]It looks like a simple dice, but it has a faint glow to it in the dark.
 
-简体中文: [m:pondering]​看​着​像​个​普通​骰子，​但​在​暗处​能​看到​荧光。
+简体中文: [m:pondering]看着像个普通骰子，但在暗处能看到荧光。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSDICE_3`
 
 English: [m:default]I actually found it in your house while you were out on an adventure...
 
-简体中文: [m:default]​我​趁​你​出门​冒险​的​时候，​在​你​家​里​翻​出来​的​……
+简体中文: [m:default]我趁你出门冒险的时候，在你家里翻出来的……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSDICE_4`
 
 English: [m:paranoid]Look familiar?
 
-简体中文: [m:paranoid]​眼熟​吗？
+简体中文: [m:paranoid]眼熟吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSDICE_5`
 
 English: [m:winking]No? OK good, the deja vu is still in effect.
 
-简体中文: [m:winking]​不​眼熟？​行，​说明​“​既视​感​”​还​有​效果。
+简体中文: [m:winking]不眼熟？行，说明“既视感”还有效果。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSDICE_6`
 
 English: [m:happy]I have no idea what it does, but give it a test run and report back!
 
-简体中文: [m:happy]​我​也​不​知道​它​能​干​什么，​带出​去​转​一圈，​然后​回来​报告！
+简体中文: [m:happy]我也不知道它能干什么，带出去转一圈，然后回来报告！
 
 
 ----
@@ -2963,56 +2963,56 @@ English: [m:happy]I have no idea what it does, but give it a test run and report
 
 English: [m:happy]Oh, you're back already!
 
-简体中文: [m:happy]​哦，​这么​快​就​回来​了！
+简体中文: [m:happy]哦，这么快就回来了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSDICE_2`
 
 English: [m:pondering]And it appears that dice of yours has settled down a bit.  Interesting...
 
-简体中文: [m:pondering]​而且​你​那个​骰子​看​着​安静​了​一点，​有意思​……
+简体中文: [m:pondering]而且你那个骰子看着安静了一点，有意思……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSDICE_3`
 
 English: [m:default]Eh, honestly you can keep it.  It was basically yours anyway.[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​呃，​这个​你​其实​可以​留着，​反正​本来​也​算​是​你​的​东西。​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]呃，这个你其实可以留着，反正本来也算是你的东西。[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSDICE_4`
 
 English: [m:questioning]Let me know if you ever run into anything else in your house with odd powers...
 
-简体中文: [m:questioning]​你​要​是​在​家里​再​发现​什么​有​古怪​能力​的​东西，​记得​跟​我​说​……
+简体中文: [m:questioning]你要是在家里再发现什么有古怪能力的东西，记得跟我说……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSDICE_5`
 
 English: [m:pondering]There is something definitely off about that place...
 
-简体中文: [m:pondering]​那个​地方​肯定​不​对​劲​……
+简体中文: [m:pondering]那个地方肯定不对劲……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSDICE_6`
 
 English: [m:paranoid]Ever heard of energy vortexes?
 
-简体中文: [m:paranoid]​听​说​过​能量​旋涡​吗？
+简体中文: [m:paranoid]听说过能量旋涡吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSDICE_7`
 
 English: [m:default]Eh, we can talk more about that later.
 
-简体中文: [m:default]​嗐，​这个​以后​再聊。
+简体中文: [m:default]嗐，这个以后再聊。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSDICE_8`
 
 English: [m:happy]Back to work!
 
-简体中文: [m:happy]​继续​干活！
+简体中文: [m:happy]继续干活！
 
 
 ----
@@ -3020,21 +3020,21 @@ English: [m:happy]Back to work!
 
 English: [m:bored]Lost the dice, huh?  That's gotta suck for you...
 
-简体中文: [m:bored]​骰子​丢啦？​那​你​太​倒霉​了​……
+简体中文: [m:bored]骰子丢啦？那你太倒霉了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MYSTERIOUSDICE_2`
 
 English: [m:questioning]Well don't beat yourself up over it.  What's lost will eventually be found, right?
 
-简体中文: [m:questioning]​不过​别太​自责。​东西​丢​了​早晚​都​能​找​回来，​你​说​对​吧？
+简体中文: [m:questioning]不过别太自责。东西丢了早晚都能找回来，你说对吧？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MYSTERIOUSDICE_3`
 
 English: [m:default]I gotta get back to work now... so uh, see ya.
 
-简体中文: [m:default]​我​得​继续​忙去​了​……​那​就​回见​了。
+简体中文: [m:default]我得继续忙去了……那就回见了。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MYSTERIOUSDICE_4`
@@ -3049,7 +3049,7 @@ English: [m:paranoid]...
 
 English: [m:scared]Here quick, take this piece of paper!
 
-简体中文: [m:scared]​快，​这​张​纸给​你​了！
+简体中文: [m:scared]快，这张纸给你了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THEIOU_2`
@@ -3063,70 +3063,70 @@ English: [m:paranoid]...
 
 English: [m:veryhappy]HA HA SUCKER! YOU JUST TOOK MY DEBT!
 
-简体中文: [m:veryhappy]​哈！​哈！​傻叉！​那​是​欠条！​这​笔​债归​你​啦！
+简体中文: [m:veryhappy]哈！哈！傻叉！那是欠条！这笔债归你啦！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THEIOU_4`
 
 English: [m:default]A loan shark has been after me for ages! Every week he breaks another leg!
 
-简体中文: [m:default]​有​个​放贷​鲨​鱼追​了​我​不​知道​多​少年​了！​他​每​礼​拜​都​要​打断​一​条​腿！
+简体中文: [m:default]有个放贷鲨鱼追了我不知道多少年了！他每礼拜都要打断一条腿！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THEIOU_5`
 
 English: [m:happy]Lucky for me, I've got like 2000 Stacys back there with 4 legs each!
 
-简体中文: [m:happy]​幸好​我​这​儿​有​两​千​来​个​史黛西，​个​个​都​有​四​条​腿！
+简体中文: [m:happy]幸好我这儿有两千来个史黛西，个个都有四条腿！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THEIOU_6`
 
 English: [m:winking]No one outsmarts a scientist!
 
-简体中文: [m:winking]​论动​脑子，​谁​都​动​不过​科学​家！
+简体中文: [m:winking]论动脑子，谁都动不过科学家！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THEIOU_7`
 
 English: [m:happy]But you on the other hand are totally screwed...
 
-简体中文: [m:happy]​但是​你​的话，​可​就​麻烦​了​……
+简体中文: [m:happy]但是你的话，可就麻烦了……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THEIOU_8`
 
 English: [m:questioning]The only way out of this is to pay off my debt!
 
-简体中文: [m:questioning]​想​脱身​的话，​只​有​一​条​路​——​把​我​的​债​还​清！
+简体中文: [m:questioning]想脱身的话，只有一条路——把我的债还清！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THEIOU_9`
 
 English: [m:angry]Or you can say goodbye to your legs!
 
-简体中文: [m:angry]​不然​就​跟​你​的​腿说​拜拜​吧！
+简体中文: [m:angry]不然就跟你的腿说拜拜吧！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THEIOU_10`
 
 English: [m:pondering]Thumbs, fingers, eyes and testicles... in that order, I might add!
 
-简体中文: [m:pondering]​然后​大拇指、​食指、​中指、​无名​指、​小手​指、​眼球、​睾丸​……​就​是​这个​顺序！
+简体中文: [m:pondering]然后大拇指、食指、中指、无名指、小手指、眼球、睾丸……就是这个顺序！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THEIOU_11`
 
 English: [m:happy]Just pay up and you'll be fine!
 
-简体中文: [m:happy]​出​了​钱​就​没事​了！
+简体中文: [m:happy]出了钱就没事了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_THEIOU_12`
 
 English: [m:veryhappy]SUCKER!
 
-简体中文: [m:veryhappy]​傻叉！
+简体中文: [m:veryhappy]傻叉！
 
 
 ----
@@ -3134,56 +3134,56 @@ English: [m:veryhappy]SUCKER!
 
 English: [m:shocked]You paid off my debt!?
 
-简体中文: [m:shocked]​你​把​我​欠​的​钱​还​清​了？！
+简体中文: [m:shocked]你把我欠的钱还清了？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THEIOU_2`
 
 English: [m:sad]Wow, what a pal!Honestly I think I'm tearing up...
 
-简体中文: [m:sad]​哇，​真心​朋友！我​真的​快哭​出来​了​……
+简体中文: [m:sad]哇，真心朋友！我真的快哭出来了……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THEIOU_3`
 
 English: [m:grossedout]No wait, that's just the pepper spray backsplash.
 
-简体中文: [m:grossedout]​不​对，​只是​辣椒​喷雾​溅到​我​眼睛​里​了。
+简体中文: [m:grossedout]不对，只是辣椒喷雾溅到我眼睛里了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THEIOU_4`
 
 English: [m:winking]Stacy and I were just filming one of those "Jerkass" stunts where you blind yourself and asphyxiate.
 
-简体中文: [m:winking]​我​跟史黛西刚​在​拍​《混蛋​搞​怪秀》​的​那​种​特技，​就​是​先​让​自己​看​不见，​然后​再​憋到​缺氧。
+简体中文: [m:winking]我跟史黛西刚在拍《混蛋搞怪秀》的那种特技，就是先让自己看不见，然后再憋到缺氧。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THEIOU_5`
 
 English: [m:veryhappy]Hilarious!
 
-简体中文: [m:veryhappy]​笑死​了！
+简体中文: [m:veryhappy]笑死了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THEIOU_6`
 
 English: [m:happy]She's gonna win grand prize for sure!
 
-简体中文: [m:happy]​她​肯定​能​拿大​奖！
+简体中文: [m:happy]她肯定能拿大奖！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THEIOU_7`
 
 English: [m:grossedout]*cough cough*
 
-简体中文: [m:grossedout]*​咳咳​*
+简体中文: [m:grossedout]*咳咳*
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THEIOU_8`
 
 English: [m:default]Heh... oh by the way, here is that guy's number if you ever need him for anything.[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​咳​……​对​了，​这​儿​有​那​家​伙​的​电话，​以后​有​什么​事​找​他，​都​可以​打​电话。​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]咳……对了，这儿有那家伙的电话，以后有什么事找他，都可以打电话。[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -3191,56 +3191,56 @@ English: [m:default]Heh... oh by the way, here is that guy's number if you ever 
 
 English: [m:scared]You failed!?And then you came right back here?
 
-简体中文: [m:scared]​你​没​凑​够​钱？！然后​还​跑​这​边​来​了？！
+简体中文: [m:scared]你没凑够钱？！然后还跑这边来了？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THEIOU_2`
 
 English: [m:shocked]What the hell is wrong with you!? He's gonna think I'm you!
 
-简体中文: [m:shocked]​你​是​有​什么​毛病​吗？！​那​他​肯定​以​为​我​就​是​你！
+简体中文: [m:shocked]你是有什么毛病吗？！那他肯定以为我就是你！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THEIOU_3`
 
 English: [m:paranoid]I can't be stuck with this debt again... You gotta help me man!
 
-简体中文: [m:paranoid]​这​笔​债​我​可​不​能​再​背上​了​……​朋友，​你​得​帮帮​我！
+简体中文: [m:paranoid]这笔债我可不能再背上了……朋友，你得帮帮我！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THEIOU_4`
 
 English: Here, take this gun, enter the time machine and kill me on another timeline.
 
-简体中文: 这样，​带上​这​把​枪，​进时间​机器，​然后​去​另外​一​条​时间​线​把​我​干掉。
+简体中文: 这样，带上这把枪，进时间机器，然后去另外一条时间线把我干掉。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THEIOU_5`
 
 English: But bring the body back here so we can fake my death again...
 
-简体中文: 尸​体务​必带​回来，​我们​好​再​给​我​制造​一​次​死亡​现场​……
+简体中文: 尸体务必带回来，我们好再给我制造一次死亡现场……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THEIOU_6`
 
 English: [m:angry]No wait, this version of you has no idea what I'm talking about.
 
-简体中文: [m:angry]​不​对，​这个​版本​的​你​不​知道​我​在​说​什么。
+简体中文: [m:angry]不对，这个版本的你不知道我在说什么。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THEIOU_7`
 
 English: Ugh well whatever, I'll just trick you again later.
 
-简体中文: 唉，​无所​谓​了，​以后​再​骗​你​一​次​就​行​了。
+简体中文: 唉，无所谓了，以后再骗你一次就行了。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THEIOU_8`
 
 English: [m:veryangry]GO HOME!
 
-简体中文: [m:veryangry]​滚​回家​吧！
+简体中文: [m:veryangry]滚回家吧！
 
 
 ----
@@ -3248,42 +3248,42 @@ English: [m:veryangry]GO HOME!
 
 English: [m:happy]Check this baby out!It's a needle full of yellow fluid!
 
-简体中文: [m:happy]​看看​这个​宝贝！满满​一​针管​的​黄水！
+简体中文: [m:happy]看看这个宝贝！满满一针管的黄水！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_EXPERIMENTALTREATMENT_2`
 
 English: Mustard water, urine, cat spray and infected sinus mucus with a dash of lemon!
 
-简体中文: 芥​末水、​尿、​猫​的​喷尿、​鼻窦​炎​黏液，​外加​一点点柠檬！
+简体中文: 芥末水、尿、猫的喷尿、鼻窦炎黏液，外加一点点柠檬！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_EXPERIMENTALTREATMENT_3`
 
 English: [m:winking]AKA:The Experimental Treatment!
 
-简体中文: [m:winking]​这​就​是​“​实验性​疗法​”​！
+简体中文: [m:winking]这就是“实验性疗法”！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_EXPERIMENTALTREATMENT_4`
 
 English: [m:veryhappy]Inject that concoction into the cat of your choosing and lord only knows what will happen!
 
-简体中文: [m:veryhappy]​挑​一​个​猫，​用​这个​东西​给​猫​打​一​针，​上帝​知道​会​有​什么​效果！
+简体中文: [m:veryhappy]挑一个猫，用这个东西给猫打一针，上帝知道会有什么效果！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_EXPERIMENTALTREATMENT_5`
 
 English: [m:happy]Head out to {questdestination} and report back with your findings!
 
-简体中文: [m:happy]​去​{questdestination}​，​然后​带​着​测试​结果​回来​见​我！
+简体中文: [m:happy]去{questdestination}，然后带着测试结果回来见我！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_EXPERIMENTALTREATMENT_6`
 
 English: [m:winking]I have a good feeling about this invention!
 
-简体中文: [m:winking]​这个​东西，​我​感觉​能​有​不​得​了​的​效果！
+简体中文: [m:winking]这个东西，我感觉能有不得了的效果！
 
 
 ----
@@ -3291,42 +3291,42 @@ English: [m:winking]I have a good feeling about this invention!
 
 English: [m:shocked]The Experimental Treatment did what!?
 
-简体中文: [m:shocked]​你​说​什么​效果？！
+简体中文: [m:shocked]你说什么效果？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_EXPERIMENTALTREATMENT_2`
 
 English: [m:winking]Awesome!Just as I wrote in my notes!
 
-简体中文: [m:winking]​好极​了！跟​我​笔记写​的​情况​一​模​一样！
+简体中文: [m:winking]好极了！跟我笔记写的情况一模一样！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_EXPERIMENTALTREATMENT_3`
 
 English: [m:pondering]Now if we just copy down your findings into my handy dandy palm pilot...
 
-简体中文: [m:pondering]​我​现在​把​你​的​发现​写进​我​这个​趁手​好用​的​掌上​电脑​……
+简体中文: [m:pondering]我现在把你的发现写进我这个趁手好用的掌上电脑……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_EXPERIMENTALTREATMENT_4`
 
 English: [m:happy]Done!I call it the Disorder Decoder!
 
-简体中文: [m:happy]​行​了！这个​东西​我​叫​它​“​毛病​解​码器​”​！
+简体中文: [m:happy]行了！这个东西我叫它“毛病解码器”！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_EXPERIMENTALTREATMENT_5`
 
 English: [m:default]Wear it around your neck and your disorders can talk to you!
 
-简体中文: [m:default]​挂​脖子​上，​你​那些​毛病​就​能​跟​你​说话​了！
+简体中文: [m:default]挂脖子上，你那些毛病就能跟你说话了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_EXPERIMENTALTREATMENT_6`
 
 English: [m:pondering]Just imagine what your autism has to tell you!
 
-简体中文: [m:pondering]​想​象​一下，​你​的​自闭​症会​有​什么​话​要​对​你​说！
+简体中文: [m:pondering]想象一下，你的自闭症会有什么话要对你说！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_EXPERIMENTALTREATMENT_7`
@@ -3340,14 +3340,14 @@ English: [m:spacedout]...
 
 English: [m:happy]Whatever it is, I'm sure you're going to hear about it...
 
-简体中文: [m:happy]​不管​它​说​什么，​你​肯定​都​会​听​它​说​个​没​完没​了​……
+简体中文: [m:happy]不管它说什么，你肯定都会听它说个没完没了……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_EXPERIMENTALTREATMENT_9`
 
 English: [m:winking]A LOT![sfx:PickupCoin][pause:.5][sfx:PickupCoin][pause:.5][sfx:PickupCoin]
 
-简体中文: [m:winking]​成​天​一​遍​一​遍​又​一​遍！​[sfx:PickupCoin][pause:.5][sfx:PickupCoin][pause:.5][sfx:PickupCoin]
+简体中文: [m:winking]成天一遍一遍又一遍！[sfx:PickupCoin][pause:.5][sfx:PickupCoin][pause:.5][sfx:PickupCoin]
 
 
 ----
@@ -3355,49 +3355,49 @@ English: [m:winking]A LOT![sfx:PickupCoin][pause:.5][sfx:PickupCoin][pause:.5][s
 
 English: [m:bored]Failed again huh?
 
-简体中文: [m:bored]​又​失败啦？
+简体中文: [m:bored]又失败啦？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_EXPERIMENTALTREATMENT_2`
 
 English: Well I cant say I'm shocked...
 
-简体中文: 我​倒​也​不​是​很​震惊​……
+简体中文: 我倒也不是很震惊……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_EXPERIMENTALTREATMENT_3`
 
 English: [m:angry]What a waste of time. Do you realize what your little blunders cost?
 
-简体中文: [m:angry]​真​是​浪费​时间，​知道​你​这些​低级​小失误​有​多​严重​的​后果​吗？
+简体中文: [m:angry]真是浪费时间，知道你这些低级小失误有多严重的后果吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_EXPERIMENTALTREATMENT_4`
 
 English: [m:veryangry]Well only the lives of like 13 innocent people!
 
-简体中文: [m:veryangry]​嗯，​也​就​只​是​害死​了​差不​多​13​个​无辜​的​人而​已！
+简体中文: [m:veryangry]嗯，也就只是害死了差不多13个无辜的人而已！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_EXPERIMENTALTREATMENT_5`
 
 English: [m:angry]Yeah, that's right!From here on out I'm gonna kill 13 random people each time you fail me!
 
-简体中文: [m:angry]​对，​没​听错！现在​开始，​你​每​次​没​达到​我​的​要求，​我​就​随机​弄​死​13​个​人！
+简体中文: [m:angry]对，没听错！现在开始，你每次没达到我的要求，我就随机弄死13个人！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_EXPERIMENTALTREATMENT_6`
 
 English: [m:veryangry]LET THAT SINK IN! YOUR FAILURE IS DESTROYING LIVES!
 
-简体中文: [m:veryangry]​好​好​想​想​吧！​你​的​失败​会害​死​别人！
+简体中文: [m:veryangry]好好想想吧！你的失败会害死别人！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_EXPERIMENTALTREATMENT_7`
 
 English: I HOPE THE GUILT EATS YOU ALIVE!
 
-简体中文: 我​希望​你​能​被​愧疚​活​活​折磨​死！
+简体中文: 我希望你能被愧疚活活折磨死！
 
 
 ----
@@ -3405,42 +3405,42 @@ English: I HOPE THE GUILT EATS YOU ALIVE!
 
 English: [m:default]So I had my eyes dilated last week and they sent me home with these cool glasses!
 
-简体中文: [m:default]​我​上​礼​拜​做​了​散瞳​检查，​他们​让​我​戴着​这​副酷炫​的​眼镜​回家！
+简体中文: [m:default]我上礼拜做了散瞳检查，他们让我戴着这副酷炫的眼镜回家！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSGLASSES_2`
 
 English: [m:happy]I'm honestly stumped on what they are for... so I'm putting you on the case!
 
-简体中文: [m:happy]​说​实话，​我​也​没​琢​磨​出来​它​是​干​什么​用​的​……​就​只​能​交给​你​去​研究​啦！
+简体中文: [m:happy]说实话，我也没琢磨出来它是干什么用的……就只能交给你去研究啦！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSGLASSES_3`
 
 English: [m:questioning]I tried to figure it out myself but I couldn't see a goddamn thing with those on!
 
-简体中文: [m:questioning]​我​本来​是​想​自己​研究，​可​我​戴上​了​就​特么​毛线​都​看​不见​了！
+简体中文: [m:questioning]我本来是想自己研究，可我戴上了就特么毛线都看不见了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSGLASSES_4`
 
 English: [m:shocked]Imagine trying to skin the roof of somethings mouth when you're basically blind!
 
-简体中文: [m:shocked]​你​可以​想象​一下，​基本​上​什么​都​看​不见​的​时候，​去​刮​什么​东西​的​上腭，​就​那​种​感觉！
+简体中文: [m:shocked]你可以想象一下，基本上什么都看不见的时候，去刮什么东西的上腭，就那种感觉！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSGLASSES_5`
 
 English: [m:pondering]It's gotta have some use though...If only we can decipher the tech involved...
 
-简体中文: [m:pondering]​这个​东西​肯定​是​有​什么​用​……前​提是​我们​能​破解​它​用到​的​科技​……
+简体中文: [m:pondering]这个东西肯定是有什么用……前提是我们能破解它用到的科技……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSGLASSES_6`
 
 English: [m:winking]Give them a test run and report back!
 
-简体中文: [m:winking]​戴​着​去​冒险，​然后​回来​跟​我​报告！
+简体中文: [m:winking]戴着去冒险，然后回来跟我报告！
 
 
 ----
@@ -3448,49 +3448,49 @@ English: [m:winking]Give them a test run and report back!
 
 English: [m:shocked]The glasses just made it harder to see?!
 
-简体中文: [m:shocked]​这​眼镜​只​会​影响​看​东西？！
+简体中文: [m:shocked]这眼镜只会影响看东西？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSGLASSES_2`
 
 English: [m:angry]Why would they create something so worthless?!
 
-简体中文: [m:angry]​他们​为什么​要​造​这么​没用​的​东西？！
+简体中文: [m:angry]他们为什么要造这么没用的东西？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSGLASSES_3`
 
 English: [m:bored]Whatever.
 
-简体中文: [m:bored]​无​所​谓​了。
+简体中文: [m:bored]无所谓了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSGLASSES_4`
 
 English: [m:questioning]By the way, did you notice that boulder that's been following you around?
 
-简体中文: [m:questioning]​对​了，​那​块​大​石头​跟​着​你​到​处跑，​看见​它​没有？
+简体中文: [m:questioning]对了，那块大石头跟着你到处跑，看见它没有？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSGLASSES_5`
 
 English: Its got eyes and all that.  I assume you guys are friends?
 
-简体中文: 它​还​有​鼻子​有​眼​的。​你们​俩​是​朋友？
+简体中文: 它还有鼻子有眼的。你们俩是朋友？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSGLASSES_6`
 
 English: [m:paranoid]Well can you make sure to take him home with you?  He's creeping me out.
 
-简体中文: [m:paranoid]​走​的​时候​能​不​能​千万​把​他​带回​去？​我​差点​没​被​他​吓死。
+简体中文: [m:paranoid]走的时候能不能千万把他带回去？我差点没被他吓死。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MYSTERIOUSGLASSES_7`
 
 English: [m:winking]Also, here is your payment.[sfx:PickupCoin][pause:.5][sfx:PickupCoin][pause:.5][sfx:PickupCoin]
 
-简体中文: [m:winking]​另外，​这​是​给​你​的​报酬。​[sfx:PickupCoin][pause:.5][sfx:PickupCoin][pause:.5][sfx:PickupCoin]
+简体中文: [m:winking]另外，这是给你的报酬。[sfx:PickupCoin][pause:.5][sfx:PickupCoin][pause:.5][sfx:PickupCoin]
 
 
 ----
@@ -3498,21 +3498,21 @@ English: [m:winking]Also, here is your payment.[sfx:PickupCoin][pause:.5][sfx:Pi
 
 English: [m:bored]Yeah that quest was pretty dumb...
 
-简体中文: [m:bored]​嗯，​这​次​任务​是​挺胡闹​的​……
+简体中文: [m:bored]嗯，这次任务是挺胡闹的……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MYSTERIOUSGLASSES_2`
 
 English: [m:questioning]I just really wanted to know what those glasses were used for...
 
-简体中文: [m:questioning]​主要​是​我​真的​想​知道​这​眼​镜到​底​能​干​什么​用​……
+简体中文: [m:questioning]主要是我真的想知道这眼镜到底能干什么用……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MYSTERIOUSGLASSES_3`
 
 English: [m:angry]Guess we will never know.
 
-简体中文: [m:angry]​看​来​永远​没​办法​知道​了。
+简体中文: [m:angry]看来永远没办法知道了。
 
 
 ----
@@ -3520,77 +3520,77 @@ English: [m:angry]Guess we will never know.
 
 English: [m:question]Were you aware that the government censors the information they make public!?
 
-简体中文: [m:question]​你​知道​政府​会​审查​他们​公开​的​信息​吗？！
+简体中文: [m:question]你知道政府会审查他们公开的信息吗？！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_2`
 
 English: [m:shocked]IT'S TRUE!
 
-简体中文: [m:shocked]​真的​！
+简体中文: [m:shocked]真的！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_3`
 
 English: [m:default]Well as a personal protest, I've invented "Redacted".
 
-简体中文: [m:default]​为了​表示​个​人​抗议，​我​发明​了​“​屏蔽​条​”​。
+简体中文: [m:default]为了表示个人抗议，我发明了“屏蔽条”。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_4`
 
 English: [m:happy]A device that censors...
 
-简体中文: [m:happy]​这个​东西​能​审查​屏蔽​……
+简体中文: [m:happy]这个东西能审查屏蔽……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_5`
 
 English: [m:veryhappy]Reality!
 
-简体中文: [m:veryhappy]​现实！
+简体中文: [m:veryhappy]现实！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_6`
 
 English: [m:questioning]Don't like a specific gender, race or political party?
 
-简体中文: [m:questioning]​不​喜欢​某​一​个​性别、​种族​或​政党？
+简体中文: [m:questioning]不喜欢某一个性别、种族或政党？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_7`
 
 English: [m:veryhappy]Poof! Gone! You'll never be able to see or hear them again!
 
-简体中文: [m:veryhappy]​噗得​一下​就​没​了！​就​再​也​看​不见、​听​不​见​他们​了！
+简体中文: [m:veryhappy]噗得一下就没了！就再也看不见、听不见他们了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_8`
 
 English: [m:sad]Currently it only works on health bars and status icons though...
 
-简体中文: [m:sad]​这个​东西​目前​只​对​血条​和​状态​图标生​效​……
+简体中文: [m:sad]这个东西目前只对血条和状态图标生效……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_9`
 
 English: [m:winking]But with more testing I'll get it calibrated enough to be used as intended.
 
-简体中文: [m:winking]​但是​再​测试​几​回，​我​就​能​把​它​校​准好，​实现​预期​的​效果​了。
+简体中文: [m:winking]但是再测试几回，我就能把它校准好，实现预期的效果了。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_10`
 
 English: [m:Happy]Help me make this invention a reality!
 
-简体中文: [m:Happy]​快帮​我​把​这​项​发明​变成​现实！
+简体中文: [m:Happy]快帮我把这项发明变成现实！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_11`
 
 English: [m:veryhappy]LET'S GO!!!
 
-简体中文: [m:veryhappy]​去​吧！！！
+简体中文: [m:veryhappy]去吧！！！
 
 
 ----
@@ -3598,63 +3598,63 @@ English: [m:veryhappy]LET'S GO!!!
 
 English: [m:bored]Annnnnnd the invention is still broken...
 
-简体中文: [m:bored]​结​——​果，​这个​东西​还是​有​问题​……
+简体中文: [m:bored]结——果，这个东西还是有问题……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REDACTED_2`
 
 English: [m:pondering]I really thought with enough testing it would work as intended.
 
-简体中文: [m:pondering]​我​真以​为​只要​测​得​够​多，​它​就​能​达到​预期​状态。
+简体中文: [m:pondering]我真以为只要测得够多，它就能达到预期状态。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REDACTED_3`
 
 English: [m:angry]What the heck is wrong with this thing?
 
-简体中文: [m:angry]​破​玩意儿​到​底​是​怎么​回事？
+简体中文: [m:angry]破玩意儿到底是怎么回事？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REDACTED_4`
 
 English: [m:angry]Ugh... whatever.
 
-简体中文: [m:angry]​唉​……​算​了。
+简体中文: [m:angry]唉……算了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REDACTED_5`
 
 English: [m:bored]Oh, you still expect a reward, huh?
 
-简体中文: [m:bored]​噢，​还​等​着​拿报酬​呢​啊？
+简体中文: [m:bored]噢，还等着拿报酬呢啊？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REDACTED_6`
 
 English: [m:default]Wait, I have an idea!
 
-简体中文: [m:default]​等​下，​我​有​个​主意！
+简体中文: [m:default]等下，我有个主意！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REDACTED_7`
 
 English: [m:happy]Take this Paper Bag and put it over that ugly mug of yours.
 
-简体中文: [m:happy]​这个​纸袋子​给​你，​把​你​那​张丑脸​盖上。
+简体中文: [m:happy]这个纸袋子给你，把你那张丑脸盖上。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REDACTED_8`
 
 English: [m:winking]That way you'll become invisible to me at least!
 
-简体中文: [m:winking]​这样​起码​对​我​来​说，​你​就​隐形​了！
+简体中文: [m:winking]这样起码对我来说，你就隐形了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REDACTED_9`
 
 English: [m:happy]Quick, put it on![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:happy]​快点，​套上！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:happy]快点，套上！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -3669,28 +3669,28 @@ English: [m:angry]...
 
 English: I'm pretty pissed about you breaking the Redacted thing I invented!
 
-简体中文: 你​怎么​能​把​我​发明​的​那个​“​屏蔽​条​”​弄坏​了​啊？！​我​真的​能​让​你​气死！
+简体中文: 你怎么能把我发明的那个“屏蔽条”弄坏了啊？！我真的能让你气死！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_REDACTED_3`
 
 English: It had a ton of potential and you just carelessly smashed it!
 
-简体中文: 这个​东西​本来​有​那么​多​潜​能​可以​挖，​就​让​你​这么​随便​给​摔烂​了！
+简体中文: 这个东西本来有那么多潜能可以挖，就让你这么随便给摔烂了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_REDACTED_4`
 
 English: [m:bored]I have nothing else to say... you are a failure.
 
-简体中文: [m:bored]​我​没​什么​想​说​的​了​……​你​就​是​个​废物。
+简体中文: [m:bored]我没什么想说的了……你就是个废物。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_REDACTED_5`
 
 English: [m:veryangry]Leave my office immediately!
 
-简体中文: [m:veryangry]​立​刻马​上​从​我​办公室​出去！
+简体中文: [m:veryangry]立刻马上从我办公室出去！
 
 
 ----
@@ -3698,49 +3698,49 @@ English: [m:veryangry]Leave my office immediately!
 
 English: [m:veryhappy]New invention alert!New invention alert!
 
-简体中文: [m:veryhappy]​新​发明​警报！新​发明​警报！
+简体中文: [m:veryhappy]新发明警报！新发明警报！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTIALLOBOTOMY_2`
 
 English: [m:happy]This one I callThe Partial Lobotomy!
 
-简体中文: [m:happy]​我​起​了​个​名字，​叫额​叶部分​切除器！
+简体中文: [m:happy]我起了个名字，叫额叶部分切除器！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTIALLOBOTOMY_3`
 
 English: [m:pondering]You just hammer this sharp pokey thing behind one of your eyeballs...
 
-简体中文: [m:pondering]​只​要​用​锤子​把​细针​这​一​头​敲进​眼球​后​面​……
+简体中文: [m:pondering]只要用锤子把细针这一头敲进眼球后面……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTIALLOBOTOMY_4`
 
 English: [m:happy]AND BAM!!
 
-简体中文: [m:happy]​然后，​砰！！
+简体中文: [m:happy]然后，砰！！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTIALLOBOTOMY_5`
 
 English: [m:veryhappy][s:1.3]BRAIN DAMAGE![/s]
 
-简体中文: [m:veryhappy][s:1.3]​就​脑损​伤啦！​[/s]
+简体中文: [m:veryhappy][s:1.3]就脑损伤啦！[/s]
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTIALLOBOTOMY_6`
 
 English: [m:happy]Like, really bad brain damage too! Pretty cool, right?
 
-简体中文: [m:happy]​还是​那​种​特别​严重​的​脑损​伤！​厉害​吧？
+简体中文: [m:happy]还是那种特别严重的脑损伤！厉害吧？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTIALLOBOTOMY_7`
 
 English: [m:winking]So much potential here! Update me on how it goes when you get back!
 
-简体中文: [m:winking]​这​东西​潜力​巨大！​回来​的​时候​告诉​我​效果​怎么样！
+简体中文: [m:winking]这东西潜力巨大！回来的时候告诉我效果怎么样！
 
 
 ----
@@ -3748,35 +3748,35 @@ English: [m:winking]So much potential here! Update me on how it goes when you ge
 
 English: [m:happy]Nice work!I knew creatures could survive with scrambled eggs for brains!
 
-简体中文: [m:happy]​干​得​好​啊！我​就​知道，​生物​就​算脑子​碎得​跟​炒鸡​蛋似​的，​也​一样​能​活！
+简体中文: [m:happy]干得好啊！我就知道，生物就算脑子碎得跟炒鸡蛋似的，也一样能活！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTIALLOBOTOMY_2`
 
 English: [m:default]Had that theory since I was a kid! Frontal lobes are so overrated!
 
-简体中文: [m:default]​我​小时候​就​是​这个​观点！​额​叶​这​玩​意儿，​没​那么​重要！
+简体中文: [m:default]我小时候就是这个观点！额叶这玩意儿，没那么重要！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTIALLOBOTOMY_3`
 
 English: [m:winking]Less thinking, more doing.  That's my motto!
 
-简体中文: [m:winking]​少​思考，​多​做事。​这​是​我​的​座右​铭！
+简体中文: [m:winking]少思考，多做事。这是我的座右铭！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTIALLOBOTOMY_4`
 
 English: [m:questioning]Here take the Orbitoclast, I'm not using it anymore.
 
-简体中文: [m:questioning]​这个​眼眶​侵入​锥​给​你​了，​我​用​不​着​了。
+简体中文: [m:questioning]这个眼眶侵入锥给你了，我用不着了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PARTIALLOBOTOMY_5`
 
 English: [m:default]And here is some cash for your troubles.[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​还​有​一点​现金，​算辛​苦费。​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]还有一点现金，算辛苦费。[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -3784,42 +3784,42 @@ English: [m:default]And here is some cash for your troubles.[sfx:PickupCoin][pau
 
 English: [m:pondering]Failed huh? did you push the device in deep enough?
 
-简体中文: [m:pondering]​失败​了？​是​不​是​插得​不​够​深？
+简体中文: [m:pondering]失败了？是不是插得不够深？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTIALLOBOTOMY_2`
 
 English: [m:questioning]Did you do the swirly thing with it so the frontal lobe gets all scrambled up?
 
-简体中文: [m:questioning]​插进去​有​没​有​搅​一​搅？​那样​才​能​完全​破坏​前额​叶。
+简体中文: [m:questioning]插进去有没有搅一搅？那样才能完全破坏前额叶。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTIALLOBOTOMY_3`
 
 English: [m:bored]Are you sure!?
 
-简体中文: [m:bored]​你​确定​吗？！
+简体中文: [m:bored]你确定吗？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTIALLOBOTOMY_4`
 
 English: Ehhh, I still think you did something wrong here...
 
-简体中文: 哎​……​还是​感觉​你​应该​是​哪儿​做错​了​……
+简体中文: 哎……还是感觉你应该是哪儿做错了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTIALLOBOTOMY_5`
 
 English: [m:pondering]Maybe I scrambled your brains too much...
 
-简体中文: [m:pondering]​可能​是​我​把​你​的​脑子​搅得​太​厉害​了​……
+简体中文: [m:pondering]可能是我把你的脑子搅得太厉害了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTIALLOBOTOMY_6`
 
 English: Hmmmm...
 
-简体中文: 唔​……
+简体中文: 唔……
 
 
 ----
@@ -3827,70 +3827,70 @@ English: Hmmmm...
 
 English: [m:happy]IT'S TIME FOR A NEW INVENTION!
 
-简体中文: [m:happy]​是​时候​拿出​新​发明​了！
+简体中文: [m:happy]是时候拿出新发明了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ULTRAVISION3000_2`
 
 English: [m:veryhappy]THE ULTRA VISION 3000!
 
-简体中文: [m:veryhappy]​超视​3000！
+简体中文: [m:veryhappy]超视3000！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ULTRAVISION3000_3`
 
 English: [m:happy]This little doohickey is going to be the hot-ticket item of the year!
 
-简体中文: [m:happy]​这​小​东西​今年​绝​对​会​是​最​抢手​的​爆款！
+简体中文: [m:happy]这小东西今年绝对会是最抢手的爆款！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ULTRAVISION3000_4`
 
 English: [m:whispering]The trick is to only make a few, so they are sold out everywhere to manipulate the masses into thinking people actually like it!
 
-简体中文: [m:whispering]​关键​是​要​控制​产量，​就​造​那么​几​台，​就​会​到​处​都​缺货，​大众​就​会​以​为​是​大家​真的​都​想​要​这个​东西！
+简体中文: [m:whispering]关键是要控制产量，就造那么几台，就会到处都缺货，大众就会以为是大家真的都想要这个东西！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ULTRAVISION3000_5`
 
 English: [m:questioning]How does it work you ask? Well, let me tell you!
 
-简体中文: [m:questioning]​你​问​要​怎么​用？​嗯，​我​来​给​你​讲​讲！
+简体中文: [m:questioning]你问要怎么用？嗯，我来给你讲讲！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ULTRAVISION3000_6`
 
 English: [m:happy]You put this visor over your eyes and you can see forever!
 
-简体中文: [m:happy]​这个​眼镜​往头​上​一​戴，​就​能​一​路​看到​时间​尽头！
+简体中文: [m:happy]这个眼镜往头上一戴，就能一路看到时间尽头！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ULTRAVISION3000_7`
 
 English: So many details! It's a real stop and smell the roses type of effect.
 
-简体中文: 细节多​到​爆！​真的​可以​有​“​停下​脚​步品味​玫瑰​花香​”​的​惬意。
+简体中文: 细节多到爆！真的可以有“停下脚步品味玫瑰花香”的惬意。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ULTRAVISION3000_8`
 
 English: [m:default]Try 'em out, you'll be discovering things that were right under your nose the whole time!
 
-简体中文: [m:default]​戴​上​看看​吧，​你​会​发现​自己​眼​前​有​很多​东西​一直​都​没有​注意​过！
+简体中文: [m:default]戴上看看吧，你会发现自己眼前有很多东西一直都没有注意过！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ULTRAVISION3000_9`
 
 English: [m:paranoid]They do put a really really bad strain on the eyes though... Blink often because these things feel like sandpaper on your cornea!
 
-简体中文: [m:paranoid]​不过​这个​东西​非常​非常​累眼睛​……​记得​经常​眨眼，​不然​眼角膜会​感觉​有​砂纸​磨​一样！
+简体中文: [m:paranoid]不过这个东西非常非常累眼睛……记得经常眨眼，不然眼角膜会感觉有砂纸磨一样！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ULTRAVISION3000_10`
 
 English: [m:winking]Sadly, that's my last one! These things are selling like hot cakes!
 
-简体中文: [m:winking]​可​惜​啊，​这​是​我​最后​一​副​了！​这​东西​现在​火得​一​塌​糊涂！
+简体中文: [m:winking]可惜啊，这是我最后一副了！这东西现在火得一塌糊涂！
 
 
 ----
@@ -3898,49 +3898,49 @@ English: [m:winking]Sadly, that's my last one! These things are selling like hot
 
 English: [m:questioning]Oh nice, you're back.  How are your eyes?
 
-简体中文: [m:questioning]​哦，​回来​了。​眼睛​怎么样？
+简体中文: [m:questioning]哦，回来了。眼睛怎么样？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ULTRAVISION3000_2`
 
 English: [m:pondering]Yeah, the dry cracking is a common side effect...
 
-简体中文: [m:pondering]​嗯，​干裂​是​很​常见​的​副作用​……
+简体中文: [m:pondering]嗯，干裂是很常见的副作用……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ULTRAVISION3000_3`
 
 English: [m:happy]Lucky for you I've improved the tech.  I drew a crosshair on the front to avoid causing strabismus.
 
-简体中文: [m:happy]​算​你​运气好，​我​改进​了​技术。​前面画​了​个​准星，​能​防止​斜视。
+简体中文: [m:happy]算你运气好，我改进了技术。前面画了个准星，能防止斜视。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ULTRAVISION3000_4`
 
 English: And the whole thing fills with saline fluid so your peepers stay moist.
 
-简体中文: 而且​整​个​装置会​注入​生理​盐水，​让​你​的​眼珠子​保持​湿润。
+简体中文: 而且整个装置会注入生理盐水，让你的眼珠子保持湿润。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ULTRAVISION3000_5`
 
 English: [m:veryhappy]It's all yours!
 
-简体中文: [m:veryhappy]​归​你​了！
+简体中文: [m:veryhappy]归你了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ULTRAVISION3000_6`
 
 English: [m:winking]Be sure to tell your friends about the new-and-improved Ultra Vision 3000 v1.1!
 
-简体中文: [m:winking]​千万​记得​跟​朋友​宣传​全​新​升级​的​超视​3000 1.1​版本！
+简体中文: [m:winking]千万记得跟朋友宣传全新升级的超视3000 1.1版本！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_ULTRAVISION3000_7`
 
 English: [m:happy]That's what I'd be telling you if you had anyone that cared about you anyway...[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:happy]​当然啦，​前​提是​你​有关​心​你​的​朋友​……[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:happy]当然啦，前提是你有关心你的朋友……[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -3948,28 +3948,28 @@ English: [m:happy]That's what I'd be telling you if you had anyone that cared ab
 
 English: [m:angry]You really screwed up this time! Don't you know how hard it is to find an Ultra Vision 3000!?
 
-简体中文: [m:angry]​你​这​次​真的​搞砸​了！​知道​超视​3000​有​多​难​弄到​吗？！
+简体中文: [m:angry]你这次真的搞砸了！知道超视3000有多难弄到吗？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_ULTRAVISION3000_2`
 
 English: [m:veryangry]SOLD OUT EVERYWHERE!
 
-简体中文: [m:veryangry]​到​处​都​缺货！
+简体中文: [m:veryangry]到处都缺货！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_ULTRAVISION3000_3`
 
 English: [m:angry]I knew I shouldn't have trusted you with the only existing version!
 
-简体中文: [m:angry]​我​就​知道​不​该​把​世界​上​现存​的​唯一​那​一​台​交给​你！
+简体中文: [m:angry]我就知道不该把世界上现存的唯一那一台交给你！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_ULTRAVISION3000_4`
 
 English: [m:veryangry]GET THE HELL OUT OF HERE!
 
-简体中文: [m:veryangry]​你​特马​给​我​出去！
+简体中文: [m:veryangry]你特马给我出去！
 
 
 ----
@@ -3977,70 +3977,70 @@ English: [m:veryangry]GET THE HELL OUT OF HERE!
 
 English: [m:pondering]Were you aware that the key to masculinity is a strong and defined jawline?
 
-简体中文: [m:pondering]​男子​气概​的​关键​是​拥有​硬朗​清晰​的​下颌线，​之前​知道​吗？
+简体中文: [m:pondering]男子气概的关键是拥有硬朗清晰的下颌线，之前知道吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHADIMPLANT_2`
 
 English: [m:shocked]I read about it online! Literally everyone agrees!
 
-简体中文: [m:shocked]​我​在​网上​看到​的！​他们​都​这么​说！
+简体中文: [m:shocked]我在网上看到的！他们都这么说！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHADIMPLANT_3`
 
 English: [m:happy]A man's chin and jawline are vital if you want to have any kind of success these days.
 
-简体中文: [m:happy]​现在​这个​时代，​下巴​和​下颌线​可以​决定​一​个​男人​有​没​有​前途。
+简体中文: [m:happy]现在这个时代，下巴和下颌线可以决定一个男人有没有前途。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHADIMPLANT_4`
 
 English: Necessity is the mother of invention, so it's time to reveal...
 
-简体中文: 需求​是​发明​之母，​所以​是​时候​公布​……
+简体中文: 需求是发明之母，所以是时候公布……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHADIMPLANT_5`
 
 English: [m:veryhappy]The Chad Implant!
 
-简体中文: [m:veryhappy]​猛​男​植​入体​了！
+简体中文: [m:veryhappy]猛男植入体了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHADIMPLANT_6`
 
 English: [m:pondering]Place it onto you existing chin nub and the screws will auto-drill their way deep inside your mandible!
 
-简体中文: [m:pondering]​把​它​装​在​你​可怜​的​小下​巴​上，​螺丝会​自动​深钻​进​你​的​下颌​骨！
+简体中文: [m:pondering]把它装在你可怜的小下巴上，螺丝会自动深钻进你的下颌骨！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHADIMPLANT_7`
 
 English: [m:default]I also added a little strap just in case.  We have had a few instances of the jaw being dislocated from the skull...
 
-简体中文: [m:default]​我​还​加​了​条固定带，​以​防万​一。​我们​之前​出现​过​几​次​下颌骨​脱位​的​情况​……
+简体中文: [m:default]我还加了条固定带，以防万一。我们之前出现过几次下颌骨脱位的情况……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHADIMPLANT_8`
 
 English: [m:questioning]Looking this good does have its downsides though.  You will become functionally brain dead.
 
-简体中文: [m:questioning]​不过​变​这么​帅​是​有​代价​的，​你​会​变​成​功​能性​的​脑死亡。
+简体中文: [m:questioning]不过变这么帅是有代价的，你会变成功能性的脑死亡。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHADIMPLANT_9`
 
 English: [m:winking]So just stand there and look pretty, it will be fine.
 
-简体中文: [m:winking]​只要​站​那​儿​负责好​看​就​行​了，​没​什么​问题。
+简体中文: [m:winking]只要站那儿负责好看就行了，没什么问题。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHADIMPLANT_10`
 
 English: [m:happy]Good luck!
 
-简体中文: [m:happy]​祝​好​运！
+简体中文: [m:happy]祝好运！
 
 
 ----
@@ -4048,49 +4048,49 @@ English: [m:happy]Good luck!
 
 English: [m:shocked]Oh you are back!Quick, give me that Chad Implant! Now!
 
-简体中文: [m:shocked]​哦，​回来​啦！快，​把​猛男​植入​体​给​我！​现在​就​给！
+简体中文: [m:shocked]哦，回来啦！快，把猛男植入体给我！现在就给！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_CHADIMPLANT_2`
 
 English: [m:winking]I got someone coming over soon and let's just say the rent is due and it's time to pay up!
 
-简体中文: [m:winking]​马​上​有​人​来，​简而​言之，​房租​到​期​了，​该​应付​房东​了。
+简体中文: [m:winking]马上有人来，简而言之，房租到期了，该应付房东了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_CHADIMPLANT_3`
 
 English: [m:pondering]Payment, huh?  Here, take these instructions...[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:pondering]​你​说​报酬？​这​几份​指南​给​你​了​……[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:pondering]你说报酬？这几份指南给你了……[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_CHADIMPLANT_4`
 
 English: [m:default]I printed them out the other day.  They explain how to make yourself better looking naturally.
 
-简体中文: [m:default]​那​天​打印​的，​教人​怎样​自然​地​让​自己​变好​看。
+简体中文: [m:default]那天打印的，教人怎样自然地让自己变好看。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_CHADIMPLANT_5`
 
 English: [m:angry]Now get out of here! If my landlord sees you shakin' that lard bucket of yours around it will really kill the mood!
 
-简体中文: [m:angry]​赶紧走​吧！​要​是​让​房东​看到​你​在​这​儿​一​身肥膘晃​来​晃去，​那​就​太败​兴致​了！
+简体中文: [m:angry]赶紧走吧！要是让房东看到你在这儿一身肥膘晃来晃去，那就太败兴致了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_CHADIMPLANT_6`
 
 English: [m:questioning]He's a pretty old man, so I really need to work my magic on him...
 
-简体中文: [m:questioning]​他​年​纪​不​小​了，​所以​我​得​好​好​施展​一下​魅力​……
+简体中文: [m:questioning]他年纪不小了，所以我得好好施展一下魅力……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_CHADIMPLANT_7`
 
 English: [m:angry]Get outta here!
 
-简体中文: [m:angry]​快滚​快​滚！
+简体中文: [m:angry]快滚快滚！
 
 
 ----
@@ -4098,49 +4098,49 @@ English: [m:angry]Get outta here!
 
 English: [m:shocked]NO! NOT MY CHAD IMPLANT!
 
-简体中文: [m:shocked]​啊​呀！​我​的​猛男​下​巴！
+简体中文: [m:shocked]啊呀！我的猛男下巴！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHADIMPLANT_2`
 
 English: [m:scared]GODDAMNIT! HOW AM I SUPOSED TO PAY RENT WITH A FACE LIKE THIS!?
 
-简体中文: [m:scared]​我​特马​的！​我​这​张​脸长​成​这样，​还​怎么​面对​房东​啊？！
+简体中文: [m:scared]我特马的！我这张脸长成这样，还怎么面对房东啊？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHADIMPLANT_3`
 
 English: [m:paranoid]Quick, give me your fat!I'll blend it up and inject it into my jaw!
 
-简体中文: [m:paranoid]​快，​把​你​的​脂肪​给​我！我​搅​和​搅​和，​用​针管​打进下​巴！
+简体中文: [m:paranoid]快，把你的脂肪给我！我搅和搅和，用针管打进下巴！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHADIMPLANT_4`
 
 English: [m:scared]Hurry hurry! Pull out that ham hock and give me a slice! I hear his car in my driveway!
 
-简体中文: [m:scared]​快​快​快！​蹄髈​伸​出来，​扯​一​块​下来！​我​听见​他​车​进来​了！
+简体中文: [m:scared]快快快！蹄髈伸出来，扯一块下来！我听见他车进来了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHADIMPLANT_5`
 
 English: [m:angry]UGH!Well there is no point in putting on makeup now! I hope you are happy!
 
-简体中文: [m:angry]​哎​啊！现在​化妆​也​没​意义​了！​高兴​了​吧？！
+简体中文: [m:angry]哎啊！现在化妆也没意义了！高兴了吧？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHADIMPLANT_6`
 
 English: [m:veryangry]You ruined my invention, ruined my looks, and ruined my chances in manipulating an elderly man into coitus in exchange for rent!
 
-简体中文: [m:veryangry]​你​毁​了​我​的​发明，​毁​了​我​的​形象，​还​毁​了​我​的​大好​机会，​我​现在​没法​用​交媾​来​抵​老​男人​的​房租​了！
+简体中文: [m:veryangry]你毁了我的发明，毁了我的形象，还毁了我的大好机会，我现在没法用交媾来抵老男人的房租了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHADIMPLANT_7`
 
 English: GO AWAY!
 
-简体中文: 给​我​滚！
+简体中文: 给我滚！
 
 
 ----
@@ -4148,42 +4148,42 @@ English: GO AWAY!
 
 English: [m:questioning]You know how you can store weapons and ammo in those large metal locker things?
 
-简体中文: [m:questioning]​你​知道​有​种​大铁​柜子​能​放枪械​和​弹药​吧？
+简体中文: [m:questioning]你知道有种大铁柜子能放枪械和弹药吧？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_STORAGELOCKER_2`
 
 English: [m:happy]Well my latest invention takes that idea and improves upon it greatly!
 
-简体中文: [m:happy]​我​最​新​的​发明​就​是​借鉴​了​这个​东西，​然后​大大​改进​了​一​番！
+简体中文: [m:happy]我最新的发明就是借鉴了这个东西，然后大大改进了一番！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_STORAGELOCKER_3`
 
 English: [m:veryhappy]Feast your eyes on... The Portable Storage Locker!
 
-简体中文: [m:veryhappy]​看好​了，​便​携式​储物​柜！
+简体中文: [m:veryhappy]看好了，便携式储物柜！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_STORAGELOCKER_4`
 
 English: [m:winking]It's really just a normal storage locker but with hooks that kinda slip into your shoulder meat.
 
-简体中文: [m:winking]​其实​就​是​普通​的​柜子，​但​加​了​几​个​钩子，​能​钩​住肉挂​在​你​肩膀上。
+简体中文: [m:winking]其实就是普通的柜子，但加了几个钩子，能钩住肉挂在你肩膀上。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_STORAGELOCKER_5`
 
 English: [m:happy]Pretty clever, huh?You can carry tons of neat things!
 
-简体中文: [m:happy]​是​不​是​很​妙？这​就​能​带​一​大​堆好​东西​了！
+简体中文: [m:happy]是不是很妙？这就能带一大堆好东西了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_STORAGELOCKER_6`
 
 English: [m:default]Go try it out and give me your feedback after you visit {questdestination}.
 
-简体中文: [m:default]​背​上​试试​吧，​去​了​{questdestination}​之后​来给​我​说​说​感觉​怎么样。
+简体中文: [m:default]背上试试吧，去了{questdestination}之后来给我说说感觉怎么样。
 
 
 ----
@@ -4191,42 +4191,42 @@ English: [m:default]Go try it out and give me your feedback after you visit {que
 
 English: [m:default]I see you are back and the storage locker is still in one piece. Nice!
 
-简体中文: [m:default]​你​回来​了，​储物柜​也​还​完好​无损。​可以！
+简体中文: [m:default]你回来了，储物柜也还完好无损。可以！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_STORAGELOCKER_2`
 
 English: [m:questioning]I'll be needing that locker back though. It wasn't the locker I thought it was and that one is filled with tons of my personal effects...
 
-简体中文: [m:questioning]​不过​你​那个​柜子​得​还​给​我，​我​当时​给​错​了，​这个​里面​装​了​一​大​堆​我​私人​的​东西​……
+简体中文: [m:questioning]不过你那个柜子得还给我，我当时给错了，这个里面装了一大堆我私人的东西……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_STORAGELOCKER_3`
 
 English: [m:winking]Here, you can have this though, it's an old armory key.
 
-简体中文: [m:winking]​这个​可以​给​你，​一​把​军械库​的​旧钥匙。
+简体中文: [m:winking]这个可以给你，一把军械库的旧钥匙。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_STORAGELOCKER_4`
 
 English: [m:happy]Wear it around your neck and the armory fairy will visit you at night!
 
-简体中文: [m:happy]​挂​脖子​上，​晚上​军械​仙子​会​去​找​你​！
+简体中文: [m:happy]挂脖子上，晚上军械仙子会去找你！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_STORAGELOCKER_5`
 
 English: [m:veryhappy]And he will bring you knives and ammo!
 
-简体中文: [m:veryhappy]​还​会​给​你​带刀​和​子弹！
+简体中文: [m:veryhappy]还会给你带刀和子弹！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_STORAGELOCKER_6`
 
 English: [m:winking]Tell him Thomas said hi when you see him![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:winking]​见​到​他​了，​记得​替托马斯跟​他​问好！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:winking]见到他了，记得替托马斯跟他问好！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -4234,28 +4234,28 @@ English: [m:winking]Tell him Thomas said hi when you see him![sfx:PickupCoin][pa
 
 English: [m:angry]Wheres the locker? Where the hell is my goddamned locker!?
 
-简体中文: [m:angry]​柜子​呢？​我​那个​柜子​特么​哪去​了？！
+简体中文: [m:angry]柜子呢？我那个柜子特么哪去了？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STORAGELOCKER_2`
 
 English: [m:veryangry]I HAD THINGS IN THAT LOCKER! PERSONAL THINGS!
 
-简体中文: [m:veryangry]​里面​有​我​的​东西​啊！​私人​的​东西！
+简体中文: [m:veryangry]里面有我的东西啊！私人的东西！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STORAGELOCKER_3`
 
 English: YOU CAN'T JUST GO LEAVING MY STUFF ON YOUR DEAD CATS AND JUST WANDER BACK HOME WITHOUT IT!
 
-简体中文: 你​怎么​能​把​我​的​东西​跟​死​猫丢​在​一起，​然后​自己​就​这么​回来​了​啊？！
+简体中文: 你怎么能把我的东西跟死猫丢在一起，然后自己就这么回来了啊？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STORAGELOCKER_4`
 
 English: [m:angry]Now go back and find it!NOW!
 
-简体中文: [m:angry]​立刻回​去​给​我​找！立刻！
+简体中文: [m:angry]立刻回去给我找！立刻！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STORAGELOCKER_5`
@@ -4269,28 +4269,28 @@ English: [m:shocked]...
 
 English: [m:angry]What do you mean you can't remember where you left it!?
 
-简体中文: [m:angry]​什么​叫​你​忘​了​放哪儿​了？！
+简体中文: [m:angry]什么叫你忘了放哪儿了？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STORAGELOCKER_7`
 
 English: Well you better go find it!
 
-简体中文: 那​就​给​我​去​找！
+简体中文: 那就给我去找！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STORAGELOCKER_8`
 
 English: And it sure as hell isn't in my office!So turn around and start walking!
 
-简体中文: 肯定​不​可能​在​我​办公室​里！向​后转，​给​我​走！
+简体中文: 肯定不可能在我办公室里！向后转，给我走！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_STORAGELOCKER_9`
 
 English: [m:veryangry]GO!
 
-简体中文: [m:veryangry]​滚！
+简体中文: [m:veryangry]滚！
 
 
 ----
@@ -4298,42 +4298,42 @@ English: [m:veryangry]GO!
 
 English: [m:veryhappy]Invention alert!Invention alert!
 
-简体中文: [m:veryhappy]​发明​警报！发明​警报！
+简体中文: [m:veryhappy]发明警报！发明警报！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AI_2`
 
 English: [m:happy]I bring you... AI!,AKA: Actual Intelligence!
 
-简体中文: [m:happy]​下面​隆​重​介绍​……AI​！也​就​是：​爱​的​智能！
+简体中文: [m:happy]下面隆重介绍……AI！也就是：爱的智能！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AI_3`
 
 English: [m:winking]See, what I've done is taken a small portion of my own brain and put it into a computer!
 
-简体中文: [m:winking]​你​看，​我​取出​了​一​小​块​我​的​脑子，​放进​了​电脑​里！
+简体中文: [m:winking]你看，我取出了一小块我的脑子，放进了电脑里！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AI_4`
 
 English: [m:questioning]Then you just take the computer and plug it into your brain and tada!
 
-简体中文: [m:questioning]​然后​给​你，​你​再​插​你​脑子​里，​然后​锵锵！
+简体中文: [m:questioning]然后给你，你再插你脑子里，然后锵锵！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AI_5`
 
 English: [m:veryhappy]I'm in complete control!
 
-简体中文: [m:veryhappy]​我​就​能​完全​控制​你​了！
+简体中文: [m:veryhappy]我就能完全控制你了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AI_6`
 
 English: [m:winking]Just sit back, relax, and watch a real genius at work!
 
-简体中文: [m:winking]​什么​都​不​用管，​安心​看​真正​的​天才​怎么​表现！
+简体中文: [m:winking]什么都不用管，安心看真正的天才怎么表现！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_AI_7`
@@ -4348,42 +4348,42 @@ English: [m:spacedout]...
 
 English: [m:winking]Told you I was good!See how I handled that?! That's what YOU should be doing!
 
-简体中文: [m:winking]​我​说​了​吧，​我​水平​高！看见​我​的​操作​没有？！​你​也​该​那样！
+简体中文: [m:winking]我说了吧，我水平高！看见我的操作没有？！你也该那样！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AI_2`
 
 English: [m:happy]Heh, I hope you learned a few tips and tricks from the master!
 
-简体中文: [m:happy]​嘿嘿，​希望​你​从​我​这个​高手​这​儿​也​学到​了​窍门。
+简体中文: [m:happy]嘿嘿，希望你从我这个高手这儿也学到了窍门。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AI_3`
 
 English: Now check this new invention out! AI 2.0!
 
-简体中文: 来​看看​这个​新​发明！​AI 2.​0！
+简体中文: 来看看这个新发明！AI 2.0！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AI_4`
 
 English: [m:veryhappy]This time I put a piece of my brain inside a robot's brain, and then a piece of that robot's brain inside the brain of another robot!
 
-简体中文: [m:veryhappy]​这​次​我​把​一​部分​脑子​放进​了​机器​人​的​脑子，​然后​把​那个​机器​人​的​一​部分​脑子​放进​了​另​一​个​机器​人​的​脑子​里边！
+简体中文: [m:veryhappy]这次我把一部分脑子放进了机器人的脑子，然后把那个机器人的一部分脑子放进了另一个机器人的脑子里边！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AI_5`
 
 English: [m:default]I got all this science stuff locked down tight!
 
-简体中文: [m:default]​科学​这个​东西​我​已经​了​然于​胸​了！
+简体中文: [m:default]科学这个东西我已经了然于胸了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AI_6`
 
 English: [m:happy]See you later![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:happy]​改天​再​见！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:happy]改天再见！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AI_7`
@@ -4398,42 +4398,42 @@ English: [m:spacedout]...
 
 English: [m:veryangry]WHAT DID YOU DO!?!
 
-简体中文: [m:veryangry]​你​干​什么​了？！？！
+简体中文: [m:veryangry]你干什么了？！？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AI_2`
 
 English: I HAD THINGS HANDLED!
 
-简体中文: 本来​尽​在​我​的​掌握！
+简体中文: 本来尽在我的掌握！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AI_3`
 
 English: I DUNNO WHAT YOU DID, BUT YOU REALLY SCREWED IT ALL UP!
 
-简体中文: 我​不​知道​你​干​什么​了，​但​你​捅​大​娄子​了！
+简体中文: 我不知道你干什么了，但你捅大娄子了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AI_4`
 
 English: [m:angry]You sure are lucky brains regrow themselves!
 
-简体中文: [m:angry]​算​你​运气好，​还​好​脑子​能​自己​长​回来！
+简体中文: [m:angry]算你运气好，还好脑子能自己长回来！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AI_5`
 
 English: Or me not able to make more brain friend thing!
 
-简体中文: 不然​我​做​不​了​更​多​脑子​朋友​东西！
+简体中文: 不然我做不了更多脑子朋友东西！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AI_6`
 
 English: [m:questioning]Me go make 'nother gobot, ok?
 
-简体中文: [m:questioning]​我​去​做百​变勇师，​好​不​好？
+简体中文: [m:questioning]我去做百变勇师，好不好？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AI_7`
@@ -4447,21 +4447,21 @@ English: [m:spacedout]...
 
 English: If hims wants to make it go, then that what him wants, ok?
 
-简体中文: 他​要​它​动，​那​就​他​要​的，​好​不​好？
+简体中文: 他要它动，那就他要的，好不好？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AI_9`
 
 English: [m:veryangry]Me mad! ME GO!
 
-简体中文: [m:veryangry]​我​生气！​我​走！
+简体中文: [m:veryangry]我生气！我走！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AI_10`
 
 English: UGGG! RRRAW!
 
-简体中文: 呃​啊​啊！​啊​啊​啊！
+简体中文: 呃啊啊！啊啊啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AI_11`
@@ -4476,42 +4476,42 @@ English: [m:spacedout]...
 
 English: [m:pondering]So I was trying to make a device that scrambled eggs...
 
-简体中文: [m:pondering]​我​是​想​造​个​炒蛋​的​机器​来​着​……
+简体中文: [m:pondering]我是想造个炒蛋的机器来着……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REALITYSCRAMBLER_2`
 
 English: [m:shocked]But i ended up creating something that scrambles time and space...
 
-简体中文: [m:shocked]​结果​做​出来​的​东西​能​搅乱时​空​……
+简体中文: [m:shocked]结果做出来的东西能搅乱时空……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REALITYSCRAMBLER_3`
 
 English: [m:winking]It still scrambles eggs, but they aren't actually eggs after you scramble them.
 
-简体中文: [m:winking]​倒​也​还是​能​炒蛋，​只​不过​炒​完​以后​就​不​是​蛋​了。
+简体中文: [m:winking]倒也还是能炒蛋，只不过炒完以后就不是蛋了。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REALITYSCRAMBLER_4`
 
 English: [m:questioning]They look more like a ball of hair and cysts...
 
-简体中文: [m:questioning]​变成​更​像​毛团​和​囊肿​之类​的​东西​……
+简体中文: [m:questioning]变成更像毛团和囊肿之类的东西……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REALITYSCRAMBLER_5`
 
 English: [m:default]Either way, it's still important to add milk so they stay nice and fluffy!
 
-简体中文: [m:default]​不​管​怎么​说，​还是​需要​加奶，​这样​才​能​保持​松软！
+简体中文: [m:default]不管怎么说，还是需要加奶，这样才能保持松软！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REALITYSCRAMBLER_6`
 
 English: [m:happy]Now go try out the Reality Scrambler and let me know what you think!
 
-简体中文: [m:happy]​这个​现实搅​拌器​拿去​试​一试，​回来​告诉​我​感觉​怎么样！
+简体中文: [m:happy]这个现实搅拌器拿去试一试，回来告诉我感觉怎么样！
 
 
 ----
@@ -4519,42 +4519,42 @@ English: [m:happy]Now go try out the Reality Scrambler and let me know what you 
 
 English: [m:shocked]Oh, you brought back my Reality Scrambler!
 
-简体中文: [m:shocked]​哦，​你​把​我​的​现实​搅​拌器​带​回来​了！
+简体中文: [m:shocked]哦，你把我的现实搅拌器带回来了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REALITYSCRAMBLER_2`
 
 English: [m:pondering]I have no memory of even giving it to you to test out... Odd.
 
-简体中文: [m:pondering]​怪​了​……​我​都​完全​没​印象​把​这个​东西​交给​你​测试过。
+简体中文: [m:pondering]怪了……我都完全没印象把这个东西交给你测试过。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REALITYSCRAMBLER_3`
 
 English: [m:questioning]I assume you expect a reward...Hmm... how about this?
 
-简体中文: [m:questioning]​估计​你​希望​我​给​个​什么​奖励​吧​……唔​……​这个​怎么样？
+简体中文: [m:questioning]估计你希望我给个什么奖励吧……唔……这个怎么样？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REALITYSCRAMBLER_4`
 
 English: [m:default]It's basically the same item but it attaches to your hand!
 
-简体中文: [m:default]​基本​是​同​一​个​东西，​只是​这个​能​装​在​手上！
+简体中文: [m:default]基本是同一个东西，只是这个能装在手上！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REALITYSCRAMBLER_5`
 
 English: [m:pondering]I assume it will give you a bit more control over the chaos?
 
-简体中文: [m:pondering]​这样​应该​稍微​更​方便​你​控制​混乱？
+简体中文: [m:pondering]这样应该稍微更方便你控制混乱？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_REALITYSCRAMBLER_6`
 
 English: [m:winking]Enjoy![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:winking]​拿去​玩​吧！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:winking]拿去玩吧！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -4562,28 +4562,28 @@ English: [m:winking]Enjoy![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx
 
 English: [m:shocked]You're back?
 
-简体中文: [m:shocked]​你​回来​了？
+简体中文: [m:shocked]你回来了？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_REALITYSCRAMBLER_2`
 
 English: [m:questioning]Wait, were you doing something for me?
 
-简体中文: [m:questioning]​等​一下，​你​是​帮​我​办​什么​事去​了​吗？
+简体中文: [m:questioning]等一下，你是帮我办什么事去了吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_REALITYSCRAMBLER_3`
 
 English: [m:spacedout]Well you're lucky my memory is totally shot because I have no clue what item I even gave you...
 
-简体中文: [m:spacedout]​算​你​运气好，​我​的​记忆力​已经​完全​短路​了，​连​给​过​你​什么​都​想​不​起来​了。
+简体中文: [m:spacedout]算你运气好，我的记忆力已经完全短路了，连给过你什么都想不起来了。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_REALITYSCRAMBLER_4`
 
 English: [m:angry]Either way, I'm mad and busy!So please leave!
 
-简体中文: [m:angry]​我​现在​很​忙​也​很​烦！麻烦​赶紧​走！
+简体中文: [m:angry]我现在很忙也很烦！麻烦赶紧走！
 
 
 ----
@@ -4591,56 +4591,56 @@ English: [m:angry]Either way, I'm mad and busy!So please leave!
 
 English: [m:sad]When I was little, I was very sick...
 
-简体中文: [m:sad]​我​小时候​体质差​……
+简体中文: [m:sad]我小时候体质差……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_BUBBLEBOY_2`
 
 English: My mom would keep me inside so I didn't catch cold, and give me copious amounts of pills to keep me healthy.
 
-简体中文: 我​妈怕​我​着​凉，​不​让​我​出去，​还​成​天喂​我​大量​的​药，​就​怕​我​生病。
+简体中文: 我妈怕我着凉，不让我出去，还成天喂我大量的药，就怕我生病。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_BUBBLEBOY_3`
 
 English: But even with all her care, she still said I was too sick to play outside...
 
-简体中文: 她​养​我​养得​那么​仔细，​还是​说​我​身体​太​弱​了，​不​能​出门​玩​……
+简体中文: 她养我养得那么仔细，还是说我身体太弱了，不能出门玩……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_BUBBLEBOY_4`
 
 English: [m:shocked]Can you believe it!?This body was once frail!
 
-简体中文: [m:shocked]​你​敢​相信​吗？！我​以前​居然体弱多​病！
+简体中文: [m:shocked]你敢相信吗？！我以前居然体弱多病！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_BUBBLEBOY_5`
 
 English: [m:happy]But that's when I came up with my first invention...I called it The Bubble Boy!
 
-简体中文: [m:happy]​不过​我​就​是​那个​时候​有​了​第一​项​发明​……我​叫​它​泡泡​男孩！
+简体中文: [m:happy]不过我就是那个时候有了第一项发明……我叫它泡泡男孩！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_BUBBLEBOY_6`
 
 English: [m:default]Try it out!It's honestly pretty fun to use...The air quality eventually goes bad, but the bouncing aspect is worth it.
 
-简体中文: [m:default]​你​带着​去​试​试！用​着​真的​很​有​意思​……里边​的​空气​会​变差，​但​弹来​弹去​的​很​好玩，​绝​对值。
+简体中文: [m:default]你带着去试试！用着真的很有意思……里边的空气会变差，但弹来弹去的很好玩，绝对值。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_BUBBLEBOY_7`
 
 English: [m:scared]Also, don't get sick or my mom might come out with her needles and rectal thermometers!
 
-简体中文: [m:scared]​还​有，​千万​别生病，​不然​我​妈​可能​会​带​着​针头​和​肛温计冒​出来！
+简体中文: [m:scared]还有，千万别生病，不然我妈可能会带着针头和肛温计冒出来！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_BUBBLEBOY_8`
 
 English: [m:winking]Woooooo!Spoooooky!
 
-简体中文: [m:winking]​呜​——好​怕​怕！
+简体中文: [m:winking]呜——好怕怕！
 
 
 ----
@@ -4648,56 +4648,56 @@ English: [m:winking]Woooooo!Spoooooky!
 
 English: [m:default]Back from the Bubble Boy Bash!?Pretty cool, right?
 
-简体中文: [m:default]​泡泡​男孩​大乱斗​结束​啦？！是​不​是​很​爽？
+简体中文: [m:default]泡泡男孩大乱斗结束啦？！是不是很爽？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_BUBBLEBOY_2`
 
 English: [m:pondering]I remember leaping from cliffs in my Bubble Boy as a kid.
 
-简体中文: [m:pondering]​我​记得​小时候​套​着​泡泡​男孩​跳​悬崖。
+简体中文: [m:pondering]我记得小时候套着泡泡男孩跳悬崖。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_BUBBLEBOY_3`
 
 English: [m:winking]Mom could never find me in the ravine!
 
-简体中文: [m:winking]​掉​到​峡谷​里边，​我​妈​每​次​都​找​不​到​我！
+简体中文: [m:winking]掉到峡谷里边，我妈每次都找不到我！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_BUBBLEBOY_4`
 
 English: [m:pondering]Gosh, that really takes me back...
 
-简体中文: [m:pondering]​唉​呀，​真​是​怀念​啊​……
+简体中文: [m:pondering]唉呀，真是怀念啊……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_BUBBLEBOY_5`
 
 English: [m:happy]I hope my mom is looking down on me from up there, smiling.
 
-简体中文: [m:happy]​希望​我​妈​正​在​上面​看​着​我，​能​笑​一笑。
+简体中文: [m:happy]希望我妈正在上面看着我，能笑一笑。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_BUBBLEBOY_6`
 
 English: [m:winking]I keep her body in a trunk in the attic...
 
-简体中文: [m:winking]​她​的​遗体​我​放阁楼​的​箱子​里​了。
+简体中文: [m:winking]她的遗体我放阁楼的箱子里了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_BUBBLEBOY_7`
 
 English: [m:happy]Oh, I almost forgot... Your reward!It's a thing of Bubbles!
 
-简体中文: [m:happy]​哦，​差点忘​了​……​给​你​的​奖励！一​团​泡泡！
+简体中文: [m:happy]哦，差点忘了……给你的奖励！一团泡泡！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_BUBBLEBOY_8`
 
 English: Have fun![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: 祝​你​玩得​开心！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: 祝你玩得开心！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -4705,56 +4705,56 @@ English: Have fun![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupC
 
 English: [m:angry]You broke my Bubble Boy!?
 
-简体中文: [m:angry]​你​把​我​的​泡泡​男孩​弄坏​了？！
+简体中文: [m:angry]你把我的泡泡男孩弄坏了？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_BUBBLEBOY_2`
 
 English: [m:veryangry]I'VE HAD THAT THING SINCE I WAS A CHILD! YOU KNOW THAT!?
 
-简体中文: [m:veryangry]​那​东西​我​从​小时候​用​到​现在！​你​知道​吗？！
+简体中文: [m:veryangry]那东西我从小时候用到现在！你知道吗？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_BUBBLEBOY_3`
 
 English: [m:angry]That's it!I've had it with your incompetence!
 
-简体中文: [m:angry]​行​了！你​的​无能​我​已经​无法​忍受​了！
+简体中文: [m:angry]行了！你的无能我已经无法忍受了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_BUBBLEBOY_4`
 
 English: I give you extremely simple instructions, speak slowly and smile like I'm supposed to...
 
-简体中文: 我​给​你​的​指示​明明​简单到​不行，​还​特意​慢慢讲、​保持​微笑​……
+简体中文: 我给你的指示明明简单到不行，还特意慢慢讲、保持微笑……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_BUBBLEBOY_5`
 
 English: Yet you STILL somehow screw it all up!
 
-简体中文: 结果​你​还​是​能​办砸！
+简体中文: 结果你还是能办砸！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_BUBBLEBOY_6`
 
 English: [m:veryangry]NEVER COME BACK HERE! I'M BANNING YOU FROM MY OFFICE!
 
-简体中文: [m:veryangry]​以后不、​要、​再、​来​了！​我​禁、​止​你​进​我​办公室！
+简体中文: [m:veryangry]以后不、要、再、来了！我禁、止你进我办公室！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_BUBBLEBOY_7`
 
 English: I'LL NEVER SPEAK TO YOU AGAIN!
 
-简体中文: 我、​不、​会​跟​你​说话​了！
+简体中文: 我、不、会跟你说话了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_BUBBLEBOY_8`
 
 English: NOW LEAVE!
 
-简体中文: 出​去！
+简体中文: 出去！
 
 
 ----
@@ -4762,56 +4762,56 @@ English: NOW LEAVE!
 
 English: [m:default]I noticed Stacy was shivering the other night so I invented this little device...
 
-简体中文: [m:default]​我​那​天​夜里​看史​黛西​打哆嗦，​就​发明​了​这个​小装置​……
+简体中文: [m:default]我那天夜里看史黛西打哆嗦，就发明了这个小装置……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSONALHEATER_2`
 
 English: [m:happy]The Personal Heater!I can't believe no one has thought to make something like this before.
 
-简体中文: [m:happy]​个​人​暖炉！以前​居然​没​人​想​过​设计​这样​的​东西。
+简体中文: [m:happy]个人暖炉！以前居然没人想过设计这样的东西。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSONALHEATER_3`
 
 English: [m:paranoid]I didn't have the parts to add an on/off switch,so it's just kinda always on.
 
-简体中文: [m:paranoid]​我​没有​开关​的​零件，它​基本​上​就​一直​开着。
+简体中文: [m:paranoid]我没有开关的零件，它基本上就一直开着。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSONALHEATER_4`
 
 English: [m:winking]But who doesn't want to feel all warm and cozy, right?
 
-简体中文: [m:winking]​不过​谁​不​想​暖暖​和​和​的​呢，​你​说​是​吧？
+简体中文: [m:winking]不过谁不想暖暖和和的呢，你说是吧？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSONALHEATER_5`
 
 English: [m:veryhappy]Oh, also it has no heat dial, it's just on full blast 24/7
 
-简体中文: [m:veryhappy]​噢​对，​这​东西​也​不​能​调温，​就​全​天​候​最​大​功率​运行。
+简体中文: [m:veryhappy]噢对，这东西也不能调温，就全天候最大功率运行。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSONALHEATER_6`
 
 English: [m:winking]So don't touch it with your bare hands because it will burn the hell out of you.
 
-简体中文: [m:winking]​所以​别直接​用​手碰，​不然​能​把​你​手​烫熟。
+简体中文: [m:winking]所以别直接用手碰，不然能把你手烫熟。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSONALHEATER_7`
 
 English: [m:happy]Anyway, take it for a test spin and let me know how you like it!
 
-简体中文: [m:happy]​拿​去​测试​一下，​回来​告诉​我​怎么样！
+简体中文: [m:happy]拿去测试一下，回来告诉我怎么样！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PERSONALHEATER_8`
 
 English: i think this invention could be my big break, baby!
 
-简体中文: 宝贝，​我​觉得​这​项​发明​有​可能​是​我​的​重大​突破！
+简体中文: 宝贝，我觉得这项发明有可能是我的重大突破！
 
 
 ----
@@ -4819,49 +4819,49 @@ English: i think this invention could be my big break, baby!
 
 English: [m:shocked]Oh man, you look like hell.Why are you so sweaty and pink?
 
-简体中文: [m:shocked]​啊​呀，​你​看​你​这​副鬼样子。怎么​浑身​都​是​汗，​还​红扑扑​的？
+简体中文: [m:shocked]啊呀，你看你这副鬼样子。怎么浑身都是汗，还红扑扑的？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PERSONALHEATER_2`
 
 English: [m:winking]Ah yes, my Personal Heater! I see its kept you snug as a bug in a rug!
 
-简体中文: [m:winking]​哦​对，​我​的​个人​暖炉！​看样子​你​烤得​很​舒服​嘛！
+简体中文: [m:winking]哦对，我的个人暖炉！看样子你烤得很舒服嘛！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PERSONALHEATER_3`
 
 English: [m:happy]Perfect! I'm almost ready to start mass producing them.
 
-简体中文: [m:happy]​完​美！​这个​东西​我​差不​多​可以​量​产​了。
+简体中文: [m:happy]完美！这个东西我差不多可以量产了。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PERSONALHEATER_4`
 
 English: [m:default]I came up with a neat upgrade too! I've added an RC plane propeller to the top of it!
 
-简体中文: [m:default]​我​还​想到​个​改进​办法！​我​在​它​顶​上​加个​遥控​飞机​的​螺旋​桨！
+简体中文: [m:default]我还想到个改进办法！我在它顶上加个遥控飞机的螺旋桨！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PERSONALHEATER_5`
 
 English: [m:happy]So you can blow that scalding air around a bit!
 
-简体中文: [m:happy]​这样​就​能​让​滚烫​的​热风​散​开​一点​了！
+简体中文: [m:happy]这样就能让滚烫的热风散开一点了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PERSONALHEATER_6`
 
 English: [m:default]Thanks for your hard work!
 
-简体中文: [m:default]​辛苦​你​啦！
+简体中文: [m:default]辛苦你啦！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PERSONALHEATER_7`
 
 English: [m:winking]I won't forget you when I'm rich and famous![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:winking]​等​我​出名​有​钱​了，​绝​对​不​会​忘​了​你​的​！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:winking]等我出名有钱了，绝对不会忘了你的！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -4869,7 +4869,7 @@ English: [m:winking]I won't forget you when I'm rich and famous![sfx:PickupCoin]
 
 English: [m:veryangry]YOU BASTARD! THAT WAS MY ONLY PROTOTYPE!
 
-简体中文: [m:veryangry]​你​个​混账！​我​就​那​一​台​原型​机​啊！
+简体中文: [m:veryangry]你个混账！我就那一台原型机啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSONALHEATER_2`
@@ -4883,14 +4883,14 @@ English: [m:shocked]...
 
 English: [m:angry]What do you mean it was too hot!?
 
-简体中文: [m:angry]​太​热​了？！​怎么​就​太​热​了？！
+简体中文: [m:angry]太热了？！怎么就太热了？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSONALHEATER_4`
 
 English: Well maybe if you lost some weight you wouldn't feel so hot all the time!
 
-简体中文: 你​要​是​没​这么​肥，​说​不定​就​不​用​成天​叫热​了！
+简体中文: 你要是没这么肥，说不定就不用成天叫热了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSONALHEATER_5`
@@ -4904,35 +4904,35 @@ English: [m:shocked]...
 
 English: [m:angry]If the cats were complaining, you should have shaved them!
 
-简体中文: [m:angry]​要​是​猫嫌热，​你​就​给​它们​剃毛​啊！
+简体中文: [m:angry]要是猫嫌热，你就给它们剃毛啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSONALHEATER_7`
 
 English: My God, take a brain pill or something buddy!
 
-简体中文: 我​的​上帝​啊，​吃点​健脑​的​药吧​朋友！
+简体中文: 我的上帝啊，吃点健脑的药吧朋友！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSONALHEATER_8`
 
 English: [m:pondering]Brain pills... yes... yes!
 
-简体中文: [m:pondering]​健脑​药​……​诶​……​有​了！
+简体中文: [m:pondering]健脑药……诶……有了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSONALHEATER_9`
 
 English: [m:veryhappy]A new invention appears!
 
-简体中文: [m:veryhappy]​新​的​发明​诞生​了！
+简体中文: [m:veryhappy]新的发明诞生了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PERSONALHEATER_10`
 
 English: [m:veryangry]NOW LEAVE!
 
-简体中文: [m:veryangry]​给​我​出去！
+简体中文: [m:veryangry]给我出去！
 
 
 ----
@@ -4940,7 +4940,7 @@ English: [m:veryangry]NOW LEAVE!
 
 English: [m:pondering]Serious question...Do you believe in life after death?
 
-简体中文: [m:pondering]​问​个​认真​的​问题​……你​觉得​存在​死后​世界​吗？
+简体中文: [m:pondering]问个认真的问题……你觉得存在死后世界吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NDEDEVICE_2`
@@ -4954,42 +4954,42 @@ English: [m:angry]...
 
 English: [m:happy]And at this point, I would have pulled out a gun, smeared on some clown makeup and shot your face off!
 
-简体中文: [m:happy]​换成​当年​的​我，​肯定​就​掏​了​枪，​脸上​抹​个​小丑妆，​然后​一​枪​把​你​脸​打烂​了！
+简体中文: [m:happy]换成当年的我，肯定就掏了枪，脸上抹个小丑妆，然后一枪把你脸打烂了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NDEDEVICE_4`
 
 English: [m:sad]But alas, my younger cooler years are behind me... I've lost my edge...
 
-简体中文: [m:sad]​可​惜​啊，​我​已经​不​是​年轻​潇洒​的​我​了​……​没​那​种​锋芒​了​……
+简体中文: [m:sad]可惜啊，我已经不是年轻潇洒的我了……没那种锋芒了……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NDEDEVICE_5`
 
 English: [m:pondering]But I have been thinking a lot about where we go when we die...What could be next for us?
 
-简体中文: [m:pondering]​我​最近​经常​在​思考，​我们​死​了​会​去​哪儿？我们​接下来​会​怎么样？
+简体中文: [m:pondering]我最近经常在思考，我们死了会去哪儿？我们接下来会怎么样？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NDEDEVICE_6`
 
 English: [m:winking]Well guess what!?I have a new invention to answer this age-old riddle!
 
-简体中文: [m:winking]​然后​你​猜​怎么​着？！我​就​发明​了​个​新​东西，​就​为​解答​这​道千古​谜题！
+简体中文: [m:winking]然后你猜怎么着？！我就发明了个新东西，就为解答这道千古谜题！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NDEDEVICE_7`
 
 English: [m:default]It's called the NDE device!NDE stands for Near Death Experience by the way...
 
-简体中文: [m:default]​这​项​发明​叫濒​死​装置！就​是​让​你​体验​濒死​的​感觉​……
+简体中文: [m:default]这项发明叫濒死装置！就是让你体验濒死的感觉……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_NDEDEVICE_8`
 
 English: [m:happy]Go fiddle with it!I'm sure something useful will come from it!
 
-简体中文: [m:happy]​拿去​摆弄​吧！肯定​能​弄​出点​有​用​的​东西！
+简体中文: [m:happy]拿去摆弄吧！肯定能弄出点有用的东西！
 
 
 ----
@@ -4997,56 +4997,56 @@ English: [m:happy]Go fiddle with it!I'm sure something useful will come from it!
 
 English: [m:happy]See!I knew nearly dying had its upsides!
 
-简体中文: [m:happy]​看​吧！我​就​知道​地​狱​门口​走​一​遭​也​有​好处！
+简体中文: [m:happy]看吧！我就知道地狱门口走一遭也有好处！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NDEDEVICE_2`
 
 English: [m:default]With each experiment, I inch my way towards witnessing the face of the Creator first hand!
 
-简体中文: [m:default]​我​每​做​成​一​次​实验，​就​会​离亲​眼见​到​造物​主真容​更​近​一​步！
+简体中文: [m:default]我每做成一次实验，就会离亲眼见到造物主真容更近一步！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NDEDEVICE_3`
 
 English: [m:veryangry]And when I do...BOY AM I GOING TO GIVE HIM A PIECE OF MY MIND!
 
-简体中文: [m:veryangry]​等​我​真见​到​了​……老子​非得​骂祂​个​狗血​淋头！
+简体中文: [m:veryangry]等我真见到了……老子非得骂祂个狗血淋头！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NDEDEVICE_4`
 
 English: [m:default]But i digress...
 
-简体中文: [m:default]​说​远​了​……
+简体中文: [m:default]说远了……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NDEDEVICE_5`
 
 English: [m:happy]Here, take this trap!It pulls souls from dead bodies!
 
-简体中文: [m:happy]​来，​这个​陷阱​给​你！能​把​死尸​的​灵魂​抽​出来！
+简体中文: [m:happy]来，这个陷阱给你！能把死尸的灵魂抽出来！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NDEDEVICE_6`
 
 English: [m:winking]I'm working on a REAAAAALLLLLY big one out back...
 
-简体中文: [m:winking]​我​还​在​做​一​个​超​——​级​——​大​的​……
+简体中文: [m:winking]我还在做一个超——级——大的……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NDEDEVICE_7`
 
 English: [m:happy]But we can talk about that later.
 
-简体中文: [m:happy]​不过​那个​以后​再​说。
+简体中文: [m:happy]不过那个以后再说。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_NDEDEVICE_8`
 
 English: [m:default]See ya![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]​回头​见！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]回头见！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -5054,56 +5054,56 @@ English: [m:default]See ya![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sf
 
 English: [m:angry]What is so hard about this!?
 
-简体中文: [m:angry]​这个​任务​有​什么​难​的​啊？！
+简体中文: [m:angry]这个任务有什么难的啊？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NDEDEVICE_2`
 
 English: [m:questioning]How hard can it be to suffocate a cat!?
 
-简体中文: [m:questioning]​憋​死​一​只​猫​能​有​多​难​啊？！
+简体中文: [m:questioning]憋死一只猫能有多难啊？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NDEDEVICE_3`
 
 English: [m:angry]How am i supposed to kill God with your dumb ass just screwing around being extra large!?
 
-简体中文: [m:angry]​你​个​蠢猪​大屁​股晃​啊​晃，​就​知道​乱搞​一气，​怎么​叫​我​指望​你​能​帮忙​去​干掉​上​帝？！
+简体中文: [m:angry]你个蠢猪大屁股晃啊晃，就知道乱搞一气，怎么叫我指望你能帮忙去干掉上帝？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NDEDEVICE_4`
 
 English: [m:veryangry]Seriously, shape up or ship out!
 
-简体中文: [m:veryangry]​不​跟​你​开玩笑，​干不​了​就​滚蛋！
+简体中文: [m:veryangry]不跟你开玩笑，干不了就滚蛋！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NDEDEVICE_5`
 
 English: [m:angry]There are plenty of 600-pound dead ladies in that graveyard out there!
 
-简体中文: [m:angry]​墓园​有​一​堆​600磅​的​死女​人！
+简体中文: [m:angry]墓园有一堆600磅的死女人！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NDEDEVICE_6`
 
 English: Don't think you can't be replaced!
 
-简体中文: 别觉得​自己​无​可​替​代！
+简体中文: 别觉得自己无可替代！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NDEDEVICE_7`
 
 English: [m:veryangry]START TAKING THIS SERIOUSLY OR YOU'RE GOING BACK, SISTER!
 
-简体中文: [m:veryangry]​大姐，​给​我​认真点儿，​不​行​你​就​回去！
+简体中文: [m:veryangry]大姐，给我认真点儿，不行你就回去！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NDEDEVICE_8`
 
 English: [m:veryangry]I'M DEAD SERIOUS!
 
-简体中文: [m:veryangry]​没​跟​你​开玩​笑！
+简体中文: [m:veryangry]没跟你开玩笑！
 
 
 ----
@@ -5111,56 +5111,56 @@ English: [m:veryangry]I'M DEAD SERIOUS!
 
 English: [m:questioning]Hey, you ever feel overwhelmed by all of my side quests?
 
-简体中文: [m:questioning]​诶，​我​这些​支线​任务​有​没​有​过​让​你​近乎​精神​崩溃​的​时候？
+简体中文: [m:questioning]诶，我这些支线任务有没有过让你近乎精神崩溃的时候？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MULTILINKCABLE_2`
 
 English: [m:whispering][s:.5]You would...[/s]
 
-简体中文: [m:whispering][s:.5]​没有​就​怪​了​……[/s]
+简体中文: [m:whispering][s:.5]没有就怪了……[/s]
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MULTILINKCABLE_3`
 
 English: [m:winking]Well, I got a new invention to solve all your issues!
 
-简体中文: [m:winking]​嗯，​我​发明​了​个​新​东西，​可以​解决​你​所有​困难！
+简体中文: [m:winking]嗯，我发明了个新东西，可以解决你所有困难！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MULTILINKCABLE_4`
 
 English: [m:happy]I call it theMultilink Cable!
 
-简体中文: [m:happy]​它​叫多​路​同​步线！
+简体中文: [m:happy]它叫多路同步线！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MULTILINKCABLE_5`
 
 English: [m:default]It hooks into all my other inventions and syncs them!
 
-简体中文: [m:default]​把​它​接到​我​其他​的​发明​上，​就​能​让​它们​同步​了！
+简体中文: [m:default]把它接到我其他的发明上，就能让它们同步了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MULTILINKCABLE_6`
 
 English: That way, all of them lock in the same destination!
 
-简体中文: 然后​它们​都​会​锁定​同​一​个​目的​地！
+简体中文: 然后它们都会锁定同一个目的地！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MULTILINKCABLE_7`
 
 English: [m:pondering]Looks like this one is set to be taken to {questdestination}
 
-简体中文: [m:pondering]​这​一​个​看样子​设定​是​要​送​到​{questdestination}​。
+简体中文: [m:pondering]这一个看样子设定是要送到{questdestination}。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MULTILINKCABLE_8`
 
 English: [m:happy]Go give it a try!
 
-简体中文: [m:happy]​带​着​去​试试​吧！
+简体中文: [m:happy]带着去试试吧！
 
 
 ----
@@ -5168,63 +5168,63 @@ English: [m:happy]Go give it a try!
 
 English: [m:shocked]WHAT!?You seriously completed 4 of my quests at once?
 
-简体中文: [m:shocked]​什么？！你​一口​气​做​完​了​四​个​任务？
+简体中文: [m:shocked]什么？！你一口气做完了四个任务？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MULTILINKCABLE_2`
 
 English: HOW?!
 
-简体中文: 怎么​可能？！
+简体中文: 怎么可能？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MULTILINKCABLE_3`
 
 English: [m:pondering]Something smells fishy here...How could an idiot like you achieve something so grand!?
 
-简体中文: [m:pondering]​这个​事情​有​猫腻​……你​这​种​白痴​怎么​可能​这么​牛逼？！
+简体中文: [m:pondering]这个事情有猫腻……你这种白痴怎么可能这么牛逼？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MULTILINKCABLE_4`
 
 English: [m:happy]Oh yeah,[s:1.2]ME![/s]
 
-简体中文: [m:happy]​哦​对，[s:1.2]​因为​有​我！​[/s]
+简体中文: [m:happy]哦对，[s:1.2]因为有我！[/s]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MULTILINKCABLE_5`
 
 English: [m:default]If it wasn't for MY Multilink cable you'd probably be scratching at the walls of an empty swimming pool somewhere...
 
-简体中文: [m:default]​要​不​是​我​给​了​你​多​路​同​步线，​你​现在​估计​还​在​哪个​空游​泳池​里挠墙​呢​……
+简体中文: [m:default]要不是我给了你多路同步线，你现在估计还在哪个空游泳池里挠墙呢……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MULTILINKCABLE_6`
 
 English: [m:questioning]Anyway here, since you seem to love cables so much.  I was just about to throw this one out.
 
-简体中文: [m:questioning]​不​说​那些​了，​这个​送​你，​我​看​你​这么​喜欢​数​据线，​本来​正​好​准备​扔​了​的。
+简体中文: [m:questioning]不说那些了，这个送你，我看你这么喜欢数据线，本来正好准备扔了的。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MULTILINKCABLE_7`
 
 English: [m:happy]It's a USBF cable.
 
-简体中文: [m:happy]​这​是​USBF​线。
+简体中文: [m:happy]这是USBF线。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MULTILINKCABLE_8`
 
 English: [m:winking]I'd tell you what the F stands for, but the feds got this place wired...
 
-简体中文: [m:winking]​我​是​想​告诉​你​F​代表​什么，​可​这个​地方​有​联邦​的​人​监听​……
+简体中文: [m:winking]我是想告诉你F代表什么，可这个地方有联邦的人监听……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MULTILINKCABLE_9`
 
 English: [m:whispering]Shhh, don't say anything! Just turn around and walk out silently...[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:whispering]​嘘，​什么​都​别说！​转身，​悄悄​走出​去​……[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:whispering]嘘，什么都别说！转身，悄悄走出去……[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -5232,14 +5232,14 @@ English: [m:whispering]Shhh, don't say anything! Just turn around and walk out s
 
 English: [m:bored]Seriously?!
 
-简体中文: [m:bored]​真假？！
+简体中文: [m:bored]真假？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_MULTILINKCABLE_2`
 
 English: [m:angry]Just leave.
 
-简体中文: [m:angry]​请​你​走。
+简体中文: [m:angry]请你走。
 
 
 ----
@@ -5247,63 +5247,63 @@ English: [m:angry]Just leave.
 
 English: [m:questioning]Have you heard of the term hive mind?
 
-简体中文: [m:questioning]​听​过​“​蜂巢思维​”​这个​说法​吗？
+简体中文: [m:questioning]听过“蜂巢思维”这个说法吗？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HIVEMIND_2`
 
 English: [m:pondering]Me either, but it sounds cool right?
 
-简体中文: [m:pondering]​我​也​没​听过，​但​听着​是​不​是​很​牛逼？
+简体中文: [m:pondering]我也没听过，但听着是不是很牛逼？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HIVEMIND_3`
 
 English: [m:happy]So cool that I'm basing a whole invention on it!
 
-简体中文: [m:happy]​牛​逼得​我​决定​围绕​它​发明​个​东西！
+简体中文: [m:happy]牛逼得我决定围绕它发明个东西！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HIVEMIND_4`
 
 English: [m:veryhappy]The Hive Mind!
 
-简体中文: [m:veryhappy]​蜂巢思维！
+简体中文: [m:veryhappy]蜂巢思维！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HIVEMIND_5`
 
 English: [m:questioning]It's this fleshy prolapsed blob thing you wear on your head that looks like a bee hive!
 
-简体中文: [m:questioning]​一​大团，​像​脱垂​的​肉团​一样，​可以​顶​在​头上，​看​着​像​蜂​窝似​的​！
+简体中文: [m:questioning]一大团，像脱垂的肉团一样，可以顶在头上，看着像蜂窝似的！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HIVEMIND_6`
 
 English: [m:happy]Not only is it fashionable,but it's also functional!
 
-简体中文: [m:happy]​不​光​看​着​时髦，也​有​实用​功能！
+简体中文: [m:happy]不光看着时髦，也有实用功能！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HIVEMIND_7`
 
 English: [m:veryhappy]It makes everyone mirror the person wearing it!
 
-简体中文: [m:veryhappy]​戴​着​这个​东西​的​人​干​什么，​其他​所有​人​就​会​跟​着​干​什么！
+简体中文: [m:veryhappy]戴着这个东西的人干什么，其他所有人就会跟着干什么！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HIVEMIND_8`
 
 English: [m:pondering]No idea why either!It just works...
 
-简体中文: [m:pondering]​我​也​不​知道​是​什么​原理！反正​就​会​这个​效果​……
+简体中文: [m:pondering]我也不知道是什么原理！反正就会这个效果……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HIVEMIND_9`
 
 English: [m:default]Go find a use for it and report back!
 
-简体中文: [m:default]​你​去​看​看​什么​地方​用​得​着​它，​然后​回来​汇报！
+简体中文: [m:default]你去看看什么地方用得着它，然后回来汇报！
 
 
 ----
@@ -5311,42 +5311,42 @@ English: [m:default]Go find a use for it and report back!
 
 English: [m:happy]I see you tried out the Hive Mind...Pretty fresh, right?
 
-简体中文: [m:happy]​看样子​你​用​过蜂​巢​思维​了​……是​不​是​很​新​奇？
+简体中文: [m:happy]看样子你用过蜂巢思维了……是不是很新奇？
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_HIVEMIND_2`
 
 English: [m:pondering]I'm thinking it could catch on overseas.  They love dumb, ugly stuff like this!
 
-简体中文: [m:pondering]​我​觉得​这个​放到​海外​能​火，​他们​就​爱​这​种​乱七​八糟​的​丑玩意儿！
+简体中文: [m:pondering]我觉得这个放到海外能火，他们就爱这种乱七八糟的丑玩意儿！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_HIVEMIND_3`
 
 English: [m:happy]Hey that reminds me, I just finished another fashion!I call it... "Remote Head"!
 
-简体中文: [m:happy]​诶，​说到​这个，​我​刚​又​设计​了​一​件​时尚​单品！我​叫​它​……“​远​程头​部​”​！
+简体中文: [m:happy]诶，说到这个，我刚又设计了一件时尚单品！我叫它……“远程头部”！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_HIVEMIND_4`
 
 English: [m:winking]Take it as your reward![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:winking]​给​你​了，​这​次​的​奖励！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:winking]给你了，这次的奖励！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_HIVEMIND_5`
 
 English: [m:default]No idea what it does but I think it's quite chic!
 
-简体中文: [m:default]​不​知道​能​干​什么，​但​我​感觉​挺别致！
+简体中文: [m:default]不知道能干什么，但我感觉挺别致！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_HIVEMIND_6`
 
 English: [m:happy]Enjoy!
 
-简体中文: [m:happy]​拿​去​用​吧！
+简体中文: [m:happy]拿去用吧！
 
 
 ----
@@ -5354,28 +5354,28 @@ English: [m:happy]Enjoy!
 
 English: [m:veryangry]Well you owe me 600 bucks you thief!
 
-简体中文: [m:veryangry]​那​你​就​欠​了​我​600​块钱，​你​个​贼​东西！
+简体中文: [m:veryangry]那你就欠了我600块钱，你个贼东西！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_HIVEMIND_2`
 
 English: [m:angry]That Hive Mind thing could have made me millions on the runway!
 
-简体中文: [m:angry]​这个​蜂巢思维本​来​能​让​我​在​T​台​上​赚​个​成百​上千万！
+简体中文: [m:angry]这个蜂巢思维本来能让我在T台上赚个成百上千万！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_HIVEMIND_3`
 
 English: [m:veryangry]Even Stacy said it was chic!And she's a real fashionista!
 
-简体中文: [m:veryangry]​连史​黛西​都​说​它​很​有​范！她​可是​正儿​八经​的​时尚​达​人！
+简体中文: [m:veryangry]连史黛西都说它很有范！她可是正儿八经的时尚达人！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_HIVEMIND_4`
 
 English: [m:angry]LEAVE!NOW!
 
-简体中文: [m:angry]​出​去！滚！
+简体中文: [m:angry]出去！滚！
 
 
 ----
@@ -5383,28 +5383,28 @@ English: [m:angry]LEAVE!NOW!
 
 English: [m:veryhappy]OK, GET READY FOR THE BEST INVENTION EVER!
 
-简体中文: [m:veryhappy]​好​了！​准备​迎​接史​上​最​了​不起​的​发明​吧！
+简体中文: [m:veryhappy]好了！准备迎接史上最了不起的发明吧！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PRINCESSHAT_2`
 
 English: [m:happy]THE PRINCESS HAT!
 
-简体中文: [m:happy]​公主​帽！
+简体中文: [m:happy]公主帽！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PRINCESSHAT_3`
 
 English: [m:pondering]Technically it's a Hennin...[s:.7]But people like you don't know that word.[/s]
 
-简体中文: [m:pondering]​准确​说，​这个​应该​叫​埃宁帽​……[s:.7]​但​你​这​种​人​又​不​知道​那​个​词。​[/s]
+简体中文: [m:pondering]准确说，这个应该叫埃宁帽……[s:.7]但你这种人又不知道那个词。[/s]
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PRINCESSHAT_4`
 
 English: [m:default]Pop that thing on someone's head and they instantly start acting like a helpless woman!
 
-简体中文: [m:default]​这个​东西​扣​谁​头​上，​谁​就​会​立刻​变成​可怜​的​女人​一样！
+简体中文: [m:default]这个东西扣谁头上，谁就会立刻变成可怜的女人一样！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PRINCESSHAT_5`
@@ -5418,14 +5418,14 @@ English: [m:paranoid]...
 
 English: [m:whispering]The secret is, it's filled with the brain of a helpless woman...
 
-简体中文: [m:whispering]​为什么​呢？​因为​里面​有​某​个​可​怜​女人​的​脑子​……
+简体中文: [m:whispering]为什么呢？因为里面有某个可怜女人的脑子……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PRINCESSHAT_7`
 
 English: [m:happy]Go try it out!It's hilarious!
 
-简体中文: [m:happy]​带出​去​试试​吧！能​笑死​你！
+简体中文: [m:happy]带出去试试吧！能笑死你！
 
 
 ----
@@ -5433,35 +5433,35 @@ English: [m:happy]Go try it out!It's hilarious!
 
 English: [m:veryhappy]Hahaha!
 
-简体中文: [m:veryhappy]​哈哈哈哈！
+简体中文: [m:veryhappy]哈哈哈哈！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PRINCESSHAT_2`
 
 English: [m:happy]That was seriously funny!
 
-简体中文: [m:happy]​真的​太​搞​笑​了！
+简体中文: [m:happy]真的太搞笑了！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PRINCESSHAT_3`
 
 English: [m:default]Easily worth the price of admission.  Here's the cash.
 
-简体中文: [m:default]​绝​对值​回​票价。​钱​给​你。
+简体中文: [m:default]绝对值回票价。钱给你。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PRINCESSHAT_4`
 
 English: [m:winking]You can keep the hat, but I'm keeping the helpless woman's brain that was inside it!
 
-简体中文: [m:winking]​帽子​你​可以​拿走，​里面​那个​可​怜​女人​的​脑子​我​得​留​下！
+简体中文: [m:winking]帽子你可以拿走，里面那个可怜女人的脑子我得留下！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_PRINCESSHAT_5`
 
 English: [m:happy]Pleasure doing business with you![sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:happy]​合作​愉​快！​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:happy]合作愉快！[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -5469,7 +5469,7 @@ English: [m:happy]Pleasure doing business with you![sfx:PickupCoin][pause:1][sfx
 
 English: [m:bored]Well I really thought you of all people would be more adapt at "helpless woman".
 
-简体中文: [m:bored]​我​还​以​为​你​应该​最​会​装​“​可​怜女​人​”​。
+简体中文: [m:bored]我还以为你应该最会装“可怜女人”。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PRINCESSHAT_2`
@@ -5483,35 +5483,35 @@ English: ...
 
 English: [m:pondering]*sigh*What now?I think I've yelled at you more than enough already...
 
-简体中文: [m:pondering]*​叹气​*那​现在​怎么​办？我​觉得​已经​没有​必要​再​凶​你​了​……
+简体中文: [m:pondering]*叹气*那现在怎么办？我觉得已经没有必要再凶你了……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PRINCESSHAT_4`
 
 English: [m:questioning]OK, here's the deal.  As you walk out, I'm going to throw a brick at you...
 
-简体中文: [m:questioning]​行，​我们​这样。​你​往​外走，​然后​我​找块​砖砸​你​……
+简体中文: [m:questioning]行，我们这样。你往外走，然后我找块砖砸你……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PRINCESSHAT_5`
 
 English: I won't throw it that hard, just enough to create a large hematoma.
 
-简体中文: 不​会​用​太​大力气，​只会​砸出​一​大​片​血肿。
+简体中文: 不会用太大力气，只会砸出一大片血肿。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PRINCESSHAT_6`
 
 English: [m:bored]So turn around...
 
-简体中文: [m:bored]​行​了，​转身​……
+简体中文: [m:bored]行了，转身……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PRINCESSHAT_7`
 
 English: [m:angry]and walk!
 
-简体中文: [m:angry]​走！
+简体中文: [m:angry]走！
 
 
 ----
@@ -5519,21 +5519,21 @@ English: [m:angry]and walk!
 
 English: I got this fancy {questitemname} I need testing.
 
-简体中文: 我​有​这么​个​有​意思​的​{questitemname}​需要​测试。
+简体中文: 我有这么个有意思的{questitemname}需要测试。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_GENERIC_2`
 
 English: Take it with you. Take it to {questdestination} for me and let me know how it goes!
 
-简体中文: 你​拿着，​替​我​带到​{questdestination}​，​然后​回来​把​测试​结果​告诉​我！
+简体中文: 你拿着，替我带到{questdestination}，然后回来把测试结果告诉我！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_GENERIC_3`
 
 English: [m:angry]Don't lose it! It's my only one!
 
-简体中文: [m:angry]​别弄丢​了！​我​就​这​一​个！
+简体中文: [m:angry]别弄丢了！我就这一个！
 
 
 ----
@@ -5541,21 +5541,21 @@ English: [m:angry]Don't lose it! It's my only one!
 
 English: Oh thank you for doing that research on the {questitemname}. I got plenty of data from that now.
 
-简体中文: 哦，​麻烦​你​了，​帮​我​测试​{questitemname}​，​让​我​得到​了​不少​数据。
+简体中文: 哦，麻烦你了，帮我测试{questitemname}，让我得到了不少数据。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_GENERIC_2`
 
 English: [m:pondering]I think I've fixed up the kinks in it. You can keep it!
 
-简体中文: [m:pondering]​这个​东西​的​小​问题​我​应该​都​解决​了，​你​留​着​吧！
+简体中文: [m:pondering]这个东西的小问题我应该都解决了，你留着吧！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_GENERIC_3`
 
 English: [m:winking]Also, here's {questreward} coins for your help.
 
-简体中文: [m:winking]​另外，​这​是​给​你​的​{questreward}​块​钱​辛苦费。
+简体中文: [m:winking]另外，这是给你的{questreward}块钱辛苦费。
 
 
 ----
@@ -5563,21 +5563,21 @@ English: [m:winking]Also, here's {questreward} coins for your help.
 
 English: [m:shocked]You lost the {questitemname}?
 
-简体中文: [m:shocked]​你​把​{questitemname}​弄丢​了？
+简体中文: [m:shocked]你把{questitemname}弄丢了？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_GENERIC_2`
 
 English: [m:veryangry]That was my only one!
 
-简体中文: [m:veryangry]​我​就​那​一​个​啊！
+简体中文: [m:veryangry]我就那一个啊！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_GENERIC_3`
 
 English: [m:angry]It's gonna take me ages to make another one of those. Thanks for nothing.
 
-简体中文: [m:angry]​我​再​发明​一​个​还​不​知道​得​花​几​辈子​时间。​谢谢​你，​什么​忙​都​没​帮上。
+简体中文: [m:angry]我再发明一个还不知道得花几辈子时间。谢谢你，什么忙都没帮上。
 
 
 ----
@@ -5585,7 +5585,7 @@ English: [m:angry]It's gonna take me ages to make another one of those. Thanks f
 
 English: You appear to have unlocked something, but I don't have dialog for it. Congrats. Also fix this.
 
-简体中文: 你​好​像​解锁​什么​了，​但​我​没有​对应​的​台词。​恭喜​了，​另外​处理​一下​这个。
+简体中文: 你好像解锁什么了，但我没有对应的台词。恭喜了，另外处理一下这个。
 
 
 ----
@@ -5593,133 +5593,133 @@ English: You appear to have unlocked something, but I don't have dialog for it. 
 
 English: [m:shocked]WHAT DID YOU DO?!
 
-简体中文: [m:shocked]​你​都​干​什么​了​啊？！
+简体中文: [m:shocked]你都干什么了啊？！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_2`
 
 English: [m:veryangry]DID YOU SERIOUSLY THINK MURDERING A SUMERIAN DEMI-GOD WOULDN'T HAVE SERIOUS CONSEQUENCES!?
 
-简体中文: [m:veryangry]​你​真以​为​苏​美尔​的​半神​说​杀​就​能杀，​不​会​有​重大​后果​吗？！
+简体中文: [m:veryangry]你真以为苏美尔的半神说杀就能杀，不会有重大后果吗？！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_3`
 
 English: LOOK AT ME!I'M A GODDAMNED HOBO NOW!LOOK WHAT YOU DID!
 
-简体中文: 你​看​着​我！我​特么​现在​成流​浪汉​了！都​是​你​干​的​好事！
+简体中文: 你看着我！我特么现在成流浪汉了！都是你干的好事！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_4`
 
 English: [m:sad]The whole lab turned on me!I barely escaped with my genitals!
 
-简体中文: [m:sad]​整​个​实验室​都​跟​我​翻脸​了！我​差点​连​我​的​那些​生殖器​都​没​保住！
+简体中文: [m:sad]整个实验室都跟我翻脸了！我差点连我的那些生殖器都没保住！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_5`
 
 English: [m:pondering]Luckily I keep my collection locked in a metal briefcase...[m:angry]But that's beside the point.
 
-简体中文: [m:pondering]​所幸​我​都​锁​在​金属​公文​箱里​了​……[m:angry]​但​我​想​说​的​不​是​这个。
+简体中文: [m:pondering]所幸我都锁在金属公文箱里了……[m:angry]但我想说的不是这个。
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_6`
 
 English: [m:veryangry]YOU SCREWED IT ALL UP! YOU, YOU PINHEADED IGNORAMUS! YOU BUCKTOOTHED JACKASS!
 
-简体中文: [m:veryangry]​你​闯​大祸​了！​你​个​大脑​发育​不​全​的​蠢钝​之​徒！​你​个​龅牙​草包！
+简体中文: [m:veryangry]你闯大祸了！你个大脑发育不全的蠢钝之徒！你个龅牙草包！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_7`
 
 English: [m:angry]Where am I supposed to go to the bathroom!?[m:shocked]What do I even wipe with!?
 
-简体中文: [m:angry]​我​现在​去哪儿​上​厕所？！[m:shocked]​我​连擦​屁股​的​东西​都​没有？！
+简体中文: [m:angry]我现在去哪儿上厕所？！[m:shocked]我连擦屁股的东西都没有？！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_8`
 
 English: [m:scared][s:.5]This isn't happening, this isn't happening...[/s]
 
-简体中文: [m:scared][s:.5]​怎么​会​这样，​肯定​是​一​场​梦​……[/s]
+简体中文: [m:scared][s:.5]怎么会这样，肯定是一场梦……[/s]
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_9`
 
 English: [m:veryangry]YOU RUINED ME,YOU TITANIC TURD!YOU RUINED MY FREAKIN' LIFE!
 
-简体中文: [m:veryangry]​我​是​让​你​给​毁​了，你​个​泰坦​级​别​的​㞎㞎！你​特么​让​我​身败​名​裂！
+简体中文: [m:veryangry]我是让你给毁了，你个泰坦级别的㞎㞎！你特么让我身败名裂！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_10`
 
 English: [m:angry]ARE YOU HAPPY WITH YOURSELF!?!!?
 
-简体中文: [m:angry]​现在​满意​了​吗？！？！？！
+简体中文: [m:angry]现在满意了吗？！？！？！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_11`
 
 English: [m:veryangry]THATS IT! IM DONE WITH YOUR BULLSHIT!  THIS IS THE FINAL STRAW!
 
-简体中文: [m:veryangry]​行​了！​我​不​要​再​跟​你​折腾​了！​这​是​压死​骆驼​的​最后​一​根​稻草！
+简体中文: [m:veryangry]行了！我不要再跟你折腾了！这是压死骆驼的最后一根稻草！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_12`
 
 English: [m:veryangry]NOW LEAVE AND NEVER COME BACK!
 
-简体中文: [m:veryangry]​立刻给​我​滚！​马不​停蹄​地​给​我​滚！
+简体中文: [m:veryangry]立刻给我滚！马不停蹄地给我滚！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_13`
 
 English: [m:default]OK, so I've had time to calm down and think a bit... This can be fixed...
 
-简体中文: [m:default]​行​吧，​我​冷静​了​一下，​又​想​了​想​……​还​有​挽救​的​余地​……
+简体中文: [m:default]行吧，我冷静了一下，又想了想……还有挽救的余地……
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_14`
 
 English: [m:happy]I know you are a simple-minded dullard,[m:winking]so I'll talk slowly.
 
-简体中文: [m:happy]​我​知道，​你​脑子​简单​得​跟​木头​一样，[m:winking]​我​会​慢慢​说。
+简体中文: [m:happy]我知道，你脑子简单得跟木头一样，[m:winking]我会慢慢说。
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_15`
 
 English: [m:default]I need you to clear out my lab.
 
-简体中文: [m:default]​你​去​我​实验室​做​个​大​扫除。
+简体中文: [m:default]你去我实验室做个大扫除。
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_16`
 
 English: [m:happy]There is a device in there that can undo all of your screw ups and get me back on top!
 
-简体中文: [m:happy]​那​边​有​个​装置，​能​把​你​搞​出来​的​烂摊子​全部​撤销，​还​能​让​我​东山​再​起！
+简体中文: [m:happy]那边有个装置，能把你搞出来的烂摊子全部撤销，还能让我东山再起！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_17`
 
 English: [m:default]You'll know it when you see it.
 
-简体中文: [m:default]​你​看见​它​就​知道​了。
+简体中文: [m:default]你看见它就知道了。
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_18`
 
 English: [m:pondering][s:.7]Who am I kidding?You wouldn't know your assfrom a headless howler monkey.[/s]
 
-简体中文: [m:pondering][s:.7]​我​开​什么​玩笑​呢？你​连​你​自己​的​屁股和​没有​头​的​吼猴​都​分​不清。​[/s]
+简体中文: [m:pondering][s:.7]我开什么玩笑呢？你连你自己的屁股和没有头的吼猴都分不清。[/s]
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_19`
 
 English: [m:questioning]There is a big metal chamber at the very back of my lab.  Go there and press the shiny red button.
 
-简体中文: [m:questioning]​实验室​最​里​边​有​个​大​金​属舱，​你​过去​按​那个​锃亮​的​红按钮。
+简体中文: [m:questioning]实验室最里边有个大金属舱，你过去按那个锃亮的红按钮。
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_20`
@@ -5733,28 +5733,28 @@ English: [m:angry]...
 
 English: [m:bored]Find metal box.
 
-简体中文: [m:bored]​找到​金属​柜子。
+简体中文: [m:bored]找到金属柜子。
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_22`
 
 English: Press red button.
 
-简体中文: 按​红​按钮。
+简体中文: 按红按钮。
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_23`
 
 English: [m:angry]Got it?!
 
-简体中文: [m:angry]​懂​了​吗？！
+简体中文: [m:angry]懂了吗？！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_24`
 
 English: [m:veryangry]Now GO!
 
-简体中文: [m:veryangry]​现在​就​去！
+简体中文: [m:veryangry]现在就去！
 
 
 ----
@@ -5762,21 +5762,21 @@ English: [m:veryangry]Now GO!
 
 English: [m:shocked]It's not working?! [m:questioning]Someone must have eaten the power source... hmmm
 
-简体中文: [m:shocked]​不​工作​了？！​[m:questioning]​肯定​有​谁​把​电源​给​吃​了​……​唔​……
+简体中文: [m:shocked]不工作了？！[m:questioning]肯定有谁把电源给吃了……唔……
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_INTRO_2`
 
 English: [m:pondering]So to get the time machine back up and running we are going to need a new power source.
 
-简体中文: [m:pondering]​要​让​时间​机器​重新​启动，​我们​得​找​个​新​的​能量源。
+简体中文: [m:pondering]要让时间机器重新启动，我们得找个新的能量源。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_INTRO_3`
 
 English: [m:default]Yeah, it's a time machine. We have been using it this whole time, [m:winking]you just don't remember it in this timeline.
 
-简体中文: [m:default]​对，​那​是​台​时间​机器，​我们​一直​都​在​用，​[m:winking]​只​是​你​在​这​条​时间​线​里​不​记得。
+简体中文: [m:default]对，那是台时间机器，我们一直都在用，[m:winking]只是你在这条时间线里不记得。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_INTRO_4`
@@ -5790,56 +5790,56 @@ English: [m:paranoid]...
 
 English: [m:default]Well it's busted now. [m:angry]Your fault, so it's your job to fix it!
 
-简体中文: [m:default]​但是​现在​坏​了，​[m:angry]​是​你​的​错，​所以​该​你​去​修！
+简体中文: [m:default]但是现在坏了，[m:angry]是你的错，所以该你去修！
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_INTRO_6`
 
 English: [m:pondering]We just need a new piezoelectric generator or something like one...
 
-简体中文: [m:pondering]​我们​只​需要​台压​电发​电机，​或者​一​个​类似​的​东西​……
+简体中文: [m:pondering]我们只需要台压电发电机，或者一个类似的东西……
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_INTRO_7`
 
 English: [m:veryhappy]I'VE GOT IT!
 
-简体中文: [m:veryhappy]​有​了！
+简体中文: [m:veryhappy]有了！
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_INTRO_8`
 
 English: [m:shocked]Legend has it, an immortal is dwelling directly under our feet! In this place called the "Throbbing Domain", he's been locked down there for centuries!
 
-简体中文: [m:shocked]​传说​这个​地方​的​地底​下​住​着​一​个​长生​不死​的​家伙！​那个​地方​叫​搏动​之​地，​他​关里​边好​几​百​年​了！
+简体中文: [m:shocked]传说这个地方的地底下住着一个长生不死的家伙！那个地方叫搏动之地，他关里边好几百年了！
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_INTRO_9`
 
 English: [m:winking]That thing's heart would make a perfect source of power!
 
-简体中文: [m:winking]​那​家伙​的​心脏​绝​对​适合​供​能！
+简体中文: [m:winking]那家伙的心脏绝对适合供能！
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_INTRO_10`
 
 English: [m:happy]Here, take this cooler. It has regenerative properties and should keep the heart from decaying once it's removed.
 
-简体中文: [m:happy]​来，​这个​冷藏​箱​给​你。​这​东西​能​促进​再生，​心脏​取​出来​之后，​放​这​里​边​应该​不​会​腐败。
+简体中文: [m:happy]来，这个冷藏箱给你。这东西能促进再生，心脏取出来之后，放这里边应该不会腐败。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_INTRO_11`
 
 English: [m:scared]Uuuhh, it also may revive anything else that dies around it, [m:winking]so maybe make sure to eviscerate your enemies?
 
-简体中文: [m:scared]​呃​……​它​也​有​可能​让​周围​死​了​的​东西​复活，​[m:winking]​所以​你​把​敌人​杀​了​之后，​可能​还​需要​开膛​破肚​一下？
+简体中文: [m:scared]呃……它也有可能让周围死了的东西复活，[m:winking]所以你把敌人杀了之后，可能还需要开膛破肚一下？
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_INTRO_12`
 
 English: [m:angry]Now go get that heart so I can undo your mistakes!
 
-简体中文: [m:angry]​去​把​那​颗心脏​弄来，​我​就​能​把​你​犯​的​错全​部​抹消​了！
+简体中文: [m:angry]去把那颗心脏弄来，我就能把你犯的错全部抹消了！
 
 
 ----
@@ -5847,140 +5847,140 @@ English: [m:angry]Now go get that heart so I can undo your mistakes!
 
 English: [m:scared]Just so you know, that smell isn't me...
 
-简体中文: [m:scared]​先​说​清楚，​那个​味儿​不​是​我​身上​的​……
+简体中文: [m:scared]先说清楚，那个味儿不是我身上的……
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_2`
 
 English: [m:default]It's my excrement receptacle.
 
-简体中文: [m:default]​来自​我​的​排泄​容器。
+简体中文: [m:default]来自我的排泄容器。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_3`
 
 English: [m:questioning]As a fellow hobo I'm sure you know, us bums defecate in bags...
 
-简体中文: [m:questioning]​你​也​是​流浪​人士，​肯定​明白，​我们​拉屎​都​是​用​袋子​装​……
+简体中文: [m:questioning]你也是流浪人士，肯定明白，我们拉屎都是用袋子装……
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_4`
 
 English: [m:bored]This is my life now.
 
-简体中文: [m:bored]​我​现在​就​是​这​种​生活。
+简体中文: [m:bored]我现在就是这种生活。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_5`
 
 English: [m:spacedout]Bag defecation, thieving and copious amounts of pills... [m:bored]Such is the life of a vagrant.
 
-简体中文: [m:spacedout]​袋子​排便，​偷鸡​摸狗，​成天​磕​不​完​的​药​……[m:bored]​这​就​是​流浪汉​的​生活。
+简体中文: [m:spacedout]袋子排便，偷鸡摸狗，成天磕不完的药……[m:bored]这就是流浪汉的生活。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_6`
 
 English: [m:default]But i digress.I see you have a cooler with the still beating heart of our lord and savior, super meat ball.
 
-简体中文: [m:default]​说​远​了。我​看​你​拿​了​个​冷藏箱，​里面​有​颗​还​在​跳​的​心脏，​那​是​我们​的​主​与​救主​“​超级​肉肉球​球​”​的​心脏。
+简体中文: [m:default]说远了。我看你拿了个冷藏箱，里面有颗还在跳的心脏，那是我们的主与救主“超级肉肉球球”的心脏。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_7`
 
 English: [m:happy]Good work!
 
-简体中文: [m:happy]​干得​漂亮！
+简体中文: [m:happy]干得漂亮！
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_8`
 
 English: Now just go back to my time machine, install the heart and hop inside.
 
-简体中文: 现在​再​去​我​的​时间​机器​那儿，​把​心​脏​装上，​然后​进机器。
+简体中文: 现在再去我的时间机器那儿，把心脏装上，然后进机器。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_9`
 
 English: [m:pondering]I'm unsure of its current settings...but it should send you somewhere into the past.
 
-简体中文: [m:pondering]​我​不​知道​它​现在​是​什么​设置​……应该​会​把​你​送​到​以前​的​某个​时间。
+简体中文: [m:pondering]我不知道它现在是什么设置……应该会把你送到以前的某个时间。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_10`
 
 English: [m:happy]Maybe even before you existed! Crazy, huh?You could meet your great great uncle grandpa!
 
-简体中文: [m:happy]​甚至​送到​你​出现​之前！​是​不​是​很​夸​张？你​说​不定​能​去​见​见​你​高高舅姥爷！
+简体中文: [m:happy]甚至送到你出现之前！是不是很夸张？你说不定能去见见你高高舅姥爷！
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_11`
 
 English: [m:scared]Oh, uh..but there's a thing I gotta tell you about...
 
-简体中文: [m:scared]​哦​对​呃​……有​个​事情​我​得​跟​你​说​清楚​……
+简体中文: [m:scared]哦对呃……有个事情我得跟你说清楚……
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_12`
 
 English: [m:default]You've probably never heard of it, but there is this theory I came up with called the butterfly effect.
 
-简体中文: [m:default]​你​估计​没​听​说​过，​就​是​我​提出​过​一​个​理论，​叫​“​蝴蝶效​应​”​。
+简体中文: [m:default]你估计没听说过，就是我提出过一个理论，叫“蝴蝶效应”。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_13`
 
 English: [m:pondering]It's something like, if you kill a butterfly in the past, your mom dies?I can't remember the details right now...
 
-简体中文: [m:pondering]​大概​就​是，​类​似于​假如​你​以前​弄死​了​一​只​蝴蝶，​你​妈​就​死​了？具体​的​细节​我​现在​想​不​起来​……
+简体中文: [m:pondering]大概就是，类似于假如你以前弄死了一只蝴蝶，你妈就死了？具体的细节我现在想不起来……
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_14`
 
 English: [m:default]The point I'm trying to make is, if you change something in the past, it's bound to affect the future in some way...
 
-简体中文: [m:default]​我​的​意思就​是​说，​你​要​是​动​了​以前​的​什么​东西，​肯定​会​影响​未来。
+简体中文: [m:default]我的意思就是说，你要是动了以前的什么东西，肯定会影响未来。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_15`
 
 English: [m:happy]So just smash the hell out of as many things in the past as possible!
 
-简体中文: [m:happy]​你​到​了​以前，​尽管​放开​了​砸！​砸​个​天翻​地覆​也​没有​关系！
+简体中文: [m:happy]你到了以前，尽管放开了砸！砸个天翻地覆也没有关系！
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_16`
 
 English: [m:pondering]I assume at some point, the chaos you cause will end up changing our current timeline...
 
-简体中文: [m:pondering]​估计​等​你​闹​到​某种​程度，​就​会​改变​我们​现在​这​条​时间​线​……
+简体中文: [m:pondering]估计等你闹到某种程度，就会改变我们现在这条时间线……
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_17`
 
 English: [m:angry]Hopefully enough that I'm back in my lab, defecating into something that flushes...[s:.7]Or at least swallows.[/s]
 
-简体中文: [m:angry]​希望​能​把​我​闹回​实验室，​让​我​排便​能​用​上​冲水​的​东西​……[s:.7]​起码​也​得​是​个​能​咽​下去​的。​[/s]
+简体中文: [m:angry]希望能把我闹回实验室，让我排便能用上冲水的东西……[s:.7]起码也得是个能咽下去的。[/s]
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_18`
 
 English: [m:bored]I'll ping you when I notice a change...'Till then, I'll just be sitting here.
 
-简体中文: [m:bored]​我​这边​看见​变化​了​就​联系​你​……现在​的话，​我​就​先​在​这​儿​坐​着​了。
+简体中文: [m:bored]我这边看见变化了就联系你……现在的话，我就先在这儿坐着了。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_19`
 
 English: [m:happy]I've taken up drinking and it's pretty nice.
 
-简体中文: [m:happy]​最​近​学会​喝酒​了，​感觉​还​挺爽​的。
+简体中文: [m:happy]最近学会喝酒了，感觉还挺爽的。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_20`
 
 English: [m:spacedout]Kinda feels like a time machine in itself honestly...
 
-简体中文: [m:spacedout]​说​实话，​有点​像​进​了​时间​机器​……
+简体中文: [m:spacedout]说实话，有点像进了时间机器……
 
 
 ----
@@ -5988,35 +5988,35 @@ English: [m:spacedout]Kinda feels like a time machine in itself honestly...
 
 English: [m:pondering]Well it's pretty obvious that killing cavemen isn't helping us at all...
 
-简体中文: [m:pondering]​好​吧，​杀穴​居人​显然​一点用​都​没有​……
+简体中文: [m:pondering]好吧，杀穴居人显然一点用都没有……
 
 
 `NPC_BEANIES_BEANIES_JURASSIC_INTRO_2`
 
 English: [m:happy]We need to go further!Back to a time before man!
 
-简体中文: [m:happy]​得​去​更​早​的​时候！回到​人类​出现​之前！
+简体中文: [m:happy]得去更早的时候！回到人类出现之前！
 
 
 `NPC_BEANIES_BEANIES_JURASSIC_INTRO_3`
 
 English: [m:questioning]Just set the little dial thingy to 0 and see where you end up.
 
-简体中文: [m:questioning]​把​那个​小表盘​拨​到0，​看看​你​会​穿​到​什么​地方。
+简体中文: [m:questioning]把那个小表盘拨到0，看看你会穿到什么地方。
 
 
 `NPC_BEANIES_BEANIES_JURASSIC_INTRO_4`
 
 English: [m:winking]When you make it to your destination, just hop out and start smashin' stuff!
 
-简体中文: [m:winking]​到​了​目​的​地，​就​跳出​去​大砸特砸！
+简体中文: [m:winking]到了目的地，就跳出去大砸特砸！
 
 
 `NPC_BEANIES_BEANIES_JURASSIC_INTRO_5`
 
 English: [m:veryhappy]For the future of humanity!
 
-简体中文: [m:veryhappy]​这​是​为了​人类​的​未来！
+简体中文: [m:veryhappy]这是为了人类的未来！
 
 
 ----
@@ -6024,77 +6024,77 @@ English: [m:veryhappy]For the future of humanity!
 
 English: [m:angry]Yeah well I guess your dumb time machine idea didn't work...
 
-简体中文: [m:angry]​行​吧，​我​看​你​那个​时间​机器​的​破点子​不​管用​……
+简体中文: [m:angry]行吧，我看你那个时间机器的破点子不管用……
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_2`
 
 English: [m:default]It's pretty clear our answers don't lie in the past, but in the future! Obviously!
 
-简体中文: [m:default]​现在​很​清楚​了，​答案​不​在​以前，​而​是​在​未来！​显而​易见！
+简体中文: [m:default]现在很清楚了，答案不在以前，而是在未来！显而易见！
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_3`
 
 English: [m:questioning]Why you thought going into the past would change a damn thing is beyond me...
 
-简体中文: [m:questioning]​你​怎么​会​觉得​回到​以前​能​改变​现状？​我​是​百思不​得其解​……
+简体中文: [m:questioning]你怎么会觉得回到以前能改变现状？我是百思不得其解……
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_4`
 
 English: [m:default]Listen, just set the machine toTHE FUTUREand hop inside.
 
-简体中文: [m:default]​这样，​把​机器​设定​到未来，跳进去。
+简体中文: [m:default]这样，把机器设定到未来，跳进去。
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_5`
 
 English: [m:default]Then find a phone book and look me up.  I'll no doubt be extremely wealthy and have invented some way to fix our current issues.
 
-简体中文: [m:default]​然后​找​个​电话​簿，​查​我​的​联系​方式。​未来​的​我​肯定​富得​流油，​而且​找到​了​办法​解决​我们​当下​的​问题。
+简体中文: [m:default]然后找个电话簿，查我的联系方式。未来的我肯定富得流油，而且找到了办法解决我们当下的问题。
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_6`
 
 English: [m:pondering]In fact, when you find future me, just bring me back to our timeline. Then the two of us can put our brains together and [m:veryhappy]really fuck shit up!
 
-简体中文: [m:pondering]​其实​呢，​等​你​找到​未来​的​我​了，​直接​把​我​带到​这​条​时间线。​我们​两​个​的​脑子​放​在​一起，​[m:veryhappy]​干​他​个​天翻​地​覆！
+简体中文: [m:pondering]其实呢，等你找到未来的我了，直接把我带到这条时间线。我们两个的脑子放在一起，[m:veryhappy]干他个天翻地覆！
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_7`
 
 English: [m:shocked]Fix shit up...
 
-简体中文: [m:shocked]​把​㞎㞎事儿​处理​好​……
+简体中文: [m:shocked]把㞎㞎事儿处理好……
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_8`
 
 English: [m:angry]Fix up the shit that you did!
 
-简体中文: [m:angry]​都​是​拉​的​㞎㞎​叭叭叭叭叭叭！
+简体中文: [m:angry]都是拉的㞎㞎叭叭叭叭叭叭！
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_9`
 
 English: [m:happy]God, these pills got my lips slapping today don't they?
 
-简体中文: [m:happy]​上​帝​啊，​我​吃药​吃得​今天​嘴皮子​停​不​下来​了​吗？
+简体中文: [m:happy]上帝啊，我吃药吃得今天嘴皮子停不下来了吗？
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_10`
 
 English: [m:questioning]What was I saying?
 
-简体中文: [m:questioning]​刚​说​到​哪儿​了？
+简体中文: [m:questioning]刚说到哪儿了？
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_11`
 
 English: [m:default]Oh yeah, go get me more drugs!
 
-简体中文: [m:default]​哦​对，​再​给​我​搞药​去！
+简体中文: [m:default]哦对，再给我搞药去！
 
 
 ----
@@ -6102,84 +6102,84 @@ English: [m:default]Oh yeah, go get me more drugs!
 
 English: [m:shocked]What do you mean you couldn't find future me!?
 
-简体中文: [m:shocked]​你​说​什么？​没​找到​未来​的​我？！
+简体中文: [m:shocked]你说什么？没找到未来的我？！
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_2`
 
 English: [m:questioning]Nazis?!
 
-简体中文: [m:questioning]​纳粹？！
+简体中文: [m:questioning]纳粹？！
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_3`
 
 English: [m:angry]What the hell are you talking about?You sound paranoid.
 
-简体中文: [m:angry]​你​说​什么​胡话​呢？你​疯​了​吧。
+简体中文: [m:angry]你说什么胡话呢？你疯了吧。
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_4`
 
 English: [m:scared]Unless...
 
-简体中文: [m:scared]​不然​就​是​……
+简体中文: [m:scared]不然就是……
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_5`
 
 English: [m:veryangry]THEY STOLE MY IDEAS!
 
-简体中文: [m:veryangry]​他们​偷​了​我​的​想法！
+简体中文: [m:veryangry]他们偷了我的想法！
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_6`
 
 English: Those bastards![m:angry]You gotta stoop pretty low to steal the ideas of a freakin' street urchin...
 
-简体中文: 这​帮​王八蛋！[m:angry]​特么​偷流​浪儿​的​点子，​要​不​要​脸​啊​……
+简体中文: 这帮王八蛋！[m:angry]特么偷流浪儿的点子，要不要脸啊……
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_7`
 
 English: [m:veryangry]The gall!If you see the guy in charge you tell him, you point right at his thief face and you say "THIEF!"
 
-简体中文: [m:veryangry]​下​三​滥！要​是​看见​他们​管事儿​的​了，​就​指​着​他​的​贼脸​骂​他​“​贼​东西！​”
+简体中文: [m:veryangry]下三滥！要是看见他们管事儿的了，就指着他的贼脸骂他“贼东西！”
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_8`
 
 English: [m:angry]No, you call him a [m:veryangry]Rat Fink! [m:angry]and furrow your brow when you do it so he knows you mean it!
 
-简体中文: [m:angry]​不，​你​骂​他​[m:veryangry]​叛徒！​[m:angry]​骂​的​时候​眉头​皱紧​了，​好​让​他​知道​你​不​是​叫​着​玩​的！
+简体中文: [m:angry]不，你骂他[m:veryangry]叛徒！[m:angry]骂的时候眉头皱紧了，好让他知道你不是叫着玩的！
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_9`
 
 English: [m:angry]No one steals my ideas and gets away with it! Next time you kill him, say something like...
 
-简体中文: [m:angry]​不论​是​谁，​偷​了​我​的​想法，​别想​就​那么​算​了！​下回​你​要​他​命​的​时候，​就​说​……
+简体中文: [m:angry]不论是谁，偷了我的想法，别想就那么算了！下回你要他命的时候，就说……
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_10`
 
 English: [m:winking]Dr. Beanies sends his regards!
 
-简体中文: [m:winking]​比尼斯​博士​跟​你​问好！
+简体中文: [m:winking]比尼斯博士跟你问好！
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_11`
 
 English: [m:angry]And in case hes confused on who I am, you give him my address!
 
-简体中文: [m:angry]​假如​他​还​不​知道​我​是​谁，​就​把​我​地​址​报给​他！
+简体中文: [m:angry]假如他还不知道我是谁，就把我地址报给他！
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_12`
 
 English: 1984 Demikhov Dr. Boon County U.S Fuckin' A!
 
-简体中文: 美利坚​他​妈逼​的​合众​国​布恩​县​德​米霍夫​路​19​84号！
+简体中文: 美利坚他妈逼的合众国布恩县德米霍夫路1984号！
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_13`
@@ -6193,14 +6193,14 @@ English: [m:default]...
 
 English: [m:sad]By the way, do you have any change on you?I need it for gas money.
 
-简体中文: [m:sad]​对​了，​身上​有​零钱​吗？没​钱​买油​了。
+简体中文: [m:sad]对了，身上有零钱吗？没钱买油了。
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_15`
 
 English: [m:happy]I'm huffing gasoline now.
 
-简体中文: [m:happy]​我​现在​改吸​汽​油​了。
+简体中文: [m:happy]我现在改吸汽油了。
 
 
 ----
@@ -6208,35 +6208,35 @@ English: [m:happy]I'm huffing gasoline now.
 
 English: [m:angry]OK, so forget about the future, the future sucks!
 
-简体中文: [m:angry]​行​了，​别再​想​未来​了，​未来​很​垃圾！
+简体中文: [m:angry]行了，别再想未来了，未来很垃圾！
 
 
 `NPC_BEANIES_BEANIES_THEEND_INTRO_2`
 
 English: [m:veryhappy]This time we need to go further, we gotta see how it all ends!
 
-简体中文: [m:veryhappy]​这​次​得​穿​得​再​远点儿，​看看​最后​结局​是​什么样！
+简体中文: [m:veryhappy]这次得穿得再远点儿，看看最后结局是什么样！
 
 
 `NPC_BEANIES_BEANIES_THEEND_INTRO_3`
 
 English: [m:pondering]I assume just holding down 0 for a few minutes should get us there...
 
-简体中文: [m:pondering]0​按​住几​分​钟​应该​就​到​了​……
+简体中文: [m:pondering]0按住几分钟应该就到了……
 
 
 `NPC_BEANIES_BEANIES_THEEND_INTRO_4`
 
 English: [m:happy]Yeah, that's gotta work.
 
-简体中文: [m:happy]​嗯，​肯定​可以。
+简体中文: [m:happy]嗯，肯定可以。
 
 
 `NPC_BEANIES_BEANIES_THEEND_INTRO_5`
 
 English: [m:veryhappy]TO THE END!
 
-简体中文: [m:veryhappy]​去​终​结啦！
+简体中文: [m:veryhappy]去终结啦！
 
 
 ----
@@ -6244,28 +6244,28 @@ English: [m:veryhappy]TO THE END!
 
 English: [m:shocked]What? Why are you looking at me like that?
 
-简体中文: [m:shocked]​怎么​了？​那个​表情​看​我​干​什么？
+简体中文: [m:shocked]怎么了？那个表情看我干什么？
 
 
 `NPC_BEANIES_BEANIES_SEETHEEND_2`
 
 English: [m:veryangry]If you think I had anything to do with the world ending buddy...
 
-简体中文: [m:veryangry]​如果​你​觉得​世界​末日​跟​我​有​关系，​朋友​……
+简体中文: [m:veryangry]如果你觉得世界末日跟我有关系，朋友……
 
 
 `NPC_BEANIES_BEANIES_SEETHEEND_3`
 
 English: [m:angry]Like seriously think about it.  If anything, you probably did it!
 
-简体中文: [m:angry]​那​你​认真​仔​细​想​一​想，​就​算​真​跟​谁​有关，​不​也​应该​是​你​吗？！
+简体中文: [m:angry]那你认真仔细想一想，就算真跟谁有关，不也应该是你吗？！
 
 
 `NPC_BEANIES_BEANIES_SEETHEEND_4`
 
 English: Don't you realize the risks you are taking manipulating time?
 
-简体中文: 你​不​知道​篡​改​时间​的​风险​有​多​大​吗？
+简体中文: 你不知道篡改时间的风险有多大吗？
 
 
 `NPC_BEANIES_BEANIES_SEETHEEND_5`
@@ -6279,21 +6279,21 @@ English: [m:paranoid]...
 
 English: [m:default]Who are they going to believe anyway? An old disheveled hobo?
 
-简体中文: [m:default]​你​觉得​他们​会​信谁​的话？​邋里​邋遢​的​老流​浪汉？
+简体中文: [m:default]你觉得他们会信谁的话？邋里邋遢的老流浪汉？
 
 
 `NPC_BEANIES_BEANIES_SEETHEEND_7`
 
 English: [m:happy]Or a reanimated dead woman with an army of cats who can time travel?
 
-简体中文: [m:happy]​还​是​死而​复生、​带​了​一​群猫而且​能​穿越​的​死女​人？
+简体中文: [m:happy]还是死而复生、带了一群猫而且能穿越的死女人？
 
 
 `NPC_BEANIES_BEANIES_SEETHEEND_8`
 
 English: [m:winking]My hands are clean, buddy!
 
-简体中文: [m:winking]​伙计，​我​手​上​可​没​沾血！
+简体中文: [m:winking]伙计，我手上可没沾血！
 
 
 `NPC_BEANIES_BEANIES_SEETHEEND_9`
@@ -6307,21 +6307,21 @@ English: [m:pondering]...
 
 English: [m:default]Figuratively of course, obviously my hands are filthy right now.
 
-简体中文: [m:default]​我​意思​是​我​没​干​伤​天害理​的​事情，​但​我​两​只​手​现在​确实​脏​得​要​命。
+简体中文: [m:default]我意思是我没干伤天害理的事情，但我两只手现在确实脏得要命。
 
 
 `NPC_BEANIES_BEANIES_SEETHEEND_11`
 
 English: [m:veryangry]BECAUSE OF YOU!
 
-简体中文: [m:veryangry]​拜​你​所​赐！
+简体中文: [m:veryangry]拜你所赐！
 
 
 `NPC_BEANIES_BEANIES_SEETHEEND_12`
 
 English: [m:angry]Fix this!!
 
-简体中文: [m:angry]​快去​处理！！
+简体中文: [m:angry]快去处理！！
 
 
 ----
@@ -6329,70 +6329,70 @@ English: [m:angry]Fix this!!
 
 English: [m:default]So check this out.
 
-简体中文: [m:default]​看​这个。
+简体中文: [m:default]看这个。
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR1_DEFEAT_2`
 
 English: [m:questioning]You know that death bot Hitler sent from the future to kill you?
 
-简体中文: [m:questioning]​你​知道​希特勒​从​未来​派​过​来​找​你​的​那个​杀手机器​人​吧？
+简体中文: [m:questioning]你知道希特勒从未来派过来找你的那个杀手机器人吧？
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR1_DEFEAT_3`
 
 English: [m:veryhappy]It was riddled with science!
 
-简体中文: [m:veryhappy]​那​东西​浑身​上​下​都​是​科学！
+简体中文: [m:veryhappy]那东西浑身上下都是科学！
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR1_DEFEAT_4`
 
 English: [m:default]I was able to hack together what us men of science call, an antenna.
 
-简体中文: [m:default]​我​东拼​西凑​做​出来​个​这个，​我们​科研​人士​管​它​叫​“​天线​”​。
+简体中文: [m:default]我东拼西凑做出来个这个，我们科研人士管它叫“天线”。
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR1_DEFEAT_5`
 
 English: Now I won't bore you with technical mumbo-jumbo.
 
-简体中文: 具体​的​技术​细节​说​出来，​你​听着​也​折磨，​就​不​说​了。
+简体中文: 具体的技术细节说出来，你听着也折磨，就不说了。
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR1_DEFEAT_6`
 
 English: [m:happy]But this thing might be our ticket out of this pee-pee soaked heck hole!
 
-简体中文: [m:happy]​我们​要​想​离开​这个​到处​都​是​小便​的​鬼地方，​有​可能​就​得​靠​这​玩​意儿​了！
+简体中文: [m:happy]我们要想离开这个到处都是小便的鬼地方，有可能就得靠这玩意儿了！
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR1_DEFEAT_7`
 
 English: [m:default]Just take this thing to that active volcano in the Jurassic period.
 
-简体中文: [m:default]​带着​这个​东西​去​侏罗纪​时期​的​那座​活​火山。
+简体中文: [m:default]带着这个东西去侏罗纪时期的那座活火山。
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR1_DEFEAT_8`
 
 English: [m:winking]Leave it there and I'll do the rest.
 
-简体中文: [m:winking]​把​它​留​在​山上，​剩下​的​我​来​处理。
+简体中文: [m:winking]把它留在山上，剩下的我来处理。
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR1_DEFEAT_9`
 
 English: [m:veryhappy]Oh man, I've got such a huge theory right now, I feel light headed!
 
-简体中文: [m:veryhappy]​啊​呀，​我​现在​有​个​非常​宏大​的​推断，​激动​得​都​有点儿头晕​了！
+简体中文: [m:veryhappy]啊呀，我现在有个非常宏大的推断，激动得都有点儿头晕了！
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR1_DEFEAT_10`
 
 English: [m:happy]GO!Get on it!
 
-简体中文: [m:happy]​快​去！赶紧​行动！
+简体中文: [m:happy]快去！赶紧行动！
 
 
 ----
@@ -6400,49 +6400,49 @@ English: [m:happy]GO!Get on it!
 
 English: [m:questioning]Remember that liquid metal Nazi from the future you just killed?
 
-简体中文: [m:questioning]​你​刚​干掉​的​那个​未来​的​液态​金属​纳粹，​你​还​记得​吗？
+简体中文: [m:questioning]你刚干掉的那个未来的液态金属纳粹，你还记得吗？
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR2_DEFEAT_2`
 
 English: [m:happy]Well I made another antenna out of its juices!
 
-简体中文: [m:happy]​我​用​它​的​液体​又​做​了​一​根​天线！
+简体中文: [m:happy]我用它的液体又做了一根天线！
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR2_DEFEAT_3`
 
 English: [m:default]Don't ask how.  God knows you'd probably die of an aneurysm even attempting to comprehend it...
 
-简体中文: [m:default]​方法​就​不​要​问​了。​就​算​跟​你​说​了，​你​肯定​还​没​理解，​就​死于​脑动​脉瘤​了​……
+简体中文: [m:default]方法就不要问了。就算跟你说了，你肯定还没理解，就死于脑动脉瘤了……
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR2_DEFEAT_4`
 
 English: [m:happy]So just go take this new antenna and attach it to the glowing orb at the end of time.
 
-简体中文: [m:happy]​所以​呢，​你​只要​把​这​根​新​天线​带​过去，​装​在​时间​尽头​那个​发光​的​球上​就​行​了。
+简体中文: [m:happy]所以呢，你只要把这根新天线带过去，装在时间尽头那个发光的球上就行了。
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR2_DEFEAT_5`
 
 English: [m:pondering]We just need a good amplifier to really get the ball rolling on this plan of mine.
 
-简体中文: [m:pondering]​只要​我们​有​好用​的​放大器，​我​这个​计划​就​能​真正​落实​了。
+简体中文: [m:pondering]只要我们有好用的放大器，我这个计划就能真正落实了。
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR2_DEFEAT_6`
 
 English: [m:happy]You think they hand out the Nobel Prize in the afterlife?
 
-简体中文: [m:happy]​你​觉得​死​后​世界​发诺​贝尔​奖​吗？
+简体中文: [m:happy]你觉得死后世界发诺贝尔奖吗？
 
 
 `NPC_BEANIES_BEANIES_TERMINATOR2_DEFEAT_7`
 
 English: [m:winking]I guess we will just have to find out, won't we!?
 
-简体中文: [m:winking]​看来​只​有​去​看​看​才​能​知道​了，​是​吧？！
+简体中文: [m:winking]看来只有去看看才能知道了，是吧？！
 
 
 ----
@@ -6450,84 +6450,84 @@ English: [m:winking]I guess we will just have to find out, won't we!?
 
 English: [m:default]So i have good news and bad news...
 
-简体中文: [m:default]​我​有​个​好​消息，​还​有​个​坏​消息​……
+简体中文: [m:default]我有个好消息，还有个坏消息……
 
 
 `NPC_BEANIES_BEANIES_HITLER3_2`
 
 English: [m:scared]The bad news is Hitler is back with a small army of robotic cats to destroy you.
 
-简体中文: [m:scared]​坏​消息​是：​希特勒​又​来​了，​还​带​了​一​小​群机​械猫，​要​消灭​你。
+简体中文: [m:scared]坏消息是：希特勒又来了，还带了一小群机械猫，要消灭你。
 
 
 `NPC_BEANIES_BEANIES_HITLER3_3`
 
 English: [m:veryhappy]The good news is, I've invented a bucket with a hole at the bottom!
 
-简体中文: [m:veryhappy]​好​消息​是：​我​发明​了​个底部​开洞​的​水桶！
+简体中文: [m:veryhappy]好消息是：我发明了个底部开洞的水桶！
 
 
 `NPC_BEANIES_BEANIES_HITLER3_4`
 
 English: [m:pondering]It's kind of like a toilet meets a chair...
 
-简体中文: [m:pondering]​类​似于​马桶​和​椅子​结合​……
+简体中文: [m:pondering]类似于马桶和椅子结合……
 
 
 `NPC_BEANIES_BEANIES_HITLER3_5`
 
 English: [m:default]When you want to make brown you just sit on the top of the bucket and push.
 
-简体中文: [m:default]​想拉臭​臭​了，​就​坐​在​桶上​使劲。
+简体中文: [m:default]想拉臭臭了，就坐在桶上使劲。
 
 
 `NPC_BEANIES_BEANIES_HITLER3_6`
 
 English: [m:happy]Once you are done you just stand up, remove the bucket and leave the refuse on the floor where it landed.
 
-简体中文: [m:happy]​拉完​了​就站​起来，​桶​一​提，​大便​就​留​在​原地​了。
+简体中文: [m:happy]拉完了就站起来，桶一提，大便就留在原地了。
 
 
 `NPC_BEANIES_BEANIES_HITLER3_7`
 
 English: [m:winking]Pretty neat, huh?
 
-简体中文: [m:winking]​妙​吧？
+简体中文: [m:winking]妙吧？
 
 
 `NPC_BEANIES_BEANIES_HITLER3_8`
 
 English: [m:pondering]I'm working on installing this, well I guess it's like a putty trowel...
 
-简体中文: [m:pondering]​我​正在​考虑​再​装​一​个​……​嗯，​类似​腻子​铲子​那​种​东西​……
+简体中文: [m:pondering]我正在考虑再装一个……嗯，类似腻子铲子那种东西……
 
 
 `NPC_BEANIES_BEANIES_HITLER3_9`
 
 English: [m:happy]I like to call it"Trowlet Paper"... It's installed at the lip of the bucket and you just kinda...
 
-简体中文: [m:happy]​我​准备​叫​它“​铲纸​”……​装​在​桶沿上，​然后​你​……
+简体中文: [m:happy]我准备叫它“铲纸”……装在桶沿上，然后你……
 
 
 `NPC_BEANIES_BEANIES_HITLER3_10`
 
 English: [m:whispering]Lean and scrape... It's this kind of butt-dragging motion...
 
-简体中文: [m:whispering]​抬抬​屁股，​就​能​刮​一​刮​……​类​似猫蹭​屁股​那样​……
+简体中文: [m:whispering]抬抬屁股，就能刮一刮……类似猫蹭屁股那样……
 
 
 `NPC_BEANIES_BEANIES_HITLER3_11`
 
 English: [m:happy]It's a work in progress but yeah, you could say things are really coming up Beanies these days!
 
-简体中文: [m:happy]​还​在​研发​阶段，​不过​确实​可以​说​我​比尼斯​最近​撞​大运​了！
+简体中文: [m:happy]还在研发阶段，不过确实可以说我比尼斯最近撞大运了！
 
 
 `NPC_BEANIES_BEANIES_HITLER3_12`
 
 English: [m:winking]Now if you don't mind, it's time to give it another test run!
 
-简体中文: [m:winking]​好，​你​要​是​不​介意​的话，​这个​东西​需要​再​去​测试​一​次！
+简体中文: [m:winking]好，你要是不介意的话，这个东西需要再去测试一次！
 
 
 ----
@@ -6535,91 +6535,91 @@ English: [m:winking]Now if you don't mind, it's time to give it another test run
 
 English: [m:happy]We did it!Hitler is dead once again!
 
-简体中文: [m:happy]​我们​赢​了！希特勒​又​死​啦！
+简体中文: [m:happy]我们赢了！希特勒又死啦！
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_2`
 
 English: [m:veryhappy]U.S.A. U.S.A. U.S.A.!
 
-简体中文: [m:veryhappy]​美利坚，​美利坚，​美利坚！
+简体中文: [m:veryhappy]美利坚，美利坚，美利坚！
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_3`
 
 English: [m:whispering]But i digress...
 
-简体中文: [m:whispering]​我​说远​了​……
+简体中文: [m:whispering]我说远了……
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_4`
 
 English: [m:default]I don't mean to outdo you once again, but it's time...
 
-简体中文: [m:default]​我​没有​要​再​压​你​一头​的​意思，​不过​是​时候​……
+简体中文: [m:default]我没有要再压你一头的意思，不过是时候……
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_5`
 
 English: [m:happy]Time to bask in the glory of the great Amplifier!
 
-简体中文: [m:happy]​感受​这个​放​大器​的​超凡​不俗​了！
+简体中文: [m:happy]感受这个放大器的超凡不俗了！
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_6`
 
 English: This little baby not only boosts signals, but when attached to a large enough power source it can do so through time!
 
-简体中文: 这个​小宝贝​不仅仅​能​放​大​信号，​如果​接入​了​足够​强大​的​能量源，​还​可以​跨越​时间​放​大信号！
+简体中文: 这个小宝贝不仅仅能放大信号，如果接入了足够强大的能量源，还可以跨越时间放大信号！
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_7`
 
 English: [m:questioning]Remember those antennas I had you place in the past and future? [m:mocking]Well spoiler! There was a reason.
 
-简体中文: [m:questioning]​还​记得​我​让​你​在​过去​和​未来​分别放​了​一​根​天线​吗？​[m:mocking]​剧透​一下，​我​有​我​的​理由。
+简体中文: [m:questioning]还记得我让你在过去和未来分别放了一根天线吗？[m:mocking]剧透一下，我有我的理由。
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_8`
 
 English: [m:default]If I can boost the signal on those things high enough, they should connect...
 
-简体中文: [m:default]​如果​我​能​让​它们​的​信号​放到​足够​大，​两​边​应该​就​能​连​上​……
+简体中文: [m:default]如果我能让它们的信号放到足够大，两边应该就能连上……
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_9`
 
 English: [m:veryhappy]Revealing...THE INFINITE!!!!!
 
-简体中文: [m:veryhappy]​进而​揭示​……无限！！！！！！
+简体中文: [m:veryhappy]进而揭示……无限！！！！！！
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_10`
 
 English: [m:happy]What is the Infinite you ask? Well that is for me to know, and for you to find out!
 
-简体中文: [m:happy]​你​问​无限​是​什么？​我​知道​答案，​但​你​需要​自己​去​解答！
+简体中文: [m:happy]你问无限是什么？我知道答案，但你需要自己去解答！
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_11`
 
 English: [m:default]So go attach this amplifier to that demi-god in the Rift.
 
-简体中文: [m:default]​把​这个​放大器​接​到​裂隙​的​那个​半神​身上。
+简体中文: [m:default]把这个放大器接到裂隙的那个半神身上。
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_12`
 
 English: That freak should have more than enough juice to get us where we need to be...
 
-简体中文: 那个​怪物​的​能量​应该​足够​把​我们​送到​我们​要​去​的​地方​……
+简体中文: 那个怪物的能量应该足够把我们送到我们要去的地方……
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_13`
 
 English: [m:happy]God, I'm good...
 
-简体中文: [m:happy]​上​帝​啊，​我​真​了​不​起​……
+简体中文: [m:happy]上帝啊，我真了不起……
 
 
 ----
@@ -6627,91 +6627,91 @@ English: [m:happy]God, I'm good...
 
 English: [m:sad]So the moment you got back into the time machine the Creator started regenerating...
 
-简体中文: [m:sad]​所以​你​刚​一​回到​时间​机器，​造物​主就​开始​恢复​了​……
+简体中文: [m:sad]所以你刚一回到时间机器，造物主就开始恢复了……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_2`
 
 English: [m:pondering]Probably should have expected as much...
 
-简体中文: [m:pondering]​我​就​该​料​到​这个​情况​……
+简体中文: [m:pondering]我就该料到这个情况……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_3`
 
 English: [m:questioning]Well, there has got to be some way of ending this arrogant prick's tyranny...
 
-简体中文: [m:questioning]​肯定​有​什么​办法​能​推翻​自以​为​是​的​混账，​终结​这​家伙​的​暴政​……
+简体中文: [m:questioning]肯定有什么办法能推翻自以为是的混账，终结这家伙的暴政……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_4`
 
 English: [m:shocked]Wait...
 
-简体中文: [m:shocked]​等等​……
+简体中文: [m:shocked]等等……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_5`
 
 English: [m:pondering]Wait just a goddamn minute...
 
-简体中文: [m:pondering]​给​我​特么​等​一下​……
+简体中文: [m:pondering]给我特么等一下……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_6`
 
 English: [m:happy]Yes... yes, I HAVE IT!
 
-简体中文: [m:happy]​有​了​……​有​了！​想到​了！
+简体中文: [m:happy]有了……有了！想到了！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_7`
 
 English: [m:veryhappy]NUKE THE FETAL CHRIST CHILD!!
 
-简体中文: [m:veryhappy]​用​核弹​消灭​胎儿​时期​的​基督！！
+简体中文: [m:veryhappy]用核弹消灭胎儿时期的基督！！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_8`
 
 English: [m:veryangry]We build a nuke so powerful that not even an atom will remain!
 
-简体中文: [m:veryangry]​我们​造颗​威力​巨大​的​核弹，​轰得​祂连​原子​都​不​剩！
+简体中文: [m:veryangry]我们造颗威力巨大的核弹，轰得祂连原子都不剩！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_9`
 
 English: [m:default]Here, I just happen to have kept a jar of radioactive liquid...Just in case.
 
-简体中文: [m:default]​我​正​好​留​了​一​罐​放射性​液体​……有​备​无患。
+简体中文: [m:default]我正好留了一罐放射性液体……有备无患。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_10`
 
 English: [m:pondering]Take it.I'll need you to mix the fluid with the life essence of another eternal...
 
-简体中文: [m:pondering]​这个​给​你。你​要​再​找​一​个​长生​不朽​的​家伙，​把​这个​东西​跟​那人​的​生命​精华混​在​一起​……
+简体中文: [m:pondering]这个给你。你要再找一个长生不朽的家伙，把这个东西跟那人的生命精华混在一起……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_11`
 
 English: [m:default]That king you stole the heart from could work.  Just mix in his blood and bring it here.
 
-简体中文: [m:default]​你​不​是​偷过​一​个​国王​的​心​脏么？​他​就​行，​把​他​的​血混​进去，​然后​带​过来。
+简体中文: [m:default]你不是偷过一个国王的心脏么？他就行，把他的血混进去，然后带过来。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_12`
 
 English: [m:happy]Don't worry, we will beat this "Supreme Being" or die trying!
 
-简体中文: [m:happy]​你​放心，​我们​就​算拼​上命，​就​要​打倒​这个​“​至​高存在​”​！
+简体中文: [m:happy]你放心，我们就算拼上命，就要打倒这个“至高存在”！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_13`
 
 English: [m:veryhappy]GODSPEED!
 
-简体中文: [m:veryhappy]​一路​顺风！
+简体中文: [m:veryhappy]一路顺风！
 
 
 ----
@@ -6719,112 +6719,112 @@ English: [m:veryhappy]GODSPEED!
 
 English: [m:veryhappy]Great!Radioactive demi-blood!
 
-简体中文: [m:veryhappy]​好极​了！放射性​半神血！
+简体中文: [m:veryhappy]好极了！放射性半神血！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_2_2`
 
 English: [m:pondering]But it needs something else... A little bit of chaos to shake things up!
 
-简体中文: [m:pondering]​不过​还​差样​东西​……​需要​一点​混沌​来​搅​一​搅！
+简体中文: [m:pondering]不过还差样东西……需要一点混沌来搅一搅！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_2_3`
 
 English: [m:default]Take it with you into the Rift and slice off a piece of that giant head.
 
-简体中文: [m:default]​带着​它​进裂隙，​把​那个​大脑​袋划​一​块​下来。
+简体中文: [m:default]带着它进裂隙，把那个大脑袋划一块下来。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_2_4`
 
 English: [m:questioning]The vibrations from an extra dimensional being like that should keep our concoction in a perpetual state of flux.
 
-简体中文: [m:questioning]​来​自额​外​次​元​的​那​种​存在，​其​振动​应该​可以​令​我们​的​调​和​液处于​恒久​波动​的​状态。
+简体中文: [m:questioning]来自额外次元的那种存在，其振动应该可以令我们的调和液处于恒久波动的状态。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_2_5`
 
 English: [m:happy]Get that mixture to me ASAP and I'll build a bomb so big, Oppenheimer will start spinning in his grave!
 
-简体中文: [m:happy]​混​合物​尽快​送​过来，​我​就​能​造​个​大​炸弹，​大到​奥本​海默​在​坟里​都​转圈！
+简体中文: [m:happy]混合物尽快送过来，我就能造个大炸弹，大到奥本海默在坟里都转圈！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_2_6`
 
 English: [m:veryhappy]Now go!Into the Rift with ya!
 
-简体中文: [m:veryhappy]​去​吧！进裂​隙啦！
+简体中文: [m:veryhappy]去吧！进裂隙啦！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_1`
 
 English: [m:happy]Oh yes, perfect...This little brew is exactly what the doctor ordered!
 
-简体中文: [m:happy]​啊​哈，​完美​……博士​我​要​的​就​是​这个！
+简体中文: [m:happy]啊哈，完美……博士我要的就是这个！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_2`
 
 English: [m:default]I just pop it inside this nuclear bomb and viola!
 
-简体中文: [m:default]​只要​把​它​填进​这​颗​核弹，​然后​锵锵！
+简体中文: [m:default]只要把它填进这颗核弹，然后锵锵！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_3`
 
 English: [m:veryhappy]THE GOD KILLER!!
 
-简体中文: [m:veryhappy]​弑神者！！
+简体中文: [m:veryhappy]弑神者！！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_4`
 
 English: [m:pondering]Or maybe the"Time Ender"?I dunno, what sounds cooler?
 
-简体中文: [m:pondering]​或者​叫“​终结时间者​”​？你​觉得​哪​个​更拉风？
+简体中文: [m:pondering]或者叫“终结时间者”？你觉得哪个更拉风？
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_5`
 
 English: [m:questioning]It needs to convey that it kills God, but should also insinuate it taking everything else with it...
 
-简体中文: [m:questioning]​要​让​人​听​了​就​知道​它​能​杀​上帝，​但​也​需要​暗示​“​它​会​顺便​带走​一切​”……
+简体中文: [m:questioning]要让人听了就知道它能杀上帝，但也需要暗示“它会顺便带走一切”……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_6`
 
 English: [m:bored]Bombageddon?the Backdoor Boom Boom?...eh..
 
-简体中文: [m:bored]​炸弹吉​多顿？后​门嗵​嗵嗵？​……哎​……
+简体中文: [m:bored]炸弹吉多顿？后门嗵嗵嗵？……哎……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_7`
 
 English: [m:default]Whatever.  I'll come up with the name later...
 
-简体中文: [m:default]​算​了，​名字​我​后面​再​想​……
+简体中文: [m:default]算了，名字我后面再想……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_8`
 
 English: [m:happy]I'm adding a little hologram projector to the bomb, so once you are ready to detonate...
 
-简体中文: [m:happy]​我​在​给炸弹​加一​小​台​全息​投影，​等​你​准备​引爆​的​时候​……
+简体中文: [m:happy]我在给炸弹加一小台全息投影，等你准备引爆的时候……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_9`
 
 English: [m:winking]I'll chime in and do this little action hero one liner I've prepared.
 
-简体中文: [m:winking]​我​就​可以​插​一​句​嘴，​说出​我​准备​好​的​动作​英​雄式​霸气​台词。
+简体中文: [m:winking]我就可以插一句嘴，说出我准备好的动作英雄式霸气台词。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_10`
 
 English: [m:happy]See you soon!
 
-简体中文: [m:happy]​回头​见！
+简体中文: [m:happy]回头见！
 
 
 ----
@@ -6832,49 +6832,49 @@ English: [m:happy]See you soon!
 
 English: [m:angry]Well you failed me again...Don't worry at this point, I'm getting used to it.
 
-简体中文: [m:angry]​又​辜负​了​我​的​期待​……放心​吧，​我​现在​已经​快习惯​了。
+简体中文: [m:angry]又辜负了我的期待……放心吧，我现在已经快习惯了。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFRADIATION_2`
 
 English: [m:happy]No one said killing God was going to be easy!
 
-简体中文: [m:happy]​谁​都​没​说​过杀​上​帝容易！
+简体中文: [m:happy]谁都没说过杀上帝容易！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFRADIATION_3`
 
 English: [m:default]Now here's that jar of radioactive fluid again!Don't worry, I have like over 100 drums of it scattered around town.
 
-简体中文: [m:default]​这个​还是​那​种​放射性​液体，​你​带上！不​用​担心，​我​到​处放​了​百十​来桶。
+简体中文: [m:default]这个还是那种放射性液体，你带上！不用担心，我到处放了百十来桶。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFRADIATION_4`
 
 English: [m:winking]Plenty more where that came from!
 
-简体中文: [m:winking]​多​得​是​！
+简体中文: [m:winking]多得是！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFRADIATION_5`
 
 English: [m:questioning]Take it to the king in the Throbbing Domain and mix in some of his blood.
 
-简体中文: [m:questioning]​带着​这个​找到​搏动​之​地​的​那个​国王，​掺​上​他​的​血。
+简体中文: [m:questioning]带着这个找到搏动之地的那个国王，掺上他的血。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFRADIATION_6`
 
 English: [m:default]Bring it back and I'll get you moving to your final destination.
 
-简体中文: [m:default]​带​回来，​我​就​能​送​你​去​最终​的​目的​地​了。
+简体中文: [m:default]带回来，我就能送你去最终的目的地了。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFRADIATION_7`
 
 English: [m:veryhappy]GO GO GO!Humanity depends on you!
 
-简体中文: [m:veryhappy]​快​快​快！全​人类​就​靠​你​了！
+简体中文: [m:veryhappy]快快快！全人类就靠你了！
 
 
 ----
@@ -6882,21 +6882,21 @@ English: [m:veryhappy]GO GO GO!Humanity depends on you!
 
 English: [m:veryangry]YOU LOST THE JAR OF RADIOACTIVE BLOOD!?
 
-简体中文: [m:veryangry]​你​把​那​罐​放射性​血弄丢​了？！
+简体中文: [m:veryangry]你把那罐放射性血弄丢了？！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFBLOOD_2`
 
 English: [m:angry]HOW!? HOW CAN YOU LOSE A JAR!?
 
-简体中文: [m:angry]​一​罐子​东西​你​怎么​也​能​丢​啊？！
+简体中文: [m:angry]一罐子东西你怎么也能丢啊？！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFBLOOD_3`
 
 English: [m:shocked]Oh God...You didn't...Where did you put it?!
 
-简体中文: [m:shocked]​上帝​啊​……你​不​会​……你​把​它​放哪儿啦？！
+简体中文: [m:shocked]上帝啊……你不会……你把它放哪儿啦？！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFBLOOD_4`
@@ -6910,28 +6910,28 @@ English: [m:paranoid]...
 
 English: [m:happy]Ohhhhhhh...
 
-简体中文: [m:happy]​哦​——……
+简体中文: [m:happy]哦——……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFBLOOD_6`
 
 English: [m:default]You lost it when your cats died!Well that's better I guess...
 
-简体中文: [m:default]​你​是​猫死​的​时候​丢​的？行，​那​还​好​……
+简体中文: [m:default]你是猫死的时候丢的？行，那还好……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFBLOOD_7`
 
 English: [m:paranoid]I thought for a second there you were one of those "Perverts"[m:grossedout].
 
-简体中文: [m:paranoid]​我​差点​就​以​为​你​是​那​种​“​变态​”​了。​[m:grossedout]
+简体中文: [m:paranoid]我差点就以为你是那种“变态”了。[m:grossedout]
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFBLOOD_8`
 
 English: [m:default]Lucky for you, I have yet another jar of radioactive fluid!
 
-简体中文: [m:default]​幸好​我​还​有​一​罐​放射性​液体！
+简体中文: [m:default]幸好我还有一罐放射性液体！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFBLOOD_9`
@@ -6945,28 +6945,28 @@ English: [m:bored]...
 
 English: [m:pondering]Wait a minute...You aren't just scamming me for jars are you?
 
-简体中文: [m:pondering]​等​一下​……你​不​会​是​在​骗​我​罐子​吧？
+简体中文: [m:pondering]等一下……你不会是在骗我罐子吧？
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFBLOOD_11`
 
 English: [m:angry]If I even see one video pop up online involving ANY of my jars...
 
-简体中文: [m:angry]​我​只要​是​在​网​上​视频​看见​一​个​我​的​这个​罐子​……
+简体中文: [m:angry]我只要是在网上视频看见一个我的这个罐子……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFBLOOD_12`
 
 English: [m:veryangry]There will be hell to pay!
 
-简体中文: [m:veryangry]​就​让​你​吃​不​了兜​着​走！
+简体中文: [m:veryangry]就让你吃不了兜着走！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFBLOOD_13`
 
 English: [m:winking]Good luck!
 
-简体中文: [m:winking]​加油​吧！
+简体中文: [m:winking]加油吧！
 
 
 ----
@@ -6974,70 +6974,70 @@ English: [m:winking]Good luck!
 
 English: [m:shocked]Hey...Wheres the jar of chaos?
 
-简体中文: [m:shocked]​诶​……那​一​罐​混沌​呢？
+简体中文: [m:shocked]诶……那一罐混沌呢？
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFCHAOS_2`
 
 English: [m:paranoid]You didn't drink it did you?!
 
-简体中文: [m:paranoid]​你​不​会​给喝​了​吧？！
+简体中文: [m:paranoid]你不会给喝了吧？！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFCHAOS_3`
 
 English: [m:angry]Cuz' you gotta share if you are gonna be doing that!I mean, it's my jar so I get dibs.
 
-简体中文: [m:angry]​你​真要​喝​也​不​能​独吞​啊！那​是​我​的​罐子，​要​喝​也​得​我​先来。
+简体中文: [m:angry]你真要喝也不能独吞啊！那是我的罐子，要喝也得我先来。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFCHAOS_4`
 
 English: [m:winking]Daddy gets a sip-sip, OK?
 
-简体中文: [m:winking]​爹地​就​喝​一​小口，​好​不​好？
+简体中文: [m:winking]爹地就喝一小口，好不好？
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFCHAOS_5`
 
 English: [m:default]Anyway here,take another jar and go get us more juice!
 
-简体中文: [m:default]​不​说​那些​了，再​给​你​一罐，​继续​去​弄​好喝​的​去！
+简体中文: [m:default]不说那些了，再给你一罐，继续去弄好喝的去！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFCHAOS_6`
 
 English: [m:shocked]Or wait.. no.No we are supposed to be killing God!
 
-简体中文: [m:shocked]​不​是​……​等等。不​对，​我们​是​要​杀​上帝​的​！
+简体中文: [m:shocked]不是……等等。不对，我们是要杀上帝的！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFCHAOS_7`
 
 English: [m:confused]You got my brain all focused on that damn purple drank!
 
-简体中文: [m:confused]​你​弄得​我​满脑子​特么​都​是​那个​紫水​饮料！
+简体中文: [m:confused]你弄得我满脑子特么都是那个紫水饮料！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFCHAOS_8`
 
 English: [m:angry]Put down the jar and keep your eye on the prize!
 
-简体中文: [m:angry]​罐子​放下，​记住​目标！
+简体中文: [m:angry]罐子放下，记住目标！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFCHAOS_9`
 
 English: [m:default]Take this jar of radioactive fluid and let's end all this!
 
-简体中文: [m:default]​拿上​这​罐​放射性​液体，​我们​去​终​结​这​一切！
+简体中文: [m:default]拿上这罐放射性液体，我们去终结这一切！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFCHAOS_10`
 
 English: [m:happy] Together!
 
-简体中文: [m:happy]​齐心​协力！
+简体中文: [m:happy]齐心协力！
 
 
 ----
@@ -7045,42 +7045,42 @@ English: [m:happy] Together!
 
 English: [m:scared]Uh oh...
 
-简体中文: [m:scared]​呃​喔​……
+简体中文: [m:scared]呃喔……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_NUKE_2`
 
 English: [m:questioning]I can't imagine God is going to take kindly to an attempted assassination...
 
-简体中文: [m:questioning]​我​觉得​上帝​如果​知道​有​人​想​暗杀​他，​应该​不​会​高兴​……
+简体中文: [m:questioning]我觉得上帝如果知道有人想暗杀他，应该不会高兴……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_NUKE_3`
 
 English: [m:bored]Pppfft, who am I kidding?  That guys' an idiot!
 
-简体中文: [m:bored]​呸，​开​什么​玩笑？​那​家​伙​就​是​个​弱智！
+简体中文: [m:bored]呸，开什么玩笑？那家伙就是个弱智！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_NUKE_4`
 
 English: [m:angry]Think about it.  Any "Creator" who puts a pleasure button inside a mans poop-shoot can't be that smart can he?
 
-简体中文: [m:angry]​我​就​问​你，​哪​个​“​造物​主​”​会​在​男人​的​菊花​里​边放​个​快感​按​钮？​这​种​造物​主能​有​多​聪明？
+简体中文: [m:angry]我就问你，哪个“造物主”会在男人的菊花里边放个快感按钮？这种造物主能有多聪明？
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_NUKE_5`
 
 English: I mean who does that?!
 
-简体中文: 不​是，​设计​的​时候​怎么​想​的​啊？！
+简体中文: 不是，设计的时候怎么想的啊？！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_NUKE_6`
 
 English: [m:pondering]So tempting, yet just out of reach...
 
-简体中文: [m:pondering]​那么​诱人​……​又​刚​好​够​不​着​……
+简体中文: [m:pondering]那么诱人……又刚好够不着……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_NUKE_7`
@@ -7094,35 +7094,35 @@ English: ...
 
 English: [m:default]What I'm trying to say is that God is just as much of a halfwit as you are!So we are probably safe to try this again.
 
-简体中文: [m:default]​我​说​这些，​核心​的​意思​是​上​帝​跟​你​一样​脑子​缺弦！我们​也​许​可以​再​试​一​次。
+简体中文: [m:default]我说这些，核心的意思是上帝跟你一样脑子缺弦！我们也许可以再试一次。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_NUKE_9`
 
 English: Here...
 
-简体中文: 给​……
+简体中文: 给……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_NUKE_10`
 
 English: [m:happy]Take this jar of radioactive fluid and do all that stuff again.
 
-简体中文: [m:happy]​带着​这​罐​放射性​液体，​再​照​着​之前​的​做法​来​一遍。
+简体中文: [m:happy]带着这罐放射性液体，再照着之前的做法来一遍。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_NUKE_11`
 
 English: [m:angry]BUT THIS TIME DON'T SCREW UP!
 
-简体中文: [m:angry]​这​次​别再​搞砸​了！
+简体中文: [m:angry]这次别再搞砸了！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_NUKE_12`
 
 English: [m:winking]Good luck!
 
-简体中文: [m:winking]​祝​你​好​运！
+简体中文: [m:winking]祝你好运！
 
 
 ----
@@ -7130,42 +7130,42 @@ English: [m:winking]Good luck!
 
 English: [m:shocked]What do you mean you thought I died?
 
-简体中文: [m:shocked]​你​以​为​我​死​了？​说​什么​呢？
+简体中文: [m:shocked]你以为我死了？说什么呢？
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_AMNESIA_2`
 
 English: [m:veryhappy]Jesus, you must be as drunk as I am!
 
-简体中文: [m:veryhappy]​耶稣​啊，​我​喝多​了，​你​也​喝多​了​吧！
+简体中文: [m:veryhappy]耶稣啊，我喝多了，你也喝多了吧！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_AMNESIA_3`
 
 English: [m:shocked]What!?Steven?!
 
-简体中文: [m:shocked]​什么？！史​蒂文？！
+简体中文: [m:shocked]什么？！史蒂文？！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_AMNESIA_4`
 
 English: [m:pondering]Nope, Doesn't ring a bell...
 
-简体中文: [m:pondering]​不​认识，​不​耳熟​……
+简体中文: [m:pondering]不认识，不耳熟……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_AMNESIA_5`
 
 English: [m:happy]Now can you please leave me alone?I'm working on an invention that will change the world!
 
-简体中文: [m:happy]​能​不​能​麻烦​您​别打扰​我​了？我​在​设计​一​项​能​改变​世界​的​发明！
+简体中文: [m:happy]能不能麻烦您别打扰我了？我在设计一项能改变世界的发明！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_AMNESIA_6`
 
 English: [m:winking]I don't wanna spoil it...But involves a glass jar!
 
-简体中文: [m:winking]​不​想​剧透​……不过​可以​告诉​你​会​需要​玻璃​罐子！
+简体中文: [m:winking]不想剧透……不过可以告诉你会需要玻璃罐子！
 
 
 ----
@@ -7173,21 +7173,21 @@ English: [m:winking]I don't wanna spoil it...But involves a glass jar!
 
 English: [m:inlove]I love you... I love you!
 
-简体中文: [m:inlove]​我​爱​你​……​我​爱​你​！
+简体中文: [m:inlove]我爱你……我爱你！
 
 
 `NPC_BEANIES_BEANIES_ILOVEYOU_2`
 
 English: [m:happy]I LOVE YOU VERY MUCH!
 
-简体中文: [m:happy]​我​爱​死​你​了！
+简体中文: [m:happy]我爱死你了！
 
 
 `NPC_BEANIES_BEANIES_ILOVEYOU_3`
 
 English: [m:veryhappy]I LOVE YOU VERY VERY VERY MUCH!
 
-简体中文: [m:veryhappy]​我​爱​你​爱得​死​去​活​来！
+简体中文: [m:veryhappy]我爱你爱得死去活来！
 
 
 ----
@@ -7195,46 +7195,46 @@ English: [m:veryhappy]I LOVE YOU VERY VERY VERY MUCH!
 
 English: [m:default]Hey, guess what?
 
-简体中文: [m:default]​诶，​猜猜​怎么​着？
+简体中文: [m:default]诶，猜猜怎么着？
 
 
 `NPC_BEANIES_BEANIES_SCREENSHAKE_TEST_2`
 
 English: [m:shocked]!!!
 
-简体中文: [m:shocked]​！！！
+简体中文: [m:shocked]！！！
 
 
 `NPC_BEANIES_BEANIES_SCREENSHAKE_TEST_3`
 
 English: [m:default]WAHT THE HELL WAS EVEN THAT?
 
-简体中文: [m:default]​刚​那​特么​是​什么​鬼？！
+简体中文: [m:default]刚那特么是什么鬼？！
 
 
 `NPC_BEANIES_BEANIES_SCREENSHAKE_TEST_4`
 
 English: You can also trigger it [ss]LIKE THIS!! MUAHAHAHA
 
-简体中文: 你​也​能​触​发​[ss]​就​这样！！​哇哈​哈哈
+简体中文: 你也能触发[ss]就这样！！哇哈哈哈
 
 
 `NPC_BEANIES_BEANIES_SCREENSHAKE_TEST_5`
 
 English: Or even [ss:100][m:veryangry]SUPER CRAZY LIKE TOO!
 
-简体中文: 甚至​是​[ss:100][m:veryangry]​晃到​这​种​程度！！
+简体中文: 甚至是[ss:100][m:veryangry]晃到这种程度！！
 
 
 `NPC_BEANIES_BEANIES_SCREENSHAKE_TEST_6`
 
 English: Hey did you hear that? What about [sfx:PickupCoin].[sfx:PickupCoin].[sfx:PickupCoin].[sfx:PickupCoin]. THIS???
 
-简体中文: 诶，​听见​没有？​那​这个​呢 [sfx:PickupCoin].[sfx:PickupCoin].[sfx:PickupCoin].[sfx:PickupCoin]​。​这个​呢？？？
+简体中文: 诶，听见没有？那这个呢 [sfx:PickupCoin].[sfx:PickupCoin].[sfx:PickupCoin].[sfx:PickupCoin]。这个呢？？？
 
 
 `NPC_BEANIES_BEANIES_SCREENSHAKE_TEST_7`
 
 English: OR THIS? [sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1] that's a lot of coins.
 
-简体中文: 或者​这个？​[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1]​这​钱​可​不少。
+简体中文: 或者这个？[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1]这钱可不少。

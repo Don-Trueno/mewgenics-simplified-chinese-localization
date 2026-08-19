@@ -4,14 +4,14 @@
 
 English: AAA Battery
 
-简体中文: 7号​电池
+简体中文: 7号电池
 
 
 `ITEM_AAABATTERY_DESC`
 
 English: Every time you cast 3 spells, gain +3 Charge.
 
-简体中文: 每​当​你​施放​3​个​法术，​就​【蓄​能​】​+​3。
+简体中文: 每当你施放3个法术，就【蓄能】+3。
 
 
 ----
@@ -19,14 +19,14 @@ English: Every time you cast 3 spells, gain +3 Charge.
 
 English: Angel Wing
 
-简体中文: 天​使​翅膀
+简体中文: 天使翅膀
 
 
 `ITEM_ANGELWING_DESC`
 
 English: If an attack would down you, instead lower your HP to 1. While at 1 HP, this has no effect.
 
-简体中文: 如果​一​次​攻击​会​击​倒​你，​那么​改为​把​你​的​生命​降​到​1。​你​的​生命​是​1​时，​这个​效果​不​生效。
+简体中文: 如果一次攻击会击倒你，那么改为把你的生命降到1。你的生命是1时，这个效果不生效。
 
 
 ----
@@ -41,7 +41,7 @@ English: Ankh
 
 English: While you're downed, you have a 50% chance to revive with 33% HP at the end of each round.
 
-简体中文: 你​倒​地​期间，​每​轮​结束​时​有​50%​的​几率​以​33%​的​生命​复活。
+简体中文: 你倒地期间，每轮结束时有50%的几率以33%的生命复活。
 
 
 ----
@@ -49,14 +49,14 @@ English: While you're downed, you have a 50% chance to revive with 33% HP at the
 
 English: Bag o' Bags
 
-简体中文: 一​袋​袋子
+简体中文: 一袋袋子
 
 
 `ITEM_BAGOFBAGS_DESC`
 
 English: Use: Throw a trash bag on an adjacent tile.
 
-简体中文: 使用：​把​垃圾​袋扔​到​前​后​左右​相邻​的​1个​方格。
+简体中文: 使用：把垃圾袋扔到前后左右相邻的1个方格。
 
 
 ----
@@ -64,14 +64,14 @@ English: Use: Throw a trash bag on an adjacent tile.
 
 English: Bag of Seeds
 
-简体中文: 一​袋​种子
+简体中文: 一袋种子
 
 
 `ITEM_BAGOFSEEDS_DESC`
 
 English: Use: Spawn grass, flowers, or brambles on an adjacent tile.
 
-简体中文: 使用：​在​前​后​左右​相邻​的​1个​方格生​成草、​花​或​灌木。
+简体中文: 使用：在前后左右相邻的1个方格生成草、花或灌木。
 
 
 ----
@@ -79,14 +79,14 @@ English: Use: Spawn grass, flowers, or brambles on an adjacent tile.
 
 English: Ball of Bandages
 
-简体中文: 一​团​绷带
+简体中文: 一团绷带
 
 
 `ITEM_BALLOFBANDAGES_DESC`
 
 English: Cleanse one stack of a random debuff at the end of each turn.+1 Health Regen.
 
-简体中文: 每​个​回合​结束​时，​随机​清除​你​身上​1层​减益。生命​自然​恢复​+​1。
+简体中文: 每个回合结束时，随机清除你身上1层减益。生命自然恢复+1。
 
 
 ----
@@ -94,14 +94,14 @@ English: Cleanse one stack of a random debuff at the end of each turn.+1 Health 
 
 English: Ball of Yarn
 
-简体中文: 一团​毛线
+简体中文: 一团毛线
 
 
 `ITEM_BALLOFYARN_DESC`
 
 English: Spawn a Charmed Kitten with All Stats Up 2 at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​生成​1​个​【洗​脑】​的​小猫，​它​所有​属性​+​2。
+简体中文: 每场战斗开始时，生成1个【洗脑】的小猫，它所有属性+2。
 
 
 ----
@@ -109,14 +109,14 @@ English: Spawn a Charmed Kitten with All Stats Up 2 at the start of each battle.
 
 English: Bee Stinger
 
-简体中文: 蜂​之​螯​针
+简体中文: 蜂之螯针
 
 
 `ITEM_BEESTINGER_DESC`
 
 English: Your basic attack inflicts Poison 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1​层【​中​毒】。
+简体中文: 你的普通攻击会施加1层【中毒】。
 
 
 ----
@@ -124,14 +124,14 @@ English: Your basic attack inflicts Poison 1.
 
 English: Binoculars
 
-简体中文: 双​筒望​远镜
+简体中文: 双筒望远镜
 
 
 `ITEM_BINOCULARS_DESC`
 
 English: +2 range.
 
-简体中文: 范围​+​2。
+简体中文: 范围+2。
 
 
 ----
@@ -146,7 +146,7 @@ English: Bird Feed
 
 English: +50% chance for an extra bird to spawn at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​额​外生​成​1​个​鸟​的​几率​+50%​。
+简体中文: 每场战斗开始时，额外生成1个鸟的几率+50%。
 
 
 ----
@@ -161,7 +161,7 @@ English: Bird Head
 
 English: Your basic attack inflicts Soul Link.
 
-简体中文: 你​的​普通​攻击​会​施​加【灵魂链​接】。
+简体中文: 你的普通攻击会施加【灵魂链接】。
 
 
 ----
@@ -176,7 +176,7 @@ English: Bishop
 
 English: Use: Move any number of tiles in a diagonal line.
 
-简体中文: 使用：​沿​对​角线​移动，​距离​任意。
+简体中文: 使用：沿对角线移动，距离任意。
 
 
 ----
@@ -184,14 +184,14 @@ English: Use: Move any number of tiles in a diagonal line.
 
 English: Blinking Eyeball
 
-简体中文: 眨动​的​眼球
+简体中文: 眨动的眼球
 
 
 `ITEM_BLINKINGEYEBALL_DESC`
 
 English: Your line of sight restrictions are ignored.
 
-简体中文: 你​可以​无视​所有​视线​限制。
+简体中文: 你可以无视所有视线限制。
 
 
 ----
@@ -199,14 +199,14 @@ English: Your line of sight restrictions are ignored.
 
 English: Bloody Coin
 
-简体中文: 带血​的​硬币
+简体中文: 带血的硬币
 
 
 `ITEM_BLOODYCOIN_DESC`
 
 English: Use: Flip a coin.Heads: Refresh your basic attack.Tails: Lose 50% of your HP.
 
-简体中文: 使用：​抛硬币。正面：​你​的​普通​攻击​刷新。反面：​失去​你​50%​的​生命。
+简体中文: 使用：抛硬币。正面：你的普通攻击刷新。反面：失去你50%的生命。
 
 
 ----
@@ -214,14 +214,14 @@ English: Use: Flip a coin.Heads: Refresh your basic attack.Tails: Lose 50% of yo
 
 English: Bloody Razor
 
-简体中文: 带血​的​刀片
+简体中文: 带血的刀片
 
 
 `ITEM_BLOODYRAZOR_DESC`
 
 English: Use: Deal 5 damage to yourself to gain +3 Damage and +1 Magic Damage.
 
-简体中文: 使用：​对​自己​造成​5点​伤害，​伤害​+​3、​魔法​伤害​+​1。
+简体中文: 使用：对自己造成5点伤害，伤害+3、魔法伤害+1。
 
 
 ----
@@ -229,7 +229,7 @@ English: Use: Deal 5 damage to yourself to gain +3 Damage and +1 Magic Damage.
 
 English: Body Spray
 
-简体中文: 身体​喷雾
+简体中文: 身体喷雾
 
 
 ----
@@ -244,7 +244,7 @@ English: Bone Marrow
 
 English: Heal to full at the end of each battle.
 
-简体中文: 每场​战斗​结束​时，​生命​回满。
+简体中文: 每场战斗结束时，生命回满。
 
 
 ----
@@ -260,14 +260,14 @@ English: Book
 
 English: Brass Knuckles
 
-简体中文: 黄铜​指虎
+简体中文: 黄铜指虎
 
 
 `ITEM_BRASSKNUCKLES_DESC`
 
 English: Your basic attack inflicts Bruise 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1层​【瘀​伤】。
+简体中文: 你的普通攻击会施加1层【瘀伤】。
 
 
 ----
@@ -282,7 +282,7 @@ English: Breakfast
 
 English: +2 Health Regen.
 
-简体中文: 生命​自然​恢复​+​2。
+简体中文: 生命自然恢复+2。
 
 
 ----
@@ -290,7 +290,7 @@ English: +2 Health Regen.
 
 English: Broken Mirror
 
-简体中文: 破​镜子
+简体中文: 破镜子
 
 
 ----
@@ -305,7 +305,7 @@ English: Butter Bean
 
 English: Use: Fart at an adjacent unit, knocking it back 1 tile.
 
-简体中文: 使用：​朝前​后​左右​相邻​的​1个​单位​放屁，​把​它​击​退​1​个​方格。
+简体中文: 使用：朝前后左右相邻的1个单位放屁，把它击退1个方格。
 
 
 ----
@@ -313,14 +313,14 @@ English: Use: Fart at an adjacent unit, knocking it back 1 tile.
 
 English: Cambion Conception
 
-简体中文: 恶魔​受​胎
+简体中文: 恶魔受胎
 
 
 `ITEM_CAMBIONCONCEPTION_DESC`
 
 English: Use: Summon a half-sized copy of yourself that has 66% of your stats and is AI controlled.
 
-简体中文: 使用：​召唤​你​自己​的​1个​复制体，​个子​有​你​一​半大，​属性​是​你​的​66%​，​受​AI​控制。
+简体中文: 使用：召唤你自己的1个复制体，个子有你一半大，属性是你的66%，受AI控制。
 
 
 ----
@@ -335,7 +335,7 @@ English: Cancer
 
 English: At the end of each battle, gain -1 to three random stats, then gain a mutation.
 
-简体中文: 每场​战斗​结束​时，​随机​3​项​属性​分别​-​1，​然后​获得​1​项​突变。
+简体中文: 每场战斗结束时，随机3项属性分别-1，然后获得1项突变。
 
 
 ----
@@ -343,14 +343,14 @@ English: At the end of each battle, gain -1 to three random stats, then gain a m
 
 English: Carving Knife
 
-简体中文: 切​肉刀
+简体中文: 切肉刀
 
 
 `ITEM_CARVINGKNIFE_DESC`
 
 English: Use: Take 2 damage and spawn a Meat pickup.
 
-简体中文: 使用：​受到​2点​伤害，​同时​生成​1份​可以​捡起​的​肉。
+简体中文: 使用：受到2点伤害，同时生成1份可以捡起的肉。
 
 
 ----
@@ -365,7 +365,7 @@ English: Cat o' Nine Tails
 
 English: Use: Take 1 damage and cleanse one random debuff.
 
-简体中文: 使用：​受到​1点​伤害，​同时​随机​清除​1​项​减益。
+简体中文: 使用：受到1点伤害，同时随机清除1项减益。
 
 
 ----
@@ -380,7 +380,7 @@ English: Cat Rib
 
 English: When your body is destroyed, you are reborn as a kitten!
 
-简体中文: 你​的​尸体​摧毁​时，​你​会​以​小猫​的​形态​重生！
+简体中文: 你的尸体摧毁时，你会以小猫的形态重生！
 
 
 ----
@@ -388,14 +388,14 @@ English: When your body is destroyed, you are reborn as a kitten!
 
 English: Charon's Obol
 
-简体中文: 卡戎​的​银币
+简体中文: 卡戎的银币
 
 
 `ITEM_CHARONSOBAL_DESC`
 
 English: +6 corpse health. Spawn a Charmed Reaper when you are downed.
 
-简体中文: 尸体​耐久​+​6。​你​倒地​时，​生成​1​个​【洗​脑】​的​死神。
+简体中文: 尸体耐久+6。你倒地时，生成1个【洗脑】的死神。
 
 
 ----
@@ -403,14 +403,14 @@ English: +6 corpse health. Spawn a Charmed Reaper when you are downed.
 
 English: Chupacabra Tongue
 
-简体中文: 卓柏卡​布拉​的​舌头
+简体中文: 卓柏卡布拉的舌头
 
 
 `ITEM_CHUPACABRATONGUE_DESC`
 
 English: Your basic attack has Lifesteal.
 
-简体中文: 你​的​普通​攻击​带【​吸血】。
+简体中文: 你的普通攻击带【吸血】。
 
 
 ----
@@ -418,14 +418,14 @@ English: Your basic attack has Lifesteal.
 
 English: Coin Purse
 
-简体中文: 零钱​包
+简体中文: 零钱包
 
 
 `ITEM_COINPURSE_DESC`
 
 English: When you collect a coin pickup, gain +1 coin.Find an extra coin at the end of each battle.
 
-简体中文: 你​捡​起​钱​时，​钱额​外​+​1。每场​战斗​结束​时，​额​外​获得​1​块钱。
+简体中文: 你捡起钱时，钱额外+1。每场战斗结束时，额外获得1块钱。
 
 
 ----
@@ -440,7 +440,7 @@ English: Conductor
 
 English: Your Electric Element damage is increased by 1 and has +10% chance to Stun.
 
-简体中文: 你​的​电系​伤害​+​1，​同时​施​加【眩​晕】​的​几率​+10%​。
+简体中文: 你的电系伤害+1，同时施加【眩晕】的几率+10%。
 
 
 ----
@@ -455,7 +455,7 @@ English: Cookbook
 
 English: When you kill a unit or destroy a corpse, it becomes meat.
 
-简体中文: 你​击杀​单位​或​摧毁​尸体​时，​它​会​变成肉。
+简体中文: 你击杀单位或摧毁尸体时，它会变成肉。
 
 
 ----
@@ -470,7 +470,7 @@ English: Counterfeit Coin
 
 English: Use: Flip a coin.Heads: Gain 5 coins.Tails: Lose 5 coins.
 
-简体中文: 使用：​抛硬币。正面：​获得​5​块钱。反面：​失去​5​块钱。
+简体中文: 使用：抛硬币。正面：获得5块钱。反面：失去5块钱。
 
 
 ----
@@ -485,7 +485,7 @@ English: D6
 
 English: You can reroll your options when you level up.
 
-简体中文: 升级​时，​你​可以​重掷​选​项。
+简体中文: 升级时，你可以重掷选项。
 
 
 ----
@@ -493,14 +493,14 @@ English: You can reroll your options when you level up.
 
 English: Dream Catcher
 
-简体中文: 捕梦​网
+简体中文: 捕梦网
 
 
 `ITEM_DREAMCATCHER_DESC`
 
 English: Whenever you fall asleep, gain All Stats Up, restore all your mana, and heal a random injury.
 
-简体中文: 你​每​次​入​睡​时，​所有​属性​提升、​魔能​全部​恢复，​同时​随​机​治​好​1处​伤残。
+简体中文: 你每次入睡时，所有属性提升、魔能全部恢复，同时随机治好1处伤残。
 
 
 ----
@@ -508,14 +508,14 @@ English: Whenever you fall asleep, gain All Stats Up, restore all your mana, and
 
 English: Druid's Whistle
 
-简体中文: 德鲁伊​的​哨子
+简体中文: 德鲁伊的哨子
 
 
 `ITEM_DRUIDSWHISTLE_DESC`
 
 English: Use: Spawn a random animal familiar on an adjacent tile.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​在​前​后​左右​相邻​的​1个​方格​随机生​成动物​跟班。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：在前后左右相邻的1个方格随机生成动物跟班。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -531,14 +531,14 @@ English: Dumbbell
 
 English: Dybbuk's Rib
 
-简体中文: 附鬼​的​肋骨
+简体中文: 附鬼的肋骨
 
 
 `ITEM_DYBBUKSRIB_DESC`
 
 English: Charm a random enemy at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​随机​【​洗脑​】​1​个​敌人。
+简体中文: 每场战斗开始时，随机【洗脑】1个敌人。
 
 
 ----
@@ -553,7 +553,7 @@ English: Egg Sack
 
 English: Use: Spawns Spiderlings in an area.
 
-简体中文: 使用：​在​1片​区域​内生​下​小​蜘蛛。
+简体中文: 使用：在1片区域内生下小蜘蛛。
 
 
 ----
@@ -561,14 +561,14 @@ English: Use: Spawns Spiderlings in an area.
 
 English: Electric Coin
 
-简体中文: 带​电硬币
+简体中文: 带电硬币
 
 
 `ITEM_ELECTRICCOIN_DESC`
 
 English: Use: Flip a coin.Heads: Refresh your movement action.Tails: Gain Slow 2.
 
-简体中文: 使用：​抛硬币。正面：​令​你​的​移动​行动​刷新。反面：​获得​2层【迟​缓】。
+简体中文: 使用：抛硬币。正面：令你的移动行动刷新。反面：获得2层【迟缓】。
 
 
 ----
@@ -583,7 +583,7 @@ English: Ember
 
 English: Your Fire Element damage is increased by 1 and inflicts +1 Burn.
 
-简体中文: 你​的​火系​伤害​+​1，​而且​会额​外施​加1层【灼​烧】。
+简体中文: 你的火系伤害+1，而且会额外施加1层【灼烧】。
 
 
 ----
@@ -598,7 +598,7 @@ English: Empty Hand
 
 English: Use: Gain +3 [img:shield] for each empty armor slot you have.When this breaks, gain +1 [img:con] permanently.
 
-简体中文: 使用：​你​每​有​1​个​防具​栏位​是​空​的，​就​[img:shield]+​3。这​件​物品损坏​时，​[img:con]​永久​+​1。
+简体中文: 使用：你每有1个防具栏位是空的，就[img:shield]+3。这件物品损坏时，[img:con]永久+1。
 
 
 ----
@@ -613,7 +613,7 @@ English: Empty Sack
 
 English: Spawn 3 pickups at the start of each battle.Find an extra common item at the end of each battle.
 
-简体中文: 每场​战斗​开始​时，​生成​3​个​可以​捡起​的​物品。每场​战斗​结束​时，​额​外​获得​1​个​普通​物品。
+简体中文: 每场战斗开始时，生成3个可以捡起的物品。每场战斗结束时，额外获得1个普通物品。
 
 
 ----
@@ -628,7 +628,7 @@ English: Empty Syringe
 
 English: When you inflict Bleed or Poison, inflict +1 Bleed or Poison.
 
-简体中文: 你​施加【​出血】​或​【中​毒】​时，​额​外施​加1层【出血】​或​【中​毒】。
+简体中文: 你施加【出血】或【中毒】时，额外施加1层【出血】或【中毒】。
 
 
 ----
@@ -636,14 +636,14 @@ English: When you inflict Bleed or Poison, inflict +1 Bleed or Poison.
 
 English: Enchanting Poop
 
-简体中文: 迷人​便​便
+简体中文: 迷人便便
 
 
 `ITEM_ENCHANTINGPOOP_DESC`
 
 English: Spawn a poop at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​生成​一​坨​大便。
+简体中文: 每场战斗开始时，生成一坨大便。
 
 
 ----
@@ -651,14 +651,14 @@ English: Spawn a poop at the start of each battle.
 
 English: Glowing Flask
 
-简体中文: 发光​的​瓶子
+简体中文: 发光的瓶子
 
 
 `ITEM_ESTUSFLASK_DESC`
 
 English: Use: Heal 5 HP. This refills at the end of each battle.
 
-简体中文: 使用：​恢复​5点​生命。​每场​战斗​结束​时，​会​自己​补充。
+简体中文: 使用：恢复5点生命。每场战斗结束时，会自己补充。
 
 
 ----
@@ -673,7 +673,7 @@ English: Feather
 
 English: Take your turn earlier.
 
-简体中文: 你​的​行动​次​序​提前。
+简体中文: 你的行动次序提前。
 
 
 ----
@@ -688,7 +688,7 @@ English: Feed Bag
 
 English: Familiars you spawn gain +2 max HP.
 
-简体中文: 你​召唤​的​跟班​生命​上限​+​2。
+简体中文: 你召唤的跟班生命上限+2。
 
 
 ----
@@ -696,14 +696,14 @@ English: Familiars you spawn gain +2 max HP.
 
 English: Fetus in a Jar
 
-简体中文: 罐​中胎儿
+简体中文: 罐中胎儿
 
 
 `ITEM_FETUSINAJAR_DESC`
 
 English: At the the start of each battle, equip a temporary Bomb if your weapon slot is open.At the end of each turn, if you didn't use your basic attack, equip another Bomb.
 
-简体中文: 每场​战斗​开始​时，​如果​你​的​武器​栏位​是​空​的，​那么​临时​装备​1​枚​炸弹。每​个​回合​结束​时，​如果​你​没有​用​普通​攻击，​那么​再​装备​1​枚​炸弹。
+简体中文: 每场战斗开始时，如果你的武器栏位是空的，那么临时装备1枚炸弹。每个回合结束时，如果你没有用普通攻击，那么再装备1枚炸弹。
 
 
 ----
@@ -711,14 +711,14 @@ English: At the the start of each battle, equip a temporary Bomb if your weapon 
 
 English: Fireworks
 
-简体中文: 烟​花
+简体中文: 烟花
 
 
 `ITEM_FIREWORKS_DESC`
 
 English: Use: Emit 5 Sparkles.If you end your turn with 0 mana, this gains +1 use.
 
-简体中文: 使用：​放出​5道​【闪​光】。如果​你​的​回合​结束​时，​魔能​是​0，​那么​这个​物品​的​使用​次​数​+​1。
+简体中文: 使用：放出5道【闪光】。如果你的回合结束时，魔能是0，那么这个物品的使用次数+1。
 
 
 ----
@@ -733,7 +733,7 @@ English: Fish Hook
 
 English: If you would knockback a unit, instead deal extra damage to it equal to the knockback.
 
-简体中文: 如果​你​即​将​击​退​1​个​单位，​那么​改为​对​它​额​外​造成​伤害，​额​外​的​伤害​数值​等​于​击退​的​数值。
+简体中文: 如果你即将击退1个单位，那么改为对它额外造成伤害，额外的伤害数值等于击退的数值。
 
 
 ----
@@ -741,14 +741,14 @@ English: If you would knockback a unit, instead deal extra damage to it equal to
 
 English: Fly Larva
 
-简体中文: 苍蝇幼​虫
+简体中文: 苍蝇幼虫
 
 
 `ITEM_FLYLARVA_DESC`
 
 English: Your basic attack inflicts Rot 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1层【腐​烂】。
+简体中文: 你的普通攻击会施加1层【腐烂】。
 
 
 ----
@@ -763,7 +763,7 @@ English: Fork
 
 English: Heal 5 HP when you kill a unit or destroy a corpse.
 
-简体中文: 你​击杀​单位​或​摧毁​尸体​时，​恢复​5点​生命。
+简体中文: 你击杀单位或摧毁尸体时，恢复5点生命。
 
 
 ----
@@ -771,14 +771,14 @@ English: Heal 5 HP when you kill a unit or destroy a corpse.
 
 English: Friendship Bracelet
 
-简体中文: 友​谊手链
+简体中文: 友谊手链
 
 
 `ITEM_FRIENDSHIPBRACELET_DESC`
 
 English: Use: Permanently charm a non-boss enemy. It joins your party.
 
-简体中文: 使用：​永久​【洗脑】​一​个​非头目​的​敌人，​它​会​加入​你​的​队伍。
+简体中文: 使用：永久【洗脑】一个非头目的敌人，它会加入你的队伍。
 
 
 ----
@@ -786,14 +786,14 @@ English: Use: Permanently charm a non-boss enemy. It joins your party.
 
 English: Furniture Box
 
-简体中文: 家​具箱子
+简体中文: 家具箱子
 
 
 `ITEM_FURNITUREBOX_DESC`
 
 English: Breaks when [img:shield] is depleted.Becomes a random piece of furniture when you return home.
 
-简体中文: [img:shield]​耗尽​时，​这个​会​损坏。回​到​家​里​时，​会​随机​变成​1件​家具。
+简体中文: [img:shield]耗尽时，这个会损坏。回到家里时，会随机变成1件家具。
 
 
 ----
@@ -801,14 +801,14 @@ English: Breaks when [img:shield] is depleted.Becomes a random piece of furnitur
 
 English: Rare Furniture Box
 
-简体中文: 稀罕​的​家具​箱子
+简体中文: 稀罕的家具箱子
 
 
 `ITEM_FURNITUREBOX_RARE_DESC`
 
 English: Breaks when [img:shield] is depleted.Becomes a random piece of rare furniture when you return home.
 
-简体中文: [img:shield]​耗尽​时，​这个​会​损坏。回​到​家​里​时，​会​随机​变成​1件​稀罕​的​家具。
+简体中文: [img:shield]耗尽时，这个会损坏。回到家里时，会随机变成1件稀罕的家具。
 
 
 ----
@@ -816,14 +816,14 @@ English: Breaks when [img:shield] is depleted.Becomes a random piece of rare fur
 
 English: Gallon of Water
 
-简体中文: 一​加仑水
+简体中文: 一加仑水
 
 
 `ITEM_GALLONOFWATER_DESC`
 
 English: Use: Heal +5 HP and gain Heatwave immunity.Refills when affected by Water Element effects.
 
-简体中文: 使用：​恢复​5点​生命，​同时​免​疫​热浪。受到​水系​效果​影响​时，​会​补​充水。
+简体中文: 使用：恢复5点生命，同时免疫热浪。受到水系效果影响时，会补充水。
 
 
 ----
@@ -838,7 +838,7 @@ English: Glitch
 
 English: Use: Scramble the last spell you used. Permanently.
 
-简体中文: 使用：​你​最后​一​次​施放​的​法术​永久​变成​其他​法术。
+简体中文: 使用：你最后一次施放的法术永久变成其他法术。
 
 
 ----
@@ -846,14 +846,14 @@ English: Use: Scramble the last spell you used. Permanently.
 
 English: Glowing Coin
 
-简体中文: 发光​的​硬币
+简体中文: 发光的硬币
 
 
 `ITEM_GLOWINGCOIN_DESC`
 
 English: Use: Flip a coin.Heads: Double your mana.Tails: Lose 50% of your mana.
 
-简体中文: 使用：​抛硬币。正面：​你​的​魔能​翻​倍。反面：​失去​50%​的​魔能。
+简体中文: 使用：抛硬币。正面：你的魔能翻倍。反面：失去50%的魔能。
 
 
 ----
@@ -861,14 +861,14 @@ English: Use: Flip a coin.Heads: Double your mana.Tails: Lose 50% of your mana.
 
 English: Glowing Seed
 
-简体中文: 发光​的​种子
+简体中文: 发光的种子
 
 
 `ITEM_GLOWINGSEED_DESC`
 
 English: Your basic attack spawns tall grass.
 
-简体中文: 你​的​普通​攻击​会​生成​草丛。
+简体中文: 你的普通攻击会生成草丛。
 
 
 ----
@@ -883,7 +883,7 @@ English: Glue
 
 English: Use: Gain +20% Dodge Chance, -1 [img:int] and Confusion 2.
 
-简体中文: 使用：​闪避​几率​+20%​，​[img:int]-​1，​同时​获得​2层【混​乱】。
+简体中文: 使用：闪避几率+20%，[img:int]-1，同时获得2层【混乱】。
 
 
 ----
@@ -898,7 +898,7 @@ English: Golden Egg
 
 English: Find 3-5 extra coins at the end of each battle.
 
-简体中文: 每场​战斗​结束​时，​额​外​获得​3-5​块钱。
+简体中文: 每场战斗结束时，额外获得3-5块钱。
 
 
 ----
@@ -913,7 +913,7 @@ English: Golden Tooth
 
 English: Becomes {aux} coins when you return home.
 
-简体中文: 回​到​家里时会​变成​{aux}​块钱。
+简体中文: 回到家里时会变成{aux}块钱。
 
 
 ----
@@ -921,14 +921,14 @@ English: Becomes {aux} coins when you return home.
 
 English: Gorgon's Eye
 
-简体中文: 戈​耳工​的​眼
+简体中文: 戈耳工的眼
 
 
 `ITEM_GORGONSEYE_DESC`
 
 English: Use: Petrify all nearby units in your line of sight.
 
-简体中文: 使用：​令​附近且​在​你​视线​之内​的​所有​单位​【石化】。
+简体中文: 使用：令附近且在你视线之内的所有单位【石化】。
 
 
 ----
@@ -936,14 +936,14 @@ English: Use: Petrify all nearby units in your line of sight.
 
 English: Green Drink
 
-简体中文: 绿色​饮料
+简体中文: 绿色饮料
 
 
 `ITEM_GREENDRINK_DESC`
 
 English: Use: Gain 5 mana.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​魔​能​+​5。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：魔能+5。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -951,14 +951,14 @@ English: Use: Gain 5 mana.[s:.7](Usable once per battle.)[/s]
 
 English: Green Whistle
 
-简体中文: 绿​哨子
+简体中文: 绿哨子
 
 
 `ITEM_GREENWHISTLE_DESC`
 
 English: Use: Summon a really big Leg.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​召唤​1​条​巨大​的​腿。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：召唤1条巨大的腿。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -966,14 +966,14 @@ English: Use: Summon a really big Leg.[s:.7](Usable once per battle.)[/s]
 
 English: Heavy Rock
 
-简体中文: 大​石头
+简体中文: 大石头
 
 
 `ITEM_HEAVYROCK_DESC`
 
 English: Rocks you knock back deal +5 damage and have Chain Knockback.
 
-简体中文: 石头​被​你​击​退​时，​造成​的​伤害​+​5，​而且​会​连​锁击退。
+简体中文: 石头被你击退时，造成的伤害+5，而且会连锁击退。
 
 
 ----
@@ -981,14 +981,14 @@ English: Rocks you knock back deal +5 damage and have Chain Knockback.
 
 English: Hexagram Sigil
 
-简体中文: 六​芒星​符印
+简体中文: 六芒星符印
 
 
 `ITEM_HEXAGRAMSIGIL_DESC`
 
 English: +3 Magic Damage.You are immune to buffs and debuffs.When you die, you don't leave a corpse.
 
-简体中文: 魔法​伤害​+​3。你​免​疫​增益​和​减益。你​死亡时​不​会​留下​尸体。
+简体中文: 魔法伤害+3。你免疫增益和减益。你死亡时不会留下尸体。
 
 
 ----
@@ -1003,7 +1003,7 @@ English: Holy Water
 
 English: Heal 2 HP in an area.
 
-简体中文: 令​1片​区域​的​单位​恢复​2点​生命。
+简体中文: 令1片区域的单位恢复2点生命。
 
 
 ----
@@ -1011,14 +1011,14 @@ English: Heal 2 HP in an area.
 
 English: Hot Lunch
 
-简体中文: 热午​餐
+简体中文: 热午餐
 
 
 `ITEM_HOTLUNCH_DESC`
 
 English: Spawn a Flaming Meat pickup.
 
-简体中文: 生成​1份​可以​捡起​的​“​着​火​的​肉​”​。
+简体中文: 生成1份可以捡起的“着火的肉”。
 
 
 ----
@@ -1026,7 +1026,7 @@ English: Spawn a Flaming Meat pickup.
 
 English: Human Brain
 
-简体中文: 人​脑
+简体中文: 人脑
 
 
 ----
@@ -1034,7 +1034,7 @@ English: Human Brain
 
 English: Human Eye
 
-简体中文: 人​眼
+简体中文: 人眼
 
 
 ----
@@ -1042,7 +1042,7 @@ English: Human Eye
 
 English: Human Foot
 
-简体中文: 人​脚
+简体中文: 人脚
 
 
 ----
@@ -1050,7 +1050,7 @@ English: Human Foot
 
 English: Human Hand
 
-简体中文: 人​手
+简体中文: 人手
 
 
 ----
@@ -1066,7 +1066,7 @@ English: Human Head
 
 English: Human Heart
 
-简体中文: 人​心
+简体中文: 人心
 
 
 ----
@@ -1074,7 +1074,7 @@ English: Human Heart
 
 English: Human Leg Bone
 
-简体中文: 人​腿骨
+简体中文: 人腿骨
 
 
 ----
@@ -1082,7 +1082,7 @@ English: Human Leg Bone
 
 English: Human Toe
 
-简体中文: 人​脚趾
+简体中文: 人脚趾
 
 
 ----
@@ -1090,14 +1090,14 @@ English: Human Toe
 
 English: Hunter's Flute
 
-简体中文: 猎手​的​笛子
+简体中文: 猎手的笛子
 
 
 `ITEM_HUNTERSFLUTE_DESC`
 
 English: Spawn 2-3 random familiars on adjacent tiles.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 在​前后​左右​相邻​的​方格​随机生​成​2-3​个​跟班。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 在前后左右相邻的方格随机生成2-3个跟班。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1112,7 +1112,7 @@ English: Immaculate Heart
 
 English: +2 Damage, +1 Magic Damage. Emit 3 Sparkles when you use your basic attack.
 
-简体中文: 伤害​+​2，​魔法​伤害​+​1。​你​使用​普通​攻击​时，​会​放出​3道​【闪​光】。
+简体中文: 伤害+2，魔法伤害+1。你使用普通攻击时，会放出3道【闪光】。
 
 
 ----
@@ -1120,14 +1120,14 @@ English: +2 Damage, +1 Magic Damage. Emit 3 Sparkles when you use your basic att
 
 English: Ipecac
 
-简体中文: 吐​根酊
+简体中文: 吐根酊
 
 
 `ITEM_IPECAC_DESC`
 
 English: Your basic attack is Explosive Shot.
 
-简体中文: 你​的​普通​攻击​变成​“​爆射​”​。
+简体中文: 你的普通攻击变成“爆射”。
 
 
 ----
@@ -1135,14 +1135,14 @@ English: Your basic attack is Explosive Shot.
 
 English: Jar of Leeches
 
-简体中文: 一​罐​水蛭
+简体中文: 一罐水蛭
 
 
 `ITEM_JAROFLEECHES_DESC`
 
 English: Your basic attack inflicts Leech 1.
 
-简体中文: 你​的​普通​攻击施​加1层【水​蛭】。
+简体中文: 你的普通攻击施加1层【水蛭】。
 
 
 ----
@@ -1150,7 +1150,7 @@ English: Your basic attack inflicts Leech 1.
 
 English: Jazzercise VHS Tape
 
-简体中文: 爵士​健​美​操录​像​带
+简体中文: 爵士健美操录像带
 
 
 ----
@@ -1165,7 +1165,7 @@ English: Knight
 
 English: Use: Jump in an L shape.
 
-简体中文: 使用：​按​“​日​”​字​的​对角线​斜跳​两​格。
+简体中文: 使用：按“日”字的对角线斜跳两格。
 
 
 ----
@@ -1188,14 +1188,14 @@ English: - {str_aux_passive_name} -{str_aux_passive_desc}
 
 English: Libra
 
-简体中文: 天​秤座
+简体中文: 天秤座
 
 
 `ITEM_LIBRA_DESC`
 
 English: Balances all stats. This applies after all stat modifiers.
 
-简体中文: 平衡​所有​属性。​这个​物品​在​所有​属性​修正​结算​之后​生效。
+简体中文: 平衡所有属性。这个物品在所有属性修正结算之后生效。
 
 
 ----
@@ -1203,14 +1203,14 @@ English: Balances all stats. This applies after all stat modifiers.
 
 English: Lil' Battery
 
-简体中文: 小​电池
+简体中文: 小电池
 
 
 `ITEM_LILBATTERY_DESC`
 
 English: Use: Refresh all items and spells with a once per battle restriction.Can be used on allies.[s:.7](Usable once per battle. Can't be refreshed.)[/s]
 
-简体中文: 使用：​“​每场​战斗​可以​用​1​次​”​的​物品​和​法术​全部​刷新。可以​对​友方​使用。[s:.7]​（每场​战斗​可以​用​1次，​而且​不​能​刷新）​[/s]
+简体中文: 使用：“每场战斗可以用1次”的物品和法术全部刷新。可以对友方使用。[s:.7]（每场战斗可以用1次，而且不能刷新）[/s]
 
 
 ----
@@ -1218,14 +1218,14 @@ English: Use: Refresh all items and spells with a once per battle restriction.Ca
 
 English: Liquid Metal
 
-简体中文: 液态​金属
+简体中文: 液态金属
 
 
 `ITEM_LIQUIDMETAL_DESC`
 
 English: +25% Dodge Chance.
 
-简体中文: 闪​避​几率​+25%​。
+简体中文: 闪避几率+25%。
 
 
 ----
@@ -1240,7 +1240,7 @@ English: Liquid Nitrogen
 
 English: Your Ice Element damage is increased by 2.
 
-简体中文: 你​的​冰系​伤害​+​2。
+简体中文: 你的冰系伤害+2。
 
 
 ----
@@ -1248,14 +1248,14 @@ English: Your Ice Element damage is increased by 2.
 
 English: Lucifer Sigil
 
-简体中文: 路​西法​符​印
+简体中文: 路西法符印
 
 
 `ITEM_LUCIFERSIGIL_DESC`
 
 English: Summon a Charmed Brute at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​召唤​1​个​【洗​脑】​的​蛮牛。
+简体中文: 每场战斗开始时，召唤1个【洗脑】的蛮牛。
 
 
 ----
@@ -1263,14 +1263,14 @@ English: Summon a Charmed Brute at the start of each battle.
 
 English: Lucky Coin
 
-简体中文: 幸​运币
+简体中文: 幸运币
 
 
 `ITEM_LUCKYCOIN_DESC`
 
 English: Coins that spawn at the start of each battle are doubled.
 
-简体中文: 每场​战斗​开始​时​生成​的​钱数量​翻​倍。
+简体中文: 每场战斗开始时生成的钱数量翻倍。
 
 
 ----
@@ -1278,14 +1278,14 @@ English: Coins that spawn at the start of each battle are doubled.
 
 English: Lucky Coin Purse
 
-简体中文: 幸​运钱​袋
+简体中文: 幸运钱袋
 
 
 `ITEM_LUCKYCOINPURSE_DESC`
 
 English: Gain +2 [img:lck] each time you gain a coin.
 
-简体中文: 每​当​你​获得​1​块​钱​时，​[img:lck]+​2。
+简体中文: 每当你获得1块钱时，[img:lck]+2。
 
 
 ----
@@ -1293,7 +1293,7 @@ English: Gain +2 [img:lck] each time you gain a coin.
 
 English: Lucky Penny
 
-简体中文: 幸​运分币
+简体中文: 幸运分币
 
 
 ----
@@ -1308,7 +1308,7 @@ English: Lunch Box
 
 English: Use: Heal 5 HP.Whenever you collect a food pickup, instead of its normal effects, add +1 use to this item.
 
-简体中文: 使用：​恢复​5点​生命。每​当​你​捡起​食物，​不​触​发​它​正常​的​效果，​改为​令​这个​物品​的​使用​次​数​+​1。
+简体中文: 使用：恢复5点生命。每当你捡起食物，不触发它正常的效果，改为令这个物品的使用次数+1。
 
 
 ----
@@ -1316,14 +1316,14 @@ English: Use: Heal 5 HP.Whenever you collect a food pickup, instead of its norma
 
 English: Magic Seed
 
-简体中文: 魔​法​种子
+简体中文: 魔法种子
 
 
 `ITEM_MAGICSEED_DESC`
 
 English: Your basic attack spawns brambles.
 
-简体中文: 你​的​普通​攻击​会​生成​灌木。
+简体中文: 你的普通攻击会生成灌木。
 
 
 ----
@@ -1331,14 +1331,14 @@ English: Your basic attack spawns brambles.
 
 English: Match Stick
 
-简体中文: 火柴​棍
+简体中文: 火柴棍
 
 
 `ITEM_MATCHSTICK_DESC`
 
 English: Your basic attack inflicts Burn 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1层【灼​烧】。
+简体中文: 你的普通攻击会施加1层【灼烧】。
 
 
 ----
@@ -1346,14 +1346,14 @@ English: Your basic attack inflicts Burn 1.
 
 English: Meat Cube
 
-简体中文: 肉​块
+简体中文: 肉块
 
 
 `ITEM_MEATCUBE_DESC`
 
 English: Start with a Flesh Lad familiar.
 
-简体中文: 每场​战斗​开始​时，​自带​1​个​肉肉​小子​跟班。
+简体中文: 每场战斗开始时，自带1个肉肉小子跟班。
 
 
 ----
@@ -1361,14 +1361,14 @@ English: Start with a Flesh Lad familiar.
 
 English: Metal Plate
 
-简体中文: 金属​板
+简体中文: 金属板
 
 
 `ITEM_METALPLATE_DESC`
 
 English: Gain +1 Brace when you kill an enemy.
 
-简体中文: 你​击​杀敌人​时，​【招​架】​+​1。
+简体中文: 你击杀敌人时，【招架】+1。
 
 
 ----
@@ -1376,14 +1376,14 @@ English: Gain +1 Brace when you kill an enemy.
 
 English: Metronome
 
-简体中文: 节​拍器
+简体中文: 节拍器
 
 
 `ITEM_METRONOME_DESC`
 
 English: Use: Cast a random upgraded spell.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​随机施​放​1​个​强化​的​法术。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：随机施放1个强化的法术。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1398,7 +1398,7 @@ English: Mind Stone
 
 English: Your collarless spells cost -2 mana.
 
-简体中文: 你​无色​法术​的​魔能​耗费​-​2。
+简体中文: 你无色法术的魔能耗费-2。
 
 
 ----
@@ -1406,7 +1406,7 @@ English: Your collarless spells cost -2 mana.
 
 English: Missing Poster
 
-简体中文: 寻子​启事
+简体中文: 寻子启事
 
 
 `ITEM_MISSINGPOSTER_DESC`
@@ -1421,14 +1421,14 @@ English: ???
 
 English: Mom's Ring
 
-简体中文: 妈妈​的​戒指
+简体中文: 妈妈的戒指
 
 
 `ITEM_MOMSRING_DESC`
 
 English: +1 Damage. Find a pill at the end of each battle.
 
-简体中文: 伤害​+​1。​每场​战斗​结束​时，​获得​一​粒药。
+简体中文: 伤害+1。每场战斗结束时，获得一粒药。
 
 
 ----
@@ -1443,7 +1443,7 @@ English: Mother's Love
 
 English: +6 Health Regen.
 
-简体中文: 生命​自然​恢复​+​6。
+简体中文: 生命自然恢复+6。
 
 
 ----
@@ -1458,7 +1458,7 @@ English: Multiplier
 
 English: You can use your weapon an extra time each turn.
 
-简体中文: 你​每​个​回合​可以​额​外​使用​1​次​武器。
+简体中文: 你每个回合可以额外使用1次武器。
 
 
 ----
@@ -1466,14 +1466,14 @@ English: You can use your weapon an extra time each turn.
 
 English: Mundane Stone
 
-简体中文: 暗澹​之​石
+简体中文: 暗澹之石
 
 
 `ITEM_MUNDANESTONE_DESC`
 
 English: Your basic attack's damage is increased by your lowest stat minus 2.
 
-简体中文: 你​普通​攻击​的​伤害​提升，​幅度​等于​自身​最低​的​属性​数值​-​2。
+简体中文: 你普通攻击的伤害提升，幅度等于自身最低的属性数值-2。
 
 
 ----
@@ -1481,14 +1481,14 @@ English: Your basic attack's damage is increased by your lowest stat minus 2.
 
 English: My Shadow
 
-简体中文: 我​的​影子
+简体中文: 我的影子
 
 
 `ITEM_MYSHADOW_DESC`
 
 English: Use: Move 3 tiles, leaving a shadow copy behind that mimics your basic attack.The shadow fades at the end of the turn.
 
-简体中文: 使用：​移动​3个​方格，​在​原地​留​下​一​个​影子，​会​模​仿​你​的​普通​攻击。影子​会​在​这个​回合​结束​时​消失。
+简体中文: 使用：移动3个方格，在原地留下一个影子，会模仿你的普通攻击。影子会在这个回合结束时消失。
 
 
 ----
@@ -1496,14 +1496,14 @@ English: Use: Move 3 tiles, leaving a shadow copy behind that mimics your basic 
 
 English: Natural 20
 
-简体中文: 大​成功
+简体中文: 大成功
 
 
 `ITEM_NATURAL20_DESC`
 
 English: Your weapons have +50% Crit Chance.Your basic attack has +10% Crit Chance.
 
-简体中文: 你​的​武器​暴击​几率​+50%​。你​普通​攻击​的​暴击​几率​+10%​。
+简体中文: 你的武器暴击几率+50%。你普通攻击的暴击几率+10%。
 
 
 ----
@@ -1511,14 +1511,14 @@ English: Your weapons have +50% Crit Chance.Your basic attack has +10% Crit Chan
 
 English: Neverstone
 
-简体中文: 不​变​之​石
+简体中文: 不变之石
 
 
 `ITEM_NEVERSTONE_DESC`
 
 English: Never level up.
 
-简体中文: 永远​不​会​升级。
+简体中文: 永远不会升级。
 
 
 ----
@@ -1533,7 +1533,7 @@ English: Nightshade
 
 English: When you inflict Poison, inflict +2 Poison.Start with Poison 2.
 
-简体中文: 你​施​加【​中​毒】​时，​额​外施​加2层。每场​战斗​开始​时，​自带2​层【​中​毒】。
+简体中文: 你施加【中毒】时，额外施加2层。每场战斗开始时，自带2层【中毒】。
 
 
 ----
@@ -1548,7 +1548,7 @@ English: Ninny Stick
 
 English: Reroll your other equipped items at the end of each battle.You can reroll your options when you level up.
 
-简体中文: 每场​战斗​结束​时，​重掷​你​装备​的​其他​物品。你​升级​时，​可以​重掷​选​项。
+简体中文: 每场战斗结束时，重掷你装备的其他物品。你升级时，可以重掷选项。
 
 
 ----
@@ -1556,7 +1556,7 @@ English: Reroll your other equipped items at the end of each battle.You can rero
 
 English: Old Shoe
 
-简体中文: 旧​鞋
+简体中文: 旧鞋
 
 
 ----
@@ -1571,7 +1571,7 @@ English: Pawn
 
 English: Use: Move 1 tile toward the closest enemy.
 
-简体中文: 使用：​朝​距离​最近​的​敌人​移动​1个​方格。
+简体中文: 使用：朝距离最近的敌人移动1个方格。
 
 
 ----
@@ -1579,14 +1579,14 @@ English: Use: Move 1 tile toward the closest enemy.
 
 English: Pentagram Sigil
 
-简体中文: 五​芒星符印
+简体中文: 五芒星符印
 
 
 `ITEM_PENTAGRAMSIGIL_DESC`
 
 English: Use: Take 5 damage and refresh your basic attack and movement actions.
 
-简体中文: 使用：​受到​5点​伤害，​同时​你​的​普通​攻击​和​移动​行动​刷新。
+简体中文: 使用：受到5点伤害，同时你的普通攻击和移动行动刷新。
 
 
 ----
@@ -1594,14 +1594,14 @@ English: Use: Take 5 damage and refresh your basic attack and movement actions.
 
 English: Petrified Pinky
 
-简体中文: 石化​的​老鼠​崽子
+简体中文: 石化的老鼠崽子
 
 
 `ITEM_PETRIFIEDPINKY_DESC`
 
 English: If an attack would down you, instead this breaks and you regain 50% of your max HP.
 
-简体中文: 如果​一​次​攻击​即​将​击​倒​你，​那么​改为​令​这个​物品​损坏，​同时​令​你​恢复​生命​上​限50​%​的​生命。
+简体中文: 如果一次攻击即将击倒你，那么改为令这个物品损坏，同时令你恢复生命上限50%的生命。
 
 
 ----
@@ -1609,14 +1609,14 @@ English: If an attack would down you, instead this breaks and you regain 50% of 
 
 English: Petrified Poop
 
-简体中文: 石化​大便
+简体中文: 石化大便
 
 
 `ITEM_PETRIFIEDPOOP_DESC`
 
 English: Familiars you spawn gain +2 [img:shield].
 
-简体中文: 你​召唤​的​跟班​[img:shield]+​2。
+简体中文: 你召唤的跟班[img:shield]+2。
 
 
 ----
@@ -1631,7 +1631,7 @@ English: Prayer Card
 
 English: 33% chance to gain +1 [img:divineshield] each time you take damage.
 
-简体中文: 你​每​次​受到​伤害​时，​有​33%​的​几率​[img:divineshield]+​1。
+简体中文: 你每次受到伤害时，有33%的几率[img:divineshield]+1。
 
 
 ----
@@ -1639,7 +1639,7 @@ English: 33% chance to gain +1 [img:divineshield] each time you take damage.
 
 English: Pull Tab
 
-简体中文: 易拉罐拉​环
+简体中文: 易拉罐拉环
 
 
 ----
@@ -1647,14 +1647,14 @@ English: Pull Tab
 
 English: Purple Drink
 
-简体中文: 紫色​饮料
+简体中文: 紫色饮料
 
 
 `ITEM_PURPLEDRINK_DESC`
 
 English: Use: Heal 2 HP, gain 2 mana and +1 [img:shield].[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​恢复​2点​生命，​魔能​+​2，​同时​[img:shield]+​1。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：恢复2点生命，魔能+2，同时[img:shield]+1。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1669,7 +1669,7 @@ English: Queen
 
 English: Use: Move any number of tiles in a straight or diagonal line.
 
-简体中文: 使用：​沿​直线​或​对角线​移动，​距离​任意。
+简体中文: 使用：沿直线或对角线移动，距离任意。
 
 
 ----
@@ -1684,7 +1684,7 @@ English: Rage Juice
 
 English: Use: Gain +4 [img:str], +4 [img:spd], Brace 2 and Madness for the rest of the battle.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​本场​战​斗​期间，​[img:str]+​4、​[img:spd]+​4、​2层​【招​架】​和​【癫​狂】。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：本场战斗期间，[img:str]+4、[img:spd]+4、2层【招架】和【癫狂】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1723,14 +1723,14 @@ English: Rat Tail
 
 English: Razor Blade
 
-简体中文: 剃​刀​片
+简体中文: 剃刀片
 
 
 `ITEM_RAZORBLADE_DESC`
 
 English: Use: Take 5 damage and gain +2 [img:str] and +2 [img:dex].
 
-简体中文: 使用：​受到​5点​伤害，​同时​[img:str]+​2、​[img:dex]+​2。
+简体中文: 使用：受到5点伤害，同时[img:str]+2、[img:dex]+2。
 
 
 ----
@@ -1738,14 +1738,14 @@ English: Use: Take 5 damage and gain +2 [img:str] and +2 [img:dex].
 
 English: Red Drink
 
-简体中文: 红色​饮料
+简体中文: 红色饮料
 
 
 `ITEM_REDDRINK_DESC`
 
 English: Use: Heal 5 HP.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​恢复​5点​生命。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：恢复5点生命。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1753,14 +1753,14 @@ English: Use: Heal 5 HP.[s:.7](Usable once per battle.)[/s]
 
 English: Ring of Frost
 
-简体中文: 冰霜戒​指
+简体中文: 冰霜戒指
 
 
 `ITEM_RINGOFFROST_DESC`
 
 English: Freezes tiles you walk over. +25% chance to inflict Freeze on units that contact or attack you.Your Ice Element damage is increased by 1.
 
-简体中文: 你​走过​的​方格​会​结冰。​单位​接触​或​攻击​你​时，​被​【冻​住】​的​几率​+25%​。你​的​冰系​伤害​+​1。
+简体中文: 你走过的方格会结冰。单位接触或攻击你时，被【冻住】的几率+25%。你的冰系伤害+1。
 
 
 ----
@@ -1775,7 +1775,7 @@ English: Rook
 
 English: Use: Move any number of tiles in a straight line.
 
-简体中文: 使用：​直线​移动，​距离​任意。
+简体中文: 使用：直线移动，距离任意。
 
 
 ----
@@ -1790,7 +1790,7 @@ English: Rubber Cement
 
 English: Your projectiles bounce to another enemy within 2 tiles.
 
-简体中文: 你​的​投射物​会​弹到​2格​之内​的​另​一​个​敌人​身上。
+简体中文: 你的投射物会弹到2格之内的另一个敌人身上。
 
 
 ----
@@ -1798,14 +1798,14 @@ English: Your projectiles bounce to another enemy within 2 tiles.
 
 English: Sack o' Meat
 
-简体中文: 一口​袋肉
+简体中文: 一口袋肉
 
 
 `ITEM_SACKOFMEAT_DESC`
 
 English: Use: Heal 4 HP.This gains +1 use each time you destroy a corpse.
 
-简体中文: 使用：​恢复​4点​生命。每​当​你​摧毁​尸体，​这个​物品​的​使用​次​数​就​+​1。
+简体中文: 使用：恢复4点生命。每当你摧毁尸体，这个物品的使用次数就+1。
 
 
 ----
@@ -1820,7 +1820,7 @@ English: Sacred Heart
 
 English: +1 Damage. Emit 2 Sparkles when you use your basic attack.
 
-简体中文: 伤害​+​1。​你​使用​普通​攻击​时会​放出​2道​【闪​光】。
+简体中文: 伤害+1。你使用普通攻击时会放出2道【闪光】。
 
 
 ----
@@ -1828,14 +1828,14 @@ English: +1 Damage. Emit 2 Sparkles when you use your basic attack.
 
 English: Satanic Bible
 
-简体中文: 撒​但​圣经
+简体中文: 撒但圣经
 
 
 `ITEM_SATANICBIBLE_DESC`
 
 English: Heal 3 HP and gain +3 Charge each time you damage a party member.
 
-简体中文: 你​每​次​伤害​队​友​时，​恢复​3点​生命，​同时​【蓄​能​】​+​3。
+简体中文: 你每次伤害队友时，恢复3点生命，同时【蓄能】+3。
 
 
 ----
@@ -1850,7 +1850,7 @@ English: Scorched Earth
 
 English: Your Earth and Fire Element spells cost -1 mana.
 
-简体中文: 你​土系​和​火系​法术​的​魔能​耗费​-​1。
+简体中文: 你土系和火系法术的魔能耗费-1。
 
 
 ----
@@ -1858,14 +1858,14 @@ English: Your Earth and Fire Element spells cost -1 mana.
 
 English: Scrap Bag
 
-简体中文: 一​袋​边角料
+简体中文: 一袋边角料
 
 
 `ITEM_SCRAPBAG_DESC`
 
 English: Craft a temporary weapon at the start of the battle if you don't have a weapon.
 
-简体中文: 如果​你​没有​武器，​那么​战斗​开始​时，​临时​制作​一​件​武器。
+简体中文: 如果你没有武器，那么战斗开始时，临时制作一件武器。
 
 
 ----
@@ -1873,14 +1873,14 @@ English: Craft a temporary weapon at the start of the battle if you don't have a
 
 English: Self-Destruct Button
 
-简体中文: 自毁​按​钮
+简体中文: 自毁按钮
 
 
 `ITEM_SELFDESTRUCTBUTTON_DESC`
 
 English: Use: Vaporize yourself and deal 50 damage to adjacent units.
 
-简体中文: 使用：​令​你​自己​汽化，​同时​对​前​后​左右​相邻​的​单位​造成​50点​伤害。
+简体中文: 使用：令你自己汽化，同时对前后左右相邻的单位造成50点伤害。
 
 
 ----
@@ -1888,14 +1888,14 @@ English: Use: Vaporize yourself and deal 50 damage to adjacent units.
 
 English: Skill Split
 
-简体中文: 技​能​分裂
+简体中文: 技能分裂
 
 
 `ITEM_SKILLSPLIT_DESC`
 
 English: Gain a temporary copy of your first passive ability at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​临时​复制​你​的​第一​个​被动​能力。
+简体中文: 每场战斗开始时，临时复制你的第一个被动能力。
 
 
 ----
@@ -1903,14 +1903,14 @@ English: Gain a temporary copy of your first passive ability at the start of eac
 
 English: Skill Stone
 
-简体中文: 技​能​石
+简体中文: 技能石
 
 
 `ITEM_SKILLSTONE_DESC`
 
 English: Spells that match your class cost -1 mana.
 
-简体中文: 你​职业​的​法术​魔​能​耗费​-​1。
+简体中文: 你职业的法术魔能耗费-1。
 
 
 ----
@@ -1918,14 +1918,14 @@ English: Spells that match your class cost -1 mana.
 
 English: Small Eye
 
-简体中文: 小​眼睛
+简体中文: 小眼睛
 
 
 `ITEM_SMALLEYE_DESC`
 
 English: +15% Dodge Chance.Your basic attack has a +10% chance to inflict Fear.
 
-简体中文: 闪​避​几率​+15%​。你​的​普通​攻击​有​+10%​的​几率​施​加【害​怕】。
+简体中文: 闪避几率+15%。你的普通攻击有+10%的几率施加【害怕】。
 
 
 ----
@@ -1940,7 +1940,7 @@ English: Snaggle Tooth
 
 English: Your basic attack inflicts Bleed 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1层【出​血】。
+简体中文: 你的普通攻击会施加1层【出血】。
 
 
 ----
@@ -1948,14 +1948,14 @@ English: Your basic attack inflicts Bleed 1.
 
 English: Snake Eyes
 
-简体中文: 蛇​眼
+简体中文: 蛇眼
 
 
 `ITEM_SNAKEEYES_DESC`
 
 English: While you are at exactly 2 HP, you have +222 [img:lck]
 
-简体中文: 你​的​生命​刚好​是​2时，​你​[img:lck]+2​22。
+简体中文: 你的生命刚好是2时，你[img:lck]+222。
 
 
 ----
@@ -1963,7 +1963,7 @@ English: While you are at exactly 2 HP, you have +222 [img:lck]
 
 English: Use: Summon a ghost copy of {aux_cat_name}.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​召唤​{aux_cat_name}​的​幽灵复​制体。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：召唤{aux_cat_name}的幽灵复制体。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1971,7 +1971,7 @@ English: Use: Summon a ghost copy of {aux_cat_name}.[s:.7](Usable once per battl
 
 English: When your body is destroyed, this item is recovered and permanently gains the ability to summon a ghost copy of you.
 
-简体中文: 你​的​尸体​摧毁​时，​这个​物品会​被​回收，​同时​永久​获得​召唤​自己​幽灵复​制体​的​能力。
+简体中文: 你的尸体摧毁时，这个物品会被回收，同时永久获得召唤自己幽灵复制体的能力。
 
 
 `ITEM_SOULJAR_NAME`
@@ -2001,7 +2001,7 @@ English: Soy Milk
 
 English: Your basic attack cannot deal more than 1 damage.You can attack 2 extra times each turn.
 
-简体中文: 你​的​基础​攻击​单次​伤害​不​会​超过​1。你​每​个​回合​可以​额​外​攻击​2次。
+简体中文: 你的基础攻击单次伤害不会超过1。你每个回合可以额外攻击2次。
 
 
 ----
@@ -2009,14 +2009,14 @@ English: Your basic attack cannot deal more than 1 damage.You can attack 2 extra
 
 English: Spell Book
 
-简体中文: 咒​书
+简体中文: 咒书
 
 
 `ITEM_SPELLBOOK_DESC`
 
 English: Use: Gain 10 mana and conjure a random Mage spell as a bonus ability.
 
-简体中文: 使用：​魔​能​+​10，​同时​随机​变​出​法师​的​1个​法术，​作为​奖励​能力。
+简体中文: 使用：魔能+10，同时随机变出法师的1个法术，作为奖励能力。
 
 
 ----
@@ -2024,14 +2024,14 @@ English: Use: Gain 10 mana and conjure a random Mage spell as a bonus ability.
 
 English: Spoon Bender
 
-简体中文: 弯勺​魔术
+简体中文: 弯勺魔术
 
 
 `ITEM_SPOONBENDER_DESC`
 
 English: Your basic attack can't miss and emits a Sparkle when used.
 
-简体中文: 你​的​普通​攻击​不​会​落空，​而且​使用​时会​放出​1道​【闪​光】。
+简体中文: 你的普通攻击不会落空，而且使用时会放出1道【闪光】。
 
 
 ----
@@ -2054,7 +2054,7 @@ English: Spring
 
 English: Your movement action is Jump.
 
-简体中文: 你​的​移动​行动​变成​跳跃。
+简体中文: 你的移动行动变成跳跃。
 
 
 ----
@@ -2062,14 +2062,14 @@ English: Your movement action is Jump.
 
 English: Steroids
 
-简体中文: 过量​类​固醇
+简体中文: 过量类固醇
 
 
 `ITEM_STEROIDS_DESC`
 
 English: Use: Gain +1 [img:str], permanently. For the rest of the adventure, you have a +2% chance to gain Madness at the start of each turn.
 
-简体中文: 使用：​[img:str]​永久​+​1。​本次​冒险​期间：​每​个​回合​开始​时，​你​获得​【癫​狂】​的​几率​+2%​。
+简体中文: 使用：[img:str]永久+1。本次冒险期间：每个回合开始时，你获得【癫狂】的几率+2%。
 
 
 ----
@@ -2077,14 +2077,14 @@ English: Use: Gain +1 [img:str], permanently. For the rest of the adventure, you
 
 English: Steven Marrow
 
-简体中文: 史​蒂文​的​骨髓
+简体中文: 史蒂文的骨髓
 
 
 `ITEM_STEVENMARROW_DESC`
 
 English: Any [img:shield] you gain is increased by 4.
 
-简体中文: 你​每​次​获得​[img:shield]​时，​额​外​获得​4点。
+简体中文: 你每次获得[img:shield]时，额外获得4点。
 
 
 ----
@@ -2092,14 +2092,14 @@ English: Any [img:shield] you gain is increased by 4.
 
 English: Steven Stone
 
-简体中文: 史蒂文​石头
+简体中文: 史蒂文石头
 
 
 `ITEM_STEVENSTONE_DESC`
 
 English: Your collarless spells cost -2 mana.
 
-简体中文: 你​无色​法术​的​魔能​耗费​-​2。
+简体中文: 你无色法术的魔能耗费-2。
 
 
 ----
@@ -2114,7 +2114,7 @@ English: Steven
 
 English: Your basic attack inflicts Slow and has a +10% chance to Freeze.You can damage frozen units.
 
-简体中文: 你​的​普通​攻击​会​施​加【迟​缓】，​同时​【冻​住】​单位​的​几率​+10%​。你​可以​对​【冻​住】​的​单位​造成​伤害。
+简体中文: 你的普通攻击会施加【迟缓】，同时【冻住】单位的几率+10%。你可以对【冻住】的单位造成伤害。
 
 
 `ITEM_STEVENTRINKET2_NAME`
@@ -2128,7 +2128,7 @@ English: Steven
 
 English: Your basic attack inflicts Confusion.
 
-简体中文: 你​的​普通​攻击​会​施​加【混​乱】。
+简体中文: 你的普通攻击会施加【混乱】。
 
 
 ----
@@ -2143,7 +2143,7 @@ English: Stickman
 
 English: Gain All Stats Up when you deal damage to a party member.
 
-简体中文: 你​对​队​友​造成​伤害​时，​所有​属性​提升。
+简体中文: 你对队友造成伤害时，所有属性提升。
 
 
 ----
@@ -2151,14 +2151,14 @@ English: Gain All Stats Up when you deal damage to a party member.
 
 English: Strange Marble
 
-简体中文: 奇怪​的​弹珠
+简体中文: 奇怪的弹珠
 
 
 `ITEM_STRANGEMARBLE_DESC`
 
 English: Your basic attack inflicts Mana Leech 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1层【魔​能​吸取】。
+简体中文: 你的普通攻击会施加1层【魔能吸取】。
 
 
 ----
@@ -2166,14 +2166,14 @@ English: Your basic attack inflicts Mana Leech 1.
 
 English: Tank Juice
 
-简体中文: 坦克​能量
+简体中文: 坦克能量
 
 
 `ITEM_TANKJUICE_DESC`
 
 English: Use: Gain -1 [img:spd], then, for the rest of the turn, all damage you deal has Knockback 2 and Chain Knockback.
 
-简体中文: 使用：​[img:spd]-​1。​然后，​这个​回合​结束​之前，​你​造成​的​伤害​全​都​带2​格击退​和​连锁击退。
+简体中文: 使用：[img:spd]-1。然后，这个回合结束之前，你造成的伤害全都带2格击退和连锁击退。
 
 
 ----
@@ -2181,14 +2181,14 @@ English: Use: Gain -1 [img:spd], then, for the rest of the turn, all damage you 
 
 English: Tank Toy
 
-简体中文: 坦克玩​具
+简体中文: 坦克玩具
 
 
 `ITEM_TANKTOY_DESC`
 
 English: Trample.
 
-简体中文: 横​冲​直撞。
+简体中文: 横冲直撞。
 
 
 ----
@@ -2196,14 +2196,14 @@ English: Trample.
 
 English: Tarot Deck
 
-简体中文: 塔​罗牌
+简体中文: 塔罗牌
 
 
 `ITEM_TAROTDECK_DESC`
 
 English: Use: Conjure a random, single-use spell as a bonus ability.
 
-简体中文: 使用：​随机​变​出​1​个​一​次​性​法术，​作为​奖励​能力。
+简体中文: 使用：随机变出1个一次性法术，作为奖励能力。
 
 
 ----
@@ -2218,7 +2218,7 @@ English: Technology
 
 English: Use: Shoot a laser beam.[s:.7](Usable once per battle.)[/s]Refreshes when affected by Electricity.
 
-简体中文: 使用：​发射​一道​激光。[s:.7]​（每场​战斗​可以​用​1次）​[/s]受到​电元​素​影响​时​会​刷新。
+简体中文: 使用：发射一道激光。[s:.7]（每场战斗可以用1次）[/s]受到电元素影响时会刷新。
 
 
 ----
@@ -2233,7 +2233,7 @@ English: Teleport!
 
 English: Use: Teleport to any open tile.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​传送​到场​上​任​意空​的​方格。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：传送到场上任意空的方格。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2241,14 +2241,14 @@ English: Use: Teleport to any open tile.[s:.7](Usable once per battle.)[/s]
 
 English: Tinker Tools
 
-简体中文: 修补​工具
+简体中文: 修补工具
 
 
 `ITEM_TINKERTOOLS_DESC`
 
 English: Repair 1 use to your items at the end of each battle.
 
-简体中文: 每场​战斗​结束​时，​令​你​物品​的​使用​次​数​恢​复1。
+简体中文: 每场战斗结束时，令你物品的使用次数恢复1。
 
 
 ----
@@ -2256,14 +2256,14 @@ English: Repair 1 use to your items at the end of each battle.
 
 English: Tiny Cage
 
-简体中文: 小​笼子
+简体中文: 小笼子
 
 
 `ITEM_TINYCAGE_DESC`
 
 English: Spawn a random animal familiar at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​随机生​成1​个​动物​跟班。
+简体中文: 每场战斗开始时，随机生成1个动物跟班。
 
 
 ----
@@ -2278,7 +2278,7 @@ English: Tiny Pebble
 
 English: +10% Dodge Chance.Gain +2% Dodge Chance when you dodge an attack.
 
-简体中文: 闪​避​几率​+10%​。你​闪避​成功​时，​闪避​几​率​额​外​+2%​。
+简体中文: 闪避几率+10%。你闪避成功时，闪避几率额外+2%。
 
 
 ----
@@ -2293,7 +2293,7 @@ English: Tool Box
 
 English: Your items lose Brittle and Fragile.Your weapons have a 25% chance to repair 1 use when used.
 
-简体中文: 你​的​物品​不​再​易碎、​易损。你​每​次​使用​武器​时，​武器​的​使用​次​数​有​25%​的​几率​恢​复1。
+简体中文: 你的物品不再易碎、易损。你每次使用武器时，武器的使用次数有25%的几率恢复1。
 
 
 ----
@@ -2301,14 +2301,14 @@ English: Your items lose Brittle and Fragile.Your weapons have a 25% chance to r
 
 English: Triachnid
 
-简体中文: 三​足​蛛
+简体中文: 三足蛛
 
 
 `ITEM_TRIACHNID_DESC`
 
 English: Spawn Triachnid at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​生成​三​足蛛。
+简体中文: 每场战斗开始时，生成三足蛛。
 
 
 ----
@@ -2316,14 +2316,14 @@ English: Spawn Triachnid at the start of each battle.
 
 English: TV
 
-简体中文: 电视​机
+简体中文: 电视机
 
 
 `ITEM_TV_DESC`
 
 English: Your bonus ability is Waste Time.
 
-简体中文: 你​的​奖励​能力​变成​“​浪费​时间​”​。
+简体中文: 你的奖励能力变成“浪费时间”。
 
 
 ----
@@ -2331,14 +2331,14 @@ English: Your bonus ability is Waste Time.
 
 English: Vibrating Skull
 
-简体中文: 振动​的​头骨
+简体中文: 振动的头骨
 
 
 `ITEM_VIBRATINGSKULL_DESC`
 
 English: Your basic attack inflicts Magic Weakness 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1层【魔法克制】。
+简体中文: 你的普通攻击会施加1层【魔法克制】。
 
 
 ----
@@ -2353,7 +2353,7 @@ English: Video Game Cart
 
 English: It's broken.
 
-简体中文: 坏​了。
+简体中文: 坏了。
 
 
 ----
@@ -2376,7 +2376,7 @@ English: Water Bottle
 
 English: Use: Heal +5 HP and gain Heatwave immunity.Refills when affected by Water Element effects.
 
-简体中文: 使用：​恢复​5点​生命，​同时​免​疫​热浪。受到​水系​效果​影响​时，​会​补​充水。
+简体中文: 使用：恢复5点生命，同时免疫热浪。受到水系效果影响时，会补充水。
 
 
 ----
@@ -2391,7 +2391,7 @@ English: Water Bottle
 
 English: Use: Heal +5 HP and gain Heatwave immunity.Refills when affected by Water Element effects.
 
-简体中文: 使用：​恢复​5点​生命，​同时​免​疫​热浪。受到​水系​效果​影响​时，​会​补​充水。
+简体中文: 使用：恢复5点生命，同时免疫热浪。受到水系效果影响时，会补充水。
 
 
 ----
@@ -2407,7 +2407,7 @@ English: Empty Water Bottle
 
 English: Use: Throw it at something.Refills when affected by Water Element effects.
 
-简体中文: 使用：​用​它​砸​什么​东西。受到​水系​效果​影响​时，​会​补​充水。
+简体中文: 使用：用它砸什么东西。受到水系效果影响时，会补充水。
 
 
 ----
@@ -2415,14 +2415,14 @@ English: Use: Throw it at something.Refills when affected by Water Element effec
 
 English: Weight
 
-简体中文: 配​重块
+简体中文: 配重块
 
 
 `ITEM_WEIGHT_DESC`
 
 English: Trample. Take your turn later.
 
-简体中文: 横​冲​直撞。​你​的​回合​延后。
+简体中文: 横冲直撞。你的回合延后。
 
 
 ----
@@ -2437,7 +2437,7 @@ English: Weird Egg
 
 English: 10% chance to spawn a controllable Fetus familiar at the end of each turn. It joins your party.
 
-简体中文: 每​个​回合​结束​时，​有​10%​的​几率​生成​一​个​可以​操控​的​胎儿​跟班，​它​会​加入​你​的​队伍。
+简体中文: 每个回合结束时，有10%的几率生成一个可以操控的胎儿跟班，它会加入你的队伍。
 
 
 ----
@@ -2452,7 +2452,7 @@ English: Whistle
 
 English: Use: Summon a Fly, Maggot or Flea familiar.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​召唤​1​个​苍蝇、​蛆​或​跳蚤​跟班。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：召唤1个苍蝇、蛆或跳蚤跟班。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2475,7 +2475,7 @@ English: The Box
 
 English: Find an extra chapter item at the end of each battle.
 
-简体中文: 每场​战斗​结束​时，​额​外​获得​1件​章节​物品。
+简体中文: 每场战斗结束时，额外获得1件章节物品。
 
 
 ----
@@ -2490,7 +2490,7 @@ English: The bOx
 
 English: Use: Spawn A lost Spirit. This gains +1 use whenever an allied cat dies.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​召唤​1​个​迷失​的​灵魂。​每​当​1​个​友方​猫​死亡，​这个​物品​的​使用​次​数​就​+​1。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：召唤1个迷失的灵魂。每当1个友方猫死亡，这个物品的使用次数就+1。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2505,7 +2505,7 @@ English: The boX
 
 English: Use: Revive all bodies, fully heal all units, and clear all status effects.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​复活​所有​尸体，​令​所有​单位​生命​回满，​同时​清除​所有​状态​效果。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：复活所有尸体，令所有单位生命回满，同时清除所有状态效果。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -2513,11 +2513,11 @@ English: Use: Revive all bodies, fully heal all units, and clear all status effe
 
 English: Skull Of Glorg
 
-简体中文: 格​洛格​的​头骨
+简体中文: 格洛格的头骨
 
 
 `ITEM_SKULLOFGLORG_DESC`
 
 English: Your spells cost -1 mana for each parasite you have equipped.
 
-简体中文: 你​装备​了​几​个​寄生体，​你​法术​的​魔能​耗费​就​减几。
+简体中文: 你装备了几个寄生体，你法术的魔能耗费就减几。

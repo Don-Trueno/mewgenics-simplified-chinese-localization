@@ -12,7 +12,7 @@ English: Club
 
 English: Astro Zapper
 
-简体中文: 星际​电击​枪
+简体中文: 星际电击枪
 
 
 ----
@@ -20,4 +20,4 @@ English: Astro Zapper
 
 English: Gunslinger Pistol
 
-简体中文: 神​枪​手​手枪
+简体中文: 神枪手手枪

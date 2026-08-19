@@ -4,7 +4,7 @@
 
 English: Holy Blast
 
-简体中文: 圣光​冲击
+简体中文: 圣光冲击
 
 
 ----
@@ -28,7 +28,7 @@ English: Annihilation
 
 English: Rise
 
-简体中文: 起​死​回魂
+简体中文: 起死回魂
 
 
 ----
@@ -52,7 +52,7 @@ English: Wrath
 
 English: Pulse
 
-简体中文: 脉​冲
+简体中文: 脉冲
 
 
 ----
@@ -60,7 +60,7 @@ English: Pulse
 
 English: Slam
 
-简体中文: 撼​天动​地
+简体中文: 撼天动地
 
 
 ----
@@ -68,7 +68,7 @@ English: Slam
 
 English: Toss
 
-简体中文: 我​丢
+简体中文: 我丢
 
 
 ----
@@ -76,7 +76,7 @@ English: Toss
 
 English: Gasp
 
-简体中文: 猛​吸气
+简体中文: 猛吸气
 
 
 ----
@@ -100,7 +100,7 @@ English: Tantrum
 
 English: Call
 
-简体中文: 叫​身体
+简体中文: 叫身体
 
 
 ----
@@ -108,7 +108,7 @@ English: Call
 
 English: Spit
 
-简体中文: 我​啐
+简体中文: 我啐
 
 
 ----
@@ -116,7 +116,7 @@ English: Spit
 
 English: Belly Pound
 
-简体中文: 捶​肚子
+简体中文: 捶肚子
 
 
 ----
@@ -132,7 +132,7 @@ English: Digest
 
 English: Head Charge
 
-简体中文: 头槌​突击
+简体中文: 头槌突击
 
 
 ----
@@ -196,7 +196,7 @@ English: Firestorm
 
 English: Fire Breath
 
-简体中文: 火焰​吐息
+简体中文: 火焰吐息
 
 
 ----
@@ -204,7 +204,7 @@ English: Fire Breath
 
 English: Volcano Stomp
 
-简体中文: 火山​重踏
+简体中文: 火山重踏
 
 
 ----
@@ -212,7 +212,7 @@ English: Volcano Stomp
 
 English: Spin Dash
 
-简体中文: 龙​车
+简体中文: 龙车
 
 
 ----
@@ -220,7 +220,7 @@ English: Spin Dash
 
 English: Meteornado
 
-简体中文: 陨石龙​卷
+简体中文: 陨石龙卷
 
 
 ----
@@ -236,7 +236,7 @@ English: Turtle
 
 English: Magnet Pull
 
-简体中文: 磁力​牵​引
+简体中文: 磁力牵引
 
 
 ----
@@ -252,7 +252,7 @@ English: Meteor Bombardment
 
 English: Hsulf
 
-简体中文: 水​冲
+简体中文: 水冲
 
 
 ----
@@ -260,7 +260,7 @@ English: Hsulf
 
 English: Tsalb Dnim Agem
 
-简体中文: 爆震​灵心级​超
+简体中文: 爆震灵心级超
 
 
 ----
@@ -308,7 +308,7 @@ English: Auseinanderreißen
 
 English: Roulette.
 
-简体中文: 轮​盘赌。
+简体中文: 轮盘赌。
 
 
 ----
@@ -348,7 +348,7 @@ English: Vomit Rain
 
 English: Spawn Bomb
 
-简体中文: 投放​炸弹
+简体中文: 投放炸弹
 
 
 ----
@@ -356,7 +356,7 @@ English: Spawn Bomb
 
 English: Spawn Rat
 
-简体中文: 生​老鼠
+简体中文: 生老鼠
 
 
 ----
@@ -364,7 +364,7 @@ English: Spawn Rat
 
 English: Cut
 
-简体中文: 来​一​刀
+简体中文: 来一刀
 
 
 ----
@@ -380,7 +380,7 @@ English: Heal
 
 English: Trample Dash
 
-简体中文: 横​冲直​撞
+简体中文: 横冲直撞
 
 
 ----
@@ -388,7 +388,7 @@ English: Trample Dash
 
 English: Rage Up
 
-简体中文: 怒气​提升
+简体中文: 怒气提升
 
 
 ----
@@ -404,7 +404,7 @@ English: Dust Dash
 
 English: Spell Shield
 
-简体中文: 法术​护盾
+简体中文: 法术护盾
 
 
 ----
@@ -412,7 +412,7 @@ English: Spell Shield
 
 English: Flamethrower
 
-简体中文: 火焰​喷射器
+简体中文: 火焰喷射器
 
 
 ----
@@ -420,7 +420,7 @@ English: Flamethrower
 
 English: Wiz Blizz
 
-简体中文: 巫师​暴雪
+简体中文: 巫师暴雪
 
 
 ----
@@ -428,7 +428,7 @@ English: Wiz Blizz
 
 English: xXx_Thunder_xXx
 
-简体中文: xXx_​打雷​_xXx
+简体中文: xXx_打雷_xXx
 
 
 ----
@@ -444,7 +444,7 @@ English: Swipe
 
 English: Bite
 
-简体中文: 我​咬
+简体中文: 我咬
 
 
 ----
@@ -452,7 +452,7 @@ English: Bite
 
 English: Geminado
 
-简体中文: 双生​龙​卷
+简体中文: 双生龙卷
 
 
 ----
@@ -460,14 +460,14 @@ English: Geminado
 
 English: Melee Attack
 
-简体中文: 近​身​攻击
+简体中文: 近身攻击
 
 
 `EABILITY_SUICIDEMELEE_DESC`
 
 English: A melee attack that also damages yourself.
 
-简体中文: 近​身​攻击，​也​会​对​自己​造成​伤害。
+简体中文: 近身攻击，也会对自己造成伤害。
 
 
 ----
@@ -491,7 +491,7 @@ English: Spawn Maggots
 
 English: Spawn Flea
 
-简体中文: 生​跳​蚤
+简体中文: 生跳蚤
 
 
 ----
@@ -499,7 +499,7 @@ English: Spawn Flea
 
 English: Rat Leap
 
-简体中文: 老鼠​跳
+简体中文: 老鼠跳
 
 
 ----
@@ -515,7 +515,7 @@ English: Cat Call
 
 English: Mutate
 
-简体中文: 突​变
+简体中文: 突变
 
 
 ----
@@ -531,7 +531,7 @@ English: Tumor Prison
 
 English: Rally, Maggots!
 
-简体中文: 蛆儿们，​集合！
+简体中文: 蛆儿们，集合！
 
 
 ----
@@ -547,7 +547,7 @@ English: Zap
 
 English: Fat Leap
 
-简体中文: 肥​跳
+简体中文: 肥跳
 
 
 ----
@@ -555,7 +555,7 @@ English: Fat Leap
 
 English: X Lightning
 
-简体中文: X​形闪​电
+简体中文: X形闪电
 
 
 ----
@@ -571,7 +571,7 @@ English: Slide
 
 English: MC Flamethrower
 
-简体中文: 法喵火焰​喷射
+简体中文: 法喵火焰喷射
 
 
 ----
@@ -579,7 +579,7 @@ English: MC Flamethrower
 
 English: MC Blizz
 
-简体中文: 法喵​暴雪
+简体中文: 法喵暴雪
 
 
 ----
@@ -595,7 +595,7 @@ English: MC Thunder
 
 English: 0 : Fizzle
 
-简体中文: 0：​失效
+简体中文: 0：失效
 
 
 ----
@@ -603,7 +603,7 @@ English: 0 : Fizzle
 
 English: 1 : Confusion
 
-简体中文: 1：​混乱
+简体中文: 1：混乱
 
 
 ----
@@ -611,7 +611,7 @@ English: 1 : Confusion
 
 English: 2 : Poop
 
-简体中文: 2：​便便
+简体中文: 2：便便
 
 
 ----
@@ -619,7 +619,7 @@ English: 2 : Poop
 
 English: 2 : Leech
 
-简体中文: 2：​水蛭
+简体中文: 2：水蛭
 
 
 ----
@@ -627,7 +627,7 @@ English: 2 : Leech
 
 English: 3 : Laser
 
-简体中文: 3：​激光
+简体中文: 3：激光
 
 
 ----
@@ -635,7 +635,7 @@ English: 3 : Laser
 
 English: 4 : Knives
 
-简体中文: 4：​飞刀
+简体中文: 4：飞刀
 
 
 ----
@@ -643,7 +643,7 @@ English: 4 : Knives
 
 English: 4 : Quake
 
-简体中文: 4：​地震
+简体中文: 4：地震
 
 
 ----
@@ -651,7 +651,7 @@ English: 4 : Quake
 
 English: 5 : Storm
 
-简体中文: 5：​风暴
+简体中文: 5：风暴
 
 
 ----
@@ -659,7 +659,7 @@ English: 5 : Storm
 
 English: 6 : Wrath
 
-简体中文: 6：​盛怒
+简体中文: 6：盛怒
 
 
 ----
@@ -667,7 +667,7 @@ English: 6 : Wrath
 
 English: Roll!
 
-简体中文: 我​掷！
+简体中文: 我掷！
 
 
 ----
@@ -691,7 +691,7 @@ English: Poison Knife
 
 English: Heal Bomb
 
-简体中文: 治疗​炸弹
+简体中文: 治疗炸弹
 
 
 ----
@@ -699,7 +699,7 @@ English: Heal Bomb
 
 English: Mass Heal
 
-简体中文: 群体​治疗
+简体中文: 群体治疗
 
 
 ----
@@ -715,7 +715,7 @@ English: Chain Dash
 
 English: Shadow Dagger
 
-简体中文: 暗影匕​首
+简体中文: 暗影匕首
 
 
 ----
@@ -723,7 +723,7 @@ English: Shadow Dagger
 
 English: Glare
 
-简体中文: 瞪​眼
+简体中文: 瞪眼
 
 
 ----
@@ -731,7 +731,7 @@ English: Glare
 
 English: Blow
 
-简体中文: 我​吹
+简体中文: 我吹
 
 
 ----
@@ -739,7 +739,7 @@ English: Blow
 
 English: Healing Word
 
-简体中文: 治愈​真言
+简体中文: 治愈真言
 
 
 ----
@@ -779,7 +779,7 @@ English: Lick
 
 English: Spit Glass
 
-简体中文: 吐​玻璃
+简体中文: 吐玻璃
 
 
 ----
@@ -795,7 +795,7 @@ English: Siren Call
 
 English: Fury Swipes
 
-简体中文: 疯狂乱​抓
+简体中文: 疯狂乱抓
 
 
 ----
@@ -803,7 +803,7 @@ English: Fury Swipes
 
 English: Führer Swipes
 
-简体中文: 元​首乱​抓
+简体中文: 元首乱抓
 
 
 ----
@@ -811,7 +811,7 @@ English: Führer Swipes
 
 English: Chum Shot
 
-简体中文: 鱼杂​射击
+简体中文: 鱼杂射击
 
 
 ----
@@ -835,7 +835,7 @@ English: Scatter.
 
 English: Hide.
 
-简体中文: 藏​起来。
+简体中文: 藏起来。
 
 
 ----
@@ -843,7 +843,7 @@ English: Hide.
 
 English: Meat Tentacle
 
-简体中文: 肉​触手
+简体中文: 肉触手
 
 
 ----
@@ -867,7 +867,7 @@ English: Wiggle
 
 English: Meat Minion
 
-简体中文: 肉仆​从
+简体中文: 肉仆从
 
 
 ----
@@ -882,7 +882,7 @@ English: Explode
 
 English: he explode
 
-简体中文: 他​炸​了
+简体中文: 他炸了
 
 
 ----
@@ -890,7 +890,7 @@ English: he explode
 
 English: Spawn Dip
 
-简体中文: 产生​小​粪
+简体中文: 产生小粪
 
 
 ----
@@ -906,7 +906,7 @@ English: Leech Dash
 
 English: Bumble Jump
 
-简体中文: 栽​地​跳
+简体中文: 栽地跳
 
 
 ----
@@ -922,7 +922,7 @@ English: Feast
 
 English: Bone Spurt
 
-简体中文: 喷​骨头
+简体中文: 喷骨头
 
 
 ----
@@ -930,7 +930,7 @@ English: Bone Spurt
 
 English: Rock Song
 
-简体中文: 石​之​歌
+简体中文: 石之歌
 
 
 ----
@@ -938,7 +938,7 @@ English: Rock Song
 
 English: Chub Spin
 
-简体中文: 圆圆​转圈
+简体中文: 圆圆转圈
 
 
 ----
@@ -954,7 +954,7 @@ English: Nuke
 
 English: Nub Flub
 
-简体中文: 滚滚噗​通
+简体中文: 滚滚噗通
 
 
 ----
@@ -970,7 +970,7 @@ English: Flush
 
 English: Ten Tickles
 
-简体中文: 角​虫​手
+简体中文: 角虫手
 
 
 ----
@@ -978,14 +978,14 @@ English: Ten Tickles
 
 English: Bottoms Up
 
-简体中文: 喝​干
+简体中文: 喝干
 
 
 `EABILITY_BOTTOMSUP_DESC`
 
 English: Gain 5HP. Can only be used when standing in water.
 
-简体中文: 恢复​5点​生命。​只有​站​在​水里​才​能​使用。
+简体中文: 恢复5点生命。只有站在水里才能使用。
 
 
 ----
@@ -1000,7 +1000,7 @@ English: Lobbed Water Shot
 
 English: Lobbed Water attack.
 
-简体中文: 水系​抛射​攻击。
+简体中文: 水系抛射攻击。
 
 
 ----
@@ -1016,14 +1016,14 @@ English: Disguise
 
 English: Counterspell
 
-简体中文: 反制​法术
+简体中文: 反制法术
 
 
 `EABILITY_COUNTERSPELL_DESC`
 
 English: Counter the next spell an enemy casts.If counterspell isn't triggered by your next turn, absorb it to gain +2 Damage and +2 All Stats Up.
 
-简体中文: 反制​敌​方​下​一​次​施放​的​法术。如果​反制​法术​在​你​下​个​回合​之前​没有​触发，​那​就​吸收​这个​法术，​然后​伤害​+​2、​所有​属性​+​2。
+简体中文: 反制敌方下一次施放的法术。如果反制法术在你下个回合之前没有触发，那就吸收这个法术，然后伤害+2、所有属性+2。
 
 
 ----
@@ -1031,14 +1031,14 @@ English: Counter the next spell an enemy casts.If counterspell isn't triggered b
 
 English: Brain Missile
 
-简体中文: 大​脑导弹
+简体中文: 大脑导弹
 
 
 `EABILITY_BRAINMISSLE_DESC`
 
 English: Shoot an infinite-range projectile that can't miss.
 
-简体中文: 发射​1​发射程​无限​的​投射物，​不​会​落空。
+简体中文: 发射1发射程无限的投射物，不会落空。
 
 
 ----
@@ -1054,14 +1054,14 @@ English: Acid Shot
 
 English: Suck
 
-简体中文: 吸​了​吐
+简体中文: 吸了吐
 
 
 `EABILITY_SUCK_DESC`
 
 English: Inhale a unit, then spit it out.
 
-简体中文: 吸入​1​个​单位，​然后​吐​出来。
+简体中文: 吸入1个单位，然后吐出来。
 
 
 ----
@@ -1101,7 +1101,7 @@ English: Leave
 
 English: Return
 
-简体中文: 返​回
+简体中文: 返回
 
 
 ----
@@ -1109,7 +1109,7 @@ English: Return
 
 English: Spider Spawn
 
-简体中文: 蜘蛛​生产
+简体中文: 蜘蛛生产
 
 
 ----
@@ -1117,7 +1117,7 @@ English: Spider Spawn
 
 English: Web
 
-简体中文: 织​网
+简体中文: 织网
 
 
 ----
@@ -1125,7 +1125,7 @@ English: Web
 
 English: Spawn Spiderlings
 
-简体中文: 生​小​蜘蛛
+简体中文: 生小蜘蛛
 
 
 ----
@@ -1133,7 +1133,7 @@ English: Spawn Spiderlings
 
 English: Go Insane!
 
-简体中文: 发疯​吧！
+简体中文: 发疯吧！
 
 
 ----
@@ -1149,7 +1149,7 @@ English: Calm Down!
 
 English: Butt Web
 
-简体中文: 屁​股撒​网
+简体中文: 屁股撒网
 
 
 ----
@@ -1173,7 +1173,7 @@ English: Fart
 
 English: Spawn Wisp
 
-简体中文: 产生​鬼​火
+简体中文: 产生鬼火
 
 
 ----
@@ -1205,7 +1205,7 @@ English: Zealot
 
 English: Bone Shot
 
-简体中文: 扔​骨头
+简体中文: 扔骨头
 
 
 ----
@@ -1213,7 +1213,7 @@ English: Bone Shot
 
 English: Sand Rush
 
-简体中文: 沙​地​冲刺
+简体中文: 沙地冲刺
 
 
 ----
@@ -1221,7 +1221,7 @@ English: Sand Rush
 
 English: Eat
 
-简体中文: 我​吃
+简体中文: 我吃
 
 
 ----
@@ -1229,7 +1229,7 @@ English: Eat
 
 English: Poison Attack
 
-简体中文: 毒性​攻击
+简体中文: 毒性攻击
 
 
 ----
@@ -1237,7 +1237,7 @@ English: Poison Attack
 
 English: Sting
 
-简体中文: 我​蛰
+简体中文: 我蛰
 
 
 ----
@@ -1309,7 +1309,7 @@ English: Radiate
 
 English: Crackle
 
-简体中文: 噼​里​啪啦
+简体中文: 噼里啪啦
 
 
 ----
@@ -1325,7 +1325,7 @@ English: Bless
 
 English: Feel Good Drugs
 
-简体中文: 爽​药
+简体中文: 爽药
 
 
 ----
@@ -1333,7 +1333,7 @@ English: Feel Good Drugs
 
 English: Feel Bad Drugs
 
-简体中文: 萎​药
+简体中文: 萎药
 
 
 ----
@@ -1341,7 +1341,7 @@ English: Feel Bad Drugs
 
 English: Recharge
 
-简体中文: 充​电
+简体中文: 充电
 
 
 ----
@@ -1349,7 +1349,7 @@ English: Recharge
 
 English: Killdoze
 
-简体中文: 推土​杀
+简体中文: 推土杀
 
 
 ----
@@ -1365,7 +1365,7 @@ English: Gunk Ball
 
 English: Telekinesis
 
-简体中文: 意念​移物
+简体中文: 意念移物
 
 
 ----
@@ -1373,7 +1373,7 @@ English: Telekinesis
 
 English: Mind Control
 
-简体中文: 心灵​控制
+简体中文: 心灵控制
 
 
 ----
@@ -1381,7 +1381,7 @@ English: Mind Control
 
 English: Magic Missile
 
-简体中文: 魔法​飞弹
+简体中文: 魔法飞弹
 
 
 ----
@@ -1389,7 +1389,7 @@ English: Magic Missile
 
 English: Mind Blast
 
-简体中文: 心​灵震​爆
+简体中文: 心灵震爆
 
 
 ----
@@ -1397,7 +1397,7 @@ English: Mind Blast
 
 English: Mega Mind Blast
 
-简体中文: 超级​心灵震​爆
+简体中文: 超级心灵震爆
 
 
 ----
@@ -1413,7 +1413,7 @@ English: Sprout
 
 English: Quake Jump
 
-简体中文: 震​地​跳跃
+简体中文: 震地跳跃
 
 
 ----
@@ -1421,7 +1421,7 @@ English: Quake Jump
 
 English: Healing Gas
 
-简体中文: 治疗​气体
+简体中文: 治疗气体
 
 
 ----
@@ -1429,7 +1429,7 @@ English: Healing Gas
 
 English: Thorn Up
 
-简体中文: 尖刺​提升
+简体中文: 尖刺提升
 
 
 ----
@@ -1445,7 +1445,7 @@ English: Shot
 
 English: Consume!
 
-简体中文: 吞​下！
+简体中文: 吞下！
 
 
 ----
@@ -1469,7 +1469,7 @@ English: Crater Howl!
 
 English: Rampage!
 
-简体中文: 暴​走！
+简体中文: 暴走！
 
 
 ----
@@ -1485,7 +1485,7 @@ English: Fury
 
 English: Hot Poke
 
-简体中文: 火烙​叉子
+简体中文: 火烙叉子
 
 
 ----
@@ -1501,7 +1501,7 @@ English: Tumor Throw
 
 English: Whisper
 
-简体中文: 低​语
+简体中文: 低语
 
 
 ----
@@ -1509,7 +1509,7 @@ English: Whisper
 
 English: Twisting Flames
 
-简体中文: 扭曲​火焰
+简体中文: 扭曲火焰
 
 
 ----
@@ -1549,7 +1549,7 @@ English: Detect
 
 English: Shields Up
 
-简体中文: 护盾​启动
+简体中文: 护盾启动
 
 
 ----
@@ -1565,7 +1565,7 @@ English: Annihilaser
 
 English: M-Dash
 
-简体中文: M-​突进
+简体中文: M-突进
 
 
 ----
@@ -1573,7 +1573,7 @@ English: M-Dash
 
 English: Beam In
 
-简体中文: 光束​传送
+简体中文: 光束传送
 
 
 ----
@@ -1581,7 +1581,7 @@ English: Beam In
 
 English: M-Shield
 
-简体中文: M-​护​盾
+简体中文: M-护盾
 
 
 ----
@@ -1589,7 +1589,7 @@ English: M-Shield
 
 English: Prime Blast
 
-简体中文: 元​初爆炸
+简体中文: 元初爆炸
 
 
 ----
@@ -1613,7 +1613,7 @@ English: Charm
 
 English: Cerberub Flub
 
-简体中文: 地​狱​小​笨狗噗​通
+简体中文: 地狱小笨狗噗通
 
 
 ----
@@ -1661,7 +1661,7 @@ English: War
 
 English: Lucifer
 
-简体中文: 路​西法
+简体中文: 路西法
 
 
 ----
@@ -1669,7 +1669,7 @@ English: Lucifer
 
 English: Pentagram
 
-简体中文: 五​芒星
+简体中文: 五芒星
 
 
 ----
@@ -1685,7 +1685,7 @@ English: Imbue
 
 English: Shards of Ice
 
-简体中文: 寒冰​碎片
+简体中文: 寒冰碎片
 
 
 ----
@@ -1701,7 +1701,7 @@ English: Snow
 
 English: Lightning Dash
 
-简体中文: 闪​电突​进
+简体中文: 闪电突进
 
 
 ----
@@ -1709,7 +1709,7 @@ English: Lightning Dash
 
 English: Lightning Storm
 
-简体中文: 闪​电风​暴
+简体中文: 闪电风暴
 
 
 ----
@@ -1733,7 +1733,7 @@ English: :O
 
 English: Call for Help
 
-简体中文: 呼叫​支援
+简体中文: 呼叫支援
 
 
 ----
@@ -1757,7 +1757,7 @@ English: Pounce
 
 English: Gruk Oog Mooga
 
-简体中文: 格​鲁呜​戈​穆嘎
+简体中文: 格鲁呜戈穆嘎
 
 
 ----
@@ -1765,7 +1765,7 @@ English: Gruk Oog Mooga
 
 English: Atook Thag Kat
 
-简体中文: 棒辣​只​喵
+简体中文: 棒辣只喵
 
 
 ----
@@ -1773,7 +1773,7 @@ English: Atook Thag Kat
 
 English: Raoog Fooba
 
-简体中文: 啦呜呼​吧
+简体中文: 啦呜呼吧
 
 
 ----
@@ -1797,7 +1797,7 @@ English: Stampede
 
 English: Push
 
-简体中文: 我​推
+简体中文: 我推
 
 
 ----
@@ -1805,7 +1805,7 @@ English: Push
 
 English: Rock Toss
 
-简体中文: 丢​石头
+简体中文: 丢石头
 
 
 ----
@@ -1821,7 +1821,7 @@ English: Booga!
 
 English: Blizzard
 
-简体中文: 暴​风雪
+简体中文: 暴风雪
 
 
 ----
@@ -1837,7 +1837,7 @@ English: Frost Breath
 
 English: Peck
 
-简体中文: 我​啄
+简体中文: 我啄
 
 
 ----
@@ -1853,7 +1853,7 @@ English: Befehl
 
 English: Lasagnefloppen
 
-简体中文: 拉扎​涅弗洛彭
+简体中文: 拉扎涅弗洛彭
 
 
 ----
@@ -1869,7 +1869,7 @@ English: Ausführen
 
 English: Bewegen
 
-简体中文: 伯韦​根
+简体中文: 伯韦根
 
 
 ----
@@ -1901,7 +1901,7 @@ English: Loogie
 
 English: Possess
 
-简体中文: 上​身
+简体中文: 上身
 
 
 ----
@@ -1909,7 +1909,7 @@ English: Possess
 
 English: Reanimate
 
-简体中文: 复​苏
+简体中文: 复苏
 
 
 ----
@@ -1933,7 +1933,7 @@ English: Disable
 
 English: Stop Hitting Yourself
 
-简体中文: 别打​自己
+简体中文: 别打自己
 
 
 ----
@@ -1949,7 +1949,7 @@ English: Protect
 
 English: Crash
 
-简体中文: 撞​地
+简体中文: 撞地
 
 
 ----
@@ -1973,7 +1973,7 @@ English: Revive
 
 English: Allure
 
-简体中文: 诱​引
+简体中文: 诱引
 
 
 ----
@@ -2013,7 +2013,7 @@ English: Defecate
 
 English: Leap
 
-简体中文: 大​跳
+简体中文: 大跳
 
 
 ----
@@ -2021,7 +2021,7 @@ English: Leap
 
 English: Lightning Burst
 
-简体中文: 电闪​雷鸣
+简体中文: 电闪雷鸣
 
 
 ----
@@ -2029,4 +2029,4 @@ English: Lightning Burst
 
 English: Bramble Shot
 
-简体中文: 灌木​射击
+简体中文: 灌木射击

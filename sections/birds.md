@@ -11,7 +11,7 @@ English: Bird
 
 English: Whoever kills this gets All Stats Up and finds a bonus item!
 
-简体中文: 谁​击杀​它，​谁​就​能​所有​属性​提升，​然后​捡到​1件​奖励​物品！
+简体中文: 谁击杀它，谁就能所有属性提升，然后捡到1件奖励物品！
 
 
 ----
@@ -27,7 +27,7 @@ English: Little Bird
 
 English: Medium Bird
 
-简体中文: 中​鸟
+简体中文: 中鸟
 
 
 ----
@@ -67,7 +67,7 @@ English: Hummingbird
 
 English: Cherub
 
-简体中文: 小​智​天​使
+简体中文: 小智天使
 
 
 ----
@@ -75,7 +75,7 @@ English: Cherub
 
 English: Whoever kills this gets All Stats Up!
 
-简体中文: 谁​击杀​这个​单位，​谁​的​所有​属性​就​会​提升！
+简体中文: 谁击杀这个单位，谁的所有属性就会提升！
 
 
 ----
@@ -107,7 +107,7 @@ English: Raven
 
 English: Mutant
 
-简体中文: 突​变鸟
+简体中文: 突变鸟
 
 
 ----
@@ -131,7 +131,7 @@ English: Turkey
 
 English: Eagle
 
-简体中文: 白头​雕
+简体中文: 白头雕
 
 
 ----
@@ -139,4 +139,4 @@ English: Eagle
 
 English: Harpy
 
-简体中文: 鹰​身女​妖
+简体中文: 鹰身女妖

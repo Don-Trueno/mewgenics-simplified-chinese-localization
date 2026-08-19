@@ -4,14 +4,14 @@
 
 English: Attractive Hair Clip
 
-简体中文: 迷人​的​发夹
+简体中文: 迷人的发夹
 
 
 `ARMOR_ATTRACTIVEHAIRCLIP_DESC`
 
 English: After you're downed, the next time an allied cat takes a turn, they take an extra turn.
 
-简体中文: 你​倒地​之后，​下​一​次​有​友方​的​猫​行动​时，​它​会​获得​1​个额​外​回合。
+简体中文: 你倒地之后，下一次有友方的猫行动时，它会获得1个额外回合。
 
 
 ----
@@ -19,14 +19,14 @@ English: After you're downed, the next time an allied cat takes a turn, they tak
 
 English: Bandage
 
-简体中文: 绷​带
+简体中文: 绷带
 
 
 `ARMOR_BANDAGE_DESC`
 
 English: +2 Health Regen.
 
-简体中文: 生命​自然​恢复​+​2。
+简体中文: 生命自然恢复+2。
 
 
 ----
@@ -34,14 +34,14 @@ English: +2 Health Regen.
 
 English: Bandages
 
-简体中文: 创​可​贴
+简体中文: 创可贴
 
 
 `ARMOR_BANDAGES_DESC`
 
 English: Heals heal you for twice as much.
 
-简体中文: 你​获得​的​治疗​效果​翻​倍。
+简体中文: 你获得的治疗效果翻倍。
 
 
 ----
@@ -49,14 +49,14 @@ English: Heals heal you for twice as much.
 
 English: Bandit Mask
 
-简体中文: 强​盗面​具
+简体中文: 强盗面具
 
 
 `ARMOR_BANDITMASK_DESC`
 
 English: Your basic attack spawns 1 coin when it deals damage.
 
-简体中文: 你​的​普通​攻击​造成​伤害​时，​生成​1​块钱。
+简体中文: 你的普通攻击造成伤害时，生成1块钱。
 
 
 ----
@@ -64,14 +64,14 @@ English: Your basic attack spawns 1 coin when it deals damage.
 
 English: Barbed Scrap
 
-简体中文: 倒刺​边​角料
+简体中文: 倒刺边角料
 
 
 `ARMOR_BARBEDSCRAP_DESC`
 
 English: +1 Thorns, +1 Damage.
 
-简体中文: 【尖刺】​+​1，​伤害​+​1。
+简体中文: 【尖刺】+1，伤害+1。
 
 
 ----
@@ -79,14 +79,14 @@ English: +1 Thorns, +1 Damage.
 
 English: Bear Trap Mask
 
-简体中文: 捕兽​夹面​罩
+简体中文: 捕兽夹面罩
 
 
 `ARMOR_BEARTRAPMASK_DESC`
 
 English: +1 Bleed Thorns.
 
-简体中文: 【出血尖刺】​+​1。
+简体中文: 【出血尖刺】+1。
 
 
 ----
@@ -94,14 +94,14 @@ English: +1 Bleed Thorns.
 
 English: Black Belt
 
-简体中文: 黑​带
+简体中文: 黑带
 
 
 `ARMOR_BLACKBELT_DESC`
 
 English: 25% chance to block attacks and counter attack.
 
-简体中文: 有​25%​的​几率​格挡​攻击​并​反击。
+简体中文: 有25%的几率格挡攻击并反击。
 
 
 ----
@@ -116,7 +116,7 @@ English: Blessed Ashes
 
 English: Gain +3 [img:shield] once per battle when your HP is 3 or less.
 
-简体中文: 你​的​生命​不​大于​3时，​[img:shield]+​3，​每场​战斗​一​次。
+简体中文: 你的生命不大于3时，[img:shield]+3，每场战斗一次。
 
 
 ----
@@ -124,14 +124,14 @@ English: Gain +3 [img:shield] once per battle when your HP is 3 or less.
 
 English: Bozo
 
-简体中文: 小丑​鼻子
+简体中文: 小丑鼻子
 
 
 `ARMOR_BOZO_DESC`
 
 English: Your basic attack has a +15% chance to inflict Fear.
 
-简体中文: 你​普通​攻击施​加【害​怕】​的​几率​+15%​。
+简体中文: 你普通攻击施加【害怕】的几率+15%。
 
 
 ----
@@ -139,14 +139,14 @@ English: Your basic attack has a +15% chance to inflict Fear.
 
 English: Brown Belt
 
-简体中文: 棕​带
+简体中文: 棕带
 
 
 `ARMOR_BROWNBELT_DESC`
 
 English: +1 Damage.If you end your turn with unused basic attacks, gain that many Backflips.
 
-简体中文: 伤害​+​1。你​的​回合​结束​时，​如果​普通​攻击​次​数​没有​用​完，​那么​获得​“​后​空翻​”​，​次数​等于​没​用​完​的​普通​攻击​次​数。
+简体中文: 伤害+1。你的回合结束时，如果普通攻击次数没有用完，那么获得“后空翻”，次数等于没用完的普通攻击次数。
 
 
 ----
@@ -154,14 +154,14 @@ English: +1 Damage.If you end your turn with unused basic attacks, gain that man
 
 English: Champion's Mask
 
-简体中文: 勇士面​具
+简体中文: 勇士面具
 
 
 `ARMOR_CHAMPIONSMASK_DESC`
 
 English: Gain +1 [img:{str_aux}] until the end of the battle each time you kill a unit.
 
-简体中文: 你​每​次​击杀​单位​时，​[img:{str_aux}]+​1，​持续​到​战斗​结束。
+简体中文: 你每次击杀单位时，[img:{str_aux}]+1，持续到战斗结束。
 
 
 ----
@@ -169,14 +169,14 @@ English: Gain +1 [img:{str_aux}] until the end of the battle each time you kill 
 
 English: Conjoined Ameoba
 
-简体中文: 连体​变形​虫
+简体中文: 连体变形虫
 
 
 `ARMOR_CONJOINEDAMEOBA_DESC`
 
 English: Brace 2. +2 Health Regen. Units that contact you are knocked back 2 tiles.20% chance to spawn a Charmed Ameoba at the end of the turn.
 
-简体中文: 2层【招​架】，​生命​自然​恢复​+​2。​单位​接触​你​时会​被​击退​2格。回合​结束​时，​有​20%​的​几率​生​成​1​个​【洗​脑】​的​变形​虫。
+简体中文: 2层【招架】，生命自然恢复+2。单位接触你时会被击退2格。回合结束时，有20%的几率生成1个【洗脑】的变形虫。
 
 
 ----
@@ -184,14 +184,14 @@ English: Brace 2. +2 Health Regen. Units that contact you are knocked back 2 til
 
 English: Cool Rocks
 
-简体中文: 酷炫​石头
+简体中文: 酷炫石头
 
 
 `ARMOR_COOLROCKS_DESC`
 
 English: Your basic attack has +1 Knockback.When you are downed, gain coins.
 
-简体中文: 你​普通​攻击​的​击退​+​1。你​倒地​时，​获得​钱。
+简体中文: 你普通攻击的击退+1。你倒地时，获得钱。
 
 
 ----
@@ -206,7 +206,7 @@ English: Debris
 
 English: +1 Brace.
 
-简体中文: 【招架】​+​1。
+简体中文: 【招架】+1。
 
 
 ----
@@ -214,14 +214,14 @@ English: +1 Brace.
 
 English: Doodie Mask
 
-简体中文: 㞎​㞎面​具
+简体中文: 㞎㞎面具
 
 
 `ARMOR_DOODIEMASK_DESC`
 
 English: Spawn a Charmed Fly at the end of your turn.
 
-简体中文: 你​的​回合​结束​时，​生成​1​个​【洗​脑】​的​苍蝇。
+简体中文: 你的回合结束时，生成1个【洗脑】的苍蝇。
 
 
 ----
@@ -229,14 +229,14 @@ English: Spawn a Charmed Fly at the end of your turn.
 
 English: Ethereal Eyes
 
-简体中文: 羔羊​的​眼
+简体中文: 羔羊的眼
 
 
 `ARMOR_ETHEREALEYES_DESC`
 
 English: +15% Dodge Chance.Gain +5% Dodge Chance each time you take damage.
 
-简体中文: 闪​避​几率​+15%​。你​每​次​受到​伤害​时，​闪避​几率​+5%​。
+简体中文: 闪避几率+15%。你每次受到伤害时，闪避几率+5%。
 
 
 ----
@@ -244,14 +244,14 @@ English: +15% Dodge Chance.Gain +5% Dodge Chance each time you take damage.
 
 English: Eye Of God
 
-简体中文: 上帝​之​眼
+简体中文: 上帝之眼
 
 
 `ARMOR_EYEOFGOD_DESC`
 
 English: +10 range. Your ranged attacks can't miss.
 
-简体中文: 范围​+​10。你​的​远程​攻击​不​会​落空。
+简体中文: 范围+10。你的远程攻击不会落空。
 
 
 ----
@@ -259,14 +259,14 @@ English: +10 range. Your ranged attacks can't miss.
 
 English: Eye of Ra
 
-简体中文: 拉之​眼
+简体中文: 拉之眼
 
 
 `ARMOR_EYEOFRA_DESC`
 
 English: Your basic attack inflicts Burn 1 and Blind 1.Inflict Burn 1 and Blind 1 on units that contact or attack you.
 
-简体中文: 你​的​普通​攻击施​加1层【灼​烧】​和​1层​【瞎​眼】。单位​接触​或​攻击​你​时，​会​获得​1层【灼​烧】​和​1层​【瞎​眼】。
+简体中文: 你的普通攻击施加1层【灼烧】和1层【瞎眼】。单位接触或攻击你时，会获得1层【灼烧】和1层【瞎眼】。
 
 
 ----
@@ -274,7 +274,7 @@ English: Your basic attack inflicts Burn 1 and Blind 1.Inflict Burn 1 and Blind 
 
 English: Face Covering
 
-简体中文: 口​罩
+简体中文: 口罩
 
 
 ----
@@ -282,14 +282,14 @@ English: Face Covering
 
 English: Feathered Mask
 
-简体中文: 羽​毛面​具
+简体中文: 羽毛面具
 
 
 `ARMOR_FEATHEREDMASK_DESC`
 
 English: +10% Dodge Chance.
 
-简体中文: 闪​避​几率​+10%​。
+简体中文: 闪避几率+10%。
 
 
 ----
@@ -304,7 +304,7 @@ English: Flesh Kid
 
 English: You can't get injuries.When you're downed, revive at the end of the round.Your movement action is Jump.
 
-简体中文: 你​不​会​落下​伤残。你​倒地​之后，​会​在​一​轮​结束​时复活。你​的​移动​行动​是​“​跳跃​”​。
+简体中文: 你不会落下伤残。你倒地之后，会在一轮结束时复活。你的移动行动是“跳跃”。
 
 
 ----
@@ -319,7 +319,7 @@ English: Flower
 
 English: Spawn flowers under you when you end your turn.+1 Health Regen.
 
-简体中文: 你​的​回合​结束​时，​脚下​会​出现​花。生命​自然​恢复​+​1。
+简体中文: 你的回合结束时，脚下会出现花。生命自然恢复+1。
 
 
 ----
@@ -327,14 +327,14 @@ English: Spawn flowers under you when you end your turn.+1 Health Regen.
 
 English: Gemstone Bones
 
-简体中文: 宝石​骨头
+简体中文: 宝石骨头
 
 
 `ARMOR_GEMSTONEBONES_DESC`
 
 English: +1 Kinetic Spikes. When you take damage, gain +1 [img:str]. When you are downed, emit 6 Sparkles.
 
-简体中文: 【动​能​尖刺​】​+​1。​你​受到​伤害​时，​[img:str]+​1。​你​倒地​时，​放出​6道​【闪​光】。
+简体中文: 【动能尖刺】+1。你受到伤害时，[img:str]+1。你倒地时，放出6道【闪光】。
 
 
 ----
@@ -350,14 +350,14 @@ English: Glasses
 
 English: Glyph of Protection
 
-简体中文: 防护​符文
+简体中文: 防护符文
 
 
 `ARMOR_GLYPHOFPROTECTION_DESC`
 
 English: Gain +1 [img:shield] each time you cast a spell.
 
-简体中文: 你​每​次​施放​法术​时，​[img:shield]+​1。
+简体中文: 你每次施放法术时，[img:shield]+1。
 
 
 ----
@@ -365,14 +365,14 @@ English: Gain +1 [img:shield] each time you cast a spell.
 
 English: Hitler's Mustache
 
-简体中文: 希​特勒​的​小胡子
+简体中文: 希特勒的小胡子
 
 
 `ARMOR_HITLERSMUSTACHE_DESC`
 
 English: Permanent Madness.Take 2 extra turns at the start of each round.
 
-简体中文: 永久​【癫​狂】。每​轮​开始​时，​额​外​行动​2​个​回合。
+简体中文: 永久【癫狂】。每轮开始时，额外行动2个回合。
 
 
 ----
@@ -380,14 +380,14 @@ English: Permanent Madness.Take 2 extra turns at the start of each round.
 
 English: Hockey Mask
 
-简体中文: 曲棍​球面​罩
+简体中文: 曲棍球面罩
 
 
 `ARMOR_HOCKEYMASK_DESC`
 
 English: While downed, you have a 25% chance to revive with 1 HP at the end of the round.
 
-简体中文: 你​倒​地​期间，​每​轮​结束​有​25%​的​几率​以​1点​生命​复活。
+简体中文: 你倒地期间，每轮结束有25%的几率以1点生命复活。
 
 
 ----
@@ -402,7 +402,7 @@ English: Holy Tears
 
 English: Allies gain 2 [img:divineshield] when you are downed.Your spells cost -1 mana.
 
-简体中文: 你​倒地​时，​友方​[img:divineshield]+​2。你​法术​的​魔能​耗费​-​1。
+简体中文: 你倒地时，友方[img:divineshield]+2。你法术的魔能耗费-1。
 
 
 ----
@@ -410,14 +410,14 @@ English: Allies gain 2 [img:divineshield] when you are downed.Your spells cost -
 
 English: Horse Blinders
 
-简体中文: 马头​眼罩
+简体中文: 马头眼罩
 
 
 `ARMOR_HORSEBLINDERS_DESC`
 
 English: Your abilities have 100% accuracy and +50% Crit Chance.You are unable to hit any unit that isn't in a straight line directly in front of you.
 
-简体中文: 你​技能​的​准度​是​100%​，​同时​暴击​几率​+50%​。你​只​能​命​中​正​前方​的​单位。
+简体中文: 你技能的准度是100%，同时暴击几率+50%。你只能命中正前方的单位。
 
 
 ----
@@ -425,14 +425,14 @@ English: Your abilities have 100% accuracy and +50% Crit Chance.You are unable t
 
 English: Infamous Mask
 
-简体中文: 耻辱​假面
+简体中文: 耻辱假面
 
 
 `ARMOR_INFAMOUSMASK_DESC`
 
 English: Block attacks from the front.
 
-简体中文: 可以​挡住​前方​的​攻击。
+简体中文: 可以挡住前方的攻击。
 
 
 ----
@@ -440,14 +440,14 @@ English: Block attacks from the front.
 
 English: Leather Hide Mask
 
-简体中文: 原​皮面​具
+简体中文: 原皮面具
 
 
 `ARMOR_LEATHERHIDEMASK_DESC`
 
 English: +1 Brace, +1 Health Regen, 5% chance to spawn a Charmed Flea each turn.
 
-简体中文: 【招架】​+​1，​生命​自然​恢复​+​1。​每​个​回合​有​5%​的​几率​生​成​1​个​【洗​脑】​的​跳蚤。
+简体中文: 【招架】+1，生命自然恢复+1。每个回合有5%的几率生成1个【洗脑】的跳蚤。
 
 
 ----
@@ -455,14 +455,14 @@ English: +1 Brace, +1 Health Regen, 5% chance to spawn a Charmed Flea each turn.
 
 English: Leech Brood
 
-简体中文: 一​窝​水蛭
+简体中文: 一窝水蛭
 
 
 `ARMOR_LEECHBROOD_DESC`
 
 English: Inflict Leech 1 to all enemies at the start of each battle.Start each battle at 50% health.
 
-简体中文: 每场​战斗​开始​时，​对​所有​敌人​施​加1层【水​蛭】。每场​战斗​以​50%​的​生命​开局。
+简体中文: 每场战斗开始时，对所有敌人施加1层【水蛭】。每场战斗以50%的生命开局。
 
 
 ----
@@ -477,7 +477,7 @@ English: Lil' Tumor
 
 English: At the end of each battle, gain -1 to three random stats, then gain a mutation.
 
-简体中文: 每场​战斗​结束​时，​随机​3​项​属性​分别​-​1，​然后​获得​1​项​突变。
+简体中文: 每场战斗结束时，随机3项属性分别-1，然后获得1项突变。
 
 
 ----
@@ -485,14 +485,14 @@ English: At the end of each battle, gain -1 to three random stats, then gain a m
 
 English: Miner Implant
 
-简体中文: 矿工​植入​体
+简体中文: 矿工植入体
 
 
 `ARMOR_MINERIMPLANT_DESC`
 
 English: +1 range, +1 reach.Poison Immunity.
 
-简体中文: 范围​+​1，​近身​距​离​+​1。你​免​疫【​中​毒】。
+简体中文: 范围+1，近身距离+1。你免疫【中毒】。
 
 
 ----
@@ -507,7 +507,7 @@ English: Miner's Beard
 
 English: When you take damage, spawn scrap.When you end turn, spawn a coin on a random tile.
 
-简体中文: 你​受到​伤害​时，​生成​边​角料。你​的​回合​结束​时，​随机​在​1个​方格生​成​1​块钱。
+简体中文: 你受到伤害时，生成边角料。你的回合结束时，随机在1个方格生成1块钱。
 
 
 ----
@@ -515,14 +515,14 @@ English: When you take damage, spawn scrap.When you end turn, spawn a coin on a 
 
 English: Monocle
 
-简体中文: 单片​眼镜
+简体中文: 单片眼镜
 
 
 `ARMOR_MONOCLE_DESC`
 
 English: Your physical attacks can't miss.
 
-简体中文: 你​的​物理​攻击​不​会​落空。
+简体中文: 你的物理攻击不会落空。
 
 
 ----
@@ -530,14 +530,14 @@ English: Your physical attacks can't miss.
 
 English: Mud Mask
 
-简体中文: 泥​巴面​具
+简体中文: 泥巴面具
 
 
 `ARMOR_MUDMASK_DESC`
 
 English: Fragile and Brittle while wet.
 
-简体中文: 潮湿​时，​既易损​又​易碎。
+简体中文: 潮湿时，既易损又易碎。
 
 
 ----
@@ -545,14 +545,14 @@ English: Fragile and Brittle while wet.
 
 English: Muertos Mask
 
-简体中文: 亡灵​节面​具
+简体中文: 亡灵节面具
 
 
 `ARMOR_MUERTOSMASK_DESC`
 
 English: +6 Corpse Health.
 
-简体中文: 尸体​耐久​+​6。
+简体中文: 尸体耐久+6。
 
 
 ----
@@ -560,7 +560,7 @@ English: +6 Corpse Health.
 
 English: Mustache
 
-简体中文: 小​胡子
+简体中文: 小胡子
 
 
 ----
@@ -568,7 +568,7 @@ English: Mustache
 
 English: Muzzle
 
-简体中文: 口​笼
+简体中文: 口笼
 
 
 ----
@@ -583,7 +583,7 @@ English: Mystical Blindfold
 
 English: Your physical attacks and abilities always miss.
 
-简体中文: 你​的​物理​攻击​和​物理​能力​一定​落空。
+简体中文: 你的物理攻击和物理能力一定落空。
 
 
 ----
@@ -591,14 +591,14 @@ English: Your physical attacks and abilities always miss.
 
 English: Ninja Bandana
 
-简体中文: 忍者​头巾
+简体中文: 忍者头巾
 
 
 `ARMOR_NINJABANDANA_DESC`
 
 English: You have a 10% chance to gain a bonus attack when you use your basic attack.
 
-简体中文: 你​使用​普通​攻击​时，​有​10%​的​几率​获得​1​次​奖励​攻击。
+简体中文: 你使用普通攻击时，有10%的几率获得1次奖励攻击。
 
 
 ----
@@ -613,7 +613,7 @@ English: Peace Symbol
 
 English: If you end your turn without dealing damage, gain +1 [img:divineshield].
 
-简体中文: 如果​你​在​自己​的​回合​没​造成​伤害，​那么​[img:divineshield]+​1。
+简体中文: 如果你在自己的回合没造成伤害，那么[img:divineshield]+1。
 
 
 ----
@@ -621,14 +621,14 @@ English: If you end your turn without dealing damage, gain +1 [img:divineshield]
 
 English: Phantom Mask
 
-简体中文: 幽​灵面​具
+简体中文: 幽灵面具
 
 
 `ARMOR_PHANTOMMASK_DESC`
 
 English: +10% chance to Block attacks.When you take damage, this becomes an invincible familiar.
 
-简体中文: 格​挡​几率​+10%​。你​受到​伤害​时，​这个​物品会​变成​无敌​的​跟班。
+简体中文: 格挡几率+10%。你受到伤害时，这个物品会变成无敌的跟班。
 
 
 ----
@@ -643,7 +643,7 @@ English: Pins and Needles
 
 English: +1 Thorns.Gain +1 Charge when you take damage.
 
-简体中文: 【尖刺】​+​1。你​受到​伤害​时，​【蓄​能​】​+​1。
+简体中文: 【尖刺】+1。你受到伤害时，【蓄能】+1。
 
 
 ----
@@ -651,14 +651,14 @@ English: +1 Thorns.Gain +1 Charge when you take damage.
 
 English: Rad Glasses
 
-简体中文: 带劲​眼镜
+简体中文: 带劲眼镜
 
 
 `ARMOR_RADGLASSES_DESC`
 
 English: Your explosions deal +1 damage and have +1 area.
 
-简体中文: 你​爆炸​的​伤害​+​1、​区域​+​1。
+简体中文: 你爆炸的伤害+1、区域+1。
 
 
 ----
@@ -666,14 +666,14 @@ English: Your explosions deal +1 damage and have +1 area.
 
 English: Recycled Ball Gag
 
-简体中文: 回收口​球
+简体中文: 回收口球
 
 
 `ARMOR_RECYCLEDGIMPMASK_DESC`
 
 English: Gain +2 Charge when you take damage.Find a common item when you are downed.
 
-简体中文: 你​受到​伤害​时，​【蓄​能​】​+​2。你​倒地​时，​获得​1件​普通​物品。
+简体中文: 你受到伤害时，【蓄能】+2。你倒地时，获得1件普通物品。
 
 
 ----
@@ -681,14 +681,14 @@ English: Gain +2 Charge when you take damage.Find a common item when you are dow
 
 English: Rhinestone Stickers
 
-简体中文: 水钻​贴纸
+简体中文: 水钻贴纸
 
 
 `ARMOR_RHINESTONESTICKERS_DESC`
 
 English: Emit 4 Sparkles at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​放出​4道​【闪​光】。
+简体中文: 每场战斗开始时，放出4道【闪光】。
 
 
 ----
@@ -696,14 +696,14 @@ English: Emit 4 Sparkles at the start of each battle.
 
 English: Rubber Band
 
-简体中文: 弹力​带
+简体中文: 弹力带
 
 
 `ARMOR_RUBBERBAND_DESC`
 
 English: +1 reach.
 
-简体中文: 近​身​距​离​+​1。
+简体中文: 近身距离+1。
 
 
 ----
@@ -718,7 +718,7 @@ English: Steven
 
 English: Your musical abilities are always double cast.
 
-简体中文: 你​的​音乐​能力​一定​二​次​施放。
+简体中文: 你的音乐能力一定二次施放。
 
 
 `ARMOR_STEVENMASK2_NAME`
@@ -732,7 +732,7 @@ English: Steven
 
 English: While you're downed, spawn a random charmed enemy familiar at the end of each round.
 
-简体中文: 你​倒​地​期间，​每​轮​结束​都​会​随机生​成​1​个​【洗​脑】​的​敌方​跟班。
+简体中文: 你倒地期间，每轮结束都会随机生成1个【洗脑】的敌方跟班。
 
 
 ----
@@ -740,14 +740,14 @@ English: While you're downed, spawn a random charmed enemy familiar at the end o
 
 English: Steven's Fart Face
 
-简体中文: 史​蒂文​的​屁股​（脸）​蛋
+简体中文: 史蒂文的屁股（脸）蛋
 
 
 `ARMOR_STEVENSFARTFACE_DESC`
 
 English: At the end of your turn, inflict Poison 1 on all units. Repeat for each turn you've taken this battle.
 
-简体中文: 你​的​回合​结束​时，​对​所有​单位​施加1​层【​中​毒】。​本场​战​斗​期间，​你​行动​过​几​回​合，​就​再​施​加几​次。
+简体中文: 你的回合结束时，对所有单位施加1层【中毒】。本场战斗期间，你行动过几回合，就再施加几次。
 
 
 ----
@@ -755,7 +755,7 @@ English: At the end of your turn, inflict Poison 1 on all units. Repeat for each
 
 English: Steven's Mustache
 
-简体中文: 史​蒂文​的​小胡子
+简体中文: 史蒂文的小胡子
 
 
 ----
@@ -763,14 +763,14 @@ English: Steven's Mustache
 
 English: Survivalist's Mask
 
-简体中文: 求生​蒙面
+简体中文: 求生蒙面
 
 
 `ARMOR_SURVIVALISTMASK_DESC`
 
 English: Bodies you destroy spawn food, catnip and a coin.
 
-简体中文: 你​摧毁​的​尸体​会​生成​食物、​猫薄荷​和​1​块钱。
+简体中文: 你摧毁的尸体会生成食物、猫薄荷和1块钱。
 
 
 ----
@@ -778,14 +778,14 @@ English: Bodies you destroy spawn food, catnip and a coin.
 
 English: Third Eye
 
-简体中文: 第三​只​眼
+简体中文: 第三只眼
 
 
 `ARMOR_THIRDEYE_DESC`
 
 English: +1 range.Your ranged attacks can't miss.
 
-简体中文: 范围​+​1。你​的​远程​攻击​不​会​落空。
+简体中文: 范围+1。你的远程攻击不会落空。
 
 
 ----
@@ -793,14 +793,14 @@ English: +1 range.Your ranged attacks can't miss.
 
 English: Tina's Best Friend
 
-简体中文: 泰娜​最​好​的​朋友
+简体中文: 泰娜最好的朋友
 
 
 `ARMOR_TINASFRIEND_DESC`
 
 English: Spawn a large Charmed Fly at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​生成​1​个​【洗​脑】​的​大苍蝇。
+简体中文: 每场战斗开始时，生成1个【洗脑】的大苍蝇。
 
 
 ----
@@ -808,14 +808,14 @@ English: Spawn a large Charmed Fly at the start of each battle.
 
 English: Vision Plugin
 
-简体中文: 视觉​插件
+简体中文: 视觉插件
 
 
 `ARMOR_VISIONPLUGIN_DESC`
 
 English: +1 range.
 
-简体中文: 范围​+​1。
+简体中文: 范围+1。
 
 
 ----
@@ -830,7 +830,7 @@ English: White Belt
 
 English: +1 Brace.
 
-简体中文: 【招架】​+​1。
+简体中文: 【招架】+1。
 
 
 ----
@@ -838,14 +838,14 @@ English: +1 Brace.
 
 English: Intruder
 
-简体中文: 侵体​喵蛛
+简体中文: 侵体喵蛛
 
 
 `ARMOR_INVADER_DESC`
 
 English: Is it your baby?
 
-简体中文: 这​是​你​的​孩子​吗？
+简体中文: 这是你的孩子吗？
 
 
 ----
@@ -853,11 +853,11 @@ English: Is it your baby?
 
 English: Child of the Glowing One
 
-简体中文: 发光者​之子
+简体中文: 发光者之子
 
 
 `ARMOR_CHILDOFTHEGLOWINGONE2_DESC`
 
 English: Gain +1 Damage and heal 1 HP every time you use your basic attack.
 
-简体中文: 你​每​次​使用​普通​攻击​时，​伤害​+​1，​同时​恢复​1点​生命。
+简体中文: 你每次使用普通攻击时，伤害+1，同时恢复1点生命。

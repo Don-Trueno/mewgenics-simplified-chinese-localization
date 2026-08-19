@@ -20,7 +20,7 @@ English: The End?
 
 English: Stat Up!
 
-简体中文: 属性​提升！
+简体中文: 属性提升！
 
 
 ----
@@ -52,7 +52,7 @@ English: BOX
 
 English: 30% miss chance.
 
-简体中文: 30%​的​落空​几率。
+简体中文: 30%的落空几率。
 
 
 ----
@@ -60,7 +60,7 @@ English: 30% miss chance.
 
 English: Limit Framerate
 
-简体中文: 帧率​上限
+简体中文: 帧率上限
 
 
 ----

@@ -4,14 +4,14 @@
 
 English: Dash Attack
 
-简体中文: 突进​攻击
+简体中文: 突进攻击
 
 
 `ABILITY_BASICDASHATTACKMOVE_DESC`
 
 English: Dash forward, then attack with knockback.
 
-简体中文: 向​前​突进，​然后​攻击，​带击退。
+简体中文: 向前突进，然后攻击，带击退。
 
 
 ----
@@ -19,14 +19,14 @@ English: Dash forward, then attack with knockback.
 
 English: Dash Attack
 
-简体中文: 突进​攻击
+简体中文: 突进攻击
 
 
 `ABILITY_BASICDASHATTACKMOVE_NOKNOCKBACK_DESC`
 
 English: Dash forward and attack
 
-简体中文: 向​前​突进，​然后​攻击
+简体中文: 向前突进，然后攻击
 
 
 ----
@@ -34,7 +34,7 @@ English: Dash forward and attack
 
 English: Mega Fart
 
-简体中文: 超级​屁
+简体中文: 超级屁
 
 
 ----

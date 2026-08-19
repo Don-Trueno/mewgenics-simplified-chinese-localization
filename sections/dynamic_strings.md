@@ -4,7 +4,7 @@
 
 English: Something else?
 
-简体中文: 然后​呢？
+简体中文: 然后呢？
 
 
 ----
@@ -12,7 +12,7 @@ English: Something else?
 
 English: Select an ability to replace
 
-简体中文: 选择​要​替换​哪​个​能力
+简体中文: 选择要替换哪个能力
 
 
 ----
@@ -20,7 +20,7 @@ English: Select an ability to replace
 
 English: Select a passive to replace
 
-简体中文: 选择​要​换掉​哪​个​被动
+简体中文: 选择要换掉哪个被动
 
 
 ----
@@ -28,7 +28,7 @@ English: Select a passive to replace
 
 English: Try again
 
-简体中文: 再​试​一​次
+简体中文: 再试一次
 
 
 ----
@@ -44,7 +44,7 @@ English: Level Up!
 
 English: Level Up {Catname}!
 
-简体中文: 给​{Catname}​升级！
+简体中文: 给{Catname}升级！
 
 
 ----
@@ -52,7 +52,7 @@ English: Level Up {Catname}!
 
 English: Fight!
 
-简体中文: 动​爪！
+简体中文: 动爪！
 
 
 ----
@@ -60,7 +60,7 @@ English: Fight!
 
 English: Ambushed!
 
-简体中文: 有​埋伏！
+简体中文: 有埋伏！
 
 
 ----
@@ -68,7 +68,7 @@ English: Ambushed!
 
 English: {Catname} tried to get {itemname}, but it failed.
 
-简体中文: {Catname}​想​要​{itemname}​，​可是​没​拿到。
+简体中文: {Catname}想要{itemname}，可是没拿到。
 
 
 ----
@@ -76,7 +76,7 @@ English: {Catname} tried to get {itemname}, but it failed.
 
 English: {Catname} got {itemname}!
 
-简体中文: {Catname}​得到​了​{itemname}​！
+简体中文: {Catname}得到了{itemname}！
 
 
 ----
@@ -84,7 +84,7 @@ English: {Catname} got {itemname}!
 
 English: {Catname} lost {itemname}!
 
-简体中文: {Catname}​失去​了​{itemname}​！
+简体中文: {Catname}失去了{itemname}！
 
 
 ----
@@ -92,7 +92,7 @@ English: {Catname} lost {itemname}!
 
 English: {Catname} has nothing to lose.
 
-简体中文: {Catname}​没​什么​可以​失去。
+简体中文: {Catname}没什么可以失去。
 
 
 ----
@@ -100,7 +100,7 @@ English: {Catname} has nothing to lose.
 
 English: {Catname} took {amount} damage!
 
-简体中文: {Catname}​受到​了​{amount}​点​伤害！
+简体中文: {Catname}受到了{amount}点伤害！
 
 
 ----
@@ -108,7 +108,7 @@ English: {Catname} took {amount} damage!
 
 English: The entire party took {amount} damage!
 
-简体中文: 全​队​受到​了​{amount}​点​伤害！
+简体中文: 全队受到了{amount}点伤害！
 
 
 ----
@@ -116,7 +116,7 @@ English: The entire party took {amount} damage!
 
 English: The entire party took damage.
 
-简体中文: 全​队​受到​了​伤害。
+简体中文: 全队受到了伤害。
 
 
 ----
@@ -124,7 +124,7 @@ English: The entire party took damage.
 
 English: The entire party took {amount}% damage!
 
-简体中文: 全​队​受到​了​{amount}%​的​伤害！
+简体中文: 全队受到了{amount}%的伤害！
 
 
 ----
@@ -132,7 +132,7 @@ English: The entire party took {amount}% damage!
 
 English: {Catname} learned {ability}!
 
-简体中文: {Catname}​学会​了​{ability}​！
+简体中文: {Catname}学会了{ability}！
 
 
 ----
@@ -140,7 +140,7 @@ English: {Catname} learned {ability}!
 
 English: {Catname} learned {passive}!
 
-简体中文: {Catname}​学会​了​{passive}​！
+简体中文: {Catname}学会了{passive}！
 
 
 ----
@@ -148,7 +148,7 @@ English: {Catname} learned {passive}!
 
 English: {Catname} couldn't learn a new active because {he} had nothing new to learn.
 
-简体中文: {Catname}​没​学​到​新​的​主动，​因为​没有​新​东西​可学。
+简体中文: {Catname}没学到新的主动，因为没有新东西可学。
 
 
 ----
@@ -156,7 +156,7 @@ English: {Catname} couldn't learn a new active because {he} had nothing new to l
 
 English: {Catname} couldn't learn a new passive because {he} had nothing new to learn.
 
-简体中文: {Catname}​没​学​到​新​的​被动，​因为​没有​新​东西​可学。
+简体中文: {Catname}没学到新的被动，因为没有新东西可学。
 
 
 ----
@@ -164,7 +164,7 @@ English: {Catname} couldn't learn a new passive because {he} had nothing new to 
 
 English: {Catname}'s basic attack was replaced with {ability}!
 
-简体中文: {Catname}​的​普通​攻击​换成​{ability}​啦！
+简体中文: {Catname}的普通攻击换成{ability}啦！
 
 
 ----
@@ -172,7 +172,7 @@ English: {Catname}'s basic attack was replaced with {ability}!
 
 English: {Catname} will skip the next fight.
 
-简体中文: {Catname}​会​跳​过​下​一​场​战斗。
+简体中文: {Catname}会跳过下一场战斗。
 
 
 ----
@@ -180,7 +180,7 @@ English: {Catname} will skip the next fight.
 
 English: {Catname} has joined your party!
 
-简体中文: {Catname}​进​了​你​的​队伍！
+简体中文: {Catname}进了你的队伍！
 
 
 ----
@@ -188,7 +188,7 @@ English: {Catname} has joined your party!
 
 English: {Catname} has started following your party.
 
-简体中文: {Catname}​开始​跟​着​你​的​队伍​行动。
+简体中文: {Catname}开始跟着你的队伍行动。
 
 
 ----
@@ -196,7 +196,7 @@ English: {Catname} has started following your party.
 
 English: {Catname} got {disorder}!
 
-简体中文: {Catname}​得​了​{disorder}​！
+简体中文: {Catname}得了{disorder}！
 
 
 ----
@@ -204,7 +204,7 @@ English: {Catname} got {disorder}!
 
 English: ...{Catname} cannot level up...
 
-简体中文: ……{Catname}​不​能​升级​……
+简体中文: ……{Catname}不能升级……
 
 
 ----
@@ -212,7 +212,7 @@ English: ...{Catname} cannot level up...
 
 English: {Catname} got {amount} coins!
 
-简体中文: {Catname}​得到​了​{amount}​块​钱！
+简体中文: {Catname}得到了{amount}块钱！
 
 
 ----
@@ -220,7 +220,7 @@ English: {Catname} got {amount} coins!
 
 English: {Catname} got 1 coin!
 
-简体中文: {Catname}​得到​了​1​块​钱！
+简体中文: {Catname}得到了1块钱！
 
 
 ----
@@ -228,7 +228,7 @@ English: {Catname} got 1 coin!
 
 English: {Catname} lost {amount} coins!
 
-简体中文: {Catname}​失去​了​{amount}​块​钱！
+简体中文: {Catname}失去了{amount}块钱！
 
 
 ----
@@ -236,7 +236,7 @@ English: {Catname} lost {amount} coins!
 
 English: {Catname} lost 1 coin!
 
-简体中文: {Catname}​失去​了​1​块​钱！
+简体中文: {Catname}失去了1块钱！
 
 
 ----
@@ -244,7 +244,7 @@ English: {Catname} lost 1 coin!
 
 English: {Catname} hands over {amount} coins.
 
-简体中文: {Catname}​拿出​了​{amount}​块钱。
+简体中文: {Catname}拿出了{amount}块钱。
 
 
 ----
@@ -252,7 +252,7 @@ English: {Catname} hands over {amount} coins.
 
 English: {Catname} hands over 1 coin.
 
-简体中文: {Catname}​拿出​了​1​块钱。
+简体中文: {Catname}拿出了1块钱。
 
 
 ----
@@ -260,7 +260,7 @@ English: {Catname} hands over 1 coin.
 
 English: {Catname} stored {amount} food!
 
-简体中文: {Catname}​存下​了​{amount}​份​食物！
+简体中文: {Catname}存下了{amount}份食物！
 
 
 ----
@@ -268,7 +268,7 @@ English: {Catname} stored {amount} food!
 
 English: {Catname} stored 1 food!
 
-简体中文: {Catname}​存下​了​1份​食物！
+简体中文: {Catname}存下了1份食物！
 
 
 ----
@@ -276,7 +276,7 @@ English: {Catname} stored 1 food!
 
 English: {Catname} lost {amount} food!
 
-简体中文: {Catname}​失去​了​1份​食物！
+简体中文: {Catname}失去了1份食物！
 
 
 ----
@@ -284,7 +284,7 @@ English: {Catname} lost {amount} food!
 
 English: {Catname} lost 1 food!
 
-简体中文: {Catname}​失去​了​1份​食物！
+简体中文: {Catname}失去了1份食物！
 
 
 ----
@@ -292,7 +292,7 @@ English: {Catname} lost 1 food!
 
 English: {Catname} should have suffered an injury, but was immune!
 
-简体中文: {Catname}​差点​落下​伤残，​但是​免疫​了！
+简体中文: {Catname}差点落下伤残，但是免疫了！
 
 
 ----
@@ -300,7 +300,7 @@ English: {Catname} should have suffered an injury, but was immune!
 
 English: {Catname} suffered {injury}!
 
-简体中文: {Catname}{injury}​！
+简体中文: {Catname}{injury}！
 
 
 ----
@@ -308,7 +308,7 @@ English: {Catname} suffered {injury}!
 
 English: {Catname's} {injury} was cured!
 
-简体中文: {Catname}​本来​{injury}​，​现在​治好​了！
+简体中文: {Catname}本来{injury}，现在治好了！
 
 
 ----
@@ -316,7 +316,7 @@ English: {Catname's} {injury} was cured!
 
 English: {Catname} lost {disorder}!
 
-简体中文: {Catname}​本来​{disorder}​，​现在​好​了！
+简体中文: {Catname}本来{disorder}，现在好了！
 
 
 ----
@@ -324,7 +324,7 @@ English: {Catname} lost {disorder}!
 
 English: {Catname} healed to full.
 
-简体中文: {Catname}​生命​完全​恢复​了。
+简体中文: {Catname}生命完全恢复了。
 
 
 ----
@@ -332,7 +332,7 @@ English: {Catname} healed to full.
 
 English: {Catname} healed {amount} health.
 
-简体中文: {Catname}​恢复​了​{amount}​点​生命。
+简体中文: {Catname}恢复了{amount}点生命。
 
 
 ----
@@ -340,7 +340,7 @@ English: {Catname} healed {amount} health.
 
 English: The entire party healed {amount} health.
 
-简体中文: 全队​恢复​了​{amount}​点​生命。
+简体中文: 全队恢复了{amount}点生命。
 
 
 ----
@@ -348,7 +348,7 @@ English: The entire party healed {amount} health.
 
 English: The entire party healed {amount}% health.
 
-简体中文: 全队​恢复​了​{amount}%​的​生命。
+简体中文: 全队恢复了{amount}%的生命。
 
 
 ----
@@ -364,7 +364,7 @@ English: {Catname} got {statchanges}
 
 English: {Catname} has grown old and tired!
 
-简体中文: {Catname}​老​了，​累​了！
+简体中文: {Catname}老了，累了！
 
 
 ----
@@ -372,7 +372,7 @@ English: {Catname} has grown old and tired!
 
 English: The entire party has grown old and tired!
 
-简体中文: 全队​都​变​老​了，​也​累​了！
+简体中文: 全队都变老了，也累了！
 
 
 ----
@@ -380,7 +380,7 @@ English: The entire party has grown old and tired!
 
 English: {Catname} starved to death!
 
-简体中文: {Catname}​饿死​了！
+简体中文: {Catname}饿死了！
 
 
 ----
@@ -388,7 +388,7 @@ English: {Catname} starved to death!
 
 English: There is not enough food, some cats are starving.
 
-简体中文: 食物​不够​了，​有些​猫​快​饿​死​了。
+简体中文: 食物不够了，有些猫快饿死了。
 
 
 ----
@@ -396,7 +396,7 @@ English: There is not enough food, some cats are starving.
 
 English: Your cats are starving and have resorted to eating dead cats in order to survive!
 
-简体中文: 你​的​猫饿​疯​了，​开始​吃​死​猫​啦！
+简体中文: 你的猫饿疯了，开始吃死猫啦！
 
 
 ----
@@ -404,7 +404,7 @@ English: Your cats are starving and have resorted to eating dead cats in order t
 
 English: Your cats are starving and have resorted to eating poop in order to survive!
 
-简体中文: 你​的​猫饿​疯​了，​开始​吃屎啦！
+简体中文: 你的猫饿疯了，开始吃屎啦！
 
 
 ----
@@ -412,7 +412,7 @@ English: Your cats are starving and have resorted to eating poop in order to sur
 
 English: {Catname1} {gendericon1} got it on with {Catname2} {gendericon2}...
 
-简体中文: {Catname1}{gendericon1}​和​{Catname2}{gendericon2}​干上​了​……
+简体中文: {Catname1}{gendericon1}和{Catname2}{gendericon2}干上了……
 
 
 ----
@@ -420,7 +420,7 @@ English: {Catname1} {gendericon1} got it on with {Catname2} {gendericon2}...
 
 English: {Catname1} {gendericon1} got together with {Catname2} {gendericon2}...
 
-简体中文: {Catname1}{gendericon1}​想​和​{Catname2}{gendericon2}​干​一​场​……
+简体中文: {Catname1}{gendericon1}想和{Catname2}{gendericon2}干一场……
 
 
 ----
@@ -428,7 +428,7 @@ English: {Catname1} {gendericon1} got together with {Catname2} {gendericon2}...
 
 English: and made a kitten!
 
-简体中文: 然后生​了​只​小​猫！
+简体中文: 然后生了只小猫！
 
 
 ----
@@ -436,7 +436,7 @@ English: and made a kitten!
 
 English: and made two kittens!
 
-简体中文: 然后​生​了​两​只​小猫！
+简体中文: 然后生了两只小猫！
 
 
 ----
@@ -444,7 +444,7 @@ English: and made two kittens!
 
 English: but no kitten was made.
 
-简体中文: 但​没生出​小猫。
+简体中文: 但没生出小猫。
 
 
 ----
@@ -452,7 +452,7 @@ English: but no kitten was made.
 
 English: {Catname1} {gendericon1} wanted to get it on with {Catname2} {gendericon2}...
 
-简体中文: {Catname1}{gendericon1}​想​和​{Catname2}{gendericon2}​亲热​一下​……
+简体中文: {Catname1}{gendericon1}想和{Catname2}{gendericon2}亲热一下……
 
 
 ----
@@ -460,7 +460,7 @@ English: {Catname1} {gendericon1} wanted to get it on with {Catname2} {genderico
 
 English: {Catname1} {gendericon1} wanted to get together with {Catname2} {gendericon2}...
 
-简体中文: {Catname1}{gendericon1}​想​和​{Catname2}{gendericon2}​凑​在​一起​……
+简体中文: {Catname1}{gendericon1}想和{Catname2}{gendericon2}凑在一起……
 
 
 ----
@@ -468,7 +468,7 @@ English: {Catname1} {gendericon1} wanted to get together with {Catname2} {gender
 
 English: but {Catname2} {gendericon2} wasn't into it.
 
-简体中文: 可​{Catname2}{gendericon2}​没​兴趣。
+简体中文: 可{Catname2}{gendericon2}没兴趣。
 
 
 ----
@@ -476,7 +476,7 @@ English: but {Catname2} {gendericon2} wasn't into it.
 
 English: {Catname1} started a fight with {Catname2}!
 
-简体中文: {Catname1}​和​{Catname2}​打​起来​了！
+简体中文: {Catname1}和{Catname2}打起来了！
 
 
 ----
@@ -484,7 +484,7 @@ English: {Catname1} started a fight with {Catname2}!
 
 English: {Catname} won the fight and was rewarded with {statchanges}!
 
-简体中文: {Catname}​打赢​了，​{statchanges}​！
+简体中文: {Catname}打赢了，{statchanges}！
 
 
 ----
@@ -492,7 +492,7 @@ English: {Catname} won the fight and was rewarded with {statchanges}!
 
 English: There were no winners.
 
-简体中文: 谁​都​没​打赢谁。
+简体中文: 谁都没打赢谁。
 
 
 ----
@@ -500,7 +500,7 @@ English: There were no winners.
 
 English: {Catname} suffered {injury}.
 
-简体中文: {Catname}{injury}​。
+简体中文: {Catname}{injury}。
 
 
 ----
@@ -508,7 +508,7 @@ English: {Catname} suffered {injury}.
 
 English: {Catname} got beat up, but was not permanently injured.
 
-简体中文: {Catname}​挨​了​一​顿​胖揍，​不过​没​落​下​伤残。
+简体中文: {Catname}挨了一顿胖揍，不过没落下伤残。
 
 
 ----
@@ -516,7 +516,7 @@ English: {Catname} got beat up, but was not permanently injured.
 
 English: {Catname} died!
 
-简体中文: {Catname}​被​打死​了！
+简体中文: {Catname}被打死了！
 
 
 ----
@@ -524,7 +524,7 @@ English: {Catname} died!
 
 English: {Catname} has evolved!
 
-简体中文: {Catname}​进化​了！
+简体中文: {Catname}进化了！
 
 
 ----
@@ -532,7 +532,7 @@ English: {Catname} has evolved!
 
 English: {Catname} lost {disorder}!
 
-简体中文: {Catname}​本来​{disorder}​，​现在​好​了！
+简体中文: {Catname}本来{disorder}，现在好了！
 
 
 ----
@@ -540,7 +540,7 @@ English: {Catname} lost {disorder}!
 
 English: {Catname's} {injury} was miraculously cured!
 
-简体中文: {Catname}​本来​{injury}​，​现在​竟然​治好​了！
+简体中文: {Catname}本来{injury}，现在竟然治好了！
 
 
 ----
@@ -548,7 +548,7 @@ English: {Catname's} {injury} was miraculously cured!
 
 English: {Catname} got {disorder}!
 
-简体中文: {Catname}​得​了​{disorder}​！
+简体中文: {Catname}得了{disorder}！
 
 
 ----
@@ -556,7 +556,7 @@ English: {Catname} got {disorder}!
 
 English: {Catname} has grown old and tired.
 
-简体中文: {Catname}​变​老​了，​也​累​了。
+简体中文: {Catname}变老了，也累了。
 
 
 ----
@@ -564,7 +564,7 @@ English: {Catname} has grown old and tired.
 
 English: {Catname} has died of old age.
 
-简体中文: {Catname}​老死​了。
+简体中文: {Catname}老死了。
 
 
 ----
@@ -572,7 +572,7 @@ English: {Catname} has died of old age.
 
 English: The night was calm. Nothing of significance occurred.
 
-简体中文: 今天​夜里​很​安静，​没​发生​什么​大事。
+简体中文: 今天夜里很安静，没发生什么大事。
 
 
 ----
@@ -596,7 +596,7 @@ English: >>>
 
 English: {amount} Days
 
-简体中文: {amount}​天
+简体中文: {amount}天
 
 
 ----
@@ -604,7 +604,7 @@ English: {amount} Days
 
 English: Tomorrow!
 
-简体中文: 就​在​明天！
+简体中文: 就在明天！
 
 
 ----
@@ -620,7 +620,7 @@ English: !!!
 
 English: End Day
 
-简体中文: 结束​今天
+简体中文: 结束今天
 
 
 ----
@@ -628,7 +628,7 @@ English: End Day
 
 English: Depart!
 
-简体中文: 出​发！
+简体中文: 出发！
 
 
 ----
@@ -636,7 +636,7 @@ English: Depart!
 
 English: {weekday} {month} {day}
 
-简体中文: {month}{day}​日{weekday}
+简体中文: {month}{day}日{weekday}
 
 
 ----
@@ -644,7 +644,7 @@ English: {weekday} {month} {day}
 
 English: {weekday} {month} {day}, Year {year}
 
-简体中文: 第​{year}​年​{month}{day}​日，​{weekday}
+简体中文: 第{year}年{month}{day}日，{weekday}
 
 
 ----
@@ -652,7 +652,7 @@ English: {weekday} {month} {day}, Year {year}
 
 English: Mo
 
-简体中文: 礼拜​一
+简体中文: 礼拜一
 
 
 ----
@@ -668,7 +668,7 @@ English: Tu
 
 English: We
 
-简体中文: 礼拜​三
+简体中文: 礼拜三
 
 
 ----
@@ -700,7 +700,7 @@ English: Sa
 
 English: Su
 
-简体中文: 礼​拜​天
+简体中文: 礼拜天
 
 
 ----
@@ -804,7 +804,7 @@ English: Dec
 
 English: {amount} [img:comfort] Comfort
 
-简体中文: [img:comfort]​舒适​{amount}
+简体中文: [img:comfort]舒适{amount}
 
 
 ----
@@ -812,7 +812,7 @@ English: {amount} [img:comfort] Comfort
 
 English: {amount} [img:stimulation] Stimulation
 
-简体中文: [img:stimulation]​刺激​{amount}
+简体中文: [img:stimulation]刺激{amount}
 
 
 ----
@@ -820,7 +820,7 @@ English: {amount} [img:stimulation] Stimulation
 
 English: {amount} [img:appeal] Appeal
 
-简体中文: [img:appeal]​吸引力​{amount}
+简体中文: [img:appeal]吸引力{amount}
 
 
 ----
@@ -828,7 +828,7 @@ English: {amount} [img:appeal] Appeal
 
 English: {amount} [img:health] Health
 
-简体中文: [img:health]​卫生​{amount}
+简体中文: [img:health]卫生{amount}
 
 
 ----
@@ -836,7 +836,7 @@ English: {amount} [img:health] Health
 
 English: {amount} [img:evolution] Mutation
 
-简体中文: [img:evolution]​突​变​{amount}
+简体中文: [img:evolution]突变{amount}
 
 
 ----
@@ -868,7 +868,7 @@ English: Trash
 
 English: (will be emptied at the end of the day)
 
-简体中文: （会​在​一​天​结束​时清空）
+简体中文: （会在一天结束时清空）
 
 
 ----
@@ -876,7 +876,7 @@ English: (will be emptied at the end of the day)
 
 English: Low Aggression
 
-简体中文: 不​凶
+简体中文: 不凶
 
 
 ----
@@ -884,7 +884,7 @@ English: Low Aggression
 
 English: Average Aggression
 
-简体中文: 一般​凶
+简体中文: 一般凶
 
 
 ----
@@ -892,7 +892,7 @@ English: Average Aggression
 
 English: High Aggression
 
-简体中文: 很​凶
+简体中文: 很凶
 
 
 ----
@@ -900,7 +900,7 @@ English: High Aggression
 
 English: Low Libido
 
-简体中文: 性​欲弱
+简体中文: 性欲弱
 
 
 ----
@@ -908,7 +908,7 @@ English: Low Libido
 
 English: Average Libido
 
-简体中文: 性​欲​一般
+简体中文: 性欲一般
 
 
 ----
@@ -916,7 +916,7 @@ English: Average Libido
 
 English: High Libido
 
-简体中文: 性​欲​强
+简体中文: 性欲强
 
 
 ----
@@ -924,7 +924,7 @@ English: High Libido
 
 English: Not Inbred
 
-简体中文: 不​是​近​交
+简体中文: 不是近交
 
 
 ----
@@ -932,7 +932,7 @@ English: Not Inbred
 
 English: Slightly Inbred
 
-简体中文: 轻度​近​交
+简体中文: 轻度近交
 
 
 ----
@@ -940,7 +940,7 @@ English: Slightly Inbred
 
 English: Moderately Inbred
 
-简体中文: 中度​近​交
+简体中文: 中度近交
 
 
 ----
@@ -948,7 +948,7 @@ English: Moderately Inbred
 
 English: Highly Inbred
 
-简体中文: 高度​近​交
+简体中文: 高度近交
 
 
 ----
@@ -956,7 +956,7 @@ English: Highly Inbred
 
 English: Extremely Inbred
 
-简体中文: 严重近​交
+简体中文: 严重近交
 
 
 ----
@@ -964,7 +964,7 @@ English: Extremely Inbred
 
 English: Loves {Catname}
 
-简体中文: 喜欢​{Catname}
+简体中文: 喜欢{Catname}
 
 
 ----
@@ -972,7 +972,7 @@ English: Loves {Catname}
 
 English: Hates {Catname}
 
-简体中文: 讨厌​{Catname}
+简体中文: 讨厌{Catname}
 
 
 ----
@@ -980,7 +980,7 @@ English: Hates {Catname}
 
 English: Age {age}
 
-简体中文: {age}​岁
+简体中文: {age}岁
 
 
 ----
@@ -1004,7 +1004,7 @@ English: Lv.
 
 English: old
 
-简体中文: 老​了
+简体中文: 老了
 
 
 ----
@@ -1012,14 +1012,14 @@ English: old
 
 English: [img:str]Strength
 
-简体中文: [img:str]​力量
+简体中文: [img:str]力量
 
 
 `HOUSE_CAT_INFO_STR_DESC`
 
 English: Strength affects melee attack and melee ability damage.
 
-简体中文: 力量​影响​近​身​攻击​和​近身​能力​的​伤害。
+简体中文: 力量影响近身攻击和近身能力的伤害。
 
 
 ----
@@ -1027,14 +1027,14 @@ English: Strength affects melee attack and melee ability damage.
 
 English: [img:dex]Dexterity
 
-简体中文: [img:dex]​协调性
+简体中文: [img:dex]协调性
 
 
 `HOUSE_CAT_INFO_DEX_DESC`
 
 English: Dexterity affects ranged attack and ranged ability damage.
 
-简体中文: 协调性​影响​远程​攻击​和​远程​能力​的​伤害。
+简体中文: 协调性影响远程攻击和远程能力的伤害。
 
 
 ----
@@ -1042,14 +1042,14 @@ English: Dexterity affects ranged attack and ranged ability damage.
 
 English: [img:con]Constitution
 
-简体中文: [img:con]​体​质
+简体中文: [img:con]体质
 
 
 `HOUSE_CAT_INFO_CON_DESC`
 
 English: Constitution affects max health and post-combat regen.
 
-简体中文: 体​质​影响​生命​上限​和​生命​在​战场​之外​的​自然​恢复。
+简体中文: 体质影响生命上限和生命在战场之外的自然恢复。
 
 
 ----
@@ -1057,14 +1057,14 @@ English: Constitution affects max health and post-combat regen.
 
 English: [img:int]Intelligence
 
-简体中文: [img:int]​智力
+简体中文: [img:int]智力
 
 
 `HOUSE_CAT_INFO_INT_DESC`
 
 English: Intelligence affects mana regen.
 
-简体中文: 智力​影响​魔能​的​自然​恢复。
+简体中文: 智力影响魔能的自然恢复。
 
 
 ----
@@ -1072,14 +1072,14 @@ English: Intelligence affects mana regen.
 
 English: [img:cha]Charisma
 
-简体中文: [img:cha]​魅力
+简体中文: [img:cha]魅力
 
 
 `HOUSE_CAT_INFO_CHA_DESC`
 
 English: Charisma affects max mana and starting mana.
 
-简体中文: 魅力​影响​魔​能​上限​和​开场​魔能。
+简体中文: 魅力影响魔能上限和开场魔能。
 
 
 ----
@@ -1087,14 +1087,14 @@ English: Charisma affects max mana and starting mana.
 
 English: [img:spd]Speed
 
-简体中文: [img:spd]​速度
+简体中文: [img:spd]速度
 
 
 `HOUSE_CAT_INFO_SPD_DESC`
 
 English: Speed affects turn order and movement range.
 
-简体中文: 速度​影响​回合​次​序​和​移动​范围。
+简体中文: 速度影响回合次序和移动范围。
 
 
 ----
@@ -1102,14 +1102,14 @@ English: Speed affects turn order and movement range.
 
 English: [img:lck]Luck
 
-简体中文: [img:lck]​运气
+简体中文: [img:lck]运气
 
 
 `HOUSE_CAT_INFO_LCK_DESC`
 
 English: Luck affects base crit chance and all randomness.
 
-简体中文: 运气​影响​基础​的​暴击​几率​和​所有​随机​结果。
+简体中文: 运气影响基础的暴击几率和所有随机结果。
 
 
 ----
@@ -1117,7 +1117,7 @@ English: Luck affects base crit chance and all randomness.
 
 English: Body Mutation
 
-简体中文: 身体​突变
+简体中文: 身体突变
 
 
 ----
@@ -1125,7 +1125,7 @@ English: Body Mutation
 
 English: Head Mutation
 
-简体中文: 脑袋突​变
+简体中文: 脑袋突变
 
 
 ----
@@ -1133,7 +1133,7 @@ English: Head Mutation
 
 English: Tail Mutation
 
-简体中文: 尾​巴突变
+简体中文: 尾巴突变
 
 
 ----
@@ -1141,7 +1141,7 @@ English: Tail Mutation
 
 English: Leg Mutation
 
-简体中文: 后​腿突​变
+简体中文: 后腿突变
 
 
 ----
@@ -1149,7 +1149,7 @@ English: Leg Mutation
 
 English: Arm Mutation
 
-简体中文: 前​腿突​变
+简体中文: 前腿突变
 
 
 ----
@@ -1157,7 +1157,7 @@ English: Arm Mutation
 
 English: Eye Mutation
 
-简体中文: 眼睛突​变
+简体中文: 眼睛突变
 
 
 ----
@@ -1165,7 +1165,7 @@ English: Eye Mutation
 
 English: Eyebrow Mutation
 
-简体中文: 眉毛突​变
+简体中文: 眉毛突变
 
 
 ----
@@ -1173,7 +1173,7 @@ English: Eyebrow Mutation
 
 English: Ear Mutation
 
-简体中文: 耳朵突​变
+简体中文: 耳朵突变
 
 
 ----
@@ -1181,7 +1181,7 @@ English: Ear Mutation
 
 English: Mouth Mutation
 
-简体中文: 嘴​巴突变
+简体中文: 嘴巴突变
 
 
 ----
@@ -1189,7 +1189,7 @@ English: Mouth Mutation
 
 English: Fur Mutation
 
-简体中文: 毛​发突​变
+简体中文: 毛发突变
 
 
 ----
@@ -1197,7 +1197,7 @@ English: Fur Mutation
 
 English: Body Birth Defect
 
-简体中文: 身体​先天​缺陷
+简体中文: 身体先天缺陷
 
 
 ----
@@ -1205,7 +1205,7 @@ English: Body Birth Defect
 
 English: Head Birth Defect
 
-简体中文: 脑袋​先天​缺陷
+简体中文: 脑袋先天缺陷
 
 
 ----
@@ -1213,7 +1213,7 @@ English: Head Birth Defect
 
 English: Tail Birth Defect
 
-简体中文: 尾巴​先天​缺陷
+简体中文: 尾巴先天缺陷
 
 
 ----
@@ -1221,7 +1221,7 @@ English: Tail Birth Defect
 
 English: Leg Birth Defect
 
-简体中文: 后​腿​先​天​缺陷
+简体中文: 后腿先天缺陷
 
 
 ----
@@ -1229,7 +1229,7 @@ English: Leg Birth Defect
 
 English: Arm Birth Defect
 
-简体中文: 前腿​先天​缺陷
+简体中文: 前腿先天缺陷
 
 
 ----
@@ -1237,7 +1237,7 @@ English: Arm Birth Defect
 
 English: Eye Birth Defect
 
-简体中文: 眼睛​先天​缺陷
+简体中文: 眼睛先天缺陷
 
 
 ----
@@ -1245,7 +1245,7 @@ English: Eye Birth Defect
 
 English: Eyebrow Birth Defect
 
-简体中文: 眉毛​先天​缺陷
+简体中文: 眉毛先天缺陷
 
 
 ----
@@ -1253,7 +1253,7 @@ English: Eyebrow Birth Defect
 
 English: Ear Birth Defect
 
-简体中文: 耳朵​先天​缺陷
+简体中文: 耳朵先天缺陷
 
 
 ----
@@ -1261,7 +1261,7 @@ English: Ear Birth Defect
 
 English: Mouth Birth Defect
 
-简体中文: 嘴巴​先天​缺陷
+简体中文: 嘴巴先天缺陷
 
 
 ----
@@ -1269,7 +1269,7 @@ English: Mouth Birth Defect
 
 English: Fur Birth Defect
 
-简体中文: 毛​发先​天缺陷
+简体中文: 毛发先天缺陷
 
 
 ----
@@ -1277,7 +1277,7 @@ English: Fur Birth Defect
 
 English: This cat has mutations!
 
-简体中文: 这​只​猫​有​突变！
+简体中文: 这只猫有突变！
 
 
 ----
@@ -1285,7 +1285,7 @@ English: This cat has mutations!
 
 English: Reroll Options
 
-简体中文: 重掷​选​项
+简体中文: 重掷选项
 
 
 ----
@@ -1293,7 +1293,7 @@ English: Reroll Options
 
 English: {Catname} Leveled Up!
 
-简体中文: {Catname}​升级​啦！
+简体中文: {Catname}升级啦！
 
 
 ----
@@ -1301,7 +1301,7 @@ English: {Catname} Leveled Up!
 
 English: {Catname} is now level {level}!
 
-简体中文: {Catname}​现在​{level}​级​啦！
+简体中文: {Catname}现在{level}级啦！
 
 
 ----
@@ -1309,7 +1309,7 @@ English: {Catname} is now level {level}!
 
 English: {Catname} is now level {level}! {Catname} got {statchanges}!
 
-简体中文: {Catname}​现在​{level}​级​啦！​{Catname}{statchanges}​！
+简体中文: {Catname}现在{level}级啦！{Catname}{statchanges}！
 
 
 ----
@@ -1317,7 +1317,7 @@ English: {Catname} is now level {level}! {Catname} got {statchanges}!
 
 English: {Catname} also learned {passive}!
 
-简体中文: {Catname}​还​学会​{passive}​啦！
+简体中文: {Catname}还学会{passive}啦！
 
 
 ----
@@ -1325,14 +1325,14 @@ English: {Catname} also learned {passive}!
 
 English: Nothing
 
-简体中文: 什么​都​没有
+简体中文: 什么都没有
 
 
 `LEVELUP_CHOICE_ERROR_DESC`
 
 English: don't click this. it shouldn't exist.
 
-简体中文: 这个​不​该​出现，​别点。
+简体中文: 这个不该出现，别点。
 
 
 ----
@@ -1340,7 +1340,7 @@ English: don't click this. it shouldn't exist.
 
 English: Learn Ability!
 
-简体中文: 学​能力！
+简体中文: 学能力！
 
 
 ----
@@ -1348,7 +1348,7 @@ English: Learn Ability!
 
 English: Learn Passive!
 
-简体中文: 学​被​动！
+简体中文: 学被动！
 
 
 ----
@@ -1356,7 +1356,7 @@ English: Learn Passive!
 
 English: Upgrade Ability!
 
-简体中文: 强化​能力！
+简体中文: 强化能力！
 
 
 ----
@@ -1364,7 +1364,7 @@ English: Upgrade Ability!
 
 English: Upgrade Passive!
 
-简体中文: 强化​被​动！
+简体中文: 强化被动！
 
 
 ----
@@ -1388,7 +1388,7 @@ English: Item!
 
 English: Bonus Stats!
 
-简体中文: 属性​加成！
+简体中文: 属性加成！
 
 
 ----
@@ -1396,7 +1396,7 @@ English: Bonus Stats!
 
 English: & Full Heal
 
-简体中文: 而且​生命​完全​恢复
+简体中文: 而且生命完全恢复
 
 
 ----
@@ -1404,7 +1404,7 @@ English: & Full Heal
 
 English: [img:str]Strength[img:str]affects melee attack and melee ability damage
 
-简体中文: [img:str]​力量​[img:str]影响​普通近​身​攻击​和​近身​能力​的​伤害
+简体中文: [img:str]力量[img:str]影响普通近身攻击和近身能力的伤害
 
 
 ----
@@ -1412,7 +1412,7 @@ English: [img:str]Strength[img:str]affects melee attack and melee ability damage
 
 English: [img:dex]Dexterity[img:dex]affects ranged attack and ranged ability damage
 
-简体中文: [img:dex]​协调性​[img:dex]影响​远程​攻击​和​远程​能力​的​伤害
+简体中文: [img:dex]协调性[img:dex]影响远程攻击和远程能力的伤害
 
 
 ----
@@ -1420,7 +1420,7 @@ English: [img:dex]Dexterity[img:dex]affects ranged attack and ranged ability dam
 
 English: [img:con]Constitution[img:con]affects max health and post-combat regen
 
-简体中文: [img:con]​体​质​[img:con]影响​生命​上限​和​战场​之外​的​生命​自然​恢复
+简体中文: [img:con]体质[img:con]影响生命上限和战场之外的生命自然恢复
 
 
 ----
@@ -1428,7 +1428,7 @@ English: [img:con]Constitution[img:con]affects max health and post-combat regen
 
 English: [img:int]Intelligence[img:int]affects mana regen
 
-简体中文: [img:int]​智力​[img:int]影响​魔能​的​自然​恢复
+简体中文: [img:int]智力[img:int]影响魔能的自然恢复
 
 
 ----
@@ -1436,7 +1436,7 @@ English: [img:int]Intelligence[img:int]affects mana regen
 
 English: [img:cha]Charisma[img:cha]affects max mana and starting mana
 
-简体中文: [img:cha]​魅力​[img:cha]影响​魔​能​上限​和​开场​魔能
+简体中文: [img:cha]魅力[img:cha]影响魔能上限和开场魔能
 
 
 ----
@@ -1444,7 +1444,7 @@ English: [img:cha]Charisma[img:cha]affects max mana and starting mana
 
 English: [img:spd]Speed[img:spd]affects turn order and movement range
 
-简体中文: [img:spd]​速度​[img:spd]影响​回合​次​序​和​移动​范围
+简体中文: [img:spd]速度[img:spd]影响回合次序和移动范围
 
 
 ----
@@ -1452,7 +1452,7 @@ English: [img:spd]Speed[img:spd]affects turn order and movement range
 
 English: [img:lck]Luck[img:lck]affects base crit chance and all randomness
 
-简体中文: [img:lck]​运气​[img:lck]影响​基础​的​暴击​几率​和​所有​随机​结果
+简体中文: [img:lck]运气[img:lck]影响基础的暴击几率和所有随机结果
 
 
 ----
@@ -1460,7 +1460,7 @@ English: [img:lck]Luck[img:lck]affects base crit chance and all randomness
 
 English: Select an ability to replace
 
-简体中文: 选择​要​替换​哪​个​能力
+简体中文: 选择要替换哪个能力
 
 
 ----
@@ -1468,7 +1468,7 @@ English: Select an ability to replace
 
 English: Select a passive to replace
 
-简体中文: 选择​要​换掉​哪​个​被动
+简体中文: 选择要换掉哪个被动
 
 
 ----
@@ -1476,7 +1476,7 @@ English: Select a passive to replace
 
 English: Select a disorder to replace
 
-简体中文: 选择​要​替换​哪​个​毛病
+简体中文: 选择要替换哪个毛病
 
 
 ----
@@ -1484,7 +1484,7 @@ English: Select a disorder to replace
 
 English: Choose an active ability to learn:
 
-简体中文: 选择​要​学哪​个​能力：
+简体中文: 选择要学哪个能力：
 
 
 ----
@@ -1492,7 +1492,7 @@ English: Choose an active ability to learn:
 
 English: Choose a passive ability to learn:
 
-简体中文: 选择​要​学哪​个​被动：
+简体中文: 选择要学哪个被动：
 
 
 ----
@@ -1500,7 +1500,7 @@ English: Choose a passive ability to learn:
 
 English: Choose a stat bonus:
 
-简体中文: 选择​要​提升​哪​项​属性：
+简体中文: 选择要提升哪项属性：
 
 
 ----
@@ -1508,7 +1508,7 @@ English: Choose a stat bonus:
 
 English: Choose an ability to upgrade:
 
-简体中文: 选择​要​强化​哪​项​能力：
+简体中文: 选择要强化哪项能力：
 
 
 ----
@@ -1516,7 +1516,7 @@ English: Choose an ability to upgrade:
 
 English: Choose a passive to upgrade:
 
-简体中文: 选择​要​强化​哪​项​被​动：
+简体中文: 选择要强化哪项被动：
 
 
 ----
@@ -1524,7 +1524,7 @@ English: Choose a passive to upgrade:
 
 English: Choose a disorder to gain:
 
-简体中文: 选择​要​获得​哪​种​毛病：
+简体中文: 选择要获得哪种毛病：
 
 
 ----
@@ -1532,7 +1532,7 @@ English: Choose a disorder to gain:
 
 English: Choose an item to obtain:
 
-简体中文: 选择​要​拿哪​个​物品：
+简体中文: 选择要拿哪个物品：
 
 
 ----
@@ -1540,7 +1540,7 @@ English: Choose an item to obtain:
 
 English: Choose something:
 
-简体中文: 随便​选​一​个：
+简体中文: 随便选一个：
 
 
 ----
@@ -1548,7 +1548,7 @@ English: Choose something:
 
 English: this shouldn't happen
 
-简体中文: 这个​不​该​发生
+简体中文: 这个不该发生
 
 
 ----
@@ -1572,7 +1572,7 @@ English: Actives
 
 English: Passives
 
-简体中文: 被​动
+简体中文: 被动
 
 
 ----
@@ -1596,7 +1596,7 @@ English: Ok
 
 English: Cancel
 
-简体中文: 取​消
+简体中文: 取消
 
 
 ----
@@ -1604,7 +1604,7 @@ English: Cancel
 
 English: Skip
 
-简体中文: 跳​过
+简体中文: 跳过
 
 
 ----
@@ -1636,7 +1636,7 @@ English: Miss
 
 English: Blocked
 
-简体中文: 挡住​了
+简体中文: 挡住了
 
 
 ----
@@ -1660,7 +1660,7 @@ English: LAVA!!!
 
 English: Run!
 
-简体中文: 跑​了！
+简体中文: 跑了！
 
 
 ----
@@ -1668,7 +1668,7 @@ English: Run!
 
 English: {item} Broke!
 
-简体中文: {item}​坏​了！
+简体中文: {item}坏了！
 
 
 ----
@@ -1692,7 +1692,7 @@ English: Got {disorder}
 
 English: {disorder} Cured!
 
-简体中文: {disorder}​治好​了！
+简体中文: {disorder}治好了！
 
 
 ----
@@ -1700,7 +1700,7 @@ English: {disorder} Cured!
 
 English: {injury} Cured!
 
-简体中文: 本来​{injury}​，​现在​好​了！
+简体中文: 本来{injury}，现在好了！
 
 
 ----
@@ -1708,7 +1708,7 @@ English: {injury} Cured!
 
 English: {item} Stolen!
 
-简体中文: {item}​被​偷​了！
+简体中文: {item}被偷了！
 
 
 ----
@@ -1716,7 +1716,7 @@ English: {item} Stolen!
 
 English: Strength Up
 
-简体中文: 力量​提升
+简体中文: 力量提升
 
 
 ----
@@ -1724,7 +1724,7 @@ English: Strength Up
 
 English: Dexterity Up
 
-简体中文: 协调性​提升
+简体中文: 协调性提升
 
 
 ----
@@ -1732,7 +1732,7 @@ English: Dexterity Up
 
 English: Constitution Up
 
-简体中文: 体质​提升
+简体中文: 体质提升
 
 
 ----
@@ -1740,7 +1740,7 @@ English: Constitution Up
 
 English: Intelligence Up
 
-简体中文: 智力​提升
+简体中文: 智力提升
 
 
 ----
@@ -1748,7 +1748,7 @@ English: Intelligence Up
 
 English: Speed Up
 
-简体中文: 速度​提升
+简体中文: 速度提升
 
 
 ----
@@ -1756,7 +1756,7 @@ English: Speed Up
 
 English: Charisma Up
 
-简体中文: 魅力​提升
+简体中文: 魅力提升
 
 
 ----
@@ -1764,7 +1764,7 @@ English: Charisma Up
 
 English: Luck Up
 
-简体中文: 运气​提升
+简体中文: 运气提升
 
 
 ----
@@ -1772,7 +1772,7 @@ English: Luck Up
 
 English: Strength Down
 
-简体中文: 力量​下​降
+简体中文: 力量下降
 
 
 ----
@@ -1780,7 +1780,7 @@ English: Strength Down
 
 English: Dexterity Down
 
-简体中文: 协调性​下降
+简体中文: 协调性下降
 
 
 ----
@@ -1788,7 +1788,7 @@ English: Dexterity Down
 
 English: Constitution Down
 
-简体中文: 体​质​下​降
+简体中文: 体质下降
 
 
 ----
@@ -1796,7 +1796,7 @@ English: Constitution Down
 
 English: Intelligence Down
 
-简体中文: 智力​下降
+简体中文: 智力下降
 
 
 ----
@@ -1804,7 +1804,7 @@ English: Intelligence Down
 
 English: Speed Down
 
-简体中文: 速度​下降
+简体中文: 速度下降
 
 
 ----
@@ -1812,7 +1812,7 @@ English: Speed Down
 
 English: Charisma Down
 
-简体中文: 魅力​下降
+简体中文: 魅力下降
 
 
 ----
@@ -1820,7 +1820,7 @@ English: Charisma Down
 
 English: Luck Down
 
-简体中文: 运气​下降
+简体中文: 运气下降
 
 
 ----
@@ -1836,7 +1836,7 @@ English: Stunned
 
 English: Immobile
 
-简体中文: 移动​受限
+简体中文: 移动受限
 
 
 ----
@@ -1844,7 +1844,7 @@ English: Immobile
 
 English: Frozen
 
-简体中文: 冻住​了
+简体中文: 冻住了
 
 
 ----
@@ -1868,7 +1868,7 @@ English: Wake Up!
 
 English: Sleeping
 
-简体中文: 睡​着​了
+简体中文: 睡着了
 
 
 ----
@@ -1884,7 +1884,7 @@ English: Zzz...
 
 English: Exerted
 
-简体中文: 力​竭
+简体中文: 力竭
 
 
 ----
@@ -1924,7 +1924,7 @@ English: Break Free!
 
 English: Charged!
 
-简体中文: 蓄​能！
+简体中文: 蓄能！
 
 
 ----
@@ -1932,7 +1932,7 @@ English: Charged!
 
 English: Exhausted
 
-简体中文: 累瘫​了
+简体中文: 累瘫了
 
 
 ----
@@ -1940,7 +1940,7 @@ English: Exhausted
 
 English: Adrenaline!!!
 
-简体中文: 肾​上​腺素！！！
+简体中文: 肾上腺素！！！
 
 
 ----
@@ -1948,7 +1948,7 @@ English: Adrenaline!!!
 
 English: Exhausted!
 
-简体中文: 累瘫​了！
+简体中文: 累瘫了！
 
 
 ----
@@ -1972,7 +1972,7 @@ English: Rot
 
 English: Reload
 
-简体中文: 就​绪
+简体中文: 就绪
 
 
 ----
@@ -1980,7 +1980,7 @@ English: Reload
 
 English: Reload Move
 
-简体中文: 移动​冷​却​结束
+简体中文: 移动冷却结束
 
 
 ----
@@ -1988,7 +1988,7 @@ English: Reload Move
 
 English: Mutated!
 
-简体中文: 突​变啦！
+简体中文: 突变啦！
 
 
 ----
@@ -2004,7 +2004,7 @@ English: Rebirth
 
 English: Study: {studiedtype}
 
-简体中文: 研究：​{studiedtype}
+简体中文: 研究：{studiedtype}
 
 
 ----
@@ -2020,7 +2020,7 @@ English: Take Aim
 
 English: Lost Take Aim Bonus
 
-简体中文: 失去​瞄准​加成
+简体中文: 失去瞄准加成
 
 
 ----
@@ -2036,7 +2036,7 @@ English: Holster
 
 English: Catch!
 
-简体中文: 拿到​了！
+简体中文: 拿到了！
 
 
 ----
@@ -2044,7 +2044,7 @@ English: Catch!
 
 English: Energized!
 
-简体中文: 充电​了！
+简体中文: 充电了！
 
 
 ----
@@ -2052,7 +2052,7 @@ English: Energized!
 
 English: Bad Poop!
 
-简体中文: 拉稀​了！
+简体中文: 拉稀了！
 
 
 ----
@@ -2060,7 +2060,7 @@ English: Bad Poop!
 
 English: Deja Vu
 
-简体中文: 似​曾​相识
+简体中文: 似曾相识
 
 
 ----
@@ -2068,7 +2068,7 @@ English: Deja Vu
 
 English: Bug Bite!
 
-简体中文: 被​虫咬​了！
+简体中文: 被虫咬了！
 
 
 ----
@@ -2076,7 +2076,7 @@ English: Bug Bite!
 
 English: Recharged!
 
-简体中文: 充​电！
+简体中文: 充电！
 
 
 ----
@@ -2084,7 +2084,7 @@ English: Recharged!
 
 English: Brainstorm!
 
-简体中文: 脑力​激荡！
+简体中文: 脑力激荡！
 
 
 ----
@@ -2092,7 +2092,7 @@ English: Brainstorm!
 
 English: Repaired
 
-简体中文: 修好​了
+简体中文: 修好了
 
 
 ----
@@ -2100,7 +2100,7 @@ English: Repaired
 
 English: Immune
 
-简体中文: 免​疫
+简体中文: 免疫
 
 
 ----
@@ -2108,7 +2108,7 @@ English: Immune
 
 English: in {rounds} rounds:
 
-简体中文: 用​时​{rounds}​轮：
+简体中文: 用时{rounds}轮：
 
 
 ----
@@ -2116,7 +2116,7 @@ English: in {rounds} rounds:
 
 English: in 1 round:
 
-简体中文: 用​时​1轮：
+简体中文: 用时1轮：
 
 
 ----
@@ -2124,7 +2124,7 @@ English: in 1 round:
 
 English: {count} enemies ran away
 
-简体中文: 跑​了​{count}​个​敌人
+简体中文: 跑了{count}个敌人
 
 
 ----
@@ -2132,7 +2132,7 @@ English: {count} enemies ran away
 
 English: 1 enemy ran away
 
-简体中文: 跑​了​1​个​敌人
+简体中文: 跑了1个敌人
 
 
 ----
@@ -2140,7 +2140,7 @@ English: 1 enemy ran away
 
 English: Broken Paw
 
-简体中文: 爪子断​了
+简体中文: 爪子断了
 
 
 ----
@@ -2156,7 +2156,7 @@ English: Torn Tendon
 
 English: Broken Rib
 
-简体中文: 肋​骨断​了
+简体中文: 肋骨断了
 
 
 ----
@@ -2172,7 +2172,7 @@ English: Concussion
 
 English: Disfigured
 
-简体中文: 毁容​了
+简体中文: 毁容了
 
 
 ----
@@ -2180,7 +2180,7 @@ English: Disfigured
 
 English: Broken Leg
 
-简体中文: 腿断​了
+简体中文: 腿断了
 
 
 ----
@@ -2188,7 +2188,7 @@ English: Broken Leg
 
 English: Jinxed
 
-简体中文: 触​霉头​了
+简体中文: 触霉头了
 
 
 ----
@@ -2196,7 +2196,7 @@ English: Jinxed
 
 English: Cursed
 
-简体中文: 被​诅咒​了
+简体中文: 被诅咒了
 
 
 ----
@@ -2204,7 +2204,7 @@ English: Cursed
 
 English: Immolated
 
-简体中文: 严重烧​伤
+简体中文: 严重烧伤
 
 
 ----
@@ -2212,7 +2212,7 @@ English: Immolated
 
 English: Exsanguinated
 
-简体中文: 失​血过​多
+简体中文: 失血过多
 
 
 ----
@@ -2220,7 +2220,7 @@ English: Exsanguinated
 
 English: Poisoned
 
-简体中文: 中毒​了
+简体中文: 中毒了
 
 
 ----
@@ -2228,7 +2228,7 @@ English: Poisoned
 
 English: Radiated
 
-简体中文: 受到​辐射
+简体中文: 受到辐射
 
 
 ----
@@ -2236,14 +2236,14 @@ English: Radiated
 
 English: Rare Candy
 
-简体中文: 神奇​糖果
+简体中文: 神奇糖果
 
 
 `SHOP_RARECANDY_DESC`
 
 English: One cat will immediately level up.
 
-简体中文: 让​1​只​猫立​刻​升级。
+简体中文: 让1只猫立刻升级。
 
 
 ----
@@ -2258,7 +2258,7 @@ English: Food
 
 English: Food for eating.
 
-简体中文: 食物​能​吃。
+简体中文: 食物能吃。
 
 
 ----
@@ -2273,7 +2273,7 @@ English: Coins
 
 English: Coins for buying things.
 
-简体中文: 钱​能​买​东西。
+简体中文: 钱能买东西。
 
 
 ----
@@ -2281,14 +2281,14 @@ English: Coins for buying things.
 
 English: Blank Collar
 
-简体中文: 空白​项​圈
+简体中文: 空白项圈
 
 
 `SHOP_BLANKCOLLAR_DESC`
 
 English: Whenever you depart for an adventure, one extra collar (of a random class) will be available on the collar selection screen. This can let you depart with multiples of the same class!
 
-简体中文: 每​次​冒险​出​发时，​项​圈​选择界面会​多​1​个​项圈​（职业​随机）。​这样​一来，​就​可以​带着​职业​相同​的​猫咪​去​冒险​了！
+简体中文: 每次冒险出发时，项圈选择界面会多1个项圈（职业随机）。这样一来，就可以带着职业相同的猫咪去冒险了！
 
 
 ----
@@ -2296,7 +2296,7 @@ English: Whenever you depart for an adventure, one extra collar (of a random cla
 
 English: Sold Out
 
-简体中文: 卖​完​了
+简体中文: 卖完了
 
 
 ----
@@ -2304,7 +2304,7 @@ English: Sold Out
 
 English: Exit
 
-简体中文: 走​了
+简体中文: 走了
 
 
 ----
@@ -2312,7 +2312,7 @@ English: Exit
 
 English: Exit?
 
-简体中文: 要​走​吗？
+简体中文: 要走吗？
 
 
 ----
@@ -2320,7 +2320,7 @@ English: Exit?
 
 English: He can adjust the difficulty of the world and resummon defeated bosses.
 
-简体中文: 他​能​调整​世界​的​难度，​还​能​再​召​唤​被​你​打败​的​头目。
+简体中文: 他能调整世界的难度，还能再召唤被你打败的头目。
 
 
 ----
@@ -2328,7 +2328,7 @@ English: He can adjust the difficulty of the world and resummon defeated bosses.
 
 English: Is not accepting cats at the moment.
 
-简体中文: 现在​不​收猫。
+简体中文: 现在不收猫。
 
 
 ----
@@ -2336,7 +2336,7 @@ English: Is not accepting cats at the moment.
 
 English: Wants cats with mutations, birth defects, disorders, or parasites.
 
-简体中文: 要​有​突变、​先天​缺陷、​毛病​或​寄生​虫​的​猫。
+简体中文: 要有突变、先天缺陷、毛病或寄生虫的猫。
 
 
 ----
@@ -2344,7 +2344,7 @@ English: Wants cats with mutations, birth defects, disorders, or parasites.
 
 English: Is not accepting cats at the moment. Finish some of your current quests first!
 
-简体中文: 现在​不​收猫。​把​你​手头​的​一些​任务​做​完​再​来！
+简体中文: 现在不收猫。把你手头的一些任务做完再来！
 
 
 ----
@@ -2352,7 +2352,7 @@ English: Is not accepting cats at the moment. Finish some of your current quests
 
 English: Wants cats that have been on an adventure.
 
-简体中文: 只要​去​冒​险过​的​猫。
+简体中文: 只要去冒险过的猫。
 
 
 ----
@@ -2360,7 +2360,7 @@ English: Wants cats that have been on an adventure.
 
 English: Wants cats that have been to the Sewers or Junkyard.
 
-简体中文: 只要​去​过​下​水道​或​汽车​坟场​的​猫。
+简体中文: 只要去过下水道或汽车坟场的猫。
 
 
 ----
@@ -2368,7 +2368,7 @@ English: Wants cats that have been to the Sewers or Junkyard.
 
 English: Wants cats that have been to the Caves or Boneyard.
 
-简体中文: 只要​去​过​山洞​或​墓园​的​猫。
+简体中文: 只要去过山洞或墓园的猫。
 
 
 ----
@@ -2376,7 +2376,7 @@ English: Wants cats that have been to the Caves or Boneyard.
 
 English: Wants cats that have been to the Crater or Bunker.
 
-简体中文: 只要​去​过​陨石坑​或​地堡​的​猫。
+简体中文: 只要去过陨石坑或地堡的猫。
 
 
 ----
@@ -2384,7 +2384,7 @@ English: Wants cats that have been to the Crater or Bunker.
 
 English: Wants cats that have been to the Moon or Core.
 
-简体中文: 只要​去​过月​球​或​地核​的​猫。
+简体中文: 只要去过月球或地核的猫。
 
 
 ----
@@ -2392,7 +2392,7 @@ English: Wants cats that have been to the Moon or Core.
 
 English: Wants cats that have traveled through time.
 
-简体中文: 只​要​穿越​过​时间​的​猫。
+简体中文: 只要穿越过时间的猫。
 
 
 ----
@@ -2400,7 +2400,7 @@ English: Wants cats that have traveled through time.
 
 English: Wants cats that have traveled far through time.
 
-简体中文: 只要​去​过​遥远​的​过去​或​未来​的​猫。
+简体中文: 只要去过遥远的过去或未来的猫。
 
 
 ----
@@ -2408,7 +2408,7 @@ English: Wants cats that have traveled far through time.
 
 English: Wants cats that killed God.
 
-简体中文: 只要​杀过​上帝​的​猫。
+简体中文: 只要杀过上帝的猫。
 
 
 ----
@@ -2416,7 +2416,7 @@ English: Wants cats that killed God.
 
 English: Wants cats that killed God... on hard difficulty.
 
-简体中文: 只要​杀过​上帝​的​猫​……​而且​必须​是​困难​难度。
+简体中文: 只要杀过上帝的猫……而且必须是困难难度。
 
 
 ----
@@ -2424,7 +2424,7 @@ English: Wants cats that killed God... on hard difficulty.
 
 English: Wants cats that killed God... on crazy difficulty.
 
-简体中文: 只要​杀过​上帝​的​猫​……​而且​必须​是​疯狂​难度。
+简体中文: 只要杀过上帝的猫……而且必须是疯狂难度。
 
 
 ----
@@ -2432,7 +2432,7 @@ English: Wants cats that killed God... on crazy difficulty.
 
 English: Wants cats that killed God... on impossible difficulty.
 
-简体中文: 只要​杀过​上帝​的​猫​……​而且​必须​是​离谱​难度。
+简体中文: 只要杀过上帝的猫……而且必须是离谱难度。
 
 
 ----
@@ -2440,7 +2440,7 @@ English: Wants cats that killed God... on impossible difficulty.
 
 English: Wants kittens.
 
-简体中文: 只要​小猫崽。
+简体中文: 只要小猫崽。
 
 
 ----
@@ -2448,7 +2448,7 @@ English: Wants kittens.
 
 English: Wants retired cats.
 
-简体中文: 只要​退休​的​猫。
+简体中文: 只要退休的猫。
 
 
 ----
@@ -2456,7 +2456,7 @@ English: Wants retired cats.
 
 English: Wants cats with injuries.
 
-简体中文: 只要​有伤​的​猫。
+简体中文: 只要有伤的猫。
 
 
 ----
@@ -2464,7 +2464,7 @@ English: Wants cats with injuries.
 
 English: Wants cats age {age} or higher.
 
-简体中文: 只要​年​龄​不​小于​{age}​岁​的​猫。
+简体中文: 只要年龄不小于{age}岁的猫。
 
 
 ----
@@ -2472,7 +2472,7 @@ English: Wants cats age {age} or higher.
 
 English: Wants dead cats.(Will collect dead cats from your adventures automatically)
 
-简体中文: 只要​死猫。（会​自动​回收​你​冒险途​中​死掉​的​猫）
+简体中文: 只要死猫。（会自动回收你冒险途中死掉的猫）
 
 
 ----
@@ -2480,7 +2480,7 @@ English: Wants dead cats.(Will collect dead cats from your adventures automatica
 
 English: Next Reward: {reward}
 
-简体中文: 下​一​项​奖励：{reward}
+简体中文: 下一项奖励：{reward}
 
 
 ----
@@ -2496,7 +2496,7 @@ English: Boon County
 
 English: Send {Catname} to:
 
-简体中文: 把​{Catname}​送​给：
+简体中文: 把{Catname}送给：
 
 
 ----
@@ -2504,7 +2504,7 @@ English: Send {Catname} to:
 
 English: Get rid of {Catname} without receiving any favor or rewards.
 
-简体中文: 丢掉​{Catname}​，​不​会​获得​好感​和​奖励。
+简体中文: 丢掉{Catname}，不会获得好感和奖励。
 
 
 ----
@@ -2512,7 +2512,7 @@ English: Get rid of {Catname} without receiving any favor or rewards.
 
 English: You have unequipped quest items. Please equip all quest items first.
 
-简体中文: 你​有​任务​物品​还​没​装备。​请​先​装备​所有​任务​物品。
+简体中文: 你有任务物品还没装备。请先装备所有任务物品。
 
 
 ----
@@ -2520,7 +2520,7 @@ English: You have unequipped quest items. Please equip all quest items first.
 
 English: Please equip all quest items before equipping this unremovable item.
 
-简体中文: 请​先​装备​所有​任务​物品，​再​装备​这​件​不​能​取下​的​物品。
+简体中文: 请先装备所有任务物品，再装备这件不能取下的物品。
 
 
 ----
@@ -2528,7 +2528,7 @@ English: Please equip all quest items before equipping this unremovable item.
 
 English: Once equipped, this item cannot be removed. Are you sure you wish to equip it to this cat?
 
-简体中文: 这​件​东西​装备​之后，​就​取​不​下来​了。​确定​要​给​这​只​猫​装备​吗？
+简体中文: 这件东西装备之后，就取不下来了。确定要给这只猫装备吗？
 
 
 ----
@@ -2536,7 +2536,7 @@ English: Once equipped, this item cannot be removed. Are you sure you wish to eq
 
 English: Once applied, this cannot be undone, and the item will be consumed. Are you sure you wish to apply it to this cat?
 
-简体中文: 这个​东西​用​了​就​没​了，​没​了​就​回​不​来​了。​确定​要​给​这​只​猫用​吗？
+简体中文: 这个东西用了就没了，没了就回不来了。确定要给这只猫用吗？
 
 
 ----
@@ -2544,7 +2544,7 @@ English: Once applied, this cannot be undone, and the item will be consumed. Are
 
 English: One or more of your cats was not given a collar. Are you sure you want them to remain collarless?
 
-简体中文: 还​有​猫​没​戴​项​圈，​确定​不​给​它们​戴​项​圈​吗？
+简体中文: 还有猫没戴项圈，确定不给它们戴项圈吗？
 
 
 ----
@@ -2552,7 +2552,7 @@ English: One or more of your cats was not given a collar. Are you sure you want 
 
 English: Are you sure you want to return home instead of continuing further?
 
-简体中文: 确定​不​继续​往​前走，​现在​就​回家​吗？
+简体中文: 确定不继续往前走，现在就回家吗？
 
 
 ----
@@ -2560,7 +2560,7 @@ English: Are you sure you want to return home instead of continuing further?
 
 English: Are you sure you want to defend your house with these cats? Some of them have no experience...
 
-简体中文: 确定​要​让​这些​猫守家​吗？​它们​有​的​一点​经验​都​没有​……
+简体中文: 确定要让这些猫守家吗？它们有的一点经验都没有……
 
 
 ----
@@ -2568,7 +2568,7 @@ English: Are you sure you want to defend your house with these cats? Some of the
 
 English: Are you sure you want to embark on an adventure with less than 4 cats?
 
-简体中文: 猫咪​不​够​4只，​确定​就​这样​出​发​吗？
+简体中文: 猫咪不够4只，确定就这样出发吗？
 
 
 ----
@@ -2576,7 +2576,7 @@ English: Are you sure you want to embark on an adventure with less than 4 cats?
 
 English: Are you sure you want to defend your house with less than 4 cats?
 
-简体中文: 猫咪​不​够​4只，​确定​就​靠​这​几​只​猫守家​吗？
+简体中文: 猫咪不够4只，确定就靠这几只猫守家吗？
 
 
 ----
@@ -2584,7 +2584,7 @@ English: Are you sure you want to defend your house with less than 4 cats?
 
 English: Do you wish to resummon Guillotina 1?
 
-简体中文: 要​再次​召唤​断头​泰娜​1​吗？
+简体中文: 要再次召唤断头泰娜1吗？
 
 
 ----
@@ -2592,7 +2592,7 @@ English: Do you wish to resummon Guillotina 1?
 
 English: Do you wish to resummon Guillotina 2?
 
-简体中文: 要​再次​召唤​断头​泰娜​2​吗？
+简体中文: 要再次召唤断头泰娜2吗？
 
 
 ----
@@ -2600,7 +2600,7 @@ English: Do you wish to resummon Guillotina 2?
 
 English: Do you wish to resummon Guillotina 3?
 
-简体中文: 要​再次​召唤​断头​泰娜​3​吗？
+简体中文: 要再次召唤断头泰娜3吗？
 
 
 ----
@@ -2608,7 +2608,7 @@ English: Do you wish to resummon Guillotina 3?
 
 English: Do you wish to resummon Pyrophina?
 
-简体中文: 要​再次​召唤​皮洛菲娜​吗？
+简体中文: 要再次召唤皮洛菲娜吗？
 
 
 ----
@@ -2616,7 +2616,7 @@ English: Do you wish to resummon Pyrophina?
 
 English: Do you wish to resummon Zaratana?
 
-简体中文: 要​再次​召唤扎拉坦​娜​吗？
+简体中文: 要再次召唤扎拉坦娜吗？
 
 
 ----
@@ -2624,7 +2624,7 @@ English: Do you wish to resummon Zaratana?
 
 English: Do you wish to resummonPyrophina vs. Zaratana?
 
-简体中文: 要​再次​召唤皮洛菲娜​对​战扎拉坦​娜​吗？
+简体中文: 要再次召唤皮洛菲娜对战扎拉坦娜吗？
 
 
 ----
@@ -2632,7 +2632,7 @@ English: Do you wish to resummonPyrophina vs. Zaratana?
 
 English: Do you wish to resummon the C-800?
 
-简体中文: 要​再次​召唤​C-800​吗？
+简体中文: 要再次召唤C-800吗？
 
 
 ----
@@ -2640,7 +2640,7 @@ English: Do you wish to resummon the C-800?
 
 English: Do you wish to resummon the C-1000?
 
-简体中文: 要​再次​召唤​C-1000​吗？
+简体中文: 要再次召唤C-1000吗？
 
 
 ----
@@ -2648,7 +2648,7 @@ English: Do you wish to resummon the C-1000?
 
 English: Do you wish to resummon Hitler III?
 
-简体中文: 要​再次​召唤​希特勒三世​吗？
+简体中文: 要再次召唤希特勒三世吗？
 
 
 ----
@@ -2656,7 +2656,7 @@ English: Do you wish to resummon Hitler III?
 
 English: Level: {level}
 
-简体中文: {level}​级
+简体中文: {level}级
 
 
 ----
@@ -2664,7 +2664,7 @@ English: Level: {level}
 
 English: Parasite.
 
-简体中文: 寄生​虫。
+简体中文: 寄生虫。
 
 
 ----
@@ -2672,7 +2672,7 @@ English: Parasite.
 
 English: Cursed.
 
-简体中文: 被​诅咒​了。
+简体中文: 被诅咒了。
 
 
 ----
@@ -2680,7 +2680,7 @@ English: Cursed.
 
 English: ({amount} uses left)
 
-简体中文: （还​能​用​{amount}​次）
+简体中文: （还能用{amount}次）
 
 
 ----
@@ -2688,7 +2688,7 @@ English: ({amount} uses left)
 
 English: (1 use left)
 
-简体中文: （还​能​用​1次）
+简体中文: （还能用1次）
 
 
 ----
@@ -2696,7 +2696,7 @@ English: (1 use left)
 
 English: ({amount} durability left)
 
-简体中文: （还​剩​{amount}​点耐久）
+简体中文: （还剩{amount}点耐久）
 
 
 ----
@@ -2704,7 +2704,7 @@ English: ({amount} durability left)
 
 English: (1 durability left)
 
-简体中文: （还​剩​1点耐久）
+简体中文: （还剩1点耐久）
 
 
 ----
@@ -2712,7 +2712,7 @@ English: (1 durability left)
 
 English: Take it to {chaptername}.
 
-简体中文: 带到​{chaptername}​去。
+简体中文: 带到{chaptername}去。
 
 
 ----
@@ -2720,7 +2720,7 @@ English: Take it to {chaptername}.
 
 English: Quest complete! Return it to Dr. Beanies for a reward!
 
-简体中文: 任务​完成！​带回​去​给​比尼斯​博士，​能​换​一​份​奖励！
+简体中文: 任务完成！带回去给比尼斯博士，能换一份奖励！
 
 
 ----
@@ -2736,7 +2736,7 @@ English: (Worn)
 
 English: (Broken)
 
-简体中文: （坏​了）
+简体中文: （坏了）
 
 
 ----
@@ -2744,7 +2744,7 @@ English: (Broken)
 
 English: Unknown Item
 
-简体中文: 不​明物品
+简体中文: 不明物品
 
 
 ----
@@ -2760,7 +2760,7 @@ English: Worn
 
 English: Has a 50% chance to break when returning home from an adventure.
 
-简体中文: 冒险​结束​到​家​的​时候，​有50​%​的​几率​损坏。
+简体中文: 冒险结束到家的时候，有50%的几率损坏。
 
 
 ----
@@ -2768,7 +2768,7 @@ English: Has a 50% chance to break when returning home from an adventure.
 
 English: Will break when returning home from an adventure.
 
-简体中文: 冒险​结束​到​家​的​时候​会​坏掉。
+简体中文: 冒险结束到家的时候会坏掉。
 
 
 ----
@@ -2776,7 +2776,7 @@ English: Will break when returning home from an adventure.
 
 English: Broken
 
-简体中文: 坏​了
+简体中文: 坏了
 
 
 ----
@@ -2784,7 +2784,7 @@ English: Broken
 
 English: It's trash now
 
-简体中文: 现在​就​是​垃圾​了
+简体中文: 现在就是垃圾了
 
 
 ----
@@ -2792,7 +2792,7 @@ English: It's trash now
 
 English: Nobody
 
-简体中文: 无​名​氏
+简体中文: 无名氏
 
 
 ----
@@ -2800,7 +2800,7 @@ English: Nobody
 
 English: Cool {Catname}
 
-简体中文: 酷酷​的​{Catname}
+简体中文: 酷酷的{Catname}
 
 
 ----
@@ -2808,7 +2808,7 @@ English: Cool {Catname}
 
 English: {Catname} (Vegan)|999
 
-简体中文: {Catname}​（纯素）​|999
+简体中文: {Catname}（纯素）|999
 
 
 ----
@@ -2816,7 +2816,7 @@ English: {Catname} (Vegan)|999
 
 English: Mr. {Catname}|1
 
-简体中文: {Catname}​先生​|1
+简体中文: {Catname}先生|1
 
 
 ----
@@ -2824,7 +2824,7 @@ English: Mr. {Catname}|1
 
 English: Super-{Catname}
 
-简体中文: 超级​{Catname}
+简体中文: 超级{Catname}
 
 
 ----
@@ -2832,7 +2832,7 @@ English: Super-{Catname}
 
 English: {Catname}?|1
 
-简体中文: {Catname}​？​|1
+简体中文: {Catname}？|1
 
 
 ----
@@ -2840,7 +2840,7 @@ English: {Catname}?|1
 
 English: {Catname} Moonbeam
 
-简体中文: {Catname}·​月​光
+简体中文: {Catname}·月光
 
 
 ----
@@ -2848,7 +2848,7 @@ English: {Catname} Moonbeam
 
 English: Evil {Catname}
 
-简体中文: 邪恶​的​{Catname}
+简体中文: 邪恶的{Catname}
 
 
 ----
@@ -2856,7 +2856,7 @@ English: Evil {Catname}
 
 English: Steven|-999
 
-简体中文: 史蒂文​|-999
+简体中文: 史蒂文|-999
 
 
 ----
@@ -2864,7 +2864,7 @@ English: Steven|-999
 
 English: Little {Catname}|3
 
-简体中文: 小​个子​{Catname}|3
+简体中文: 小个子{Catname}|3
 
 
 ----
@@ -2872,7 +2872,7 @@ English: Little {Catname}|3
 
 English: Lil' {Catname}|3
 
-简体中文: 小​小​个​子​{Catname}|3
+简体中文: 小小个子{Catname}|3
 
 
 ----
@@ -2880,7 +2880,7 @@ English: Lil' {Catname}|3
 
 English: Big {Catname}|2
 
-简体中文: 大​个子​{Catname}|2
+简体中文: 大个子{Catname}|2
 
 
 ----
@@ -2888,7 +2888,7 @@ English: Big {Catname}|2
 
 English: End Turn
 
-简体中文: 结束​回合
+简体中文: 结束回合
 
 
 ----
@@ -2896,7 +2896,7 @@ English: End Turn
 
 English: End the current character's turn and go to the next one.
 
-简体中文: 结束​当​前​角色​的​回合，​轮到​下​一​个​角色。
+简体中文: 结束当前角色的回合，轮到下一个角色。
 
 
 ----
@@ -2904,7 +2904,7 @@ English: End the current character's turn and go to the next one.
 
 English: End the current character's turn and go to the next one.(You have no possible actions left)
 
-简体中文: 结束​当​前​角色​的​回合，​轮到​下​一​个​角色。（你​已经​没有​行动​可用​了）
+简体中文: 结束当前角色的回合，轮到下一个角色。（你已经没有行动可用了）
 
 
 ----
@@ -2912,7 +2912,7 @@ English: End the current character's turn and go to the next one.(You have no po
 
 English: Round {round}
 
-简体中文: 第​{round}​轮
+简体中文: 第{round}轮
 
 
 ----
@@ -2928,7 +2928,7 @@ English: ROUND
 
 English: Ambushed!
 
-简体中文: 有​埋伏！
+简体中文: 有埋伏！
 
 
 ----
@@ -2936,7 +2936,7 @@ English: Ambushed!
 
 English: Ambushing!
 
-简体中文: 准备​埋伏！
+简体中文: 准备埋伏！
 
 
 ----
@@ -2944,7 +2944,7 @@ English: Ambushing!
 
 English: Battle Start!
 
-简体中文: 战斗​开始！
+简体中文: 战斗开始！
 
 
 ----
@@ -2952,7 +2952,7 @@ English: Battle Start!
 
 English: Exhaustion sets in!
 
-简体中文: 快​要​累瘫​了！
+简体中文: 快要累瘫了！
 
 
 ----
@@ -2984,7 +2984,7 @@ English: Equipped
 
 English: Backpack
 
-简体中文: 背​包
+简体中文: 背包
 
 
 ----
@@ -3000,7 +3000,7 @@ English: Storage
 
 English: Equip Class Collars!
 
-简体中文: 装备​职业​项​圈！
+简体中文: 装备职业项圈！
 
 
 ----
@@ -3008,7 +3008,7 @@ English: Equip Class Collars!
 
 English: Collars
 
-简体中文: 项​圈
+简体中文: 项圈
 
 
 ----
@@ -3016,7 +3016,7 @@ English: Collars
 
 English: Lock In!
 
-简体中文: 开​冲！
+简体中文: 开冲！
 
 
 ----
@@ -3024,7 +3024,7 @@ English: Lock In!
 
 English: Hold to skip
 
-简体中文: 长​按​跳​过
+简体中文: 长按跳过
 
 
 ----
@@ -3032,7 +3032,7 @@ English: Hold to skip
 
 English: vs
 
-简体中文: [s:.7]​对​战​[/s]
+简体中文: [s:.7]对战[/s]
 
 
 ----
@@ -3040,7 +3040,7 @@ English: vs
 
 English: ACT I
 
-简体中文: 第一​幕
+简体中文: 第一幕
 
 
 ----
@@ -3056,7 +3056,7 @@ English: The Alley
 
 English: ACT II
 
-简体中文: 第二​幕
+简体中文: 第二幕
 
 
 ----
@@ -3072,7 +3072,7 @@ English: The Desert
 
 English: ACT III
 
-简体中文: 第三​幕
+简体中文: 第三幕
 
 
 ----
@@ -3095,7 +3095,7 @@ English: NORMAL
 
 English: HARD
 
-简体中文: 困​难
+简体中文: 困难
 
 
 `DIFFICULTY_NAME_2`
@@ -3117,7 +3117,7 @@ English: IMPOSSIBLE
 
 English: HARD
 
-简体中文: 困​难
+简体中文: 困难
 
 
 ----

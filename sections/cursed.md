@@ -11,7 +11,7 @@ English: Bird Poop
 
 English: +50% chance for an extra bird to spawn at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​额​外​出现​1​只鸟​的​几率​+50%​。
+简体中文: 每场战斗开始时，额外出现1只鸟的几率+50%。
 
 
 ----
@@ -26,7 +26,7 @@ English: Callus
 
 English: Permanently gain +2 [img:shield] each time you end a battle with 1 or more [img:shield].
 
-简体中文: 每场​战斗​结束​时，​如果​你​的​[img:shield]​不​少于​1，​那么​永久​[img:shield]+​2。
+简体中文: 每场战斗结束时，如果你的[img:shield]不少于1，那么永久[img:shield]+2。
 
 
 ----
@@ -41,7 +41,7 @@ English: Clam
 
 English: 5% chance to break when you take damage.When this breaks, find a Pearl.
 
-简体中文: 你​受到​伤害​时，​这个​东西​有​5%​的​几率​损坏。损坏​时，​获得​1颗​珍珠。
+简体中文: 你受到伤害时，这个东西有5%的几率损坏。损坏时，获得1颗珍珠。
 
 
 ----
@@ -49,14 +49,14 @@ English: 5% chance to break when you take damage.When this breaks, find a Pearl.
 
 English: Alluring Doodie
 
-简体中文: 勾猫​的​㞎㞎
+简体中文: 勾猫的㞎㞎
 
 
 `ITEM_ALLURINGDOODIE_DESC`
 
 English: 10% chance to eat poop and gain Poison 1 each turn.
 
-简体中文: 每​个​回合​有​10%​的​几率​吃屎、​同时​【​中​毒】​+​1。
+简体中文: 每个回合有10%的几率吃屎、同时【中毒】+1。
 
 
 ----
@@ -71,7 +71,7 @@ English: Bad Splinters
 
 English: +2 Thorns.
 
-简体中文: 【尖刺】​+​2。
+简体中文: 【尖刺】+2。
 
 
 ----
@@ -79,14 +79,14 @@ English: +2 Thorns.
 
 English: Brain In A Jar
 
-简体中文: 缸​中​之​脑
+简体中文: 缸中之脑
 
 
 `ITEM_BRAININAJAR_DESC`
 
 English: The first spell you cast each turn is free.
 
-简体中文: 你​每​个​回合​第一​次​施放​法术​免费。
+简体中文: 你每个回合第一次施放法术免费。
 
 
 ----
@@ -101,7 +101,7 @@ English: Big Toe
 
 English: After your 3rd turn, spawn a Charmed Spookie with Madness on a random tile.
 
-简体中文: 你​第3​回合​结束​之后，​随机​在​1个​方格生​成​1​个​【癫​狂】​的​【洗​脑】​阿飘。
+简体中文: 你第3回合结束之后，随机在1个方格生成1个【癫狂】的【洗脑】阿飘。
 
 
 ----
@@ -109,14 +109,14 @@ English: After your 3rd turn, spawn a Charmed Spookie with Madness on a random t
 
 English: Child's Skull
 
-简体中文: 孩​童头​骨
+简体中文: 孩童头骨
 
 
 `ITEM_CHILDSSKULL_DESC`
 
 English: Your basic attack is a weak tear shot. You can use your basic attack an extra time each turn.
 
-简体中文: 你​的​普通​攻击​变成​1滴​很​弱​的​眼泪。​你​每​个​回合​可以​额​外​使用​1​次​普通​攻击。
+简体中文: 你的普通攻击变成1滴很弱的眼泪。你每个回合可以额外使用1次普通攻击。
 
 
 ----
@@ -131,7 +131,7 @@ English: Cursed Hairball
 
 English: Your basic attack inflicts Poison 2. Start each battle with Poison 3.
 
-简体中文: 你​的​普通​攻击施​加2层【​中​毒】。​每场​战斗​开始​时，​自带3​层【​中​毒】。
+简体中文: 你的普通攻击施加2层【中毒】。每场战斗开始时，自带3层【中毒】。
 
 
 ----
@@ -139,7 +139,7 @@ English: Your basic attack inflicts Poison 2. Start each battle with Poison 3.
 
 English: Cursed Rock
 
-简体中文: 诅咒​石头
+简体中文: 诅咒石头
 
 
 ----
@@ -147,14 +147,14 @@ English: Cursed Rock
 
 English: Cursed Stickman
 
-简体中文: 诅咒​树枝人
+简体中文: 诅咒树枝人
 
 
 `ITEM_CURSEDSTICKMAN_DESC`
 
 English: Gain All Stats Up when you deal damage to a party member.10% chance to gain Madness at the start of your turn.
 
-简体中文: 你​对​队​友​造成​伤害​时，​所有​属性​提升。你​的​回合​开始​时，​有​10%​的​几率​【癫​狂】。
+简体中文: 你对队友造成伤害时，所有属性提升。你的回合开始时，有10%的几率【癫狂】。
 
 
 ----
@@ -162,14 +162,14 @@ English: Gain All Stats Up when you deal damage to a party member.10% chance to 
 
 English: Face Shards
 
-简体中文: 脸部​碎片
+简体中文: 脸部碎片
 
 
 `ITEM_FACESHARDS_DESC`
 
 English: +2 Thorns.Gain +1 Bleed each time you take damage.
 
-简体中文: 【尖刺】​+​2。你​每​次​受到​伤害​时，​【出​血】​+​1。
+简体中文: 【尖刺】+2。你每次受到伤害时，【出血】+1。
 
 
 ----
@@ -184,7 +184,7 @@ English: Golden Idol
 
 English: Becomes {aux} coins when you return home.
 
-简体中文: 回​到​家里时会​变成​{aux}​块钱。
+简体中文: 回到家里时会变成{aux}块钱。
 
 
 ----
@@ -192,14 +192,14 @@ English: Becomes {aux} coins when you return home.
 
 English: Mark of the Beast
 
-简体中文: 兽​的​印记
+简体中文: 兽的印记
 
 
 `ITEM_MARKOFTHEBEAST_DESC`
 
 English: +6 Damage. Holy Element heals damage you instead.When downed, your body is destroyed.
 
-简体中文: 伤害​+​6。​神圣​元素​的​治疗​会​改为​对​你​造成​伤害。你​倒地​时，​尸体​会​摧毁。
+简体中文: 伤害+6。神圣元素的治疗会改为对你造成伤害。你倒地时，尸体会摧毁。
 
 
 ----
@@ -207,7 +207,7 @@ English: +6 Damage. Holy Element heals damage you instead.When downed, your body
 
 English: Metal Rod
 
-简体中文: 金属​棒
+简体中文: 金属棒
 
 
 ----
@@ -215,7 +215,7 @@ English: Metal Rod
 
 English: Use: A melee attack with Knockback 1 and a 10% chance to inflict Stun.
 
-简体中文: 使用：​近身​攻击，​击退​1格，​有​10%​的​几率​造成​【眩​晕】。
+简体中文: 使用：近身攻击，击退1格，有10%的几率造成【眩晕】。
 
 
 ----
@@ -223,14 +223,14 @@ English: Use: A melee attack with Knockback 1 and a 10% chance to inflict Stun.
 
 English: Paw Shards
 
-简体中文: 爪子​碎片
+简体中文: 爪子碎片
 
 
 `ITEM_PAWSHARDS_DESC`
 
 English: Your basic attack inflicts Bleed 1. Gain +1 Bleed each time you use your basic attack.
 
-简体中文: 你​的​普通​攻击​会​施​加1层【出​血】。​你​每​次​使用​普通​攻击​时，​【出​血】​+​1。
+简体中文: 你的普通攻击会施加1层【出血】。你每次使用普通攻击时，【出血】+1。
 
 
 ----
@@ -238,14 +238,14 @@ English: Your basic attack inflicts Bleed 1. Gain +1 Bleed each time you use you
 
 English: Putrid Pile
 
-简体中文: 烂臭​一​堆
+简体中文: 烂臭一堆
 
 
 `ITEM_PUTRIDPILE_DESC`
 
 English: Adjacent units move away from you at the end of their turns.Your basic attack inflicts Poison.
 
-简体中文: 前​后​左右​相邻​的​单位​在​自己​回合​结束​时会​远离​你。你​的​普通​攻击​会​施​加【​中​毒】。
+简体中文: 前后左右相邻的单位在自己回合结束时会远离你。你的普通攻击会施加【中毒】。
 
 
 ----
@@ -260,7 +260,7 @@ English: Slag Tight
 
 English: Brace 1. Your basic attack inflicts Bruise 1.
 
-简体中文: 1层【招​架】。​你​的​普通​攻击​会​施​加1层​【瘀​伤】。
+简体中文: 1层【招架】。你的普通攻击会施加1层【瘀伤】。
 
 
 ----
@@ -276,11 +276,11 @@ English: Splinters
 
 English: Vibrating Meteorite
 
-简体中文: 振动​的​陨石
+简体中文: 振动的陨石
 
 
 `ITEM_VIBRATINGMETEORITE_DESC`
 
 English: This item loses 1 of each stat at the end of each battle, permanently.[s:.7](This can go negative.)[/s]
 
-简体中文: 每场​战斗​结束​时，​这​件​物品​的​各​项​属性​永久​-​1。[s:.7]​（可以​降到​负数。​）​[/s]
+简体中文: 每场战斗结束时，这件物品的各项属性永久-1。[s:.7]（可以降到负数。）[/s]

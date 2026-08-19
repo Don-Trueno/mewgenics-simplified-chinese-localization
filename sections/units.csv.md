@@ -19,7 +19,7 @@ English: Cat.
 
 English: Mini-{Catname}
 
-简体中文: 迷​你​{Catname}
+简体中文: 迷你{Catname}
 
 
 ----
@@ -27,7 +27,7 @@ English: Mini-{Catname}
 
 English: Mini-Mini-{Catname}
 
-简体中文: 迷​你​迷​你​{Catname}
+简体中文: 迷你迷你{Catname}
 
 
 ----
@@ -35,7 +35,7 @@ English: Mini-Mini-{Catname}
 
 English: {Catname} Clone
 
-简体中文: 克隆​{Catname}
+简体中文: 克隆{Catname}
 
 
 ----
@@ -43,4 +43,4 @@ English: {Catname} Clone
 
 English: Flesh Golem
 
-简体中文: 血肉魔​像
+简体中文: 血肉魔像

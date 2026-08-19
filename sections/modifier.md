@@ -4,14 +4,14 @@
 
 English: {str_aux_active_name} Syringe
 
-简体中文: {str_aux_active_name}​针管
+简体中文: {str_aux_active_name}针管
 
 
 `ITEM_LEARNABILITY_DESC`
 
 English: Use to immediately teach a cat the active ability: {str_aux_active_name}{str_aux_active_desc}
 
-简体中文: 可以​用​来​立​刻教会​猫咪​这个​主动​能力：​{str_aux_active_name}{str_aux_active_desc}
+简体中文: 可以用来立刻教会猫咪这个主动能力：{str_aux_active_name}{str_aux_active_desc}
 
 
 ----
@@ -19,14 +19,14 @@ English: Use to immediately teach a cat the active ability: {str_aux_active_name
 
 English: {str_aux_passive_name} Syringe
 
-简体中文: {str_aux_passive_name}​针管
+简体中文: {str_aux_passive_name}针管
 
 
 `ITEM_LEARNDISORDER_DESC`
 
 English: Use to immediately give a cat the disorder: {str_aux_passive_name}{str_aux_passive_desc}
 
-简体中文: 可以​用​来​让​猫咪立刻​获得​这个​毛病：​{str_aux_passive_name}{str_aux_passive_desc}
+简体中文: 可以用来让猫咪立刻获得这个毛病：{str_aux_passive_name}{str_aux_passive_desc}
 
 
 ----
@@ -34,14 +34,14 @@ English: Use to immediately give a cat the disorder: {str_aux_passive_name}{str_
 
 English: {str_aux_passive_name} Syringe
 
-简体中文: {str_aux_passive_name}​针管
+简体中文: {str_aux_passive_name}针管
 
 
 `ITEM_LEARNPASSIVE_DESC`
 
 English: Use to immediately teach a cat the passive ability: {str_aux_passive_name}{str_aux_passive_desc}
 
-简体中文: 可以​用​来​立​刻教会​猫咪​这个​被动​能力：​{str_aux_passive_name}{str_aux_passive_desc}
+简体中文: 可以用来立刻教会猫咪这个被动能力：{str_aux_passive_name}{str_aux_passive_desc}
 
 
 ----
@@ -56,7 +56,7 @@ English: Puke Shot
 
 English: Lob projectiles in an area.
 
-简体中文: 向​1片​区域​抛射​投​射物。
+简体中文: 向1片区域抛射投射物。
 
 
 ----
@@ -71,7 +71,7 @@ English: Pestilence
 
 English: Deal 1 damage to all units.
 
-简体中文: 对​所有​单位​造成​1点​伤害。
+简体中文: 对所有单位造成1点伤害。
 
 
 ----
@@ -86,7 +86,7 @@ English: Trigger the Nuke
 
 English: Explode the nuke and mass damage everything.
 
-简体中文: 引爆​核弹，​对​全场​造成​大量​伤害。
+简体中文: 引爆核弹，对全场造成大量伤害。
 
 
 ----
@@ -94,4 +94,4 @@ English: Explode the nuke and mass damage everything.
 
 English: Mmmm... Yummy Neverstone
 
-简体中文: 唔​……​不​变​石头​真好​吃
+简体中文: 唔……不变石头真好吃

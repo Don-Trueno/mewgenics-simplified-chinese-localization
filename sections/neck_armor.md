@@ -4,14 +4,14 @@
 
 English: Angelic Protection
 
-简体中文: 天​使​庇护
+简体中文: 天使庇护
 
 
 `ARMOR_ANGELICPROTECTION_DESC`
 
 English: 33% chance to teleport to a random tile when targeted by an enemy.
 
-简体中文: 你​成为​敌人​的​目标​时，​有​33%​的​几率​随机​传送​到​其他​方格。
+简体中文: 你成为敌人的目标时，有33%的几率随机传送到其他方格。
 
 
 ----
@@ -19,14 +19,14 @@ English: 33% chance to teleport to a random tile when targeted by an enemy.
 
 English: Backpack
 
-简体中文: 背​包
+简体中文: 背包
 
 
 `ARMOR_BACKPACK_DESC`
 
 English: 50% chance to find an extra consumable item at the end of each battle.When you use up a consumable or trinket, equip a new consumable from your inventory if you have any.
 
-简体中文: 每场​战斗​结束​时，​有​50%​的​几率​额​外​获得​1​个​消​耗品。你​用​完1​个​消耗品​或​小玩意儿​时，​如果​背包​还​有​消​耗品，​就​自动​装备​新​的​消耗品。
+简体中文: 每场战斗结束时，有50%的几率额外获得1个消耗品。你用完1个消耗品或小玩意儿时，如果背包还有消耗品，就自动装备新的消耗品。
 
 
 ----
@@ -50,14 +50,14 @@ English: Blubber
 
 English: Boxing Charm
 
-简体中文: 拳击​护符
+简体中文: 拳击护符
 
 
 `ARMOR_BOXINGCHARM_DESC`
 
 English: Start with +1 bonus attack.
 
-简体中文: 每场​战斗​开始​时，​自带1​次​奖励​攻击。
+简体中文: 每场战斗开始时，自带1次奖励攻击。
 
 
 ----
@@ -72,7 +72,7 @@ English: Brambles
 
 English: +1 Thorns. Spawn brambles in adjacent tiles when you end your turn.You are immune to tile effects.
 
-简体中文: 【尖刺】​+​1。​你​的​回合​结束​时，​在​前​后​左右​相邻​的​方格生成​灌木。你​免​疫方格​效果。
+简体中文: 【尖刺】+1。你的回合结束时，在前后左右相邻的方格生成灌木。你免疫方格效果。
 
 
 ----
@@ -80,14 +80,14 @@ English: +1 Thorns. Spawn brambles in adjacent tiles when you end your turn.You 
 
 English: Broken Window
 
-简体中文: 破​窗户
+简体中文: 破窗户
 
 
 `ARMOR_BROKENWINDOW_DESC`
 
 English: +3 Bleed Thorns. Bleed 1.
 
-简体中文: 【出血尖刺】​+​3。​1层​【出​血】。
+简体中文: 【出血尖刺】+3。1层【出血】。
 
 
 ----
@@ -102,7 +102,7 @@ English: Bulletproof Vest
 
 English: Injury immunity.
 
-简体中文: 免​疫伤残。
+简体中文: 免疫伤残。
 
 
 ----
@@ -117,7 +117,7 @@ English: Chef's Apron
 
 English: At the end of each turn, gain +1 [img:con] and spawn a random food pickup within 2 tiles.
 
-简体中文: 每​个​回合​结束​时，​[img:con]+​1，​同时​在​2格​之​内随机生​成​1份​可以​捡起​的​食物。
+简体中文: 每个回合结束时，[img:con]+1，同时在2格之内随机生成1份可以捡起的食物。
 
 
 ----
@@ -125,14 +125,14 @@ English: At the end of each turn, gain +1 [img:con] and spawn a random food pick
 
 English: Chub's Collar
 
-简体中文: 圆圆​的​项圈
+简体中文: 圆圆的项圈
 
 
 `ARMOR_CHUBSCOLLAR_DESC`
 
 English: Your basic attack is Spin Attack.
 
-简体中文: 你​的​普通​攻击​变成​“​旋转​攻击​”​。
+简体中文: 你的普通攻击变成“旋转攻击”。
 
 
 ----
@@ -155,7 +155,7 @@ English: Coffin Armor
 
 English: +1 Thorns.
 
-简体中文: 【尖刺】​+​1。
+简体中文: 【尖刺】+1。
 
 
 ----
@@ -163,14 +163,14 @@ English: +1 Thorns.
 
 English: Colostomy Bag
 
-简体中文: 结肠​造口​袋
+简体中文: 结肠造口袋
 
 
 `ARMOR_COLOSTOMYBAG_DESC`
 
 English: Spawn Charmed Dips randomly when you move over tiles.While downed, spawn a Charmed Dip at the end of each round.
 
-简体中文: 你​走过​方格​时，​会​随机生​成​【洗​脑】​的​小粪。你​倒​地​期间，​每​轮​结束​时，​会​生​成​1​个​【洗​脑】​的​小粪。
+简体中文: 你走过方格时，会随机生成【洗脑】的小粪。你倒地期间，每轮结束时，会生成1个【洗脑】的小粪。
 
 
 ----
@@ -178,7 +178,7 @@ English: Spawn Charmed Dips randomly when you move over tiles.While downed, spaw
 
 English: Crucifix
 
-简体中文: 十字​架
+简体中文: 十字架
 
 
 ----
@@ -186,14 +186,14 @@ English: Crucifix
 
 English: Crusty Sock
 
-简体中文: 硬​邦邦​的​袜子
+简体中文: 硬邦邦的袜子
 
 
 `ARMOR_CRUSTYSOCK_DESC`
 
 English: Spawn a Gamete familiar at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​生成​1​个​配子​跟班。
+简体中文: 每场战斗开始时，生成1个配子跟班。
 
 
 ----
@@ -201,14 +201,14 @@ English: Spawn a Gamete familiar at the start of each battle.
 
 English: Dark Friend
 
-简体中文: 黑暗​伙伴
+简体中文: 黑暗伙伴
 
 
 `ARMOR_DARKFRIEND_DESC`
 
 English: At the start of your turn, spawn a Shadow copy that mimics your basic attack and fades at the end of the turn.Units that contact or attack you have a 15% chance to be Feared.
 
-简体中文: 你​的​回合​开始​时，​生成​1​个​影子​复​制体，​会​模​仿​你​的​普通​攻击，​在​回合​结束​时​消失。单位​接触​或​攻击​你​时，​有​15%​的​几率​获得​【害​怕】。
+简体中文: 你的回合开始时，生成1个影子复制体，会模仿你的普通攻击，在回合结束时消失。单位接触或攻击你时，有15%的几率获得【害怕】。
 
 
 ----
@@ -216,14 +216,14 @@ English: At the start of your turn, spawn a Shadow copy that mimics your basic a
 
 English: Dirty Bionic Armor
 
-简体中文: 脏污​的​仿生​护​具
+简体中文: 脏污的仿生护具
 
 
 `ARMOR_DIRTYBIONICARMOR_DESC`
 
 English: +2 Mana Regen, +2 Health Regen.
 
-简体中文: 魔能​自然​恢复​+​2，​生命​自然​恢复​+​2。
+简体中文: 魔能自然恢复+2，生命自然恢复+2。
 
 
 ----
@@ -231,14 +231,14 @@ English: +2 Mana Regen, +2 Health Regen.
 
 English: DNA Multiplier
 
-简体中文: DNA​倍​增器
+简体中文: DNA倍增器
 
 
 `ARMOR_DNAMULTIPLIER_DESC`
 
 English: Double all status effects that get applied to you.
 
-简体中文: 给​你​施加​的​所有​状态​效果​翻​倍。
+简体中文: 给你施加的所有状态效果翻倍。
 
 
 ----
@@ -246,14 +246,14 @@ English: Double all status effects that get applied to you.
 
 English: Empty Generator
 
-简体中文: 空​发电机
+简体中文: 空发电机
 
 
 `ARMOR_EMPTYGENERATOR_DESC`
 
 English: When you spend 12 or more mana in a turn, refresh your basic attack.
 
-简体中文: 如果​你​在​一​个​回合​消耗​的​魔能​不​少于​12点，​那么​你​的​普通​攻击​刷新。
+简体中文: 如果你在一个回合消耗的魔能不少于12点，那么你的普通攻击刷新。
 
 
 ----
@@ -261,14 +261,14 @@ English: When you spend 12 or more mana in a turn, refresh your basic attack.
 
 English: Ethereal Rings
 
-简体中文: 轮​中​套​轮
+简体中文: 轮中套轮
 
 
 `ARMOR_ETHEREALRINGS_DESC`
 
 English: Kinetic Spikes 3. Emit 3 Sparkles when you use your basic attack.
 
-简体中文: 3点​【动​能​尖​刺】。​你​使用​普通​攻击​时会​放出​3道​【闪​光】。
+简体中文: 3点【动能尖刺】。你使用普通攻击时会放出3道【闪光】。
 
 
 ----
@@ -276,14 +276,14 @@ English: Kinetic Spikes 3. Emit 3 Sparkles when you use your basic attack.
 
 English: Extra Set of Eyes
 
-简体中文: 额​外​一​对​眼睛
+简体中文: 额外一对眼睛
 
 
 `ARMOR_EXTRASETOFEYES_DESC`
 
 English: At the end of each turn, gain +1 Preemptive Counterattack.
 
-简体中文: 每​个​回合​结束​时，​先​发制​敌​+​1。
+简体中文: 每个回合结束时，先发制敌+1。
 
 
 ----
@@ -291,14 +291,14 @@ English: At the end of each turn, gain +1 Preemptive Counterattack.
 
 English: Fanny Pack
 
-简体中文: 腰​包
+简体中文: 腰包
 
 
 `ARMOR_FANNYPACK_DESC`
 
 English: Spawn 1-2 extra pickups at the start of each battle.After you collect your 3rd pickup, you can move an extra time each turn.
 
-简体中文: 每场​战斗​开始​时，​额​外生​成​1-2​个​可以​捡起​的​物品。你​捡起​了​3​个​物品​之后，​每​个​回合​获得​1​次​奖励​移动。
+简体中文: 每场战斗开始时，额外生成1-2个可以捡起的物品。你捡起了3个物品之后，每个回合获得1次奖励移动。
 
 
 ----
@@ -306,14 +306,14 @@ English: Spawn 1-2 extra pickups at the start of each battle.After you collect y
 
 English: Fish Necklace
 
-简体中文: 烂鱼​项​链
+简体中文: 烂鱼项链
 
 
 `ARMOR_FISHNECKLACE_DESC`
 
 English: Poisonous 1.Damage you deal inflicts Rot 1.Allied flies have +2 Damage.
 
-简体中文: 1层【带毒】。你​造成​的​伤害​会​施​加1层【腐​烂】。友方​苍蝇​伤害​+​2。
+简体中文: 1层【带毒】。你造成的伤害会施加1层【腐烂】。友方苍蝇伤害+2。
 
 
 ----
@@ -321,14 +321,14 @@ English: Poisonous 1.Damage you deal inflicts Rot 1.Allied flies have +2 Damage.
 
 English: Fortune Necklace
 
-简体中文: 招​财​项​链
+简体中文: 招财项链
 
 
 `ARMOR_FORTUNENECKLACE_DESC`
 
 English: Spawn 3-6 coins at the start of each battle.Fragile.
 
-简体中文: 每场​战斗​开始​时，​生成​3-6​块钱。易损。
+简体中文: 每场战斗开始时，生成3-6块钱。易损。
 
 
 ----
@@ -336,14 +336,14 @@ English: Spawn 3-6 coins at the start of each battle.Fragile.
 
 English: Frank Bolts
 
-简体中文: 弗兰肯​的​螺栓
+简体中文: 弗兰肯的螺栓
 
 
 `ARMOR_FRANKBOLTS_DESC`
 
 English: Electric immunity.Electric damage revives you when downed.
 
-简体中文: 免​疫​电击。你​倒​地​期间，​电系​伤害​会​令​你​复活。
+简体中文: 免疫电击。你倒地期间，电系伤害会令你复活。
 
 
 ----
@@ -351,14 +351,14 @@ English: Electric immunity.Electric damage revives you when downed.
 
 English: Furry Dice
 
-简体中文: 毛绒​骰子
+简体中文: 毛绒骰子
 
 
 `ARMOR_FURYDICE_DESC`
 
 English: You can reroll your options when you level up.
 
-简体中文: 升级​时，​你​可以​重掷​选​项。
+简体中文: 升级时，你可以重掷选项。
 
 
 ----
@@ -366,14 +366,14 @@ English: You can reroll your options when you level up.
 
 English: Glowing Pelt
 
-简体中文: 发光​的​毛皮
+简体中文: 发光的毛皮
 
 
 `ARMOR_GLOWINGPELT_DESC`
 
 English: +5 Health Regen.When you're downed, revive at the end of the round.
 
-简体中文: 生命​自然​恢复​+​5。你​倒地​后，​在​本轮​结束​时复活。
+简体中文: 生命自然恢复+5。你倒地后，在本轮结束时复活。
 
 
 ----
@@ -388,7 +388,7 @@ English: Gobbler
 
 English: Units that contact you are knocked back 2 tiles.
 
-简体中文: 单位​接触​你​时会​被​击退​2格。
+简体中文: 单位接触你时会被击退2格。
 
 
 ----
@@ -396,14 +396,14 @@ English: Units that contact you are knocked back 2 tiles.
 
 English: Healing Gauze
 
-简体中文: 治疗​纱​布
+简体中文: 治疗纱布
 
 
 `ARMOR_HEALINGGAUZE_DESC`
 
 English: You have +3 Health Regen as long as you have [img:shield].
 
-简体中文: 只要​你​还​有​[img:shield]​，​生命​自然​恢复​+​3。
+简体中文: 只要你还有[img:shield]，生命自然恢复+3。
 
 
 ----
@@ -418,7 +418,7 @@ English: Leather Jacket
 
 English: If you would take exactly 1 damage, take 0 instead.
 
-简体中文: 如果​你​即将​受到​刚好​1点​的​伤害，​那么​改为​受到​0点。
+简体中文: 如果你即将受到刚好1点的伤害，那么改为受到0点。
 
 
 ----
@@ -441,7 +441,7 @@ English: Lost Soul
 
 English: The first time you are downed each battle, revive to full HP.
 
-简体中文: 每场​战斗​你​第一​次​倒地​时，​以​满生命​复活。
+简体中文: 每场战斗你第一次倒地时，以满生命复活。
 
 
 ----
@@ -449,7 +449,7 @@ English: The first time you are downed each battle, revive to full HP.
 
 English: Lucky Toe
 
-简体中文: 幸​运脚​趾
+简体中文: 幸运脚趾
 
 
 ----
@@ -457,14 +457,14 @@ English: Lucky Toe
 
 English: Lucky Twine
 
-简体中文: 幸​运细​绳
+简体中文: 幸运细绳
 
 
 `ARMOR_LUCKYTWINE_DESC`
 
 English: 75% chance to Grapple units that make contact with you.
 
-简体中文: 单位​接触​你​时，​有​75%​的​几率​被​你​擒抱。
+简体中文: 单位接触你时，有75%的几率被你擒抱。
 
 
 ----
@@ -472,14 +472,14 @@ English: 75% chance to Grapple units that make contact with you.
 
 English: Mama Leech
 
-简体中文: 水蛭​妈妈
+简体中文: 水蛭妈妈
 
 
 `ARMOR_MAMALEECH_DESC`
 
 English: After every third spell you cast, spawn a Leech familiar.
 
-简体中文: 你​每​施​法​3次，​就​生​成​1​个​水蛭​跟班。
+简体中文: 你每施法3次，就生成1个水蛭跟班。
 
 
 ----
@@ -494,7 +494,7 @@ English: Mark IV
 
 English: After every fourth spell you cast, gain +2 [img:int].
 
-简体中文: 你​每​施​法​4次，​就​[img:int]+​2。
+简体中文: 你每施法4次，就[img:int]+2。
 
 
 ----
@@ -509,7 +509,7 @@ English: Meek Stone
 
 English: You have All Stats Up while at 10 or less health.
 
-简体中文: 你​的​生命​不​大于​10​时，​你​所有​属性​提升。
+简体中文: 你的生命不大于10时，你所有属性提升。
 
 
 ----
@@ -517,14 +517,14 @@ English: You have All Stats Up while at 10 or less health.
 
 English: Mega Poop
 
-简体中文: 巨型​便便
+简体中文: 巨型便便
 
 
 `ARMOR_MEGAPOOP_DESC`
 
 English: Leave poop behind when you move.Spawn 2-3 pickups whenever you destroy a poop.
 
-简体中文: 你​移动​时会​在​身后​留下​大便。你​每​摧​毁​一​坨​大便，​就​生成​2-3​个​可以​捡起​的​物品。
+简体中文: 你移动时会在身后留下大便。你每摧毁一坨大便，就生成2-3个可以捡起的物品。
 
 
 ----
@@ -532,14 +532,14 @@ English: Leave poop behind when you move.Spawn 2-3 pickups whenever you destroy 
 
 English: Morphine Drip
 
-简体中文: 吗​啡点​滴
+简体中文: 吗啡点滴
 
 
 `ARMOR_MORPHINEDRIP_DESC`
 
 English: Damage you take is reduced by 3.Damage prevented this way is delayed and taken at the end of your turn, all at once.
 
-简体中文: 你​受到​的​伤害​-​3。这​种​方式​抵消​的​伤害​延​后​到​你​的​回合​结束​时，​一​次​性​结算。
+简体中文: 你受到的伤害-3。这种方式抵消的伤害延后到你的回合结束时，一次性结算。
 
 
 ----
@@ -547,14 +547,14 @@ English: Damage you take is reduced by 3.Damage prevented this way is delayed an
 
 English: Mother's Teeth
 
-简体中文: 母亲​的​牙
+简体中文: 母亲的牙
 
 
 `ARMOR_MOTHERSTEETH_DESC`
 
 English: +6 Bleed Thorns, +6 Thorns, +6 Bleed.
 
-简体中文: 【出血尖刺】​+​6，​【尖​刺】​+​6，​【出​血】​+​6。
+简体中文: 【出血尖刺】+6，【尖刺】+6，【出血】+6。
 
 
 ----
@@ -562,14 +562,14 @@ English: +6 Bleed Thorns, +6 Thorns, +6 Bleed.
 
 English: Nubs Collar
 
-简体中文: 滚滚​的​项圈
+简体中文: 滚滚的项圈
 
 
 `ARMOR_NUBSCOLLAR_DESC`
 
 English: Your movement action is Belly Flop.
 
-简体中文: 你​的​移动​行动​变成​“​肚皮​拍​地​”​。
+简体中文: 你的移动行动变成“肚皮拍地”。
 
 
 ----
@@ -577,14 +577,14 @@ English: Your movement action is Belly Flop.
 
 English: Odd Medallion
 
-简体中文: 古怪​的​徽章
+简体中文: 古怪的徽章
 
 
 `ARMOR_ODDMEDALLION_DESC`
 
 English: Deal 1 electric damage to units that contact or attack you.25% chance to poop every time you take damage.
 
-简体中文: 单位​接触​或​攻击​你​时，​受到​1点​电系​伤害。你​每​次​受到​伤害​时，​有​25%​的​几率​大便。
+简体中文: 单位接触或攻击你时，受到1点电系伤害。你每次受到伤害时，有25%的几率大便。
 
 
 ----
@@ -592,14 +592,14 @@ English: Deal 1 electric damage to units that contact or attack you.25% chance t
 
 English: Pack of Blades
 
-简体中文: 几​把​刀
+简体中文: 几把刀
 
 
 `ARMOR_PACKOFBLADES_DESC`
 
 English: Whenever you backstab, gain +1 Serrated Claws.
 
-简体中文: 每​当​你​背刺​时，​【​锯齿​之​爪​】​+​1。
+简体中文: 每当你背刺时，【锯齿之爪】+1。
 
 
 ----
@@ -607,14 +607,14 @@ English: Whenever you backstab, gain +1 Serrated Claws.
 
 English: Peace Symbol Face Paint
 
-简体中文: 和平标志面​绘
+简体中文: 和平标志面绘
 
 
 `ARMOR_PEACESYMBOLFACEPAINT_DESC`
 
 English: Damage you deal to allies is reduced to 0.
 
-简体中文: 你​对​友方​造成​的​伤害​会​减​到0。
+简体中文: 你对友方造成的伤害会减到0。
 
 
 ----
@@ -622,14 +622,14 @@ English: Damage you deal to allies is reduced to 0.
 
 English: Polyp
 
-简体中文: 息​肉
+简体中文: 息肉
 
 
 `ARMOR_POLYP_DESC`
 
 English: +1 Health Regen. 25% chance to spawn a Charmed Clot when you take damage.
 
-简体中文: 生命​自然​恢复​+​1。​你​受到​伤害​时，​有​25%​的​几率​生​成​1​个​【洗​脑】​的​血块。
+简体中文: 生命自然恢复+1。你受到伤害时，有25%的几率生成1个【洗脑】的血块。
 
 
 ----
@@ -637,14 +637,14 @@ English: +1 Health Regen. 25% chance to spawn a Charmed Clot when you take damag
 
 English: Pyrophina's Toenail
 
-简体中文: 皮洛菲娜​的​脚趾​甲
+简体中文: 皮洛菲娜的脚趾甲
 
 
 `ARMOR_PYROPHINASTOENAIL_DESC`
 
 English: Fire Immunity.
 
-简体中文: 免​疫火烧。
+简体中文: 免疫火烧。
 
 
 ----
@@ -652,14 +652,14 @@ English: Fire Immunity.
 
 English: Quartz Necklace
 
-简体中文: 石​英​项​链
+简体中文: 石英项链
 
 
 `ARMOR_QUARTZNECKLACE_DESC`
 
 English: +1 Brace.
 
-简体中文: 【招架】​+​1。
+简体中文: 【招架】+1。
 
 
 ----
@@ -667,14 +667,14 @@ English: +1 Brace.
 
 English: Radar Dish
 
-简体中文: 雷​达​天线
+简体中文: 雷达天线
 
 
 `ARMOR_RADARDISH_DESC`
 
 English: One random enemy becomes Marked at the start of each turn.
 
-简体中文: 每​个​回合​开始​时，​随机​1​个​敌人​被​【标记】。
+简体中文: 每个回合开始时，随机1个敌人被【标记】。
 
 
 ----
@@ -689,7 +689,7 @@ English: Raven Feather
 
 English: Inflict Soul Link on 2 random enemies at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​随机​2​个​敌人​获得​【灵魂链​接】。
+简体中文: 每场战斗开始时，随机2个敌人获得【灵魂链接】。
 
 
 ----
@@ -697,14 +697,14 @@ English: Inflict Soul Link on 2 random enemies at the start of each battle.
 
 English: Robo Arm
 
-简体中文: 机械​臂
+简体中文: 机械臂
 
 
 `ARMOR_ROBOARM_DESC`
 
 English: Start with +1 bonus attack. Collect all adjacent pickups when you end your turn.
 
-简体中文: 每场​战斗​开始​时，​自带1​次​奖励​攻击。​你​的​回合​结束​时，​捡起​前​后​左右​相邻​的​所有​可以​捡起​的​物品。
+简体中文: 每场战斗开始时，自带1次奖励攻击。你的回合结束时，捡起前后左右相邻的所有可以捡起的物品。
 
 
 ----
@@ -727,7 +727,7 @@ English: Scarf
 
 English: Ice immunity.
 
-简体中文: 免​疫冰冻。
+简体中文: 免疫冰冻。
 
 
 ----
@@ -735,14 +735,14 @@ English: Ice immunity.
 
 English: Scrubs
 
-简体中文: 刷​手服
+简体中文: 刷手服
 
 
 `ARMOR_SCRUBS_DESC`
 
 English: Heals heal you for 2 extra.
 
-简体中文: 你​获得​的​治疗​效果​+​2。
+简体中文: 你获得的治疗效果+2。
 
 
 ----
@@ -750,14 +750,14 @@ English: Heals heal you for 2 extra.
 
 English: Large Shark Tooth
 
-简体中文: 大​鲨鱼​的​牙
+简体中文: 大鲨鱼的牙
 
 
 `ARMOR_SHARKTOOTH_DESC`
 
 English: Your basic attack inflicts +1 Bleed. Take an extra turn at the end of the round for each Bleeding enemy. You are uncontrollable during these turns.
 
-简体中文: 你​的​普通​攻击​施加​的​【出​血】​+​1。​一​轮​结束​时，​有​几​个​敌人​正在​【出​血】，​你​就​获得​几​个​额​外​回合。​（你​在​这些​回合​不​受​控制）
+简体中文: 你的普通攻击施加的【出血】+1。一轮结束时，有几个敌人正在【出血】，你就获得几个额外回合。（你在这些回合不受控制）
 
 
 ----
@@ -772,7 +772,7 @@ English: Small Rune
 
 English: +10% Dodge Chance.
 
-简体中文: 闪​避​几率​+10%​。
+简体中文: 闪避几率+10%。
 
 
 ----
@@ -780,14 +780,14 @@ English: +10% Dodge Chance.
 
 English: Spiked Collar
 
-简体中文: 尖刺​项​圈
+简体中文: 尖刺项圈
 
 
 `ARMOR_SPIKEDCOLLAR_DESC`
 
 English: +2 Thorns.
 
-简体中文: 【尖刺】​+​2。
+简体中文: 【尖刺】+2。
 
 
 ----
@@ -802,7 +802,7 @@ English: Steven
 
 English: Your Holy Element spells cost -1 mana.
 
-简体中文: 你​神圣系​法术​的​魔能​耗费​-​1。
+简体中文: 你神圣系法术的魔能耗费-1。
 
 
 `ARMOR_STEVENNECK2_NAME`
@@ -816,7 +816,7 @@ English: Steven
 
 English: While you're downed, receiving any damage revives you.
 
-简体中文: 你​倒​地​期间，​受到​伤害​就​会​复活。
+简体中文: 你倒地期间，受到伤害就会复活。
 
 
 ----
@@ -824,14 +824,14 @@ English: While you're downed, receiving any damage revives you.
 
 English: Steven's Friend
 
-简体中文: 史​蒂文​的​朋友
+简体中文: 史蒂文的朋友
 
 
 `ARMOR_STEVENSFRIEND_DESC`
 
 English: Each time you cast a spell, spawn a Shadow copy of yourself that mimics your basic attack and fades at the end of your turn.
 
-简体中文: 你​每​次​施放​法术​时，​生成​自己​的​1个​影子​复​制体，​会​模​仿​你​的​普通​攻击，​在​你​的​回合​结束​时​消失。
+简体中文: 你每次施放法术时，生成自己的1个影子复制体，会模仿你的普通攻击，在你的回合结束时消失。
 
 
 ----
@@ -839,14 +839,14 @@ English: Each time you cast a spell, spawn a Shadow copy of yourself that mimics
 
 English: Steven's Gobbler
 
-简体中文: 史​蒂文​的​吞吞
+简体中文: 史蒂文的吞吞
 
 
 `ARMOR_STEVENSGOBBLER_DESC`
 
 English: Units that contact you get knocked back. Knockback you deal is increased by 10 and inflicts Bruise 1.
 
-简体中文: 单位​接触​你​时会​被​击退。​你​造成​的​击退​+​10，​同时​施​加1层​【瘀​伤】。
+简体中文: 单位接触你时会被击退。你造成的击退+10，同时施加1层【瘀伤】。
 
 
 ----
@@ -861,7 +861,7 @@ English: Stomach
 
 English: Consumables you use have double the effect.
 
-简体中文: 你​使用​的​消耗品​效果​翻​倍。
+简体中文: 你使用的消耗品效果翻倍。
 
 
 ----
@@ -869,14 +869,14 @@ English: Consumables you use have double the effect.
 
 English: Stone Orbit
 
-简体中文: 石头​环绕
+简体中文: 石头环绕
 
 
 `ARMOR_STONEORBIT_DESC`
 
 English: Spawn a small rock when you take damage.
 
-简体中文: 你​受到​伤害​时，​生成​一​块​小​石头。
+简体中文: 你受到伤害时，生成一块小石头。
 
 
 ----
@@ -884,14 +884,14 @@ English: Spawn a small rock when you take damage.
 
 English: Survivalist's Gaiter
 
-简体中文: 求生绑​腿
+简体中文: 求生绑腿
 
 
 `ARMOR_SURVIVALISTGAITER_DESC`
 
 English: +40% Dodge Chance while standing in tall grass.Start each battle with Stealth 1. Lose this stealth when you use your basic attack.
 
-简体中文: 你​站​在​草丛​里​时，​闪避​几率​+40%​。每场​战斗​开始​时，​自带1​层【隐​匿】。​你​使用​普通​攻击​后，​会​失去​这​1​层【隐​匿】。
+简体中文: 你站在草丛里时，闪避几率+40%。每场战斗开始时，自带1层【隐匿】。你使用普通攻击后，会失去这1层【隐匿】。
 
 
 ----
@@ -899,14 +899,14 @@ English: +40% Dodge Chance while standing in tall grass.Start each battle with S
 
 English: Tattered Scrap
 
-简体中文: 破烂​边​角料
+简体中文: 破烂边角料
 
 
 `ARMOR_TATTEREDSCRAP_DESC`
 
 English: When you take damage, spawn a scrap pickup.
 
-简体中文: 你​受到​伤害​时，​生成​1份​可以​捡起​的​边角料。
+简体中文: 你受到伤害时，生成1份可以捡起的边角料。
 
 
 ----
@@ -921,7 +921,7 @@ English: Thick Hide
 
 English: +1 Brace. Immunity to Slow and Freeze.
 
-简体中文: 【招架】​+​1。​你​免​疫【迟​缓】​和​【冻​住】。
+简体中文: 【招架】+1。你免疫【迟缓】和【冻住】。
 
 
 ----
@@ -936,7 +936,7 @@ English: Tombstone
 
 English: Your basic attack has +2 Knockback and a +10% chance to Stun.
 
-简体中文: 你​普通​攻击​的​击退​+​2，​造成​【眩​晕】​的​几率​+10%​。
+简体中文: 你普通攻击的击退+2，造成【眩晕】的几率+10%。
 
 
 ----
@@ -951,7 +951,7 @@ English: Two of Spades
 
 English: Double cast spells that cost 1 or 2 mana.
 
-简体中文: 耗费​1点​或​2点​的​法术​会​二​次​施放。
+简体中文: 耗费1点或2点的法术会二次施放。
 
 
 ----
@@ -966,7 +966,7 @@ English: Water Feeder
 
 English: +1 Health Regen.Become wet at the start of your turn.
 
-简体中文: 生命​自然​恢复​+​1。在​你​的​回合​开始​时​变潮湿。
+简体中文: 生命自然恢复+1。在你的回合开始时变潮湿。
 
 
 ----
@@ -974,7 +974,7 @@ English: +1 Health Regen.Become wet at the start of your turn.
 
 English: White Rabbit Paw
 
-简体中文: 白兔​的​脚
+简体中文: 白兔的脚
 
 
 ----
@@ -982,14 +982,14 @@ English: White Rabbit Paw
 
 English: Zaratana's Turd
 
-简体中文: 扎拉坦娜​的​屎
+简体中文: 扎拉坦娜的屎
 
 
 `ARMOR_ZARATANATURD_DESC`
 
 English: Knockback immunity.
 
-简体中文: 你​免​疫击退。
+简体中文: 你免疫击退。
 
 
 ----
@@ -997,14 +997,14 @@ English: Knockback immunity.
 
 English: Zodiacs Poncho
 
-简体中文: 黄道十二​宫​杀手​的​斗篷
+简体中文: 黄道十二宫杀手的斗篷
 
 
 `ARMOR_ZODIACSPONCHO_DESC`
 
 English: +1 Range. During your turn, one random enemy has a Bounty.
 
-简体中文: 范围​+​1。​你​的​回合​期间，​随机​1​个​敌​人头​上​顶​“​赏金​”​。
+简体中文: 范围+1。你的回合期间，随机1个敌人头上顶“赏金”。
 
 
 ----
@@ -1012,11 +1012,11 @@ English: +1 Range. During your turn, one random enemy has a Bounty.
 
 English: A Friends Foot
 
-简体中文: 朋友​的​脚
+简体中文: 朋友的脚
 
 
 `ARMOR_AFRIENDSFOOT_DESC`
 
 English: Gain +1 [img:lck] when you get a kill.
 
-简体中文: 你​击杀​单位​时，​[img:lck]+​1。
+简体中文: 你击杀单位时，[img:lck]+1。

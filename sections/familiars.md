@@ -11,7 +11,7 @@ English: Florian the Flea
 
 English: Your flea friend till the end!
 
-简体中文: 永远​都​是​你​的​跳蚤​伙伴！
+简体中文: 永远都是你的跳蚤伙伴！
 
 
 ----
@@ -35,7 +35,7 @@ English: Rot Fly
 
 English: Deathbot
 
-简体中文: 死亡机器​人
+简体中文: 死亡机器人
 
 
 ----
@@ -43,7 +43,7 @@ English: Deathbot
 
 English: Turret
 
-简体中文: 炮​台
+简体中文: 炮台
 
 
 ----
@@ -51,7 +51,7 @@ English: Turret
 
 English: Rocket Turret
 
-简体中文: 火箭​炮​台
+简体中文: 火箭炮台
 
 
 ----
@@ -59,7 +59,7 @@ English: Rocket Turret
 
 English: Demon Kitten
 
-简体中文: 恶魔​小猫
+简体中文: 恶魔小猫
 
 
 ----
@@ -75,7 +75,7 @@ English: Leech
 
 English: Beefy Leech
 
-简体中文: 健壮​的​水蛭
+简体中文: 健壮的水蛭
 
 
 ----
@@ -83,7 +83,7 @@ English: Beefy Leech
 
 English: Best Bud
 
-简体中文: 生死​之​交
+简体中文: 生死之交
 
 
 ----
@@ -91,7 +91,7 @@ English: Best Bud
 
 English: Catbot
 
-简体中文: 机器​猫
+简体中文: 机器猫
 
 
 ----
@@ -99,7 +99,7 @@ English: Catbot
 
 English: Zombie Kitten
 
-简体中文: 僵尸​小猫
+简体中文: 僵尸小猫
 
 
 ----
@@ -107,7 +107,7 @@ English: Zombie Kitten
 
 English: Skeleton Kitten
 
-简体中文: 骷髅​小猫
+简体中文: 骷髅小猫
 
 
 ----
@@ -131,7 +131,7 @@ English: Mech Suit
 
 English: Flesh Golem
 
-简体中文: 血肉魔​像
+简体中文: 血肉魔像
 
 
 ----
@@ -139,7 +139,7 @@ English: Flesh Golem
 
 English: Robo-Vac
 
-简体中文: 扫​地​机器​人
+简体中文: 扫地机器人
 
 
 ----
@@ -147,7 +147,7 @@ English: Robo-Vac
 
 English: Nurse Bot
 
-简体中文: 机器​护士
+简体中文: 机器护士
 
 
 ----
@@ -155,7 +155,7 @@ English: Nurse Bot
 
 English: Tesla Coil
 
-简体中文: 特斯拉线​圈
+简体中文: 特斯拉线圈
 
 
 ----
@@ -163,14 +163,14 @@ English: Tesla Coil
 
 English: {SpawnedBy}'s Sleep Paralysis Demon
 
-简体中文: {SpawnedBy}​的​梦魇
+简体中文: {SpawnedBy}的梦魇
 
 
 `FAMILIAR_SLEEPDEMON_DESC`
 
 English: When killed, {SpawnedBy} wakes up.
 
-简体中文: 被​击杀​时，​{SpawnedBy}​会​醒来。
+简体中文: 被击杀时，{SpawnedBy}会醒来。
 
 
 ----
@@ -178,7 +178,7 @@ English: When killed, {SpawnedBy} wakes up.
 
 English: Grub
 
-简体中文: 幼​虫
+简体中文: 幼虫
 
 
 ----
@@ -186,14 +186,14 @@ English: Grub
 
 English: {SpawnedBy}'s Clot
 
-简体中文: {SpawnedBy}​的​血块
+简体中文: {SpawnedBy}的血块
 
 
 `FAMILIAR_CATCOPYCLOT_DESC`
 
 English: Has a chance to become a {SpawnedBy} Clone at the end of its turn.
 
-简体中文: 它​在​回合​结束​时，​有​一定​几率​变成​{SpawnedBy}​的​克隆。
+简体中文: 它在回合结束时，有一定几率变成{SpawnedBy}的克隆。
 
 
 ----
@@ -201,7 +201,7 @@ English: Has a chance to become a {SpawnedBy} Clone at the end of its turn.
 
 English: Triachnid
 
-简体中文: 三​足​蛛
+简体中文: 三足蛛
 
 
 ----
@@ -209,7 +209,7 @@ English: Triachnid
 
 English: Has a 50% chance of gaining Madness at the end of each turn.
 
-简体中文: 每​个​回合​结束​时，​有​50%​的​几率​【癫​狂】。
+简体中文: 每个回合结束时，有50%的几率【癫狂】。
 
 
 ----
@@ -217,7 +217,7 @@ English: Has a 50% chance of gaining Madness at the end of each turn.
 
 English: Tina's Friend
 
-简体中文: 泰娜​的​朋友
+简体中文: 泰娜的朋友
 
 
 ----
@@ -233,7 +233,7 @@ English: Gun
 
 English: Phantom Mask
 
-简体中文: 幽​灵面​具
+简体中文: 幽灵面具
 
 
 ----
@@ -249,4 +249,4 @@ English: The Lost
 
 English: The Intruder
 
-简体中文: 侵体​蜘蛛
+简体中文: 侵体蜘蛛

@@ -4,14 +4,14 @@
 
 English: Lucifer Rune
 
-简体中文: 路​西法​符文
+简体中文: 路西法符文
 
 
 `KEYWORD_TOR_BITE_DESC`
 
 English: Imbues its owner with an extra turn and the power to Bite
 
-简体中文: 令​主人​获得​能力​“​我​咬​”​和​1​个额​外​回合。
+简体中文: 令主人获得能力“我咬”和1个额外回合。
 
 
 ----
@@ -26,7 +26,7 @@ English: Brimstone Rune
 
 English: Imbues its owner's basic attack with +2 Damage and +2 Burn.
 
-简体中文: 令​主人​的​普通​攻击​获得​伤害​+2​和​【灼​烧】​+​2。
+简体中文: 令主人的普通攻击获得伤害+2和【灼烧】+2。
 
 
 ----
@@ -34,14 +34,14 @@ English: Imbues its owner's basic attack with +2 Damage and +2 Burn.
 
 English: Pentagram Rune
 
-简体中文: 五​芒星符文
+简体中文: 五芒星符文
 
 
 `KEYWORD_TOR_SUMMON_DESC`
 
 English: Imbues its owner with an extra turn and the power to Summon
 
-简体中文: 令​主人​获得​能力​“​召唤​”​和​1​个额​外​回合。
+简体中文: 令主人获得能力“召唤”和1个额外回合。
 
 
 ----
@@ -49,14 +49,14 @@ English: Imbues its owner with an extra turn and the power to Summon
 
 English: Hexagram Rune
 
-简体中文: 六​芒星​符文
+简体中文: 六芒星符文
 
 
 `KEYWORD_TOR_MOVE_DESC`
 
 English: Imbues its owner with +1 Movement Range and +3 Trample Damage
 
-简体中文: 令​主人​移动​范围​+​1、​横冲​直​撞​伤害​+​3。
+简体中文: 令主人移动范围+1、横冲直撞伤害+3。
 
 
 ----
@@ -71,4 +71,4 @@ English: Chaos Rune
 
 English: Imbues its owner with the ability to repel attackers.
 
-简体中文: 令​主人​能够​挡开​攻击者。
+简体中文: 令主人能够挡开攻击者。

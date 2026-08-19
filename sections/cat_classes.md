@@ -11,7 +11,7 @@ English: Fighter
 
 English: Punch your way to victory! Fighters are great at doing big strong melee attacks and smashing things to pieces!
 
-简体中文: 赤爪​空拳，​一路​打到​最后！​战士​擅长​强力​的​近身​攻击，​也​擅长​把​东西​砸​得​稀碎！
+简体中文: 赤爪空拳，一路打到最后！战士擅长强力的近身攻击，也擅长把东西砸得稀碎！
 
 
 ----
@@ -26,7 +26,7 @@ English: Hunter
 
 English: Shoot things from afar! Hunters are great at hitting things from a distance while staying out of danger themselves!
 
-简体中文: 保持​距离，​远远​攻击！​猎手​擅长​远程​打击​敌人，​同时​和​对方​保持​安全​距离！
+简体中文: 保持距离，远远攻击！猎手擅长远程打击敌人，同时和对方保持安全距离！
 
 
 ----
@@ -41,7 +41,7 @@ English: Mage
 
 English: Blast your foes! Mages are great at casting all sorts of crazy spells and dealing elemental damage!
 
-简体中文: 冲击​对​手！​法师​擅长​施放​各​种​离谱​不​可​思议​的​法术，​打元​素伤害！
+简体中文: 冲击对手！法师擅长施放各种离谱不可思议的法术，打元素伤害！
 
 
 ----
@@ -56,7 +56,7 @@ English: Cleric
 
 English: Be the best friend! Clerics are great at keeping your team alive and helping them recover from taking hits!
 
-简体中文: 成为​最​靠谱​的​伙伴！​牧师​擅长​保证​小队​活命，​帮助​受伤​的​队友​恢复！
+简体中文: 成为最靠谱的伙伴！牧师擅长保证小队活命，帮助受伤的队友恢复！
 
 
 ----
@@ -71,7 +71,7 @@ English: Tank
 
 English: Get in the way! Tanks are great at absorbing damage and pushing enemies around!
 
-简体中文: 挡​在​前面！​坦克​擅长​吸收​伤害，​推得​对​手满​地​跑！
+简体中文: 挡在前面！坦克擅长吸收伤害，推得对手满地跑！
 
 
 ----
@@ -86,7 +86,7 @@ English: Thief
 
 English: Attack from the shadows! Thiefs are great at evading hits, collecting coins, and striking from behind!
 
-简体中文: 暗处​出手！​盗贼​擅长​躲避​攻击、​捞钱、​身后​偷袭！
+简体中文: 暗处出手！盗贼擅长躲避攻击、捞钱、身后偷袭！
 
 
 ----
@@ -101,7 +101,7 @@ English: Collarless
 
 English: It's a cat!
 
-简体中文: 就​是​一​只​猫！
+简体中文: 就是一只猫！
 
 
 ----
@@ -116,7 +116,7 @@ English: Monk
 
 English: A versatile combat master! Monks can switch between ranged and melee stances and attack twice per turn!
 
-简体中文: 武​打​高手，​各​种​武艺样样​精通！​可以​远攻，​也​能​近搏，​每​个​回合​可以​攻击​两​次！
+简体中文: 武打高手，各种武艺样样精通！可以远攻，也能近搏，每个回合可以攻击两次！
 
 
 ----
@@ -131,7 +131,7 @@ English: Butcher
 
 English: Meat Meat Meat Meat Meat! Butchers are great at cleaving chunks of meat off of things and have a hook to pull stuff towards them!
 
-简体中文: 肉肉肉肉肉！​屠户​擅长​剁下​对​手身​上​的​肉，​还​有​个​钩子，​能​把​目标拽​过​来！
+简体中文: 肉肉肉肉肉！屠户擅长剁下对手身上的肉，还有个钩子，能把目标拽过来！
 
 
 ----
@@ -139,14 +139,14 @@ English: Meat Meat Meat Meat Meat! Butchers are great at cleaving chunks of meat
 
 English: Druid
 
-简体中文: 德鲁​伊
+简体中文: 德鲁伊
 
 
 `CAT_CLASS_DRUID_DESC`
 
 English: One with nature! Druids are great at summoning animal friends and come with a special Crow counterpart!
 
-简体中文: 跟​自然​合一！​德鲁​伊​擅长​召​唤动物​伙伴，​还​自带​一​个​乌鸦搭档！
+简体中文: 跟自然合一！德鲁伊擅长召唤动物伙伴，还自带一个乌鸦搭档！
 
 
 ----
@@ -161,7 +161,7 @@ English: Tinkerer
 
 English: A crafty inventor! Tinkerers are great at crafting temporary weapons and using all sorts of crazy gadgets!
 
-简体中文: 发明家，​心灵​手​巧！​工匠​擅长​做临​时用​的​武器，​还​擅长​用​各​种​稀奇​古怪​的​小玩意！
+简体中文: 发明家，心灵手巧！工匠擅长做临时用的武器，还擅长用各种稀奇古怪的小玩意！
 
 
 ----
@@ -169,14 +169,14 @@ English: A crafty inventor! Tinkerers are great at crafting temporary weapons an
 
 English: Necromancer
 
-简体中文: 死​灵法师
+简体中文: 死灵法师
 
 
 `CAT_CLASS_NECROMANCER_DESC`
 
 English: Rise from the dead! Necromancers are great at playing with corpses and leeching life from enemies!
 
-简体中文: 死​了​也​能​爬​起来！​死灵法师​擅长​操纵​死尸，​还​能​摄取​敌人​的​生命！
+简体中文: 死了也能爬起来！死灵法师擅长操纵死尸，还能摄取敌人的生命！
 
 
 ----
@@ -184,14 +184,14 @@ English: Rise from the dead! Necromancers are great at playing with corpses and 
 
 English: Psychic
 
-简体中文: 灵​能士
+简体中文: 灵能士
 
 
 `CAT_CLASS_PSYCHIC_DESC`
 
 English: Clear your mind! Psychics are great at manipulating things from afar and moving objects with their minds! Psychics also have +5 starting mana.
 
-简体中文: 清空​杂念！​灵​能士​擅长​隔空操控，​用意念​移动​物体！​另外，​灵​能士​开场​魔能​+​5。
+简体中文: 清空杂念！灵能士擅长隔空操控，用意念移动物体！另外，灵能士开场魔能+5。
 
 
 ----
@@ -206,4 +206,4 @@ English: Jester
 
 English: You can be anything! Jesters have no limits!
 
-简体中文: 你​的​潜力​无限！​小丑​的​职业​没有​限制！
+简体中文: 你的潜力无限！小丑的职业没有限制！

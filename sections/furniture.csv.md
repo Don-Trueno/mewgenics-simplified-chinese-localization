@@ -4,7 +4,7 @@
 
 English: Rare {furniturename}
 
-简体中文: 稀​有​{furniturename}
+简体中文: 稀有{furniturename}
 
 
 ----
@@ -12,7 +12,7 @@ English: Rare {furniturename}
 
 English: Poop
 
-简体中文: 便​便
+简体中文: 便便
 
 
 ----
@@ -20,7 +20,7 @@ English: Poop
 
 English: Autofeeder
 
-简体中文: 自动​喂食器
+简体中文: 自动喂食器
 
 
 ----
@@ -28,7 +28,7 @@ English: Autofeeder
 
 English: This item got removed from the game and has no effect. Its a waste of space to keep in your house.
 
-简体中文: 这个​东西​已经​删掉​了，​放​在​家里​也​没​效果，​留​着​纯​占​地方。
+简体中文: 这个东西已经删掉了，放在家里也没效果，留着纯占地方。
 
 
 ----
@@ -36,7 +36,7 @@ English: This item got removed from the game and has no effect. Its a waste of s
 
 English: Food Storage Box
 
-简体中文: 食物​储藏箱
+简体中文: 食物储藏箱
 
 
 ----
@@ -44,7 +44,7 @@ English: Food Storage Box
 
 English: +40 Max Food
 
-简体中文: 食物​上限​+40
+简体中文: 食物上限+40
 
 
 ----
@@ -52,7 +52,7 @@ English: +40 Max Food
 
 English: Idol of Comfort
 
-简体中文: 舒适雕​像
+简体中文: 舒适雕像
 
 
 ----
@@ -60,7 +60,7 @@ English: Idol of Comfort
 
 English: Idol of Appeal
 
-简体中文: 吸引力​雕像
+简体中文: 吸引力雕像
 
 
 ----
@@ -68,7 +68,7 @@ English: Idol of Appeal
 
 English: Idol of Health
 
-简体中文: 卫生雕​像
+简体中文: 卫生雕像
 
 
 ----
@@ -76,7 +76,7 @@ English: Idol of Health
 
 English: Idol of Evolution
 
-简体中文: 进化​雕​像
+简体中文: 进化雕像
 
 
 ----
@@ -84,7 +84,7 @@ English: Idol of Evolution
 
 English: Idol of Stimulation
 
-简体中文: 刺激雕​像
+简体中文: 刺激雕像
 
 
 ----
@@ -92,7 +92,7 @@ English: Idol of Stimulation
 
 English: Idol of Chaos
 
-简体中文: 混沌雕​像
+简体中文: 混沌雕像
 
 
 ----
@@ -100,7 +100,7 @@ English: Idol of Chaos
 
 English: Fights are deadlier but the winning cat gets double the stat rewards.
 
-简体中文: 猫咪​打架​更​容易​死猫，​但​赢​的​那​只​属性​加成​翻​倍。
+简体中文: 猫咪打架更容易死猫，但赢的那只属性加成翻倍。
 
 
 ----
@@ -108,7 +108,7 @@ English: Fights are deadlier but the winning cat gets double the stat rewards.
 
 English: Idol of Chastity
 
-简体中文: 禁欲​雕像
+简体中文: 禁欲雕像
 
 
 ----
@@ -116,7 +116,7 @@ English: Idol of Chastity
 
 English: Cats will not breed.
 
-简体中文: 猫咪​不​会​交配。
+简体中文: 猫咪不会交配。
 
 
 ----
@@ -124,7 +124,7 @@ English: Cats will not breed.
 
 English: Spider Candelabra
 
-简体中文: 蜘蛛烛​台
+简体中文: 蜘蛛烛台
 
 
 ----
@@ -132,7 +132,7 @@ English: Spider Candelabra
 
 English: Spider Vanity
 
-简体中文: 蜘蛛梳妆​台
+简体中文: 蜘蛛梳妆台
 
 
 ----
@@ -140,7 +140,7 @@ English: Spider Vanity
 
 English: Spider Chair
 
-简体中文: 蜘蛛​椅子
+简体中文: 蜘蛛椅子
 
 
 ----
@@ -148,7 +148,7 @@ English: Spider Chair
 
 English: Spider Table
 
-简体中文: 蜘蛛​桌子
+简体中文: 蜘蛛桌子
 
 
 ----
@@ -164,7 +164,7 @@ English: Spider Dresser
 
 English: Spider TV
 
-简体中文: 蜘蛛​电视
+简体中文: 蜘蛛电视
 
 
 ----
@@ -180,7 +180,7 @@ English: Spider Toilet
 
 English: Spider Shelf
 
-简体中文: 蜘蛛置物​架
+简体中文: 蜘蛛置物架
 
 
 ----
@@ -196,7 +196,7 @@ English: Spider Bed
 
 English: Spider Side Table
 
-简体中文: 蜘蛛边​几
+简体中文: 蜘蛛边几
 
 
 ----
@@ -204,7 +204,7 @@ English: Spider Side Table
 
 English: Junk Side Table
 
-简体中文: 破烂边​几
+简体中文: 破烂边几
 
 
 ----
@@ -212,7 +212,7 @@ English: Junk Side Table
 
 English: Junk Chair
 
-简体中文: 破烂​椅子
+简体中文: 破烂椅子
 
 
 ----
@@ -220,7 +220,7 @@ English: Junk Chair
 
 English: Junk Shelf
 
-简体中文: 破烂置物​架
+简体中文: 破烂置物架
 
 
 ----
@@ -244,7 +244,7 @@ English: Junk Cabinet
 
 English: Junk TV
 
-简体中文: 破烂​电视
+简体中文: 破烂电视
 
 
 ----
@@ -252,7 +252,7 @@ English: Junk TV
 
 English: Suspended Junk Shelf
 
-简体中文: 破烂悬​空置物​架
+简体中文: 破烂悬空置物架
 
 
 ----
@@ -260,7 +260,7 @@ English: Suspended Junk Shelf
 
 English: Junk Lamp
 
-简体中文: 破烂​灯
+简体中文: 破烂灯
 
 
 ----
@@ -292,7 +292,7 @@ English: Sewn Dresser
 
 English: Sewn Side Table
 
-简体中文: 布边​几
+简体中文: 布边几
 
 
 ----
@@ -300,7 +300,7 @@ English: Sewn Side Table
 
 English: Sewn Table
 
-简体中文: 布面​桌子
+简体中文: 布面桌子
 
 
 ----
@@ -308,7 +308,7 @@ English: Sewn Table
 
 English: Sewn Couch
 
-简体中文: 布沙​发
+简体中文: 布沙发
 
 
 ----
@@ -316,7 +316,7 @@ English: Sewn Couch
 
 English: Sewn Chair
 
-简体中文: 布垫​椅子
+简体中文: 布垫椅子
 
 
 ----
@@ -324,7 +324,7 @@ English: Sewn Chair
 
 English: Sewn Stool A
 
-简体中文: 卷线​凳子​·​一
+简体中文: 卷线凳子·一
 
 
 ----
@@ -340,7 +340,7 @@ English: Sewn Toilet
 
 English: Sewn TV
 
-简体中文: 布​电视
+简体中文: 布电视
 
 
 ----
@@ -356,7 +356,7 @@ English: Sewn Doll
 
 English: Sewn Stool B
 
-简体中文: 卷线​凳子​·​二
+简体中文: 卷线凳子·二
 
 
 ----
@@ -364,7 +364,7 @@ English: Sewn Stool B
 
 English: Cat Shelf
 
-简体中文: 猫咪置物​架
+简体中文: 猫咪置物架
 
 
 ----
@@ -372,7 +372,7 @@ English: Cat Shelf
 
 English: Cat Couch
 
-简体中文: 猫咪沙​发
+简体中文: 猫咪沙发
 
 
 ----
@@ -380,7 +380,7 @@ English: Cat Couch
 
 English: Cat Chair
 
-简体中文: 猫咪​椅子
+简体中文: 猫咪椅子
 
 
 ----
@@ -396,7 +396,7 @@ English: Cat Bed
 
 English: Cat Table A
 
-简体中文: 猫咪​桌子 ·​一
+简体中文: 猫咪桌子 ·一
 
 
 ----
@@ -404,7 +404,7 @@ English: Cat Table A
 
 English: Cat TV
 
-简体中文: 猫咪​电视
+简体中文: 猫咪电视
 
 
 ----
@@ -412,7 +412,7 @@ English: Cat TV
 
 English: Cat Bench
 
-简体中文: 猫​咪长​椅
+简体中文: 猫咪长椅
 
 
 ----
@@ -428,7 +428,7 @@ English: Cat Dresser
 
 English: Suspended Cat Shelf
 
-简体中文: 猫咪悬​空置物​架
+简体中文: 猫咪悬空置物架
 
 
 ----
@@ -436,7 +436,7 @@ English: Suspended Cat Shelf
 
 English: Cat Table B
 
-简体中文: 猫咪​桌子 ·​二
+简体中文: 猫咪桌子 ·二
 
 
 ----
@@ -444,7 +444,7 @@ English: Cat Table B
 
 English: Wooden Shelf A
 
-简体中文: 木头​置物​架 ·​一
+简体中文: 木头置物架 ·一
 
 
 ----
@@ -452,7 +452,7 @@ English: Wooden Shelf A
 
 English: Wooden Dresser
 
-简体中文: 木头​斗柜
+简体中文: 木头斗柜
 
 
 ----
@@ -460,7 +460,7 @@ English: Wooden Dresser
 
 English: Wooden Chair
 
-简体中文: 木头​椅子
+简体中文: 木头椅子
 
 
 ----
@@ -468,7 +468,7 @@ English: Wooden Chair
 
 English: Wooden Toilet
 
-简体中文: 木头​马桶
+简体中文: 木头马桶
 
 
 ----
@@ -476,7 +476,7 @@ English: Wooden Toilet
 
 English: Wooden Table
 
-简体中文: 木头​桌子
+简体中文: 木头桌子
 
 
 ----
@@ -484,7 +484,7 @@ English: Wooden Table
 
 English: Wooden Sink
 
-简体中文: 木头​水槽
+简体中文: 木头水槽
 
 
 ----
@@ -492,7 +492,7 @@ English: Wooden Sink
 
 English: Wooden Lamp
 
-简体中文: 木头​灯
+简体中文: 木头灯
 
 
 ----
@@ -500,7 +500,7 @@ English: Wooden Lamp
 
 English: Wooden TV
 
-简体中文: 木头​电视
+简体中文: 木头电视
 
 
 ----
@@ -508,7 +508,7 @@ English: Wooden TV
 
 English: Suspended Wooden Shelf
 
-简体中文: 木头​悬空​置物​架
+简体中文: 木头悬空置物架
 
 
 ----
@@ -516,7 +516,7 @@ English: Suspended Wooden Shelf
 
 English: Wooden Shelf B
 
-简体中文: 木头​置物​架 ·​二
+简体中文: 木头置物架 ·二
 
 
 ----
@@ -524,7 +524,7 @@ English: Wooden Shelf B
 
 English: Sewer Sink
 
-简体中文: 下​水道​水槽
+简体中文: 下水道水槽
 
 
 ----
@@ -532,7 +532,7 @@ English: Sewer Sink
 
 English: Sewer Shelf
 
-简体中文: 下​水道​置物​架
+简体中文: 下水道置物架
 
 
 ----
@@ -540,7 +540,7 @@ English: Sewer Shelf
 
 English: Sewer Table
 
-简体中文: 下​水道​桌子
+简体中文: 下水道桌子
 
 
 ----
@@ -548,7 +548,7 @@ English: Sewer Table
 
 English: Sewer Dresser
 
-简体中文: 下​水道​斗柜
+简体中文: 下水道斗柜
 
 
 ----
@@ -556,7 +556,7 @@ English: Sewer Dresser
 
 English: Sewer Chair
 
-简体中文: 下​水道​椅子
+简体中文: 下水道椅子
 
 
 ----
@@ -564,7 +564,7 @@ English: Sewer Chair
 
 English: Suspended Sewer Shelf
 
-简体中文: 下​水道​悬空置物​架
+简体中文: 下水道悬空置物架
 
 
 ----
@@ -572,7 +572,7 @@ English: Suspended Sewer Shelf
 
 English: Sewer TV
 
-简体中文: 下​水道​电视
+简体中文: 下水道电视
 
 
 ----
@@ -580,7 +580,7 @@ English: Sewer TV
 
 English: Sewer Small Table
 
-简体中文: 下​水道​小桌
+简体中文: 下水道小桌
 
 
 ----
@@ -588,7 +588,7 @@ English: Sewer Small Table
 
 English: Sewer Stool
 
-简体中文: 下​水道​凳子
+简体中文: 下水道凳子
 
 
 ----
@@ -596,7 +596,7 @@ English: Sewer Stool
 
 English: Sewer Lamp
 
-简体中文: 下​水道​灯
+简体中文: 下水道灯
 
 
 ----
@@ -604,7 +604,7 @@ English: Sewer Lamp
 
 English: Bone Shelf
 
-简体中文: 骨头​置物​架
+简体中文: 骨头置物架
 
 
 ----
@@ -612,7 +612,7 @@ English: Bone Shelf
 
 English: Bone Sink
 
-简体中文: 骨头​水槽
+简体中文: 骨头水槽
 
 
 ----
@@ -620,7 +620,7 @@ English: Bone Sink
 
 English: Bone Side Table
 
-简体中文: 骨头​边​几
+简体中文: 骨头边几
 
 
 ----
@@ -628,7 +628,7 @@ English: Bone Side Table
 
 English: Bone Table
 
-简体中文: 骨头​桌子
+简体中文: 骨头桌子
 
 
 ----
@@ -636,7 +636,7 @@ English: Bone Table
 
 English: Bone Couch
 
-简体中文: 骨头​沙​发
+简体中文: 骨头沙发
 
 
 ----
@@ -644,7 +644,7 @@ English: Bone Couch
 
 English: Bone TV
 
-简体中文: 骨头​电视
+简体中文: 骨头电视
 
 
 ----
@@ -652,7 +652,7 @@ English: Bone TV
 
 English: Bone Chandelier
 
-简体中文: 骨头​吊​灯
+简体中文: 骨头吊灯
 
 
 ----
@@ -660,7 +660,7 @@ English: Bone Chandelier
 
 English: Bone Lamp
 
-简体中文: 骨头​灯
+简体中文: 骨头灯
 
 
 ----
@@ -668,7 +668,7 @@ English: Bone Lamp
 
 English: Bone Chair
 
-简体中文: 骨头​椅子
+简体中文: 骨头椅子
 
 
 ----
@@ -676,7 +676,7 @@ English: Bone Chair
 
 English: Bone Pile
 
-简体中文: 一​摞​骨头
+简体中文: 一摞骨头
 
 
 ----
@@ -684,7 +684,7 @@ English: Bone Pile
 
 English: Robo Shelf
 
-简体中文: 机械​置物​架
+简体中文: 机械置物架
 
 
 ----
@@ -692,7 +692,7 @@ English: Robo Shelf
 
 English: Robo Sink
 
-简体中文: 机械​水槽
+简体中文: 机械水槽
 
 
 ----
@@ -700,7 +700,7 @@ English: Robo Sink
 
 English: Robo Desk
 
-简体中文: 机械​书桌
+简体中文: 机械书桌
 
 
 ----
@@ -708,7 +708,7 @@ English: Robo Desk
 
 English: Robo Table
 
-简体中文: 机械​桌子
+简体中文: 机械桌子
 
 
 ----
@@ -716,7 +716,7 @@ English: Robo Table
 
 English: Robo Dresser
 
-简体中文: 机械​斗柜
+简体中文: 机械斗柜
 
 
 ----
@@ -724,7 +724,7 @@ English: Robo Dresser
 
 English: Robo TV
 
-简体中文: 机械​电视
+简体中文: 机械电视
 
 
 ----
@@ -732,7 +732,7 @@ English: Robo TV
 
 English: Robo Body
 
-简体中文: 机械​躯体
+简体中文: 机械躯体
 
 
 ----
@@ -740,7 +740,7 @@ English: Robo Body
 
 English: Robo Chest
 
-简体中文: 机械​胸腔
+简体中文: 机械胸腔
 
 
 ----
@@ -748,7 +748,7 @@ English: Robo Chest
 
 English: Robo Arms
 
-简体中文: 机​械​手臂
+简体中文: 机械手臂
 
 
 ----
@@ -756,7 +756,7 @@ English: Robo Arms
 
 English: Robo Head
 
-简体中文: 机​械头
+简体中文: 机械头
 
 
 ----
@@ -764,7 +764,7 @@ English: Robo Head
 
 English: Guts Shelf
 
-简体中文: 内脏​置物​架
+简体中文: 内脏置物架
 
 
 ----
@@ -772,7 +772,7 @@ English: Guts Shelf
 
 English: Guts Table
 
-简体中文: 内脏​桌子
+简体中文: 内脏桌子
 
 
 ----
@@ -780,7 +780,7 @@ English: Guts Table
 
 English: Guts Side Table A
 
-简体中文: 内脏​边​几 ·​一
+简体中文: 内脏边几 ·一
 
 
 ----
@@ -788,7 +788,7 @@ English: Guts Side Table A
 
 English: Guts Sink
 
-简体中文: 内脏​水槽
+简体中文: 内脏水槽
 
 
 ----
@@ -796,7 +796,7 @@ English: Guts Sink
 
 English: Guts Side Table B
 
-简体中文: 内脏​边​几 ·​二
+简体中文: 内脏边几 ·二
 
 
 ----
@@ -812,7 +812,7 @@ English: Guts Toilet
 
 English: Guts Lamp A
 
-简体中文: 内脏​灯 ·​一
+简体中文: 内脏灯 ·一
 
 
 ----
@@ -820,7 +820,7 @@ English: Guts Lamp A
 
 English: Guts Lamp B
 
-简体中文: 内脏​灯 ·​二
+简体中文: 内脏灯 ·二
 
 
 ----
@@ -828,7 +828,7 @@ English: Guts Lamp B
 
 English: Suspended Guts Shelf
 
-简体中文: 内脏悬​空置物​架
+简体中文: 内脏悬空置物架
 
 
 ----
@@ -836,7 +836,7 @@ English: Suspended Guts Shelf
 
 English: Guts TV
 
-简体中文: 内脏​电视
+简体中文: 内脏电视
 
 
 ----
@@ -852,7 +852,7 @@ English: Crystal Toilet
 
 English: Crystal Dresser A
 
-简体中文: 水晶斗柜 ·​一
+简体中文: 水晶斗柜 ·一
 
 
 ----
@@ -860,7 +860,7 @@ English: Crystal Dresser A
 
 English: Crystal Lamp
 
-简体中文: 水晶​灯
+简体中文: 水晶灯
 
 
 ----
@@ -868,7 +868,7 @@ English: Crystal Lamp
 
 English: Crystal Table
 
-简体中文: 水晶​桌子
+简体中文: 水晶桌子
 
 
 ----
@@ -876,7 +876,7 @@ English: Crystal Table
 
 English: Crystal Chandelier
 
-简体中文: 水晶吊​灯
+简体中文: 水晶吊灯
 
 
 ----
@@ -884,7 +884,7 @@ English: Crystal Chandelier
 
 English: Crystal Dresser B
 
-简体中文: 水晶斗柜 ·​二
+简体中文: 水晶斗柜 ·二
 
 
 ----
@@ -892,7 +892,7 @@ English: Crystal Dresser B
 
 English: Crystal Side Table
 
-简体中文: 水晶边​几
+简体中文: 水晶边几
 
 
 ----
@@ -900,7 +900,7 @@ English: Crystal Side Table
 
 English: Crystal Couch
 
-简体中文: 水晶沙​发
+简体中文: 水晶沙发
 
 
 ----
@@ -908,7 +908,7 @@ English: Crystal Couch
 
 English: Crystal Chair
 
-简体中文: 水晶​椅子
+简体中文: 水晶椅子
 
 
 ----
@@ -916,7 +916,7 @@ English: Crystal Chair
 
 English: Crystal Shelf
 
-简体中文: 水晶置物​架
+简体中文: 水晶置物架
 
 
 ----
@@ -924,7 +924,7 @@ English: Crystal Shelf
 
 English: "L" Block
 
-简体中文: 字母​“L”
+简体中文: 字母“L”
 
 
 ----
@@ -932,7 +932,7 @@ English: "L" Block
 
 English: "T" Block
 
-简体中文: 字母​“T”
+简体中文: 字母“T”
 
 
 ----
@@ -940,7 +940,7 @@ English: "T" Block
 
 English: "O" Block
 
-简体中文: 字母​“O”
+简体中文: 字母“O”
 
 
 ----
@@ -948,7 +948,7 @@ English: "O" Block
 
 English: Flipped "L" Block
 
-简体中文: 翻转​的​字母​“L”
+简体中文: 翻转的字母“L”
 
 
 ----
@@ -956,7 +956,7 @@ English: Flipped "L" Block
 
 English: "O"Block
 
-简体中文: 字母​“O”
+简体中文: 字母“O”
 
 
 ----
@@ -964,7 +964,7 @@ English: "O"Block
 
 English: Laying "L" Block
 
-简体中文: 躺倒​的​字母​“L”
+简体中文: 躺倒的字母“L”
 
 
 ----
@@ -972,7 +972,7 @@ English: Laying "L" Block
 
 English: "I" Block
 
-简体中文: 字母​“I”
+简体中文: 字母“I”
 
 
 ----
@@ -980,7 +980,7 @@ English: "I" Block
 
 English: Sideways "T" Block
 
-简体中文: 躺倒​的​字母​“T”
+简体中文: 躺倒的字母“T”
 
 
 ----
@@ -988,7 +988,7 @@ English: Sideways "T" Block
 
 English: Laying "L" Block
 
-简体中文: 躺倒​的​字母​“L”
+简体中文: 躺倒的字母“L”
 
 
 ----
@@ -996,7 +996,7 @@ English: Laying "L" Block
 
 English: Laying "I" Block
 
-简体中文: 躺倒​的​字母​“I”
+简体中文: 躺倒的字母“I”
 
 
 ----
@@ -1004,7 +1004,7 @@ English: Laying "I" Block
 
 English: Monster Shelf
 
-简体中文: 怪物​置物​架
+简体中文: 怪物置物架
 
 
 ----
@@ -1012,7 +1012,7 @@ English: Monster Shelf
 
 English: Monster Dresser
 
-简体中文: 怪物​斗柜
+简体中文: 怪物斗柜
 
 
 ----
@@ -1020,7 +1020,7 @@ English: Monster Dresser
 
 English: Monster Table A
 
-简体中文: 怪物​桌子 ·​一
+简体中文: 怪物桌子 ·一
 
 
 ----
@@ -1028,7 +1028,7 @@ English: Monster Table A
 
 English: Suspended Monster Shelf A
 
-简体中文: 怪物​悬空置物​架 ·​一
+简体中文: 怪物悬空置物架 ·一
 
 
 ----
@@ -1036,7 +1036,7 @@ English: Suspended Monster Shelf A
 
 English: Monster Side Table
 
-简体中文: 怪物​边几
+简体中文: 怪物边几
 
 
 ----
@@ -1044,7 +1044,7 @@ English: Monster Side Table
 
 English: Suspended Monster Shelf B
 
-简体中文: 怪物​悬空置物​架 ·​二
+简体中文: 怪物悬空置物架 ·二
 
 
 ----
@@ -1052,7 +1052,7 @@ English: Suspended Monster Shelf B
 
 English: Monster Chair
 
-简体中文: 怪物​椅子
+简体中文: 怪物椅子
 
 
 ----
@@ -1060,7 +1060,7 @@ English: Monster Chair
 
 English: Monster Table B
 
-简体中文: 怪物​桌子 ·​二
+简体中文: 怪物桌子 ·二
 
 
 ----
@@ -1068,7 +1068,7 @@ English: Monster Table B
 
 English: Monster TV
 
-简体中文: 怪物​电视
+简体中文: 怪物电视
 
 
 ----
@@ -1076,7 +1076,7 @@ English: Monster TV
 
 English: Monster Lamp
 
-简体中文: 怪物​灯
+简体中文: 怪物灯
 
 
 ----
@@ -1084,7 +1084,7 @@ English: Monster Lamp
 
 English: Angelic Bed
 
-简体中文: 天​使​床
+简体中文: 天使床
 
 
 ----
@@ -1092,7 +1092,7 @@ English: Angelic Bed
 
 English: Angelic Shelf
 
-简体中文: 天​使​置物​架
+简体中文: 天使置物架
 
 
 ----
@@ -1100,7 +1100,7 @@ English: Angelic Shelf
 
 English: Angelic Chair
 
-简体中文: 天​使​椅子
+简体中文: 天使椅子
 
 
 ----
@@ -1108,7 +1108,7 @@ English: Angelic Chair
 
 English: Angelic Dresser
 
-简体中文: 天​使​斗柜
+简体中文: 天使斗柜
 
 
 ----
@@ -1116,7 +1116,7 @@ English: Angelic Dresser
 
 English: Angelic Side Table
 
-简体中文: 天​使​边​几
+简体中文: 天使边几
 
 
 ----
@@ -1124,7 +1124,7 @@ English: Angelic Side Table
 
 English: Angelic Toilet
 
-简体中文: 天​使​马桶
+简体中文: 天使马桶
 
 
 ----
@@ -1132,7 +1132,7 @@ English: Angelic Toilet
 
 English: Angelic Table A
 
-简体中文: 天​使​桌子 ·​一
+简体中文: 天使桌子 ·一
 
 
 ----
@@ -1140,7 +1140,7 @@ English: Angelic Table A
 
 English: Angelic Table B
 
-简体中文: 天​使​桌子 ·​二
+简体中文: 天使桌子 ·二
 
 
 ----
@@ -1148,7 +1148,7 @@ English: Angelic Table B
 
 English: Suspended Angelic Shelf
 
-简体中文: 天​使悬空置物​架
+简体中文: 天使悬空置物架
 
 
 ----
@@ -1156,7 +1156,7 @@ English: Suspended Angelic Shelf
 
 English: Angelic Lamp
 
-简体中文: 天​使​灯
+简体中文: 天使灯
 
 
 ----
@@ -1164,7 +1164,7 @@ English: Angelic Lamp
 
 English: Atomic Stove
 
-简体中文: 原子​炉灶
+简体中文: 原子炉灶
 
 
 ----
@@ -1172,7 +1172,7 @@ English: Atomic Stove
 
 English: Atomic Fridge
 
-简体中文: 原子​冰箱
+简体中文: 原子冰箱
 
 
 ----
@@ -1180,7 +1180,7 @@ English: Atomic Fridge
 
 English: Atomic Couch
 
-简体中文: 原子​沙​发
+简体中文: 原子沙发
 
 
 ----
@@ -1188,7 +1188,7 @@ English: Atomic Couch
 
 English: Atomic TV
 
-简体中文: 原子​电视
+简体中文: 原子电视
 
 
 ----
@@ -1196,7 +1196,7 @@ English: Atomic TV
 
 English: Atomic Table
 
-简体中文: 原子​桌子
+简体中文: 原子桌子
 
 
 ----
@@ -1204,7 +1204,7 @@ English: Atomic Table
 
 English: Atomic Side Table
 
-简体中文: 原子​边​几
+简体中文: 原子边几
 
 
 ----
@@ -1212,7 +1212,7 @@ English: Atomic Side Table
 
 English: Atomic Radio
 
-简体中文: 原子​收音​机
+简体中文: 原子收音机
 
 
 ----
@@ -1220,7 +1220,7 @@ English: Atomic Radio
 
 English: Atomic Lamp
 
-简体中文: 原子​灯
+简体中文: 原子灯
 
 
 ----
@@ -1228,7 +1228,7 @@ English: Atomic Lamp
 
 English: Atomic Shelf
 
-简体中文: 原子​置物​架
+简体中文: 原子置物架
 
 
 ----
@@ -1236,7 +1236,7 @@ English: Atomic Shelf
 
 English: Atomic Chair
 
-简体中文: 原子​椅子
+简体中文: 原子椅子
 
 
 ----
@@ -1244,7 +1244,7 @@ English: Atomic Chair
 
 English: Elegant Table
 
-简体中文: 典雅​桌子
+简体中文: 典雅桌子
 
 
 ----
@@ -1260,7 +1260,7 @@ English: Elegant Bed
 
 English: Elegant Desk
 
-简体中文: 典雅​书桌
+简体中文: 典雅书桌
 
 
 ----
@@ -1268,7 +1268,7 @@ English: Elegant Desk
 
 English: Elegant Dresser A
 
-简体中文: 典雅斗柜 ·​一
+简体中文: 典雅斗柜 ·一
 
 
 ----
@@ -1276,7 +1276,7 @@ English: Elegant Dresser A
 
 English: Elegant Dresser B
 
-简体中文: 典雅斗柜 ·​二
+简体中文: 典雅斗柜 ·二
 
 
 ----
@@ -1284,7 +1284,7 @@ English: Elegant Dresser B
 
 English: Elegant Side Table A
 
-简体中文: 典雅边​几 ·​一
+简体中文: 典雅边几 ·一
 
 
 ----
@@ -1292,7 +1292,7 @@ English: Elegant Side Table A
 
 English: Elegant Side Table B
 
-简体中文: 典雅边​几 ·​二
+简体中文: 典雅边几 ·二
 
 
 ----
@@ -1300,7 +1300,7 @@ English: Elegant Side Table B
 
 English: Elegant Chair
 
-简体中文: 典雅​椅子
+简体中文: 典雅椅子
 
 
 ----
@@ -1316,7 +1316,7 @@ English: Elegant Shelf
 
 English: Elegant Lamp
 
-简体中文: 典雅​灯
+简体中文: 典雅灯
 
 
 ----
@@ -1324,7 +1324,7 @@ English: Elegant Lamp
 
 English: Modern Bed
 
-简体中文: 现代​床
+简体中文: 现代床
 
 
 ----
@@ -1332,7 +1332,7 @@ English: Modern Bed
 
 English: Modern Fridge
 
-简体中文: 现代​冰箱
+简体中文: 现代冰箱
 
 
 ----
@@ -1340,7 +1340,7 @@ English: Modern Fridge
 
 English: Modern Stove
 
-简体中文: 现代​炉灶
+简体中文: 现代炉灶
 
 
 ----
@@ -1348,7 +1348,7 @@ English: Modern Stove
 
 English: Modern Couch
 
-简体中文: 现代沙​发
+简体中文: 现代沙发
 
 
 ----
@@ -1356,7 +1356,7 @@ English: Modern Couch
 
 English: Modern Chair
 
-简体中文: 现代​椅子
+简体中文: 现代椅子
 
 
 ----
@@ -1364,7 +1364,7 @@ English: Modern Chair
 
 English: Modern Dresser
 
-简体中文: 现代​斗柜
+简体中文: 现代斗柜
 
 
 ----
@@ -1372,7 +1372,7 @@ English: Modern Dresser
 
 English: Modern Side Table
 
-简体中文: 现代​边​几
+简体中文: 现代边几
 
 
 ----
@@ -1380,7 +1380,7 @@ English: Modern Side Table
 
 English: Modern Table
 
-简体中文: 现代​桌子
+简体中文: 现代桌子
 
 
 ----
@@ -1388,7 +1388,7 @@ English: Modern Table
 
 English: Modern Desk
 
-简体中文: 现代​书桌
+简体中文: 现代书桌
 
 
 ----
@@ -1396,7 +1396,7 @@ English: Modern Desk
 
 English: Modern TV
 
-简体中文: 现代​电视
+简体中文: 现代电视
 
 
 ----
@@ -1404,7 +1404,7 @@ English: Modern TV
 
 English: 80s Couch
 
-简体中文: 80年代​沙​发
+简体中文: 80年代沙发
 
 
 ----
@@ -1412,7 +1412,7 @@ English: 80s Couch
 
 English: 80s Bed
 
-简体中文: 80年代​床
+简体中文: 80年代床
 
 
 ----
@@ -1420,7 +1420,7 @@ English: 80s Bed
 
 English: 80s Dresser
 
-简体中文: 80年代​斗柜
+简体中文: 80年代斗柜
 
 
 ----
@@ -1428,7 +1428,7 @@ English: 80s Dresser
 
 English: 80s Chair
 
-简体中文: 80年代​椅子
+简体中文: 80年代椅子
 
 
 ----
@@ -1436,7 +1436,7 @@ English: 80s Chair
 
 English: 80s Stove
 
-简体中文: 80年代​炉灶
+简体中文: 80年代炉灶
 
 
 ----
@@ -1444,7 +1444,7 @@ English: 80s Stove
 
 English: 80s Fridge
 
-简体中文: 80年代​冰箱
+简体中文: 80年代冰箱
 
 
 ----
@@ -1452,7 +1452,7 @@ English: 80s Fridge
 
 English: 80s Shelf
 
-简体中文: 80年代​置物​架
+简体中文: 80年代置物架
 
 
 ----
@@ -1460,7 +1460,7 @@ English: 80s Shelf
 
 English: 80s TV
 
-简体中文: 80年代​电视
+简体中文: 80年代电视
 
 
 ----
@@ -1468,7 +1468,7 @@ English: 80s TV
 
 English: 80s Table
 
-简体中文: 80年代​桌子
+简体中文: 80年代桌子
 
 
 ----
@@ -1476,7 +1476,7 @@ English: 80s Table
 
 English: 80s Side Table
 
-简体中文: 80年代​边​几
+简体中文: 80年代边几
 
 
 ----
@@ -1484,7 +1484,7 @@ English: 80s Side Table
 
 English: Art Deco Bed
 
-简体中文: 装饰​艺术​风床
+简体中文: 装饰艺术风床
 
 
 ----
@@ -1492,7 +1492,7 @@ English: Art Deco Bed
 
 English: Art Deco Stove
 
-简体中文: 装饰​艺术​风炉灶
+简体中文: 装饰艺术风炉灶
 
 
 ----
@@ -1500,7 +1500,7 @@ English: Art Deco Stove
 
 English: Art Deco Fridge
 
-简体中文: 装饰​艺术​风冰箱
+简体中文: 装饰艺术风冰箱
 
 
 ----
@@ -1508,7 +1508,7 @@ English: Art Deco Fridge
 
 English: Art Deco Couch
 
-简体中文: 装饰​艺术​风沙​发
+简体中文: 装饰艺术风沙发
 
 
 ----
@@ -1516,7 +1516,7 @@ English: Art Deco Couch
 
 English: Art Deco Chair
 
-简体中文: 装饰​艺术​风椅子
+简体中文: 装饰艺术风椅子
 
 
 ----
@@ -1524,7 +1524,7 @@ English: Art Deco Chair
 
 English: Art Deco Dresser
 
-简体中文: 装饰​艺术​风斗柜
+简体中文: 装饰艺术风斗柜
 
 
 ----
@@ -1532,7 +1532,7 @@ English: Art Deco Dresser
 
 English: Art Deco Vanity
 
-简体中文: 装饰​艺术​风梳妆​台
+简体中文: 装饰艺术风梳妆台
 
 
 ----
@@ -1540,7 +1540,7 @@ English: Art Deco Vanity
 
 English: Art Deco Armoire
 
-简体中文: 装饰​艺术​风​大衣柜
+简体中文: 装饰艺术风大衣柜
 
 
 ----
@@ -1548,7 +1548,7 @@ English: Art Deco Armoire
 
 English: Art Deco Side Table
 
-简体中文: 装饰​艺术​风边​几
+简体中文: 装饰艺术风边几
 
 
 ----
@@ -1556,7 +1556,7 @@ English: Art Deco Side Table
 
 English: Art Deco Lamp
 
-简体中文: 装饰​艺术​风​灯
+简体中文: 装饰艺术风灯
 
 
 ----
@@ -1564,7 +1564,7 @@ English: Art Deco Lamp
 
 English: 90s Bed
 
-简体中文: 90年代​床
+简体中文: 90年代床
 
 
 ----
@@ -1572,7 +1572,7 @@ English: 90s Bed
 
 English: Suspended 90s Cabinet
 
-简体中文: 90年代悬​挂式​橱柜
+简体中文: 90年代悬挂式橱柜
 
 
 ----
@@ -1580,7 +1580,7 @@ English: Suspended 90s Cabinet
 
 English: 90s Cabinet
 
-简体中文: 90年代​橱柜
+简体中文: 90年代橱柜
 
 
 ----
@@ -1588,7 +1588,7 @@ English: 90s Cabinet
 
 English: 90s Sink
 
-简体中文: 90年代​水槽
+简体中文: 90年代水槽
 
 
 ----
@@ -1596,7 +1596,7 @@ English: 90s Sink
 
 English: 90s Stove
 
-简体中文: 90年代​炉灶
+简体中文: 90年代炉灶
 
 
 ----
@@ -1604,7 +1604,7 @@ English: 90s Stove
 
 English: 90s Fridge
 
-简体中文: 90年代​冰箱
+简体中文: 90年代冰箱
 
 
 ----
@@ -1612,7 +1612,7 @@ English: 90s Fridge
 
 English: 90s Shelf
 
-简体中文: 90年代​置物​架
+简体中文: 90年代置物架
 
 
 ----
@@ -1620,7 +1620,7 @@ English: 90s Shelf
 
 English: Suspended 90s Shelf
 
-简体中文: 90年代​悬​空置物​架
+简体中文: 90年代悬空置物架
 
 
 ----
@@ -1628,7 +1628,7 @@ English: Suspended 90s Shelf
 
 English: 90s Chair
 
-简体中文: 90年代​椅子
+简体中文: 90年代椅子
 
 
 ----
@@ -1636,7 +1636,7 @@ English: 90s Chair
 
 English: 90s Stool
 
-简体中文: 90年代​凳子
+简体中文: 90年代凳子
 
 
 ----
@@ -1644,7 +1644,7 @@ English: 90s Stool
 
 English: Mushroom Table A
 
-简体中文: 蘑菇​桌子 ·​一
+简体中文: 蘑菇桌子 ·一
 
 
 ----
@@ -1652,7 +1652,7 @@ English: Mushroom Table A
 
 English: Mushroom Stool A
 
-简体中文: 蘑菇​凳子 ·​一
+简体中文: 蘑菇凳子 ·一
 
 
 ----
@@ -1660,7 +1660,7 @@ English: Mushroom Stool A
 
 English: Mushroom Stool B
 
-简体中文: 蘑菇​凳子 ·​二
+简体中文: 蘑菇凳子 ·二
 
 
 ----
@@ -1668,7 +1668,7 @@ English: Mushroom Stool B
 
 English: Mushroom Chair
 
-简体中文: 蘑菇​椅子
+简体中文: 蘑菇椅子
 
 
 ----
@@ -1676,7 +1676,7 @@ English: Mushroom Chair
 
 English: Mushroom Table B
 
-简体中文: 蘑菇​桌子 ·​二
+简体中文: 蘑菇桌子 ·二
 
 
 ----
@@ -1692,7 +1692,7 @@ English: Mushroom Toilet
 
 English: Mushroom Shelf
 
-简体中文: 蘑菇置物​架
+简体中文: 蘑菇置物架
 
 
 ----
@@ -1700,7 +1700,7 @@ English: Mushroom Shelf
 
 English: Suspended Mushroom Shelf A
 
-简体中文: 蘑菇悬​空置物​架 ·​一
+简体中文: 蘑菇悬空置物架 ·一
 
 
 ----
@@ -1708,7 +1708,7 @@ English: Suspended Mushroom Shelf A
 
 English: Suspended Mushroom Shelf B
 
-简体中文: 蘑菇悬​空置物​架 ·​二
+简体中文: 蘑菇悬空置物架 ·二
 
 
 ----
@@ -1716,7 +1716,7 @@ English: Suspended Mushroom Shelf B
 
 English: Mushroom Stool C
 
-简体中文: 蘑菇​凳子 ·​三
+简体中文: 蘑菇凳子 ·三
 
 
 ----
@@ -1724,7 +1724,7 @@ English: Mushroom Stool C
 
 English: Rustic Dresser
 
-简体中文: 乡​村​风斗柜
+简体中文: 乡村风斗柜
 
 
 ----
@@ -1732,7 +1732,7 @@ English: Rustic Dresser
 
 English: Suspended Rustic Shelf A
 
-简体中文: 乡​村​风悬​空置物​架 ·​一
+简体中文: 乡村风悬空置物架 ·一
 
 
 ----
@@ -1740,7 +1740,7 @@ English: Suspended Rustic Shelf A
 
 English: Suspended Rustic Shelf B
 
-简体中文: 乡​村​风悬​空置物​架 ·​二
+简体中文: 乡村风悬空置物架 ·二
 
 
 ----
@@ -1748,7 +1748,7 @@ English: Suspended Rustic Shelf B
 
 English: Rustic Side Table
 
-简体中文: 乡​村​风边​几
+简体中文: 乡村风边几
 
 
 ----
@@ -1756,7 +1756,7 @@ English: Rustic Side Table
 
 English: Suspended Rustic Spice Rack
 
-简体中文: 乡​村​风悬空​调料​架
+简体中文: 乡村风悬空调料架
 
 
 ----
@@ -1764,7 +1764,7 @@ English: Suspended Rustic Spice Rack
 
 English: Rustic Chair
 
-简体中文: 乡​村​风​椅子
+简体中文: 乡村风椅子
 
 
 ----
@@ -1772,7 +1772,7 @@ English: Rustic Chair
 
 English: Rustic Desk
 
-简体中文: 乡​村​风​书桌
+简体中文: 乡村风书桌
 
 
 ----
@@ -1780,7 +1780,7 @@ English: Rustic Desk
 
 English: Rustic Bench
 
-简体中文: 乡村​风长​椅
+简体中文: 乡村风长椅
 
 
 ----
@@ -1788,7 +1788,7 @@ English: Rustic Bench
 
 English: Rustic Table
 
-简体中文: 乡​村​风​桌子
+简体中文: 乡村风桌子
 
 
 ----
@@ -1796,7 +1796,7 @@ English: Rustic Table
 
 English: Rustic Stool
 
-简体中文: 乡​村​风​凳子
+简体中文: 乡村风凳子
 
 
 ----
@@ -1804,7 +1804,7 @@ English: Rustic Stool
 
 English: Cute Dresser
 
-简体中文: 可​爱​斗​柜
+简体中文: 可爱斗柜
 
 
 ----
@@ -1812,7 +1812,7 @@ English: Cute Dresser
 
 English: Cute Side Table A
 
-简体中文: 可​爱​边​几 ·​一
+简体中文: 可爱边几 ·一
 
 
 ----
@@ -1820,7 +1820,7 @@ English: Cute Side Table A
 
 English: Cute Shelf
 
-简体中文: 可​爱​置物​架
+简体中文: 可爱置物架
 
 
 ----
@@ -1828,7 +1828,7 @@ English: Cute Shelf
 
 English: Cute Armoire
 
-简体中文: 可​爱​大衣柜
+简体中文: 可爱大衣柜
 
 
 ----
@@ -1836,7 +1836,7 @@ English: Cute Armoire
 
 English: Cute Couch
 
-简体中文: 可​爱沙​发
+简体中文: 可爱沙发
 
 
 ----
@@ -1844,7 +1844,7 @@ English: Cute Couch
 
 English: Cute Bed
 
-简体中文: 可​爱​床
+简体中文: 可爱床
 
 
 ----
@@ -1852,7 +1852,7 @@ English: Cute Bed
 
 English: Cute Chair
 
-简体中文: 可​爱​椅子
+简体中文: 可爱椅子
 
 
 ----
@@ -1860,7 +1860,7 @@ English: Cute Chair
 
 English: Cute Stool
 
-简体中文: 可​爱​凳子
+简体中文: 可爱凳子
 
 
 ----
@@ -1868,7 +1868,7 @@ English: Cute Stool
 
 English: Cute Coffee Table
 
-简体中文: 可​爱​茶​几
+简体中文: 可爱茶几
 
 
 ----
@@ -1876,7 +1876,7 @@ English: Cute Coffee Table
 
 English: Cute Side Table B
 
-简体中文: 可​爱​边​几 ·​二
+简体中文: 可爱边几 ·二
 
 
 ----
@@ -1884,7 +1884,7 @@ English: Cute Side Table B
 
 English: Wood Table
 
-简体中文: 木​桌子
+简体中文: 木桌子
 
 
 ----
@@ -1892,7 +1892,7 @@ English: Wood Table
 
 English: Guardian Lion Statue
 
-简体中文: 石​狮子
+简体中文: 石狮子
 
 
 ----
@@ -1900,7 +1900,7 @@ English: Guardian Lion Statue
 
 English: Christ the Redeemer Statue
 
-简体中文: 救世​基督​像
+简体中文: 救世基督像
 
 
 ----
@@ -1916,7 +1916,7 @@ English: Baphomet Statue
 
 English: The Little Mermaid Statue
 
-简体中文: 小​美​人​鱼像
+简体中文: 小美人鱼像
 
 
 ----
@@ -1924,7 +1924,7 @@ English: The Little Mermaid Statue
 
 English: Lord Shiva Statue
 
-简体中文: 湿婆​像
+简体中文: 湿婆像
 
 
 ----
@@ -1932,7 +1932,7 @@ English: Lord Shiva Statue
 
 English: Laughing Buddha Statue
 
-简体中文: 弥勒佛​像
+简体中文: 弥勒佛像
 
 
 ----
@@ -1940,7 +1940,7 @@ English: Laughing Buddha Statue
 
 English: Maneki Neko Statue
 
-简体中文: 招​财猫​像
+简体中文: 招财猫像
 
 
 ----
@@ -1956,7 +1956,7 @@ English: Bastet Statue
 
 English: Daruma Statue
 
-简体中文: 达​摩​不​倒翁​像
+简体中文: 达摩不倒翁像
 
 
 ----
@@ -1964,7 +1964,7 @@ English: Daruma Statue
 
 English: Small Easter Island Head
 
-简体中文: 小号​复活​节岛​石​像
+简体中文: 小号复活节岛石像
 
 
 ----
@@ -1972,7 +1972,7 @@ English: Small Easter Island Head
 
 English: Medium Easter Island Head
 
-简体中文: 中号​复活​节岛​石​像
+简体中文: 中号复活节岛石像
 
 
 ----
@@ -1980,7 +1980,7 @@ English: Medium Easter Island Head
 
 English: Large Easter Island Head
 
-简体中文: 大号​复活​节岛​石​像
+简体中文: 大号复活节岛石像
 
 
 ----
@@ -1988,7 +1988,7 @@ English: Large Easter Island Head
 
 English: Large Empty Vase
 
-简体中文: 大号​空花瓶
+简体中文: 大号空花瓶
 
 
 ----
@@ -2012,7 +2012,7 @@ English: Potted Monstera
 
 English: Potted Dracaena
 
-简体中文: 龙​血树盆景
+简体中文: 龙血树盆景
 
 
 ----
@@ -2044,7 +2044,7 @@ English: Vase of Daisies
 
 English: Potted Orchid
 
-简体中文: 兰​花盆景
+简体中文: 兰花盆景
 
 
 ----
@@ -2060,7 +2060,7 @@ English: Potted Daisy
 
 English: Potted Rafflesia
 
-简体中文: 大王花盆​景
+简体中文: 大王花盆景
 
 
 ----
@@ -2068,7 +2068,7 @@ English: Potted Rafflesia
 
 English: Potted Piranha Plant
 
-简体中文: 吞食​花盆景
+简体中文: 吞食花盆景
 
 
 ----
@@ -2076,7 +2076,7 @@ English: Potted Piranha Plant
 
 English: Potted Cactuar
 
-简体中文: 仙人​掌怪盆景
+简体中文: 仙人掌怪盆景
 
 
 ----
@@ -2100,7 +2100,7 @@ English: Catfish Aquarium
 
 English: Booze Aquarium
 
-简体中文: 烈​酒鱼缸
+简体中文: 烈酒鱼缸
 
 
 ----
@@ -2116,7 +2116,7 @@ English: Tadpole Aquarium
 
 English: Fiji Mermaid Aquarium
 
-简体中文: 斐济​美人​鱼鱼缸
+简体中文: 斐济美人鱼鱼缸
 
 
 ----
@@ -2132,7 +2132,7 @@ English: Baby Whale Aquarium
 
 English: Small Tadpole Aquarium
 
-简体中文: 小型​蝌蚪鱼缸
+简体中文: 小型蝌蚪鱼缸
 
 
 ----
@@ -2140,7 +2140,7 @@ English: Small Tadpole Aquarium
 
 English: Small Poop Aquarium
 
-简体中文: 小型​便便​鱼缸
+简体中文: 小型便便鱼缸
 
 
 ----
@@ -2148,7 +2148,7 @@ English: Small Poop Aquarium
 
 English: Small Skull Aquarium
 
-简体中文: 小型​骷髅鱼缸
+简体中文: 小型骷髅鱼缸
 
 
 ----
@@ -2156,7 +2156,7 @@ English: Small Skull Aquarium
 
 English: Small Goldfish Aquarium
 
-简体中文: 小型​金鱼鱼缸
+简体中文: 小型金鱼鱼缸
 
 
 ----
@@ -2164,7 +2164,7 @@ English: Small Goldfish Aquarium
 
 English: Small Minnow Aquarium
 
-简体中文: 小型​鲦鱼鱼缸
+简体中文: 小型鲦鱼鱼缸
 
 
 ----
@@ -2172,7 +2172,7 @@ English: Small Minnow Aquarium
 
 English: Small Minnow Family Aquarium
 
-简体中文: 小型​鲦鱼​一​家​鱼缸
+简体中文: 小型鲦鱼一家鱼缸
 
 
 ----
@@ -2180,7 +2180,7 @@ English: Small Minnow Family Aquarium
 
 English: 30s Radio
 
-简体中文: 30年代​无线​电
+简体中文: 30年代无线电
 
 
 ----
@@ -2188,7 +2188,7 @@ English: 30s Radio
 
 English: 40s Radio
 
-简体中文: 40年代​无线​电
+简体中文: 40年代无线电
 
 
 ----
@@ -2196,7 +2196,7 @@ English: 40s Radio
 
 English: 50s Radio
 
-简体中文: 50年代​收音​机
+简体中文: 50年代收音机
 
 
 ----
@@ -2204,7 +2204,7 @@ English: 50s Radio
 
 English: 80s Radio
 
-简体中文: 80年代​收音​机
+简体中文: 80年代收音机
 
 
 ----
@@ -2212,7 +2212,7 @@ English: 80s Radio
 
 English: Atomic Radio
 
-简体中文: 原子​收音​机
+简体中文: 原子收音机
 
 
 ----
@@ -2220,7 +2220,7 @@ English: Atomic Radio
 
 English: 70s Radio
 
-简体中文: 70年代​收音​机
+简体中文: 70年代收音机
 
 
 ----
@@ -2228,7 +2228,7 @@ English: 70s Radio
 
 English: 90s Radio
 
-简体中文: 90年代​收音​机
+简体中文: 90年代收音机
 
 
 ----
@@ -2236,7 +2236,7 @@ English: 90s Radio
 
 English: 60s Radio
 
-简体中文: 60年代​收音​机
+简体中文: 60年代收音机
 
 
 ----
@@ -2244,7 +2244,7 @@ English: 60s Radio
 
 English: Taxidermy Pig
 
-简体中文: 猪​标本
+简体中文: 猪标本
 
 
 ----
@@ -2252,7 +2252,7 @@ English: Taxidermy Pig
 
 English: Taxidermy Bat
 
-简体中文: 蝙蝠​标本
+简体中文: 蝙蝠标本
 
 
 ----
@@ -2260,7 +2260,7 @@ English: Taxidermy Bat
 
 English: Taxidermy Cod
 
-简体中文: 鳕鱼​标本
+简体中文: 鳕鱼标本
 
 
 ----
@@ -2268,7 +2268,7 @@ English: Taxidermy Cod
 
 English: Taxidermy Pigeon
 
-简体中文: 鸽子​标本
+简体中文: 鸽子标本
 
 
 ----
@@ -2276,7 +2276,7 @@ English: Taxidermy Pigeon
 
 English: Taxidermy Turtle
 
-简体中文: 乌龟​标本
+简体中文: 乌龟标本
 
 
 ----
@@ -2284,7 +2284,7 @@ English: Taxidermy Turtle
 
 English: Taxidermy Iguana
 
-简体中文: 鬣蜥​标本
+简体中文: 鬣蜥标本
 
 
 ----
@@ -2292,7 +2292,7 @@ English: Taxidermy Iguana
 
 English: Taxidermy Snake
 
-简体中文: 蛇​标本
+简体中文: 蛇标本
 
 
 ----
@@ -2300,7 +2300,7 @@ English: Taxidermy Snake
 
 English: Taxidermy Squirrel
 
-简体中文: 松鼠​标本
+简体中文: 松鼠标本
 
 
 ----
@@ -2308,7 +2308,7 @@ English: Taxidermy Squirrel
 
 English: Taxidermy Mouse
 
-简体中文: 小鼠​标本
+简体中文: 小鼠标本
 
 
 ----
@@ -2316,7 +2316,7 @@ English: Taxidermy Mouse
 
 English: Taxidermy Gopher
 
-简体中文: 囊鼠​标本
+简体中文: 囊鼠标本
 
 
 ----
@@ -2324,7 +2324,7 @@ English: Taxidermy Gopher
 
 English: Taxidermy Crow
 
-简体中文: 乌鸦​标本
+简体中文: 乌鸦标本
 
 
 ----
@@ -2332,7 +2332,7 @@ English: Taxidermy Crow
 
 English: Taxidermy Rat
 
-简体中文: 大鼠​标本
+简体中文: 大鼠标本
 
 
 ----
@@ -2340,7 +2340,7 @@ English: Taxidermy Rat
 
 English: PC Monitor
 
-简体中文: 电脑​显示器
+简体中文: 电脑显示器
 
 
 ----
@@ -2348,7 +2348,7 @@ English: PC Monitor
 
 English: PC
 
-简体中文: 电脑​主机
+简体中文: 电脑主机
 
 
 ----
@@ -2356,7 +2356,7 @@ English: PC
 
 English: Printer
 
-简体中文: 打​印机
+简体中文: 打印机
 
 
 ----
@@ -2364,7 +2364,7 @@ English: Printer
 
 English: Laptop
 
-简体中文: 笔​记本​电脑
+简体中文: 笔记本电脑
 
 
 ----
@@ -2372,7 +2372,7 @@ English: Laptop
 
 English: VHS Player
 
-简体中文: 录​像​机
+简体中文: 录像机
 
 
 ----
@@ -2380,7 +2380,7 @@ English: VHS Player
 
 English: DVD Player
 
-简体中文: DVD​播放机
+简体中文: DVD播放机
 
 
 ----
@@ -2396,7 +2396,7 @@ English: Speaker
 
 English: Books A
 
-简体中文: 几​本​书 ·​一
+简体中文: 几本书 ·一
 
 
 ----
@@ -2404,7 +2404,7 @@ English: Books A
 
 English: Books B
 
-简体中文: 几​本​书 ·​二
+简体中文: 几本书 ·二
 
 
 ----
@@ -2412,7 +2412,7 @@ English: Books B
 
 English: Books C
 
-简体中文: 几​本​书 ·​三
+简体中文: 几本书 ·三
 
 
 ----
@@ -2420,7 +2420,7 @@ English: Books C
 
 English: Books D
 
-简体中文: 几​本​书 ·​四
+简体中文: 几本书 ·四
 
 
 ----
@@ -2428,7 +2428,7 @@ English: Books D
 
 English: Books E
 
-简体中文: 几​本​书​·​五
+简体中文: 几本书·五
 
 
 ----
@@ -2436,7 +2436,7 @@ English: Books E
 
 English: Books F
 
-简体中文: 几​本​书​·​六
+简体中文: 几本书·六
 
 
 ----
@@ -2444,7 +2444,7 @@ English: Books F
 
 English: Books G
 
-简体中文: 几​本​书​·​七
+简体中文: 几本书·七
 
 
 ----
@@ -2452,7 +2452,7 @@ English: Books G
 
 English: Books H
 
-简体中文: 几​本​书​·​八
+简体中文: 几本书·八
 
 
 ----
@@ -2460,7 +2460,7 @@ English: Books H
 
 English: Books I
 
-简体中文: 几​本​书​·​九
+简体中文: 几本书·九
 
 
 ----
@@ -2476,7 +2476,7 @@ English: Book
 
 English: Books J
 
-简体中文: 几​本​书​·​十
+简体中文: 几本书·十
 
 
 ----
@@ -2484,7 +2484,7 @@ English: Books J
 
 English: Books K
 
-简体中文: 几​本​书​·​十一
+简体中文: 几本书·十一
 
 
 ----
@@ -2492,7 +2492,7 @@ English: Books K
 
 English: Potted Cactus
 
-简体中文: 仙人​掌盆景
+简体中文: 仙人掌盆景
 
 
 ----
@@ -2500,7 +2500,7 @@ English: Potted Cactus
 
 English: Potted Sunflower
 
-简体中文: 向​日葵​盆景
+简体中文: 向日葵盆景
 
 
 ----
@@ -2508,7 +2508,7 @@ English: Potted Sunflower
 
 English: Potted Mushroom
 
-简体中文: 独头​蘑菇​盆景
+简体中文: 独头蘑菇盆景
 
 
 ----
@@ -2524,7 +2524,7 @@ English: Potted Mushrooms
 
 English: Potted Green Bulb
 
-简体中文: 绿球​茎​盆景
+简体中文: 绿球茎盆景
 
 
 ----
@@ -2532,7 +2532,7 @@ English: Potted Green Bulb
 
 English: Potted Blue Bulb
 
-简体中文: 蓝球​茎​盆景
+简体中文: 蓝球茎盆景
 
 
 ----
@@ -2540,7 +2540,7 @@ English: Potted Blue Bulb
 
 English: Potted Yellow Bulb
 
-简体中文: 黄球茎​盆景
+简体中文: 黄球茎盆景
 
 
 ----
@@ -2564,7 +2564,7 @@ English: Flower Vase
 
 English: Branch Vase
 
-简体中文: 枯枝​花瓶
+简体中文: 枯枝花瓶
 
 
 ----
@@ -2572,7 +2572,7 @@ English: Branch Vase
 
 English: Antique Telephone
 
-简体中文: 古董​电话
+简体中文: 古董电话
 
 
 ----
@@ -2596,7 +2596,7 @@ English: Barrel
 
 English: Toxic Waste
 
-简体中文: 有​毒​废料
+简体中文: 有毒废料
 
 
 ----
@@ -2604,7 +2604,7 @@ English: Toxic Waste
 
 English: Crate
 
-简体中文: 板​条箱
+简体中文: 板条箱
 
 
 ----
@@ -2620,7 +2620,7 @@ English: Chest
 
 English: Cardboard Box
 
-简体中文: 纸​箱
+简体中文: 纸箱
 
 
 ----
@@ -2628,7 +2628,7 @@ English: Cardboard Box
 
 English: Microwave A
 
-简体中文: 微波炉 ·​一
+简体中文: 微波炉 ·一
 
 
 ----
@@ -2636,7 +2636,7 @@ English: Microwave A
 
 English: Microwave B
 
-简体中文: 微波炉 ·​二
+简体中文: 微波炉 ·二
 
 
 ----
@@ -2644,7 +2644,7 @@ English: Microwave B
 
 English: Microwave C
 
-简体中文: 微波炉 ·​三
+简体中文: 微波炉 ·三
 
 
 ----
@@ -2660,7 +2660,7 @@ English: Cinderblock
 
 English: Small Cinderblock
 
-简体中文: 小​空心砖
+简体中文: 小空心砖
 
 
 ----
@@ -2676,7 +2676,7 @@ English: Rock
 
 English: Small Rock
 
-简体中文: 小​石头
+简体中文: 小石头
 
 
 ----
@@ -2692,7 +2692,7 @@ English: Diamond
 
 English: Plasma Orb
 
-简体中文: 等​离子​球
+简体中文: 等离子球
 
 
 ----
@@ -2708,7 +2708,7 @@ English: Crystal Ball
 
 English: Lava Lamp
 
-简体中文: 熔岩​灯
+简体中文: 熔岩灯
 
 
 ----
@@ -2724,7 +2724,7 @@ English: Small Fan
 
 English: Broken Jar
 
-简体中文: 破​罐子
+简体中文: 破罐子
 
 
 ----
@@ -2732,7 +2732,7 @@ English: Broken Jar
 
 English: Head In Jar A
 
-简体中文: 罐​中​的​头 ·​一
+简体中文: 罐中的头 ·一
 
 
 ----
@@ -2740,7 +2740,7 @@ English: Head In Jar A
 
 English: Head In Jar B
 
-简体中文: 罐​中​的​头 ·​二
+简体中文: 罐中的头 ·二
 
 
 ----
@@ -2748,7 +2748,7 @@ English: Head In Jar B
 
 English: Jar of Eggs
 
-简体中文: 一​罐​鸡蛋
+简体中文: 一罐鸡蛋
 
 
 ----
@@ -2756,7 +2756,7 @@ English: Jar of Eggs
 
 English: Conjoined Cat in Jar
 
-简体中文: 罐​中​连体​猫
+简体中文: 罐中连体猫
 
 
 ----
@@ -2764,7 +2764,7 @@ English: Conjoined Cat in Jar
 
 English: Fetus in a Jar
 
-简体中文: 罐​中胎儿
+简体中文: 罐中胎儿
 
 
 ----
@@ -2804,7 +2804,7 @@ English: Centipede
 
 English: Pillbug
 
-简体中文: 西瓜​虫
+简体中文: 西瓜虫
 
 
 ----
@@ -2820,7 +2820,7 @@ English: Black Widow
 
 English: Chameleon
 
-简体中文: 变色​龙
+简体中文: 变色龙
 
 
 ----
@@ -2844,7 +2844,7 @@ English: Arcade Machine
 
 English: Indie Arcade
 
-简体中文: 独立​游戏街机
+简体中文: 独立游戏街机
 
 
 ----
@@ -2852,7 +2852,7 @@ English: Indie Arcade
 
 English: Fortuneteller
 
-简体中文: 算命机器​人
+简体中文: 算命机器人
 
 
 ----
@@ -2884,7 +2884,7 @@ English: Pot O' Potty
 
 English: Ice Chest
 
-简体中文: 冰​箱子
+简体中文: 冰箱子
 
 
 ----
@@ -2892,7 +2892,7 @@ English: Ice Chest
 
 English: Octocat Aquarium
 
-简体中文: 章鱼猫​水族​箱
+简体中文: 章鱼猫水族箱
 
 
 ----
@@ -2900,7 +2900,7 @@ English: Octocat Aquarium
 
 English: Taxidermy Bear
 
-简体中文: 熊​标本
+简体中文: 熊标本
 
 
 ----
@@ -2916,7 +2916,7 @@ English: Antique Bath
 
 English: Retro Bath
 
-简体中文: 复​古浴缸
+简体中文: 复古浴缸
 
 
 ----
@@ -2948,7 +2948,7 @@ English: Antique Stove
 
 English: Easel
 
-简体中文: 画​架
+简体中文: 画架
 
 
 ----
@@ -2972,7 +2972,7 @@ English: Dollhouse
 
 English: Safe
 
-简体中文: 保险​箱
+简体中文: 保险箱
 
 
 ----
@@ -2996,7 +2996,7 @@ English: Water Cooler
 
 English: Visible Man
 
-简体中文: 人​体​解剖​模型
+简体中文: 人体解剖模型
 
 
 ----
@@ -3004,7 +3004,7 @@ English: Visible Man
 
 English: Olmec Head
 
-简体中文: 奥尔梅克巨​石头​像
+简体中文: 奥尔梅克巨石头像
 
 
 ----
@@ -3012,7 +3012,7 @@ English: Olmec Head
 
 English: Grandfather Clock
 
-简体中文: 落​地​钟
+简体中文: 落地钟
 
 
 ----
@@ -3036,7 +3036,7 @@ English: Fireplace
 
 English: Dryer
 
-简体中文: 烘​干机
+简体中文: 烘干机
 
 
 ----
@@ -3052,7 +3052,7 @@ English: Washer
 
 English: Filing Cabinet
 
-简体中文: 档案​柜
+简体中文: 档案柜
 
 
 ----
@@ -3060,7 +3060,7 @@ English: Filing Cabinet
 
 English: Cat Tree A
 
-简体中文: 猫爬架 ·​一
+简体中文: 猫爬架 ·一
 
 
 ----
@@ -3068,7 +3068,7 @@ English: Cat Tree A
 
 English: Cat Tree B
 
-简体中文: 猫爬架 ·​二
+简体中文: 猫爬架 ·二
 
 
 ----
@@ -3076,7 +3076,7 @@ English: Cat Tree B
 
 English: Cat Tree C
 
-简体中文: 猫爬架 ·​三
+简体中文: 猫爬架 ·三
 
 
 ----
@@ -3084,7 +3084,7 @@ English: Cat Tree C
 
 English: Boxing Bill
 
-简体中文: 拳击​假人
+简体中文: 拳击假人
 
 
 ----
@@ -3132,7 +3132,7 @@ English: Vacuum
 
 English: Gnome
 
-简体中文: 花园​地​精
+简体中文: 花园地精
 
 
 ----
@@ -3140,7 +3140,7 @@ English: Gnome
 
 English: Framed Blue Boy
 
-简体中文: 《蓝衣​少年》
+简体中文: 《蓝衣少年》
 
 
 ----
@@ -3156,7 +3156,7 @@ English: Framed Frida
 
 English: Framed Creation of Adam
 
-简体中文: 《创造​亚当》
+简体中文: 《创造亚当》
 
 
 ----
@@ -3164,7 +3164,7 @@ English: Framed Creation of Adam
 
 English: Framed Mona Lisa
 
-简体中文: 《蒙娜​丽莎》
+简体中文: 《蒙娜丽莎》
 
 
 ----
@@ -3188,7 +3188,7 @@ English: Framed Starry Night
 
 English: Framed American Gothic
 
-简体中文: 《美国​哥​特式》
+简体中文: 《美国哥特式》
 
 
 ----
@@ -3204,7 +3204,7 @@ English: Framed Picasso
 
 English: Framed Keith Haring
 
-简体中文: 凯斯​·​哈林
+简体中文: 凯斯·哈林
 
 
 ----
@@ -3212,7 +3212,7 @@ English: Framed Keith Haring
 
 English: Framed The Pearl
 
-简体中文: 《戴珍​珠耳环​的​少女》
+简体中文: 《戴珍珠耳环的少女》
 
 
 ----
@@ -3220,7 +3220,7 @@ English: Framed The Pearl
 
 English: Rosie Poster
 
-简体中文: 铆​钉女​工罗西海报
+简体中文: 铆钉女工罗西海报
 
 
 ----
@@ -3228,7 +3228,7 @@ English: Rosie Poster
 
 English: UFO Poster
 
-简体中文: UFO​海报
+简体中文: UFO海报
 
 
 ----
@@ -3236,7 +3236,7 @@ English: UFO Poster
 
 English: Che Purvara Poster
 
-简体中文: 切​·​格​瓦喵海报
+简体中文: 切·格瓦喵海报
 
 
 ----
@@ -3244,7 +3244,7 @@ English: Che Purvara Poster
 
 English: Meowbey Poster
 
-简体中文: 海报​《服从》
+简体中文: 海报《服从》
 
 
 ----
@@ -3252,7 +3252,7 @@ English: Meowbey Poster
 
 English: Hang in There Poster
 
-简体中文: 海报​《坚持​住》
+简体中文: 海报《坚持住》
 
 
 ----
@@ -3260,7 +3260,7 @@ English: Hang in There Poster
 
 English: Paws Poster
 
-简体中文: 《大黑爪》​海报
+简体中文: 《大黑爪》海报
 
 
 ----
@@ -3268,7 +3268,7 @@ English: Paws Poster
 
 English: Catface Poster
 
-简体中文: 《疤面​煞猫》​海报
+简体中文: 《疤面煞猫》海报
 
 
 ----
@@ -3276,7 +3276,7 @@ English: Catface Poster
 
 English: Silence of the Mice Poster
 
-简体中文: 《沉默​的​老鼠》​海报
+简体中文: 《沉默的老鼠》海报
 
 
 ----
@@ -3284,7 +3284,7 @@ English: Silence of the Mice Poster
 
 English: Catwork Orange Poster
 
-简体中文: 《发条喵》​海报
+简体中文: 《发条喵》海报
 
 
 ----
@@ -3292,7 +3292,7 @@ English: Catwork Orange Poster
 
 English: Litterhead Poster
 
-简体中文: 《猫砂头》​海​报
+简体中文: 《猫砂头》海报
 
 
 ----
@@ -3300,7 +3300,7 @@ English: Litterhead Poster
 
 English: Sewn Clock
 
-简体中文: 布面​钟
+简体中文: 布面钟
 
 
 ----
@@ -3316,7 +3316,7 @@ English: Cat Clock
 
 English: Wooden Clock
 
-简体中文: 木头​钟
+简体中文: 木头钟
 
 
 ----
@@ -3324,7 +3324,7 @@ English: Wooden Clock
 
 English: Atomic Clock
 
-简体中文: 原子​钟
+简体中文: 原子钟
 
 
 ----
@@ -3356,7 +3356,7 @@ English: Clyde
 
 English: Bunny Mask
 
-简体中文: 兔子​面​具
+简体中文: 兔子面具
 
 
 ----
@@ -3364,7 +3364,7 @@ English: Bunny Mask
 
 English: Tonetta Mask
 
-简体中文: 托涅​塔面​具
+简体中文: 托涅塔面具
 
 
 ----
@@ -3372,7 +3372,7 @@ English: Tonetta Mask
 
 English: Hockey Mask
 
-简体中文: 曲棍​球面​罩
+简体中文: 曲棍球面罩
 
 
 ----
@@ -3388,7 +3388,7 @@ English: Framed Sailboat
 
 English: Centerfold
 
-简体中文: 杂志​插页海报
+简体中文: 杂志插页海报
 
 
 ----
@@ -3404,7 +3404,7 @@ English: Poem
 
 English: Photo A
 
-简体中文: 照片​·​一
+简体中文: 照片·一
 
 
 ----
@@ -3412,7 +3412,7 @@ English: Photo A
 
 English: Photo B
 
-简体中文: 照片​·​二
+简体中文: 照片·二
 
 
 ----
@@ -3428,7 +3428,7 @@ English: Photos
 
 English: Wooden Boards A
 
-简体中文: 木板​·​一
+简体中文: 木板·一
 
 
 ----
@@ -3436,7 +3436,7 @@ English: Wooden Boards A
 
 English: Wooden Boards B
 
-简体中文: 木板​·​二
+简体中文: 木板·二
 
 
 ----
@@ -3444,7 +3444,7 @@ English: Wooden Boards B
 
 English: Wooden Boards C
 
-简体中文: 木板​·​三
+简体中文: 木板·三
 
 
 ----
@@ -3452,7 +3452,7 @@ English: Wooden Boards C
 
 English: Wooden Boards D
 
-简体中文: 木板​·​四
+简体中文: 木板·四
 
 
 ----
@@ -3460,7 +3460,7 @@ English: Wooden Boards D
 
 English: Light Switch
 
-简体中文: 灯​开关
+简体中文: 灯开关
 
 
 ----
@@ -3476,7 +3476,7 @@ English: Outlet
 
 English: Metal Plate A
 
-简体中文: 金属​板​·​一
+简体中文: 金属板·一
 
 
 ----
@@ -3484,7 +3484,7 @@ English: Metal Plate A
 
 English: Metal Plate B
 
-简体中文: 金属​板​·​二
+简体中文: 金属板·二
 
 
 ----
@@ -3492,7 +3492,7 @@ English: Metal Plate B
 
 English: Metal Plate C
 
-简体中文: 金属​板​·​三
+简体中文: 金属板·三
 
 
 ----
@@ -3508,7 +3508,7 @@ English: Furnace
 
 English: Robo Plate
 
-简体中文: 机械​金属​板
+简体中文: 机械金属板
 
 
 ----
@@ -3516,7 +3516,7 @@ English: Robo Plate
 
 English: Wall-Mounted TV
 
-简体中文: 壁挂​电视
+简体中文: 壁挂电视
 
 
 ----
@@ -3524,7 +3524,7 @@ English: Wall-Mounted TV
 
 English: Balloon A
 
-简体中文: 气球​·​一
+简体中文: 气球·一
 
 
 ----
@@ -3532,7 +3532,7 @@ English: Balloon A
 
 English: Balloon B
 
-简体中文: 气球​·​二
+简体中文: 气球·二
 
 
 ----
@@ -3540,7 +3540,7 @@ English: Balloon B
 
 English: Balloon C
 
-简体中文: 气球​·​三
+简体中文: 气球·三
 
 
 ----
@@ -3548,7 +3548,7 @@ English: Balloon C
 
 English: Sewer Pipes A
 
-简体中文: 下​水道​管子​·​一
+简体中文: 下水道管子·一
 
 
 ----
@@ -3556,7 +3556,7 @@ English: Sewer Pipes A
 
 English: Sewer Pipes B
 
-简体中文: 下​水道​管子​·​二
+简体中文: 下水道管子·二
 
 
 ----
@@ -3564,7 +3564,7 @@ English: Sewer Pipes B
 
 English: Sewer Pipes C
 
-简体中文: 下​水道​管子​·​三
+简体中文: 下水道管子·三
 
 
 ----
@@ -3588,7 +3588,7 @@ English: Mirror
 
 English: Newspapers A
 
-简体中文: 报纸​·​一
+简体中文: 报纸·一
 
 
 ----
@@ -3604,7 +3604,7 @@ English: Drawing
 
 English: Wallmounted Cow Skull
 
-简体中文: 壁挂​牛头
+简体中文: 壁挂牛头
 
 
 ----
@@ -3612,7 +3612,7 @@ English: Wallmounted Cow Skull
 
 English: Taxidermy Deer
 
-简体中文: 壁挂​鹿头
+简体中文: 壁挂鹿头
 
 
 ----
@@ -3636,7 +3636,7 @@ English: Jolly Roger
 
 English: Taxidermy Bugs
 
-简体中文: 昆​虫​标本
+简体中文: 昆虫标本
 
 
 ----
@@ -3644,7 +3644,7 @@ English: Taxidermy Bugs
 
 English: Taxidermy Bass
 
-简体中文: 鲈鱼​标本
+简体中文: 鲈鱼标本
 
 
 ----
@@ -3652,7 +3652,7 @@ English: Taxidermy Bass
 
 English: Infamous Mask
 
-简体中文: 耻辱​假面
+简体中文: 耻辱假面
 
 
 ----
@@ -3660,7 +3660,7 @@ English: Infamous Mask
 
 English: Wall Safe
 
-简体中文: 嵌入式​保险​箱
+简体中文: 嵌入式保险箱
 
 
 ----
@@ -3668,7 +3668,7 @@ English: Wall Safe
 
 English: Bricks A
 
-简体中文: 砖头​·​一
+简体中文: 砖头·一
 
 
 ----
@@ -3676,7 +3676,7 @@ English: Bricks A
 
 English: Bricks B
 
-简体中文: 砖头​·​二
+简体中文: 砖头·二
 
 
 ----
@@ -3684,7 +3684,7 @@ English: Bricks B
 
 English: Bricks C
 
-简体中文: 砖头​·​三
+简体中文: 砖头·三
 
 
 ----
@@ -3692,7 +3692,7 @@ English: Bricks C
 
 English: Bricks D
 
-简体中文: 砖头​·​四
+简体中文: 砖头·四
 
 
 ----
@@ -3700,7 +3700,7 @@ English: Bricks D
 
 English: Newspapers B
 
-简体中文: 报纸​·​二
+简体中文: 报纸·二
 
 
 ----
@@ -3716,7 +3716,7 @@ English: A Crack
 
 English: Torch
 
-简体中文: 火​把
+简体中文: 火把
 
 
 ----
@@ -3740,7 +3740,7 @@ English: Cloud
 
 English: Block
 
-简体中文: 方​块
+简体中文: 方块
 
 
 ----
@@ -3748,7 +3748,7 @@ English: Block
 
 English: Question Block
 
-简体中文: 问​号​方​块
+简体中文: 问号方块
 
 
 ----
@@ -3756,7 +3756,7 @@ English: Question Block
 
 English: Brick Block
 
-简体中文: 砖头​方​块
+简体中文: 砖头方块
 
 
 ----
@@ -3764,7 +3764,7 @@ English: Brick Block
 
 English: Balloon D
 
-简体中文: 气球​·​四
+简体中文: 气球·四
 
 
 ----
@@ -3772,7 +3772,7 @@ English: Balloon D
 
 English: Balloon E
 
-简体中文: 气球​·​五
+简体中文: 气球·五
 
 
 ----
@@ -3780,7 +3780,7 @@ English: Balloon E
 
 English: Balloon F
 
-简体中文: 气球​·​六
+简体中文: 气球·六
 
 
 ----
@@ -3788,7 +3788,7 @@ English: Balloon F
 
 English: Hanging Air Fouler
 
-简体中文: 吊​挂式​空气熏臭鱼
+简体中文: 吊挂式空气熏臭鱼
 
 
 ----
@@ -3796,7 +3796,7 @@ English: Hanging Air Fouler
 
 English: Hanging Airfreshener A
 
-简体中文: 挂式​空气清新​剂​·​一
+简体中文: 挂式空气清新剂·一
 
 
 ----
@@ -3804,7 +3804,7 @@ English: Hanging Airfreshener A
 
 English: Hanging Airfreshener B
 
-简体中文: 挂式​空气清新​剂​·​二
+简体中文: 挂式空气清新剂·二
 
 
 ----
@@ -3836,7 +3836,7 @@ English: Hanging Cage
 
 English: Red Candle A
 
-简体中文: 红蜡烛​·​一
+简体中文: 红蜡烛·一
 
 
 ----
@@ -3844,7 +3844,7 @@ English: Red Candle A
 
 English: Red Candle B
 
-简体中文: 红蜡烛​·​二
+简体中文: 红蜡烛·二
 
 
 ----
@@ -3852,7 +3852,7 @@ English: Red Candle B
 
 English: Small Red Candle A
 
-简体中文: 小红蜡烛​·​一
+简体中文: 小红蜡烛·一
 
 
 ----
@@ -3860,7 +3860,7 @@ English: Small Red Candle A
 
 English: Small Red Candle B
 
-简体中文: 小红蜡烛​·​二
+简体中文: 小红蜡烛·二
 
 
 ----
@@ -3868,7 +3868,7 @@ English: Small Red Candle B
 
 English: Small White Candle A
 
-简体中文: 小白蜡烛​·​一
+简体中文: 小白蜡烛·一
 
 
 ----
@@ -3876,7 +3876,7 @@ English: Small White Candle A
 
 English: Small White Candle B
 
-简体中文: 小白蜡烛​·​二
+简体中文: 小白蜡烛·二
 
 
 ----
@@ -3884,7 +3884,7 @@ English: Small White Candle B
 
 English: White Candle A
 
-简体中文: 白蜡烛​·​一
+简体中文: 白蜡烛·一
 
 
 ----
@@ -3892,7 +3892,7 @@ English: White Candle A
 
 English: White Candle B
 
-简体中文: 白蜡烛​·​二
+简体中文: 白蜡烛·二
 
 
 ----
@@ -3900,7 +3900,7 @@ English: White Candle B
 
 English: Small Vase A
 
-简体中文: 小​花瓶​·​一
+简体中文: 小花瓶·一
 
 
 ----
@@ -3908,7 +3908,7 @@ English: Small Vase A
 
 English: Small Vase B
 
-简体中文: 小​花瓶​·​二
+简体中文: 小花瓶·二
 
 
 ----
@@ -3916,7 +3916,7 @@ English: Small Vase B
 
 English: Small Vase C
 
-简体中文: 小​花瓶​·​三
+简体中文: 小花瓶·三
 
 
 ----
@@ -3932,7 +3932,7 @@ English: Egg Shells
 
 English: Apple Core
 
-简体中文: 苹果​核
+简体中文: 苹果核
 
 
 ----
@@ -3948,7 +3948,7 @@ English: Bone
 
 English: Banana Peel
 
-简体中文: 香蕉​皮
+简体中文: 香蕉皮
 
 
 ----
@@ -3964,7 +3964,7 @@ English: Soda Cans
 
 English: Old Toast
 
-简体中文: 陈年​吐​司
+简体中文: 陈年吐司
 
 
 ----
@@ -3988,7 +3988,7 @@ English: Cheese
 
 English: Small Broken Bottle
 
-简体中文: 小​破​瓶子
+简体中文: 小破瓶子
 
 
 ----
@@ -4012,7 +4012,7 @@ English: Soda Can
 
 English: Glass Bottle
 
-简体中文: 玻璃​瓶
+简体中文: 玻璃瓶
 
 
 ----
@@ -4020,7 +4020,7 @@ English: Glass Bottle
 
 English: Cough Syrup
 
-简体中文: 止​咳糖​浆
+简体中文: 止咳糖浆
 
 
 ----
@@ -4036,7 +4036,7 @@ English: Pill Bottle
 
 English: Small Pill Bottle
 
-简体中文: 小​药瓶
+简体中文: 小药瓶
 
 
 ----
@@ -4044,7 +4044,7 @@ English: Small Pill Bottle
 
 English: Mystery Medicine
 
-简体中文: 神秘​药物
+简体中文: 神秘药物
 
 
 ----
@@ -4060,7 +4060,7 @@ English: Fish Oil
 
 English: Can of Cat Hearts
 
-简体中文: 猫心​罐头
+简体中文: 猫心罐头
 
 
 ----
@@ -4084,7 +4084,7 @@ English: Bottle
 
 English: Glowing Bottle
 
-简体中文: 发光​的​瓶子
+简体中文: 发光的瓶子
 
 
 ----
@@ -4092,7 +4092,7 @@ English: Glowing Bottle
 
 English: Basic Cat Bobble
 
-简体中文: 普通​摇头​猫
+简体中文: 普通摇头猫
 
 
 ----
@@ -4100,7 +4100,7 @@ English: Basic Cat Bobble
 
 English: Guppy Cat Bobble
 
-简体中文: 摇头​嗝屁​猫
+简体中文: 摇头嗝屁猫
 
 
 ----
@@ -4108,7 +4108,7 @@ English: Guppy Cat Bobble
 
 English: Angry Cat Bobble
 
-简体中文: 摇头生气​猫
+简体中文: 摇头生气猫
 
 
 ----
@@ -4116,7 +4116,7 @@ English: Angry Cat Bobble
 
 English: Lucky Cat Bobble
 
-简体中文: 摇头招​财猫
+简体中文: 摇头招财猫
 
 
 ----
@@ -4124,7 +4124,7 @@ English: Lucky Cat Bobble
 
 English: Happy Cat Bobble
 
-简体中文: 摇头​开心​猫
+简体中文: 摇头开心猫
 
 
 ----
@@ -4132,7 +4132,7 @@ English: Happy Cat Bobble
 
 English: Synj Cat Bobble
 
-简体中文: 摇头​Synj​猫
+简体中文: 摇头Synj猫
 
 
 ----
@@ -4140,7 +4140,7 @@ English: Synj Cat Bobble
 
 English: Zombie Cat Bobble
 
-简体中文: 摇头​僵尸​猫
+简体中文: 摇头僵尸猫
 
 
 ----
@@ -4148,7 +4148,7 @@ English: Zombie Cat Bobble
 
 English: Irritable Cat Bobble
 
-简体中文: 摇头​烦躁​猫
+简体中文: 摇头烦躁猫
 
 
 ----
@@ -4156,7 +4156,7 @@ English: Irritable Cat Bobble
 
 English: Lonely Cat Bobble
 
-简体中文: 摇头​孤独​猫
+简体中文: 摇头孤独猫
 
 
 ----
@@ -4164,7 +4164,7 @@ English: Lonely Cat Bobble
 
 English: Spotty Cat Bobble
 
-简体中文: 摇头​斑点​猫
+简体中文: 摇头斑点猫
 
 
 ----
@@ -4172,7 +4172,7 @@ English: Spotty Cat Bobble
 
 English: Devil Cat Bobble
 
-简体中文: 摇头​恶魔​猫
+简体中文: 摇头恶魔猫
 
 
 ----
@@ -4180,7 +4180,7 @@ English: Devil Cat Bobble
 
 English: Lab Tank A
 
-简体中文: 实验​罐​·​一
+简体中文: 实验罐·一
 
 
 ----
@@ -4188,7 +4188,7 @@ English: Lab Tank A
 
 English: Lab Tank B
 
-简体中文: 实验​罐​·​二
+简体中文: 实验罐·二
 
 
 ----
@@ -4196,7 +4196,7 @@ English: Lab Tank B
 
 English: Lab Jug A
 
-简体中文: 实验室​广口​瓶​·​一
+简体中文: 实验室广口瓶·一
 
 
 ----
@@ -4204,7 +4204,7 @@ English: Lab Jug A
 
 English: Lab Jug B
 
-简体中文: 实验室​广口​瓶​·​二
+简体中文: 实验室广口瓶·二
 
 
 ----
@@ -4228,7 +4228,7 @@ English: Test Tube
 
 English: Test Tubes
 
-简体中文: 试管​组
+简体中文: 试管组
 
 
 ----
@@ -4236,7 +4236,7 @@ English: Test Tubes
 
 English: Boiling Flask
 
-简体中文: 平底​烧瓶
+简体中文: 平底烧瓶
 
 
 ----
@@ -4260,7 +4260,7 @@ English: Small Beaker
 
 English: Round Bottom Flask
 
-简体中文: 圆底​烧瓶
+简体中文: 圆底烧瓶
 
 
 ----
@@ -4332,7 +4332,7 @@ English: Eggplant
 
 English: Broccoli
 
-简体中文: 绿​花​菜
+简体中文: 绿花菜
 
 
 ----
@@ -4364,7 +4364,7 @@ English: Potato
 
 English: Stacy Plush
 
-简体中文: 史黛西毛绒​玩偶
+简体中文: 史黛西毛绒玩偶
 
 
 ----
@@ -4372,7 +4372,7 @@ English: Stacy Plush
 
 English: Aether Plush
 
-简体中文: 以​太​毛绒​玩偶
+简体中文: 以太毛绒玩偶
 
 
 ----
@@ -4380,7 +4380,7 @@ English: Aether Plush
 
 English: Duke of Flies Plush
 
-简体中文: 苍蝇​公爵​毛绒​玩偶
+简体中文: 苍蝇公爵毛绒玩偶
 
 
 ----
@@ -4388,7 +4388,7 @@ English: Duke of Flies Plush
 
 English: Guppy Plush
 
-简体中文: 嗝屁猫毛绒​玩偶
+简体中文: 嗝屁猫毛绒玩偶
 
 
 ----
@@ -4396,7 +4396,7 @@ English: Guppy Plush
 
 English: Gish Plush
 
-简体中文: 吉什毛绒​玩偶
+简体中文: 吉什毛绒玩偶
 
 
 ----
@@ -4404,7 +4404,7 @@ English: Gish Plush
 
 English: Isaac Plush
 
-简体中文: 以​撒毛​绒​玩偶
+简体中文: 以撒毛绒玩偶
 
 
 ----
@@ -4412,7 +4412,7 @@ English: Isaac Plush
 
 English: Steven Plush
 
-简体中文: 史蒂文毛​绒​玩偶
+简体中文: 史蒂文毛绒玩偶
 
 
 ----
@@ -4420,7 +4420,7 @@ English: Steven Plush
 
 English: Game System
 
-简体中文: 游​戏主机
+简体中文: 游戏主机
 
 
 ----
@@ -4428,7 +4428,7 @@ English: Game System
 
 English: Gamepad
 
-简体中文: 游​戏手柄
+简体中文: 游戏手柄
 
 
 ----
@@ -4436,7 +4436,7 @@ English: Gamepad
 
 English: Small Speaker
 
-简体中文: 小​音箱
+简体中文: 小音箱
 
 
 ----
@@ -4444,7 +4444,7 @@ English: Small Speaker
 
 English: Mouse
 
-简体中文: 鼠​标
+简体中文: 鼠标
 
 
 ----
@@ -4452,7 +4452,7 @@ English: Mouse
 
 English: Retro Phone A
 
-简体中文: 老式​电话​·​一
+简体中文: 老式电话·一
 
 
 ----
@@ -4460,7 +4460,7 @@ English: Retro Phone A
 
 English: Rotary Phone B
 
-简体中文: 拨号​电话​·​二
+简体中文: 拨号电话·二
 
 
 ----
@@ -4468,7 +4468,7 @@ English: Rotary Phone B
 
 English: Rotary Phone C
 
-简体中文: 拨号​电话​·​三
+简体中文: 拨号电话·三
 
 
 ----
@@ -4476,7 +4476,7 @@ English: Rotary Phone C
 
 English: Antique Phone A
 
-简体中文: 古董​电话​·​一
+简体中文: 古董电话·一
 
 
 ----
@@ -4484,7 +4484,7 @@ English: Antique Phone A
 
 English: Antique Phone B
 
-简体中文: 古董​电话​·​二
+简体中文: 古董电话·二
 
 
 ----
@@ -4492,7 +4492,7 @@ English: Antique Phone B
 
 English: Antique Phone C
 
-简体中文: 古董​电话​·​三
+简体中文: 古董电话·三
 
 
 ----
@@ -4500,7 +4500,7 @@ English: Antique Phone C
 
 English: Lips Phone
 
-简体中文: 红唇​电话
+简体中文: 红唇电话
 
 
 ----
@@ -4508,7 +4508,7 @@ English: Lips Phone
 
 English: Duck Phone
 
-简体中文: 鸭子​电话
+简体中文: 鸭子电话
 
 
 ----
@@ -4516,7 +4516,7 @@ English: Duck Phone
 
 English: 90s Cell Phone
 
-简体中文: 90年代​大哥大
+简体中文: 90年代大哥大
 
 
 ----
@@ -4524,7 +4524,7 @@ English: 90s Cell Phone
 
 English: Retro Hand Radio
 
-简体中文: 复​古​手持​电台
+简体中文: 复古手持电台
 
 
 ----
@@ -4532,7 +4532,7 @@ English: Retro Hand Radio
 
 English: Antique Hand Radio
 
-简体中文: 古董手持​电台
+简体中文: 古董手持电台
 
 
 ----
@@ -4540,7 +4540,7 @@ English: Antique Hand Radio
 
 English: Walky-Talkie
 
-简体中文: 对​讲​机
+简体中文: 对讲机
 
 
 ----
@@ -4548,7 +4548,7 @@ English: Walky-Talkie
 
 English: Brain of Glorg
 
-简体中文: 格​洛格​的​大脑
+简体中文: 格洛格的大脑
 
 
 ----
@@ -4556,7 +4556,7 @@ English: Brain of Glorg
 
 English: Ethereal Skull
 
-简体中文: 缥缈​的​头骨
+简体中文: 缥缈的头骨
 
 
 ----
@@ -4564,7 +4564,7 @@ English: Ethereal Skull
 
 English: Small Asteroid
 
-简体中文: 小​小​行​星
+简体中文: 小小行星
 
 
 ----
@@ -4572,7 +4572,7 @@ English: Small Asteroid
 
 English: Ooze Canister
 
-简体中文: 黏液​罐子
+简体中文: 黏液罐子
 
 
 ----
@@ -4580,7 +4580,7 @@ English: Ooze Canister
 
 English: Jar of Diseases
 
-简体中文: 一​罐​疾病
+简体中文: 一罐疾病
 
 
 ----
@@ -4588,7 +4588,7 @@ English: Jar of Diseases
 
 English: Jar of Eyeballs
 
-简体中文: 一​罐​眼球
+简体中文: 一罐眼球
 
 
 ----
@@ -4596,7 +4596,7 @@ English: Jar of Eyeballs
 
 English: Heart in a Jar
 
-简体中文: 罐中​之心
+简体中文: 罐中之心
 
 
 ----
@@ -4604,7 +4604,7 @@ English: Heart in a Jar
 
 English: Daddy Long Legs
 
-简体中文: 长​腿蛛父
+简体中文: 长腿蛛父
 
 
 ----
@@ -4612,7 +4612,7 @@ English: Daddy Long Legs
 
 English: Jar of Guppies
 
-简体中文: 一​罐​孔雀鱼
+简体中文: 一罐孔雀鱼
 
 
 ----
@@ -4620,7 +4620,7 @@ English: Jar of Guppies
 
 English: Jar of Flies
 
-简体中文: 一​罐​苍蝇
+简体中文: 一罐苍蝇
 
 
 ----
@@ -4628,7 +4628,7 @@ English: Jar of Flies
 
 English: Fairy in a Jar
 
-简体中文: 罐​中​仙子
+简体中文: 罐中仙子
 
 
 ----
@@ -4636,7 +4636,7 @@ English: Fairy in a Jar
 
 English: Jar of Pennies
 
-简体中文: 一​罐​分币
+简体中文: 一罐分币
 
 
 ----
@@ -4644,7 +4644,7 @@ English: Jar of Pennies
 
 English: Jar of Nails
 
-简体中文: 一​罐​尖​东西
+简体中文: 一罐尖东西
 
 
 ----
@@ -4660,7 +4660,7 @@ English: Inky
 
 English: Mason Jar
 
-简体中文: 玻璃​密封罐
+简体中文: 玻璃密封罐
 
 
 ----
@@ -4668,7 +4668,7 @@ English: Mason Jar
 
 English: Medical Jar
 
-简体中文: 医用​玻璃​罐
+简体中文: 医用玻璃罐
 
 
 ----
@@ -4676,7 +4676,7 @@ English: Medical Jar
 
 English: Pint Jar
 
-简体中文: 品​脱罐
+简体中文: 品脱罐
 
 
 ----
@@ -4692,7 +4692,7 @@ English: Small Gem
 
 English: Lotion
 
-简体中文: 润​肤露
+简体中文: 润肤露
 
 
 ----
@@ -4708,7 +4708,7 @@ English: Tissues
 
 English: Small Picture Frame A
 
-简体中文: 小​相框​·​一
+简体中文: 小相框·一
 
 
 ----
@@ -4716,7 +4716,7 @@ English: Small Picture Frame A
 
 English: Small Picture Frame B
 
-简体中文: 小​相框​·​二
+简体中文: 小相框·二
 
 
 ----
@@ -4724,7 +4724,7 @@ English: Small Picture Frame B
 
 English: Small Picture Frame C
 
-简体中文: 小​相框​·​三
+简体中文: 小相框·三
 
 
 ----
@@ -4748,7 +4748,7 @@ English: Alarm Clock
 
 English: Small Pill Bottle
 
-简体中文: 小​药瓶
+简体中文: 小药瓶
 
 
 ----
@@ -4780,7 +4780,7 @@ English: Kettle
 
 English: Bowling Ball
 
-简体中文: 保龄​球
+简体中文: 保龄球
 
 
 ----
@@ -4788,7 +4788,7 @@ English: Bowling Ball
 
 English: Bowling Pin
 
-简体中文: 保龄​球瓶
+简体中文: 保龄球瓶
 
 
 ----
@@ -4820,7 +4820,7 @@ English: Sausage
 
 English: Dead Rat
 
-简体中文: 死​老鼠
+简体中文: 死老鼠
 
 
 ----
@@ -4828,7 +4828,7 @@ English: Dead Rat
 
 English: Black Box
 
-简体中文: 黑​盒子
+简体中文: 黑盒子
 
 
 ----
@@ -4852,7 +4852,7 @@ English: Perfume
 
 English: Tadpole in a Jar
 
-简体中文: 罐​中​蝌蚪
+简体中文: 罐中蝌蚪
 
 
 ----
@@ -4868,7 +4868,7 @@ English: Jug
 
 English: Toy Couch
 
-简体中文: 玩​具沙​发
+简体中文: 玩具沙发
 
 
 ----
@@ -4876,7 +4876,7 @@ English: Toy Couch
 
 English: Toy Fridge
 
-简体中文: 玩​具冰箱
+简体中文: 玩具冰箱
 
 
 ----
@@ -4884,7 +4884,7 @@ English: Toy Fridge
 
 English: Toy Sink
 
-简体中文: 玩​具水槽
+简体中文: 玩具水槽
 
 
 ----
@@ -4892,7 +4892,7 @@ English: Toy Sink
 
 English: Toy Stove
 
-简体中文: 玩​具炉灶
+简体中文: 玩具炉灶
 
 
 ----
@@ -4900,7 +4900,7 @@ English: Toy Stove
 
 English: Toy Crate
 
-简体中文: 玩​具木箱
+简体中文: 玩具木箱
 
 
 ----
@@ -4908,7 +4908,7 @@ English: Toy Crate
 
 English: Toy Bed
 
-简体中文: 玩​具床
+简体中文: 玩具床
 
 
 ----
@@ -4916,7 +4916,7 @@ English: Toy Bed
 
 English: Toy Table
 
-简体中文: 玩​具桌子
+简体中文: 玩具桌子
 
 
 ----
@@ -4924,7 +4924,7 @@ English: Toy Table
 
 English: Toy Shelf
 
-简体中文: 玩​具置物​架
+简体中文: 玩具置物架
 
 
 ----
@@ -4932,7 +4932,7 @@ English: Toy Shelf
 
 English: Piggy Bank
 
-简体中文: 存钱​罐
+简体中文: 存钱罐
 
 
 ----
@@ -4940,7 +4940,7 @@ English: Piggy Bank
 
 English: Cupcake
 
-简体中文: 杯子​蛋糕
+简体中文: 杯子蛋糕
 
 
 ----
@@ -4948,7 +4948,7 @@ English: Cupcake
 
 English: Chocolate Cupcake
 
-简体中文: 巧克力​杯子​蛋糕
+简体中文: 巧克力杯子蛋糕
 
 
 ----
@@ -4964,7 +4964,7 @@ English: Tall Mug
 
 English: Joystick
 
-简体中文: 控制​杆
+简体中文: 控制杆
 
 
 ----
@@ -5084,7 +5084,7 @@ English: Rubber Duck
 
 English: Wobble Bird
 
-简体中文: 不​倒鸟
+简体中文: 不倒鸟
 
 
 ----
@@ -5092,7 +5092,7 @@ English: Wobble Bird
 
 English: 90s Phone A
 
-简体中文: 90年代​电话​·​一
+简体中文: 90年代电话·一
 
 
 ----
@@ -5100,7 +5100,7 @@ English: 90s Phone A
 
 English: 90s Phone B
 
-简体中文: 90年代​电话​·​二
+简体中文: 90年代电话·二
 
 
 ----
@@ -5108,4 +5108,4 @@ English: 90s Phone B
 
 English: Knocker
 
-简体中文: 牛顿​摆
+简体中文: 牛顿摆

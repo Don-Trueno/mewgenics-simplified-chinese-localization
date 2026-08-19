@@ -4,7 +4,7 @@
 
 English: Alien
 
-简体中文: 外星​生物
+简体中文: 外星生物
 
 
 ----
@@ -12,7 +12,7 @@ English: Alien
 
 English: Angel
 
-简体中文: 天​使
+简体中文: 天使
 
 
 ----
@@ -60,7 +60,7 @@ English: Bomb
 
 English: Bug
 
-简体中文: 昆​虫
+简体中文: 昆虫
 
 
 ----
@@ -140,7 +140,7 @@ English: Dog
 
 English: Elemental
 
-简体中文: 元​素
+简体中文: 元素
 
 
 ----
@@ -180,7 +180,7 @@ English: Ghost
 
 English: God
 
-简体中文: 上​帝
+简体中文: 上帝
 
 
 ----
@@ -188,7 +188,7 @@ English: God
 
 English: Golem
 
-简体中文: 魔​像
+简体中文: 魔像
 
 
 ----
@@ -196,7 +196,7 @@ English: Golem
 
 English: Humanoid
 
-简体中文: 类​人
+简体中文: 类人
 
 
 ----
@@ -228,7 +228,7 @@ English: Mount
 
 English: Pickup
 
-简体中文: 可以​捡起​的​物品
+简体中文: 可以捡起的物品
 
 
 ----
@@ -268,7 +268,7 @@ English: Rat
 
 English: Robot
 
-简体中文: 机器​人
+简体中文: 机器人
 
 
 ----
@@ -284,7 +284,7 @@ English: Rock
 
 English: Scrap
 
-简体中文: 边​角料
+简体中文: 边角料
 
 
 ----
@@ -308,7 +308,7 @@ English: Skeleton
 
 English: Spear
 
-简体中文: 长​矛
+简体中文: 长矛
 
 
 ----
@@ -348,7 +348,7 @@ English: Undead
 
 English: Worm
 
-简体中文: 肉​虫
+简体中文: 肉虫
 
 
 ----

@@ -4,7 +4,7 @@
 
 English: You appear to have unlocked something, but I don't have dialog for it. Congrats. Also fix this.
 
-简体中文: 你​好​像​解锁​什么​了，​可​我​没有​对应​的​台词。​恭喜​了，​另外​处理​一下​这个。
+简体中文: 你好像解锁什么了，可我没有对应的台词。恭喜了，另外处理一下这个。
 
 
 ----
@@ -12,7 +12,7 @@ English: You appear to have unlocked something, but I don't have dialog for it. 
 
 English: Also...
 
-简体中文: 还​有​……
+简体中文: 还有……
 
 
 ----
@@ -20,21 +20,21 @@ English: Also...
 
 English: [m:questioning]Hey you aren't our mom?!Right?
 
-简体中文: [m:questioning]​诶，​你​不​是​我们​妈妈​吧？！不​是​吧？
+简体中文: [m:questioning]诶，你不是我们妈妈吧？！不是吧？
 
 
 `NPC_FRANK_UNPROMPTED_A_2`
 
 English: [m:happy]Oh, are you here for one of Frank's big tips!?
 
-简体中文: [m:happy]​哦，​你​是​来​听弗兰克讲​大​贴士​的​吗！？
+简体中文: [m:happy]哦，你是来听弗兰克讲大贴士的吗！？
 
 
 `NPC_FRANK_UNPROMPTED_A_3`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 ----
@@ -42,14 +42,14 @@ English: [m:sad][s:.6]*cough cough*[/s]
 
 English: [m:happy]Holy molar!You come back to me!
 
-简体中文: [m:happy]​磨​的​牙​啊！又​来​找​我​啦！
+简体中文: [m:happy]磨的牙啊！又来找我啦！
 
 
 `NPC_FRANK_UNPROMPTED_B_2`
 
 English: Frank thought of a new tip!
 
-简体中文: 弗兰克​又​想到​提示​了！
+简体中文: 弗兰克又想到提示了！
 
 
 ----
@@ -57,14 +57,14 @@ English: Frank thought of a new tip!
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_UNPROMPTED_C_2`
 
 English: [m:happy]It's time for Frank tips again!
 
-简体中文: [m:happy]​又​到​了​弗兰克大​贴士​的​时间！
+简体中文: [m:happy]又到了弗兰克大贴士的时间！
 
 
 ----
@@ -72,21 +72,21 @@ English: [m:happy]It's time for Frank tips again!
 
 English: [m:shocked]Uh oh, you caught us being naughty...
 
-简体中文: [m:shocked]​呃​哦，​干坏​事​被​你​抓到​了​……
+简体中文: [m:shocked]呃哦，干坏事被你抓到了……
 
 
 `NPC_FRANK_UNPROMPTED_D_2`
 
 English: [m:paranoid]If we give tips will you still be our friend?
 
-简体中文: [m:paranoid]​我们​给​你​提示，​你​还​愿意​当​我们​的​朋友​吗？
+简体中文: [m:paranoid]我们给你提示，你还愿意当我们的朋友吗？
 
 
 `NPC_FRANK_UNPROMPTED_D_3`
 
 English: [m:happy]Good!Here listen to this tip!
 
-简体中文: [m:happy]​太​好​了！听​这个​提示！
+简体中文: [m:happy]太好了！听这个提示！
 
 
 ----
@@ -94,21 +94,21 @@ English: [m:happy]Good!Here listen to this tip!
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_UNPROMPTED_E_2`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_UNPROMPTED_E_3`
 
 English: [m:spacedout]Sorry Frank is dying...[m:default]We better tell you those tips quick!
 
-简体中文: [m:spacedout]​对​不起，​弗兰​克​要​死​了​……[m:default]​我们​要​赶快​把​提示​告诉​你！
+简体中文: [m:spacedout]对不起，弗兰克要死了……[m:default]我们要赶快把提示告诉你！
 
 
 ----
@@ -116,21 +116,21 @@ English: [m:spacedout]Sorry Frank is dying...[m:default]We better tell you those
 
 English: [m:veryhappy]Mom?![m:default]Oh it you.
 
-简体中文: [m:veryhappy]​妈妈？​！[m:default]​哦，​是​你。
+简体中文: [m:veryhappy]妈妈？！[m:default]哦，是你。
 
 
 `NPC_FRANK_UNPROMPTED_F_2`
 
 English: I bet you want another Frank tip, huh?
 
-简体中文: 肯定​又​是​来​听弗兰克分享​贴士​的​吧？
+简体中文: 肯定又是来听弗兰克分享贴士的吧？
 
 
 `NPC_FRANK_UNPROMPTED_F_3`
 
 English: [m:happy]Well open your ear hole big cuz this tip is large!
 
-简体中文: [m:happy]​那​就​把​耳朵​眼儿​张大，​这​次​的​贴士​很​大！
+简体中文: [m:happy]那就把耳朵眼儿张大，这次的贴士很大！
 
 
 ----
@@ -138,21 +138,21 @@ English: [m:happy]Well open your ear hole big cuz this tip is large!
 
 English: [m:happy]Hey!
 
-简体中文: [m:happy]​诶！
+简体中文: [m:happy]诶！
 
 
 `NPC_FRANK_UNPROMPTED_G_2`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_UNPROMPTED_G_3`
 
 English: [m:happy]Frank just come up with a new tips!
 
-简体中文: [m:happy]​弗兰克​又​想到​新​的​提示​啦！
+简体中文: [m:happy]弗兰克又想到新的提示啦！
 
 
 ----
@@ -160,35 +160,35 @@ English: [m:happy]Frank just come up with a new tips!
 
 English: [m:shocked]What the what!?
 
-简体中文: [m:shocked]​什么​什么​什么？！
+简体中文: [m:shocked]什么什么什么？！
 
 
 `NPC_FRANK_UNPROMPTED_H_2`
 
 English: [m:scared]We thought you were one of those mean babies!
 
-简体中文: [m:scared]​还​以​为​你​是​那​种​坏宝​宝！
+简体中文: [m:scared]还以为你是那种坏宝宝！
 
 
 `NPC_FRANK_UNPROMPTED_H_3`
 
 English: [m:mocking]We was all"WHAT THE WHAT!?"
 
-简体中文: [m:mocking]​我们​当时​就​说“​什么​什么​什么？！​”
+简体中文: [m:mocking]我们当时就说“什么什么什么？！”
 
 
 `NPC_FRANK_UNPROMPTED_H_4`
 
 English: [m:happy]Member that?...
 
-简体中文: [m:happy]​还​记得​吗​……​？
+简体中文: [m:happy]还记得吗……？
 
 
 `NPC_FRANK_UNPROMPTED_H_5`
 
 English: [m:default]Oh,you are just wanting the tips, huh?
 
-简体中文: [m:default]​哦，你​只​是​来听​提示​的​吧？
+简体中文: [m:default]哦，你只是来听提示的吧？
 
 
 ----
@@ -196,35 +196,35 @@ English: [m:default]Oh,you are just wanting the tips, huh?
 
 English: [m:spacedout]Oh hey, we didn't see you there...
 
-简体中文: [m:spacedout]​哦，​刚才​没​看到​你​……
+简体中文: [m:spacedout]哦，刚才没看到你……
 
 
 `NPC_FRANK_UNPROMPTED_I_2`
 
 English: [m:questioning]Was that you talking to us last night?
 
-简体中文: [m:questioning]​昨天​晚上​跟​我们​说话​的​是​你​吗？
+简体中文: [m:questioning]昨天晚上跟我们说话的是你吗？
 
 
 `NPC_FRANK_UNPROMPTED_I_3`
 
 English: [m:default]We think we heard you telling Frank to do the bad stuff?
 
-简体中文: [m:default]​我们​好​像​听见​你​让​弗兰克​做​坏事？
+简体中文: [m:default]我们好像听见你让弗兰克做坏事？
 
 
 `NPC_FRANK_UNPROMPTED_I_4`
 
 English: [m:angry]Please don't do that, Frank likes being nice now.
 
-简体中文: [m:angry]​千万​不​要​这样，​弗兰​克​现在​喜欢​做​好事。
+简体中文: [m:angry]千万不要这样，弗兰克现在喜欢做好事。
 
 
 `NPC_FRANK_UNPROMPTED_I_5`
 
 English: [m:happy]Oh we also come up with a new tip! Listen!
 
-简体中文: [m:happy]​哦，​我们​也​有​了​个​新​贴士！​你​看！
+简体中文: [m:happy]哦，我们也有了个新贴士！你看！
 
 
 ----
@@ -232,231 +232,231 @@ English: [m:happy]Oh we also come up with a new tip! Listen!
 
 English: [m:happy]The black part of a pencil!
 
-简体中文: [m:happy]​不​是​贴士！​是​贴纸！
+简体中文: [m:happy]不是贴士！是贴纸！
 
 
 `NPC_FRANK_FRANK_TIPS_1_2`
 
 English: [m:veryhappy]That's a good tip!People use that to draw!
 
-简体中文: [m:veryhappy]​是​不​是​很​漂亮？！贴​在​哪儿​都​行！
+简体中文: [m:veryhappy]是不是很漂亮？！贴在哪儿都行！
 
 
 `NPC_FRANK_FRANK_TIPS_1_3`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_FRANK_TIPS_1_4`
 
 English: [m:happy]That's all!
 
-简体中文: [m:happy]​没别​的​了！
+简体中文: [m:happy]没别的了！
 
 
 `NPC_FRANK_FRANK_TIPS_2_1`
 
 English: [m:questioning]Ummm, when Frank stumbles and falls on our hump?
 
-简体中文: [m:questioning]​唔​……​弗兰​克用​“​嘟嘟​”​打​的​那​种​车叫​什么？
+简体中文: [m:questioning]唔……弗兰克用“嘟嘟”打的那种车叫什么？
 
 
 `NPC_FRANK_FRANK_TIPS_2_2`
 
 English: [m:pondering]I think that ones called a tip, when we tip and fall?
 
-简体中文: [m:pondering]​是​的​士​吧？​不​是​提示？
+简体中文: [m:pondering]是的士吧？不是提示？
 
 
 `NPC_FRANK_FRANK_TIPS_2_3`
 
 English: [m:confused]Is that right?
 
-简体中文: [m:confused]​是​的​士​吗？
+简体中文: [m:confused]是的士吗？
 
 
 `NPC_FRANK_FRANK_TIPS_3_1`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_FRANK_TIPS_3_2`
 
 English: [m:happy]When you eat inside a house and give your mommy money!
 
-简体中文: [m:happy]​去​银行​拿钱​叫​提钱，​那​去​厕​所​拿㞎㞎​呢？
+简体中文: [m:happy]去银行拿钱叫提钱，那去厕所拿㞎㞎呢？
 
 
 `NPC_FRANK_FRANK_TIPS_3_3`
 
 English: That one is called a tip also!
 
-简体中文: 提屎​吗？​提示？​提屎！
+简体中文: 提屎吗？提示？提屎！
 
 
 `NPC_FRANK_FRANK_TIPS_4_1`
 
 English: [m:paranoid]Stuff that pokes like injectors and stabbers?
 
-简体中文: [m:paranoid]​弗兰克好​像​踢到​尸体​了？
+简体中文: [m:paranoid]弗兰克好像踢到尸体了？
 
 
 `NPC_FRANK_FRANK_TIPS_4_2`
 
 English: [m:happy]Frank think those have tips too!
 
-简体中文: [m:happy]​嗯，​踢尸​……​体！
+简体中文: [m:happy]嗯，踢尸……体！
 
 
 `NPC_FRANK_FRANK_TIPS_4_3`
 
 English: Hope that one helps!
 
-简体中文: 这个​也算​提示​吧！
+简体中文: 这个也算提示吧！
 
 
 `NPC_FRANK_FRANK_TIPS_5_1`
 
 English: [m:default]I hear mom say about Frank...
 
-简体中文: [m:default]​妈妈​以前​说​弗兰克​……
+简体中文: [m:default]妈妈以前说弗兰克……
 
 
 `NPC_FRANK_FRANK_TIPS_5_2`
 
 English: [m:happy]Frank's scabies is just the tip of the iceberg!
 
-简体中文: [m:happy]​说​弗兰克​以前​的​头​发像​铁丝​一样！
+简体中文: [m:happy]说弗兰克以前的头发像铁丝一样！
 
 
 `NPC_FRANK_FRANK_TIPS_5_3`
 
 English: [m:sad]We miss her...
 
-简体中文: [m:sad]​我们​想​她​了​……
+简体中文: [m:sad]我们想她了……
 
 
 `NPC_FRANK_FRANK_TIPS_5_4`
 
 English: [m:pondering]Sometime we look at the stars and talk at her, in our brains.
 
-简体中文: [m:pondering]​有时候​我们​一边​看​着​星星，​一​边​在​脑子​里​跟​她​说话。
+简体中文: [m:pondering]有时候我们一边看着星星，一边在脑子里跟她说话。
 
 
 `NPC_FRANK_FRANK_TIPS_5_5`
 
 English: [m:sad]I wish she could come back...
 
-简体中文: [m:sad]​好​希望​她​能​回来​……
+简体中文: [m:sad]好希望她能回来……
 
 
 `NPC_FRANK_FRANK_TIPS_6_1`
 
 English: [m:paranoid]When kids push Frank, Frank can tip over!
 
-简体中文: [m:paranoid]​有些​石头​能​吸磁​铁，​那​种​石头​叫铁​石！
+简体中文: [m:paranoid]有些石头能吸磁铁，那种石头叫铁石！
 
 
 `NPC_FRANK_FRANK_TIPS_6_2`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_FRANK_TIPS_6_3`
 
 English: [m:happy]That's a very good one!
 
-简体中文: [m:happy]​这个​妙！
+简体中文: [m:happy]这个妙！
 
 
 `NPC_FRANK_FRANK_TIPS_7_1`
 
 English: [m:shocked]Like when your suit tips? And it shows your bumbum to everyone?
 
-简体中文: [m:shocked]​我​能​一​边​尿尿​一​边​写字！
+简体中文: [m:shocked]我能一边尿尿一边写字！
 
 
 `NPC_FRANK_FRANK_TIPS_7_2`
 
 English: [m:pondering]We think that's a kind of tip?
 
-简体中文: [m:pondering]​这​叫​题诗，​也算​提示​吧？
+简体中文: [m:pondering]这叫题诗，也算提示吧？
 
 
 `NPC_FRANK_FRANK_TIPS_7_3`
 
 English: [m:questioning]Maybe?
 
-简体中文: [m:questioning]​算​吧？
+简体中文: [m:questioning]算吧？
 
 
 `NPC_FRANK_FRANK_TIPS_8_1`
 
 English: [m:happy]My finger has a tip!
 
-简体中文: [m:happy]​提示​能​不​能​替死？
+简体中文: [m:happy]提示能不能替死？
 
 
 `NPC_FRANK_FRANK_TIPS_8_2`
 
 English: [m:veryhappy]Isn't that cool!?
 
-简体中文: [m:veryhappy]​能​吧？！
+简体中文: [m:veryhappy]能吧？！
 
 
 `NPC_FRANK_FRANK_TIPS_8_3`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_FRANK_TIPS_9_1`
 
 English: [m:happy]Triangle shape has 2 tips!
 
-简体中文: [m:happy]​提示！​瑜伽​要​注意​体式！
+简体中文: [m:happy]提示！瑜伽要注意体式！
 
 
 `NPC_FRANK_FRANK_TIPS_9_2`
 
 English: [m:happy]Frank is a teacher now!
 
-简体中文: [m:happy]​弗兰克​可以​教人​瑜伽​了！
+简体中文: [m:happy]弗兰克可以教人瑜伽了！
 
 
 `NPC_FRANK_FRANK_TIPS_10_1`
 
 English: [m:pondering]A tip is a type of hint or something.
 
-简体中文: [m:pondering]​贴士​跟​提示​是​差​不​多​的​东西。
+简体中文: [m:pondering]贴士跟提示是差不多的东西。
 
 
 `NPC_FRANK_FRANK_TIPS_10_2`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_FRANK_TIPS_10_3`
 
 English: [m:veryhappy]That a tip inside of a tip!What a cool thing I did!
 
-简体中文: [m:veryhappy]​提示​里边套​提示！我​好​厉害！
+简体中文: [m:veryhappy]提示里边套提示！我好厉害！
 
 
 `NPC_FRANK_FRANK_TIPS_10_4`
 
 English: [m:happy]See ya!
 
-简体中文: [m:happy]​再​见！
+简体中文: [m:happy]再见！
 
 
 ----
@@ -464,63 +464,63 @@ English: [m:happy]See ya!
 
 English: [m:happy]Oh hey, Frank was just waiting for you down here.
 
-简体中文: [m:happy]​哦，​诶，​弗兰克​就​在​这儿​等​你​呢。
+简体中文: [m:happy]哦，诶，弗兰克就在这儿等你呢。
 
 
 `NPC_FRANK_HOUSE_UPGRADE_ATTIC_2`
 
 English: Good job on sending the cat to us!He's slow, so when he runs we can still get him!
 
-简体中文: 谢谢​你​送来​了​那​只​猫！他​动​作慢，​跑​起来​我们​也​追得​上！
+简体中文: 谢谢你送来了那只猫！他动作慢，跑起来我们也追得上！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_ATTIC_3`
 
 English: [m:sad]Franks slow, but no one seems to get us...
 
-简体中文: [m:sad]​弗兰​克动​作慢，​可​好​像​没有​谁​追​我们​……
+简体中文: [m:sad]弗兰克动作慢，可好像没有谁追我们……
 
 
 `NPC_FRANK_HOUSE_UPGRADE_ATTIC_4`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_HOUSE_UPGRADE_ATTIC_5`
 
 English: [m:default]Frank's getting so itchy!I think we are ready to build!
 
-简体中文: [m:default]​弗兰​克手​好​痒！我们​准备​好​开工​了！
+简体中文: [m:default]弗兰克手好痒！我们准备好开工了！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_ATTIC_6`
 
 English: [m:questioning]You know that house on top of your house?The one with the point on it?
 
-简体中文: [m:questioning]​知道​你​家​上面​那​个​房子​吗？尖​尖顶​的​那栋？
+简体中文: [m:questioning]知道你家上面那个房子吗？尖尖顶的那栋？
 
 
 `NPC_FRANK_HOUSE_UPGRADE_ATTIC_7`
 
 English: [m:happy]Well Franks' gonna go building all over that one!
 
-简体中文: [m:happy]​弗兰克要​在​那​上​头​再​盖​一​层！
+简体中文: [m:happy]弗兰克要在那上头再盖一层！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_ATTIC_8`
 
 English: [m:default]You just wait and see!It won't crush you or nothin'!
 
-简体中文: [m:default]​就​等​着​看​吧！不​会​把​你们​砸成​肉​饼​什么​的​！
+简体中文: [m:default]就等着看吧！不会把你们砸成肉饼什么的！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_ATTIC_9`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 ----
@@ -528,42 +528,42 @@ English: [m:sad][s:.6]*huff huff*[/s]
 
 English: [m:sad]Frank made babies cry... it's making Frank so sad to think of!
 
-简体中文: [m:sad]​弗兰克​把​小宝​宝​惹哭​了​……​弗兰克​好​难过。
+简体中文: [m:sad]弗兰克把小宝宝惹哭了……弗兰克好难过。
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_2`
 
 English: [m:scared]We was just doing our walks and a baby just jump out and scream!
 
-简体中文: [m:scared]​我们​只​是​出​去​走​了​走，​结果​一​个​小宝宝​突然​跳​出来​吱哇乱叫！
+简体中文: [m:scared]我们只是出去走了走，结果一个小宝宝突然跳出来吱哇乱叫！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_3`
 
 English: [m:shocked]RRRRAAAAAAAAAAAAHHHHHH!!!!!
 
-简体中文: [m:shocked]​啊​——————————​！！！！
+简体中文: [m:shocked]啊——————————！！！！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_4`
 
 English: [m:scared]Frank fell back on our hump and couldn't get back on the feet...
 
-简体中文: [m:scared]​弗兰克仰​着​摔​在​地上，​半天​爬​不​起来​……
+简体中文: [m:scared]弗兰克仰着摔在地上，半天爬不起来……
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_5`
 
 English: Then the baby hit Frank... in the little brownies!
 
-简体中文: 那个​宝宝​还​打​了​弗兰​克​……​打到​了​弗兰克​的​棕色​小铃铛！
+简体中文: 那个宝宝还打了弗兰克……打到了弗兰克的棕色小铃铛！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_6`
 
 English: [m:shocked]AAAAAAHHHH!We were saying that so loud!
 
-简体中文: [m:shocked]​啊​呀​————​！我们​当时​说​得​可​大声​了！
+简体中文: [m:shocked]啊呀————！我们当时说得可大声了！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_7`
@@ -577,98 +577,98 @@ English: ...
 
 English: GGGAAAAAHHHH!!
 
-简体中文: 呃​啊​————​！！
+简体中文: 呃啊————！！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_9`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_10`
 
 English: [m:scared]Then another baby one comes out of a bush and starts rolling Frank down the street!
 
-简体中文: [m:scared]​然后​草丛里​又​冒​出来​个​宝宝，​推着​弗兰​克滚​了​一​条​街！
+简体中文: [m:scared]然后草丛里又冒出来个宝宝，推着弗兰克滚了一条街！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_11`
 
 English: [m:mocking]"Freaky Frank, Freaky Frank! Has no mom and smells so rank!"They was singing that!
 
-简体中文: [m:mocking]“​怪​弗兰，​怪弗兰！​没​妈管，​臭翻​天！​”他们​还​唱​这​种​东西！
+简体中文: [m:mocking]“怪弗兰，怪弗兰！没妈管，臭翻天！”他们还唱这种东西！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_12`
 
 English: [m:shocked] ABOUT US!!!
 
-简体中文: [m:shocked]​弗兰​就​是​我们​！！！
+简体中文: [m:shocked]弗兰就是我们！！！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_13`
 
 English: [m:angry]Frank was saying back "We have a mommy! She just lives in space!"
 
-简体中文: [m:angry]​弗兰​克顶​了​他们​一​句：​“​我们​有​妈妈！​她​只​是​住​在​太空！​”
+简体中文: [m:angry]弗兰克顶了他们一句：“我们有妈妈！她只是住在太空！”
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_14`
 
 English: [m:shocked]And they was laughing so hard they was crying!
 
-简体中文: [m:shocked]​结果​他们​笑得​眼泪​都​哭​出来​了！
+简体中文: [m:shocked]结果他们笑得眼泪都哭出来了！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_15`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_16`
 
 English: We was feeling so bad about making the babies cry, Frank started to cry!
 
-简体中文: 我们​把​宝宝​惹哭​了，​难​过​极​了，​结果​弗兰克​也​哭​了​起来！
+简体中文: 我们把宝宝惹哭了，难过极了，结果弗兰克也哭了起来！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_17`
 
 English: [m:scared]And it was so scary!
 
-简体中文: [m:scared]​超级​可​怕！
+简体中文: [m:scared]超级可怕！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_18`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_19`
 
 English: [m:default]I think we are going to add more room to your house tonight.
 
-简体中文: [m:default]​我们​今天​晚上​会​让​你​家​变大​一点。
+简体中文: [m:default]我们今天晚上会让你家变大一点。
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_20`
 
 English: [m:happy]You like us when we make the house stuff right?
 
-简体中文: [m:happy]​你​喜欢​我们​盖​房子​的​吧？
+简体中文: [m:happy]你喜欢我们盖房子的吧？
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_21`
 
 English: Frank likes when you like us.
 
-简体中文: 你​喜欢​我们，​弗兰克​就​高兴。
+简体中文: 你喜欢我们，弗兰克就高兴。
 
 
 ----
@@ -676,91 +676,91 @@ English: Frank likes when you like us.
 
 English: [m:happy]You came back to talk to us!
 
-简体中文: [m:happy]​又​来​跟​我们​说话​啦！
+简体中文: [m:happy]又来跟我们说话啦！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_2`
 
 English: [m:pondering]Frank was just wondering how long we have left in this body...
 
-简体中文: [m:pondering]​弗兰克​刚刚​还​在​想，​这个​身体​我们​还​能​用​多​久​……
+简体中文: [m:pondering]弗兰克刚刚还在想，这个身体我们还能用多久……
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_3`
 
 English: [m:veryhappy]We like it a lot, so many bumps and curves going over it.
 
-简体中文: [m:veryhappy]​我们​可​喜欢​它​了，​上面​好​多​凸​凸​凹凹​的​地方。
+简体中文: [m:veryhappy]我们可喜欢它了，上面好多凸凸凹凹的地方。
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_4`
 
 English: [m:happy]Even the tiny bumps are fun! Itchy fun!
 
-简体中文: [m:happy]​连​那些​小疙瘩​都​很​好​玩！​痒痒​得​好​玩！
+简体中文: [m:happy]连那些小疙瘩都很好玩！痒痒得好玩！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_5`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_6`
 
 English: [m:questioning]Frank sometime is wondering, when we die where will those bumps go?
 
-简体中文: [m:questioning]​弗兰克有时候​就​想​知道，​等​我们​死​了，​那些​疙瘩会​去​哪儿？
+简体中文: [m:questioning]弗兰克有时候就想知道，等我们死了，那些疙瘩会去哪儿？
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_7`
 
 English: [m:pondering]Do the bugs take the bumps and wear them like a house!?
 
-简体中文: [m:pondering]​虫子​会​不​会​把​疙瘩​搬走，​穿​在​身上​当​房子？！
+简体中文: [m:pondering]虫子会不会把疙瘩搬走，穿在身上当房子？！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_8`
 
 English: [m:happy]Because that makes Frank so happy to dream about!
 
-简体中文: [m:happy]​弗兰克​想到​这​种​事情​就​好​开心！
+简体中文: [m:happy]弗兰克想到这种事情就好开心！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_9`
 
 English: [m:default]Speaking about Frank dying, looks like it time for Frank to get to work!
 
-简体中文: [m:default]​说​到​弗兰​克​要​死​了​这​件​事情，​弗兰​克好​像​该​干活​了！
+简体中文: [m:default]说到弗兰克要死了这件事情，弗兰克好像该干活了！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_10`
 
 English: [m:happy]This one's gonna be adding an"On Topper".
 
-简体中文: [m:happy]​这​次​要​加​一​个“​顶​上​顶​”​。
+简体中文: [m:happy]这次要加一个“顶上顶”。
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_11`
 
 English: [m:questioning]It like a double deckers but more better maybe?
 
-简体中文: [m:questioning]​就​是​双层​的，​但​可能​更​厉害？
+简体中文: [m:questioning]就是双层的，但可能更厉害？
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_12`
 
 English: [m:happy]Maybe mom will see us building and make a smile!
 
-简体中文: [m:happy]​妈妈​说​不定会​看到​我们​盖​房子，​还​会​笑​出来！
+简体中文: [m:happy]妈妈说不定会看到我们盖房子，还会笑出来！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_LARGEHOUSE_13`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 ----
@@ -768,91 +768,91 @@ English: [m:sad][s:.6]*huff huff*[/s]
 
 English: [m:shocked]OH NO OH NO!
 
-简体中文: [m:shocked]​坏​了​坏​了！
+简体中文: [m:shocked]坏了坏了！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_2`
 
 English: [m:scared]THIS IS THE LAST BUILDER ONER!
 
-简体中文: [m:scared]​只​能​再​盖​这​一​次​啦！
+简体中文: [m:scared]只能再盖这一次啦！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_3`
 
 English: [m:paranoid]FRANK DON'T KNOW HOW TO MAKE MORE HOUSE THAN THIS ONE!
 
-简体中文: [m:paranoid]​盖​完​这个，​弗兰克​就​不​知道​该​怎么​再​继续​盖啦！
+简体中文: [m:paranoid]盖完这个，弗兰克就不知道该怎么再继续盖啦！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_4`
 
 English: [m:scared]If we build this last thing, then Frank will die!
 
-简体中文: [m:scared]​我们​盖完​最后​这​一​次，​弗兰克​就​要​死​啦！
+简体中文: [m:scared]我们盖完最后这一次，弗兰克就要死啦！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_5`
 
 English: [m:sad]And if we die, no one will talk to us again...
 
-简体中文: [m:sad]​我们​要​是​死​了，​就​没​人​跟​我们​说话​了​……
+简体中文: [m:sad]我们要是死了，就没人跟我们说话了……
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_6`
 
 English: [m:scared]AAAAAAHHHH! IM FRANKIN' OUT!
 
-简体中文: [m:scared]​啊​呀​——​！​我​要​“​弗翁​”​啦！
+简体中文: [m:scared]啊呀——！我要“弗翁”啦！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_7`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_8`
 
 English: [m:paranoid]Listen to us, if we do one more house for you, will we die?
 
-简体中文: [m:paranoid]​听​我们​说，​要​是​再​给​你​盖​一​栋​房子，​我们​会​死​吗？
+简体中文: [m:paranoid]听我们说，要是再给你盖一栋房子，我们会死吗？
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_9`
 
 English: [m:scared]Frank doesn't know about this one! If you stop looking at us do we go invisible?
 
-简体中文: [m:scared]​弗兰克​也​不​懂​这个！​要​是​你​不​看​着​我们，​我们​会​不​会​隐形？
+简体中文: [m:scared]弗兰克也不懂这个！要是你不看着我们，我们会不会隐形？
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_10`
 
 English: [s:.6][m:sad]*wimpering*[/s]
 
-简体中文: [s:.6][m:sad]*​呜咽​*[/s]
+简体中文: [s:.6][m:sad]*呜咽*[/s]
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_11`
 
 English: [m:default]OK, a Frank must do what a Frank does best!
 
-简体中文: [m:default]​好，​弗兰克​就​该​做​弗兰克​最​拿手​的​事情！
+简体中文: [m:default]好，弗兰克就该做弗兰克最拿手的事情！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_12`
 
 English: [m:happy]We will do it, we will die making your house done!
 
-简体中文: [m:happy]​我们​会​去​盖​房子，​我们​会​死​在​帮​你​盖​房子​的​时候！
+简体中文: [m:happy]我们会去盖房子，我们会死在帮你盖房子的时候！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_13`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_14`
@@ -866,21 +866,21 @@ English: [m:scared]...
 
 English: [m:happy]When you die will you talk to Frank again? Please?
 
-简体中文: [m:happy]​等​你​死​了，​还​会​来​跟​弗兰克​说话​吗？​求求​你​了。
+简体中文: [m:happy]等你死了，还会来跟弗兰克说话吗？求求你了。
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_16`
 
 English: We love you!
 
-简体中文: 我们​爱​你​！
+简体中文: 我们爱你！
 
 
 `NPC_FRANK_HOUSE_UPGRADE_4THROOM_17`
 
 English: [m:veryhappy]Bye Bye.
 
-简体中文: [m:veryhappy]​拜拜。
+简体中文: [m:veryhappy]拜拜。
 
 
 ----
@@ -888,56 +888,56 @@ English: [m:veryhappy]Bye Bye.
 
 English: [m:happy]Hey we didn't die!?What the what!?
 
-简体中文: [m:happy]​咦，​我们​没​死？！什么​什么​什么？！
+简体中文: [m:happy]咦，我们没死？！什么什么什么？！
 
 
 `NPC_FRANK_FRANK_MAX_INTRO_2`
 
 English: Holy molar!This one is a great day!
 
-简体中文: 磨​的​牙​啊！今天​是​个​好日子！
+简体中文: 磨的牙啊！今天是个好日子！
 
 
 `NPC_FRANK_FRANK_MAX_INTRO_3`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_FRANK_MAX_INTRO_4`
 
 English: [m:paranoid]Oh but what does Frank gonna do for you now?
 
-简体中文: [m:paranoid]​那​弗兰克​还​能​帮​你​干​什么​呢？
+简体中文: [m:paranoid]那弗兰克还能帮你干什么呢？
 
 
 `NPC_FRANK_FRANK_MAX_INTRO_5`
 
 English: [m:pondering]Hmmmm...Wait I know what you need!
 
-简体中文: [m:pondering]​唔​……啊，​我​知道​你​需要​什么！
+简体中文: [m:pondering]唔……啊，我知道你需要什么！
 
 
 `NPC_FRANK_FRANK_MAX_INTRO_6`
 
 English: [m:veryhappy]ITCHIES!
 
-简体中文: [m:veryhappy]​你​要​痒痒！
+简体中文: [m:veryhappy]你要痒痒！
 
 
 `NPC_FRANK_FRANK_MAX_INTRO_7`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_FRANK_MAX_INTRO_8`
 
 English: [m:happy]Frank got tons of itchies! You just keep sending Frank kitties and you'll see!
 
-简体中文: [m:happy]​弗兰克​有​超多​痒痒！​继续​送猫​过来，​你​就​能​知道​啦！
+简体中文: [m:happy]弗兰克有超多痒痒！继续送猫过来，你就能知道啦！
 
 
 ----
@@ -945,49 +945,49 @@ English: [m:happy]Frank got tons of itchies! You just keep sending Frank kitties
 
 English: [m:happy]Oh yay you are talking to Frank again!
 
-简体中文: [m:happy]​哦耶，​又​来​跟​弗兰克​说话​啦！
+简体中文: [m:happy]哦耶，又来跟弗兰克说话啦！
 
 
 `NPC_FRANK_FRANK_MAX1_2`
 
 English: And guess what that is meaning?
 
-简体中文: 那​这​是​什么​意思​呢？
+简体中文: 那这是什么意思呢？
 
 
 `NPC_FRANK_FRANK_MAX1_3`
 
 English: [m:veryhappy]It's the time for itchies!
 
-简体中文: [m:veryhappy]​痒痒​时间​到！
+简体中文: [m:veryhappy]痒痒时间到！
 
 
 `NPC_FRANK_FRANK_MAX1_4`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_FRANK_MAX1_5`
 
 English: [m:winking]Here, I got this one from my rumpus!Haha!
 
-简体中文: [m:winking]​给，​这​一​个​是​我​屁屁​上抓​的​！哈哈！
+简体中文: [m:winking]给，这一个是我屁屁上抓的！哈哈！
 
 
 `NPC_FRANK_FRANK_MAX1_6`
 
 English: [m:happy]It's a bit little stinky but still the best one I gots!
 
-简体中文: [m:happy]​有​点点臭，​但​这个​最​痒！
+简体中文: [m:happy]有点点臭，但这个最痒！
 
 
 `NPC_FRANK_FRANK_MAX1_7`
 
 English: [m:default]Be happy about it!
 
-简体中文: [m:default]​享受​吧！
+简体中文: [m:default]享受吧！
 
 
 ----
@@ -995,35 +995,35 @@ English: [m:default]Be happy about it!
 
 English: [m:happy]Guess what Frank gots!?
 
-简体中文: [m:happy]​猜猜弗兰克​发现​什么？！
+简体中文: [m:happy]猜猜弗兰克发现什么？！
 
 
 `NPC_FRANK_FRANK_MAX2_2`
 
 English: [m:veryhappy]A BIG ITCHY!JUST FOR YOU!
 
-简体中文: [m:veryhappy]​大痒痒！给​你​的！
+简体中文: [m:veryhappy]大痒痒！给你的！
 
 
 `NPC_FRANK_FRANK_MAX2_3`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_FRANK_MAX2_4`
 
 English: [m:default]This one likes to crawl all over and give you red lumpies!
 
-简体中文: [m:default]​这个​喜欢​到​处爬，​还​会​让​你​长​红疙瘩！
+简体中文: [m:default]这个喜欢到处爬，还会让你长红疙瘩！
 
 
 `NPC_FRANK_FRANK_MAX2_5`
 
 English: [m:happy]Take it home with you!
 
-简体中文: [m:happy]​带回去​吧！
+简体中文: [m:happy]带回去吧！
 
 
 `NPC_FRANK_FRANK_MAX2_6`
@@ -1038,49 +1038,49 @@ English: Bye bye!
 
 English: [m:shocked]Oh it you!I thought you were a baby guy...
 
-简体中文: [m:shocked]​哦，​是​你！我​还​以​为​是​哪​个​宝宝​……
+简体中文: [m:shocked]哦，是你！我还以为是哪个宝宝……
 
 
 `NPC_FRANK_FRANK_MAX3_2`
 
 English: [m:angry]Frank hates those babies! GRRRRR!
 
-简体中文: [m:angry]​弗兰克讨厌​那些​宝宝！​呃​啊​啊​啊​啊！
+简体中文: [m:angry]弗兰克讨厌那些宝宝！呃啊啊啊啊！
 
 
 `NPC_FRANK_FRANK_MAX3_3`
 
 English: That's what Frank makes when we are mad the GRRRR sounds!
 
-简体中文: 弗兰克生气​的​时候，​我们​就​会​这样​“​呃​啊​啊​啊​啊​”​！
+简体中文: 弗兰克生气的时候，我们就会这样“呃啊啊啊啊”！
 
 
 `NPC_FRANK_FRANK_MAX3_4`
 
 English: [m:questioning]Hey wait, don't Frank owe you an itchy?
 
-简体中文: [m:questioning]​诶​等等，​弗兰克​不​是​还​欠​你​一​个​痒痒？
+简体中文: [m:questioning]诶等等，弗兰克不是还欠你一个痒痒？
 
 
 `NPC_FRANK_FRANK_MAX3_5`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_FRANK_MAX3_6`
 
 English: [m:grossedout]We pulled this one from our throat holes!
 
-简体中文: [m:grossedout]​这个​是​我们​喉咙洞​里​抠​出来​的​！
+简体中文: [m:grossedout]这个是我们喉咙洞里抠出来的！
 
 
 `NPC_FRANK_FRANK_MAX3_7`
 
 English: [m:happy]You get it now! Yay!
 
-简体中文: [m:happy]​现在​归​你​啦！​耶！
+简体中文: [m:happy]现在归你啦！耶！
 
 
 ----
@@ -1088,49 +1088,49 @@ English: [m:happy]You get it now! Yay!
 
 English: [m:scared]Uh oh, guess what?!
 
-简体中文: [m:scared]​呃​喔，​猜猜​怎么​着？！
+简体中文: [m:scared]呃喔，猜猜怎么着？！
 
 
 `NPC_FRANK_FRANK_MAX4_2`
 
 English: [m:happy]Frank found another itchy!
 
-简体中文: [m:happy]​弗兰克​又​找到​一​个​痒痒！
+简体中文: [m:happy]弗兰克又找到一个痒痒！
 
 
 `NPC_FRANK_FRANK_MAX4_3`
 
 English: [m:winking]Frank won't tell you where this itchy is from though...
 
-简体中文: [m:winking]​不过​弗兰克​不​告诉​你​是​哪儿来​的​……
+简体中文: [m:winking]不过弗兰克不告诉你是哪儿来的……
 
 
 `NPC_FRANK_FRANK_MAX4_4`
 
 English: [m:whispering][s:.5]It's from that secret spot...[/s]
 
-简体中文: [m:whispering][s:.5]​是​个​秘密​位​置​……[/s]
+简体中文: [m:whispering][s:.5]是个秘密位置……[/s]
 
 
 `NPC_FRANK_FRANK_MAX4_5`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_FRANK_MAX4_6`
 
 English: [m:happy]That's a hint that only you and Frank can know about!
 
-简体中文: [m:happy]​这个​提示​只​有​你​和​弗兰​克​知道！
+简体中文: [m:happy]这个提示只有你和弗兰克知道！
 
 
 `NPC_FRANK_FRANK_MAX4_7`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 ----
@@ -1138,49 +1138,49 @@ English: [m:sad][s:.6]*cough cough*[/s]
 
 English: [m:happy]LOOK AT THIS ONE!
 
-简体中文: [m:happy]​看看​这个！
+简体中文: [m:happy]看看这个！
 
 
 `NPC_FRANK_FRANK_MAX5_2`
 
 English: [m:veryhappy]ANOTHER ITCHY!And Frank was finding it in Frank's brown town!
 
-简体中文: [m:veryhappy]​另外​一​个​痒痒！而且​是​弗兰克​在​弗兰克​的​棕色​小镇​找到​的！
+简体中文: [m:veryhappy]另外一个痒痒！而且是弗兰克在弗兰克的棕色小镇找到的！
 
 
 `NPC_FRANK_FRANK_MAX5_3`
 
 English: [m:winking]Extra sticky just the way you is liking it!
 
-简体中文: [m:winking]​特别​黏糊糊，​刚好​是​你​喜欢​的​那样！
+简体中文: [m:winking]特别黏糊糊，刚好是你喜欢的那样！
 
 
 `NPC_FRANK_FRANK_MAX5_4`
 
 English: [m:happy]Here take it!We gots lots more!
 
-简体中文: [m:happy]​给​你​吧！我们​还​有​好多！
+简体中文: [m:happy]给你吧！我们还有好多！
 
 
 `NPC_FRANK_FRANK_MAX5_5`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_FRANK_MAX5_6`
 
 English: [m:veryhappy]Frank is loving this deal we made!
 
-简体中文: [m:veryhappy]​弗兰克​喜欢​这样！
+简体中文: [m:veryhappy]弗兰克喜欢这样！
 
 
 `NPC_FRANK_FRANK_MAX5_7`
 
 English: [m:happy]See you next times!
 
-简体中文: [m:happy]​下​次​见！
+简体中文: [m:happy]下次见！
 
 
 ----
@@ -1188,7 +1188,7 @@ English: [m:happy]See you next times!
 
 English: I will build you a basement tonight.
 
-简体中文: 我​晚上​给​你​挖​个​地​下室。
+简体中文: 我晚上给你挖个地下室。
 
 
 ----
@@ -1196,7 +1196,7 @@ English: I will build you a basement tonight.
 
 English: I will build you another basement tonight.
 
-简体中文: 我​晚上​再​给​你​挖​个​地​下室。
+简体中文: 我晚上再给你挖个地下室。
 
 
 ----
@@ -1204,7 +1204,7 @@ English: I will build you another basement tonight.
 
 English: I will build you ANOTHER basement tonight.
 
-简体中文: 我​晚上​再​给​你​挖​个​地​下室。
+简体中文: 我晚上再给你挖个地下室。
 
 
 ----
@@ -1212,7 +1212,7 @@ English: I will build you ANOTHER basement tonight.
 
 English: I will build you YET ANOTHER basement tonight.
 
-简体中文: 我​晚上​又​再​再​给​你​挖​个​地​下室。
+简体中文: 我晚上又再再给你挖个地下室。
 
 
 ----
@@ -1220,7 +1220,7 @@ English: I will build you YET ANOTHER basement tonight.
 
 English: I will build you another basement tonight. Too many basements.
 
-简体中文: 我​晚上​再​给​你​挖​个​地​下室。​地下室​太​多​了。
+简体中文: 我晚上再给你挖个地下室。地下室太多了。
 
 
 ----
@@ -1228,28 +1228,28 @@ English: I will build you another basement tonight. Too many basements.
 
 English: [m:scared]Frank is scared...
 
-简体中文: [m:scared]​弗兰克害怕​……
+简体中文: [m:scared]弗兰克害怕……
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_2`
 
 English: [m:shocked]The Cave are a dark spooky thing...Frank was a dead guy in that place once!
 
-简体中文: [m:shocked]​山洞黑​漆​漆瘆人​……弗兰克​以前​是​那儿​的​死人！
+简体中文: [m:shocked]山洞黑漆漆瘆人……弗兰克以前是那儿的死人！
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_3`
 
 English: [m:happy]But don't worry, we got so smart and builded a new Frank out of the old one!
 
-简体中文: [m:happy]​不过​别怕，​我们​变得​很​聪明，​用​原来​的​弗兰​克造​了​个​新​的​弗兰​克！
+简体中文: [m:happy]不过别怕，我们变得很聪明，用原来的弗兰克造了个新的弗兰克！
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_4`
 
 English: Good as new, right?Look at how we can make this one dance!
 
-简体中文: 是​不​是​跟​新​的​一样？我们​可以​用​这个​身体​跳舞！​很​灵​活！
+简体中文: 是不是跟新的一样？我们可以用这个身体跳舞！很灵活！
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_5`
@@ -1270,14 +1270,14 @@ English: [m:spacedout]............
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_8`
 
 English: [m:happy]Frank can't dance like old Frank can... but look again!
 
-简体中文: [m:happy]​新​的​弗兰克​没有​原来​的​弗兰​克​跳​得​好​……​但​你​再​看！
+简体中文: [m:happy]新的弗兰克没有原来的弗兰克跳得好……但你再看！
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_9`
@@ -1298,21 +1298,21 @@ English: [m:spacedout]............
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_12`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_13`
 
 English: [m:default]Frank needs a nap...
 
-简体中文: [m:default]​弗兰克​需要​打​个​盹​……
+简体中文: [m:default]弗兰克需要打个盹……
 
 
 ----
@@ -1320,91 +1320,91 @@ English: [m:default]Frank needs a nap...
 
 English: [m:shocked]Did you see there is a silver peepee man making dead stuff all over town?
 
-简体中文: [m:shocked]​看到​那个​银色​小​鸡鸡​的​男​的​没有？​他​在​这边​到​处搞​死​东西！
+简体中文: [m:shocked]看到那个银色小鸡鸡的男的没有？他在这边到处搞死东西！
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_2`
 
 English: [m:scared]Frank is thinking hes wants to make Frank be a dead body!
 
-简体中文: [m:scared]​弗兰克​觉得​他​想​把​弗兰克变成​尸体！
+简体中文: [m:scared]弗兰克觉得他想把弗兰克变成尸体！
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_3`
 
 English: [m:angry]Someone should tell his mommy on him so she leaves him and makes him so sad and alone!
 
-简体中文: [m:angry]​就​该​有​谁​去​跟​他​妈告状，​让​她​不​要​他​了，​他​就​会​又​难过​又​孤​单！
+简体中文: [m:angry]就该有谁去跟他妈告状，让她不要他了，他就会又难过又孤单！
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_4`
 
 English: [m:questioning]Can you do that?Can you tell on him?
 
-简体中文: [m:questioning]​你​能​去​吗？你​能​去​告状​吗？
+简体中文: [m:questioning]你能去吗？你能去告状吗？
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_5`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_6`
 
 English: [m:angry]Oh I hope his mom gets so mad she leaves so far into space!
 
-简体中文: [m:angry]​啊​呀，​我​希望​他​妈气​到​直接​飞到​太空去！
+简体中文: [m:angry]啊呀，我希望他妈气到直接飞到太空去！
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_7`
 
 English: I bet he will roll into a cave and find some old itchy man to attach to!
 
-简体中文: 他​肯定​就​会​滚进哪​个​山洞，​找到​个​浑身​痒痒​的​老男​人​黏上​去！
+简体中文: 他肯定就会滚进哪个山洞，找到个浑身痒痒的老男人黏上去！
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_8`
 
 English: [m:default]and I bet they will get so sad they try and build a house so high they can try to see their mommy...
 
-简体中文: [m:default]​然后​他们​肯定​会​难​过​到​想​盖​一​栋​超级​高​的​房子，​好​让​他们​能​看到​妈咪​……
+简体中文: [m:default]然后他们肯定会难过到想盖一栋超级高的房子，好让他们能看到妈咪……
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_9`
 
 English: [m:sad]But their mommy doesn't see them...
 
-简体中文: [m:sad]​可​妈咪​看​不​到​他们​……
+简体中文: [m:sad]可妈咪看不到他们……
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_10`
 
 English: Maybe they are just too bad for their mommy...
 
-简体中文: 可能​是​他们​太坏​了，​所以​妈咪​不​要​他们​了​……
+简体中文: 可能是他们太坏了，所以妈咪不要他们了……
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_11`
 
 English: [m:veryangry]I bet they cry so much they are always wet...
 
-简体中文: [m:veryangry]​他们​肯定​会​哭​得​天​天身上​都​湿哒哒​……
+简体中文: [m:veryangry]他们肯定会哭得天天身上都湿哒哒……
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_12`
 
 English: [m:pondering]yeah, I bet that is what happens...
 
-简体中文: [m:pondering]​嗯，​肯定​就​是​这样​……
+简体中文: [m:pondering]嗯，肯定就是这样……
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_13`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_14`
@@ -1418,7 +1418,7 @@ English: [m:sad]...
 
 English: [m:sad][s:.5]Mommy...[/s]
 
-简体中文: [m:sad][s:.5]​妈咪​……[/s]
+简体中文: [m:sad][s:.5]妈咪……[/s]
 
 
 ----
@@ -1426,42 +1426,42 @@ English: [m:sad][s:.5]Mommy...[/s]
 
 English: [m:happy]Hey mommy! Look!Look what we did!
 
-简体中文: [m:happy]​诶，​妈咪！​快看！看看​我们​厉​不​厉害！
+简体中文: [m:happy]诶，妈咪！快看！看看我们厉不厉害！
 
 
 `NPC_FRANK_FRANK_ENDING_2`
 
 English: [m:veryhappy]Frank founded a new body!
 
-简体中文: [m:veryhappy]​弗兰克​找到​新​的​身体​啦！
+简体中文: [m:veryhappy]弗兰克找到新的身体啦！
 
 
 `NPC_FRANK_FRANK_ENDING_3`
 
 English: [m:happy]This one is more better than the old one too!
 
-简体中文: [m:happy]​这个​比​原来​的​更要​还​好！
+简体中文: [m:happy]这个比原来的更要还好！
 
 
 `NPC_FRANK_FRANK_ENDING_4`
 
 English: [m:mocking]So many more holes!
 
-简体中文: [m:mocking]​多​了​好多​洞！
+简体中文: [m:mocking]多了好多洞！
 
 
 `NPC_FRANK_FRANK_ENDING_5`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*​呼哧呼哧​*[/s]
+简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
 
 
 `NPC_FRANK_FRANK_ENDING_6`
 
 English: [m:shocked]Hey did you hear that?Frank called you mommy!
 
-简体中文: [m:shocked]​嘿，​听到​了​吗？弗兰克叫​你​妈咪！
+简体中文: [m:shocked]嘿，听到了吗？弗兰克叫你妈咪！
 
 
 `NPC_FRANK_FRANK_ENDING_7`
@@ -1475,60 +1475,60 @@ English: [m:scared]...
 
 English: Uhh... umm...
 
-简体中文: 呃​……​嗯​……
+简体中文: 呃……嗯……
 
 
 `NPC_FRANK_FRANK_ENDING_9`
 
 English: [m:questioning]Is that OK?Can Frank call you our mommy?
 
-简体中文: [m:questioning]​可以​这样​吗？弗兰克​能​叫​你​妈咪​吗？
+简体中文: [m:questioning]可以这样吗？弗兰克能叫你妈咪吗？
 
 
 `NPC_FRANK_FRANK_ENDING_10`
 
 English: [m:shocked]!!!
 
-简体中文: [m:shocked]​！！！
+简体中文: [m:shocked]！！！
 
 
 `NPC_FRANK_FRANK_ENDING_11`
 
 English: [m:veryhappy]Holy Molar!!
 
-简体中文: [m:veryhappy]​磨​的​牙​啊！！
+简体中文: [m:veryhappy]磨的牙啊！！
 
 
 `NPC_FRANK_FRANK_ENDING_12`
 
 English: [m:happy]Frank gotted our wish!A mommy AND not being dead!
 
-简体中文: [m:happy]​弗兰​克​愿望​成真啦！有​妈咪​了。​而且！​他​也​没​死！
+简体中文: [m:happy]弗兰克愿望成真啦！有妈咪了。而且！他也没死！
 
 
 `NPC_FRANK_FRANK_ENDING_13`
 
 English: [m:veryhappy]This is the best Frankin' day of all times!
 
-简体中文: [m:veryhappy]​今天​是​弗兰克​最​“​弗翁​”​的​一​天！
+简体中文: [m:veryhappy]今天是弗兰克最“弗翁”的一天！
 
 
 `NPC_FRANK_FRANK_ENDING_14`
 
 English: [m:happy]Make sure you keep visiting Frank, mommy.
 
-简体中文: [m:happy]​妈咪，​记得​经常​看弗兰​克喔。
+简体中文: [m:happy]妈咪，记得经常看弗兰克喔。
 
 
 `NPC_FRANK_FRANK_ENDING_15`
 
 English: I gots tons of tips for you!
 
-简体中文: 还​有​好多​提示、​贴士​告诉​你！
+简体中文: 还有好多提示、贴士告诉你！
 
 
 `NPC_FRANK_FRANK_ENDING_16`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*​咳嗽​*[/s]
+简体中文: [m:sad][s:.6]*咳嗽*[/s]

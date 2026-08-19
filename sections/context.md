@@ -11,7 +11,7 @@ English: Break Free
 
 English: Break out of what you're tangled in.
 
-简体中文: 摆脱​缠​住​你​的​东西。
+简体中文: 摆脱缠住你的东西。
 
 
 ----
@@ -19,14 +19,14 @@ English: Break out of what you're tangled in.
 
 English: Enter Mech
 
-简体中文: 进入​机甲
+简体中文: 进入机甲
 
 
 `ABILITY_ENTERMECH_DESC`
 
 English: Get in the mech suit.
 
-简体中文: 进入​机甲​内部。
+简体中文: 进入机甲内部。
 
 
 ----
@@ -41,7 +41,7 @@ English: Struggle
 
 English: 25% chance to break free. If you fail, take damage.
 
-简体中文: 有​25%​的​几率​挣脱。​如果​失败，​那么​受到​伤害。
+简体中文: 有25%的几率挣脱。如果失败，那么受到伤害。
 
 
 ----
@@ -49,14 +49,14 @@ English: 25% chance to break free. If you fail, take damage.
 
 English: Flail
 
-简体中文: 乱​打
+简体中文: 乱打
 
 
 `ABILITY_FLAIL_DESC`
 
 English: Attack the unit restraining you. 25% chance to break free.
 
-简体中文: 攻击​束缚​你​的​单位。​有​25%​的​几率​挣脱。
+简体中文: 攻击束缚你的单位。有25%的几率挣脱。
 
 
 ----
@@ -71,7 +71,7 @@ English: Escape?
 
 English: 25% chance to break free.
 
-简体中文: 有​25%​的​几率​挣脱。
+简体中文: 有25%的几率挣脱。
 
 
 ----
@@ -86,7 +86,7 @@ English: Thrash
 
 English: Attack the unit restraining you.
 
-简体中文: 攻击​束缚​你​的​单位。
+简体中文: 攻击束缚你的单位。
 
 
 ----
@@ -94,14 +94,14 @@ English: Attack the unit restraining you.
 
 English: Stop Hitting Yourself
 
-简体中文: 别打​自己
+简体中文: 别打自己
 
 
 `ABILITY_MOONHEADCOMMANDSTOPHITTINGYOURSELF_DESC`
 
 English: Command all the moon hands to attack the face.
 
-简体中文: 命令​所有​月​手​攻击​脸部。
+简体中文: 命令所有月手攻击脸部。
 
 
 ----
@@ -109,11 +109,11 @@ English: Command all the moon hands to attack the face.
 
 English: Break Circuit
 
-简体中文: 断​路
+简体中文: 断路
 
 
 `ABILITY_BREAKSHORTCIRCUIT_DESC`
 
 English: Break out of short circuit
 
-简体中文: 解​除​短路​状态。
+简体中文: 解除短路状态。

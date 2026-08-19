@@ -4,14 +4,14 @@
 
 English: Melee Attack
 
-简体中文: 近​身​攻击
+简体中文: 近身攻击
 
 
 `ABILITY_MELEEATTACK_DESC`
 
 English: Attack an adjacent unit.
 
-简体中文: 攻击​前​后​左右​相邻​的​1个​单位。
+简体中文: 攻击前后左右相邻的1个单位。
 
 
 ----
@@ -19,14 +19,14 @@ English: Attack an adjacent unit.
 
 English: Melee Attack
 
-简体中文: 近​身​攻击
+简体中文: 近身攻击
 
 
 `ABILITY_BIGMELEEATTACK_DESC`
 
 English: Attack an adjacent unit.
 
-简体中文: 攻击​前​后​左右​相邻​的​1个​单位。
+简体中文: 攻击前后左右相邻的1个单位。
 
 
 ----
@@ -41,7 +41,7 @@ English: Lobbed Shot
 
 English: Lob a shot over units and obstacles.
 
-简体中文: 抛射​攻击，​投射物​越​过​单位​和​障​碍物。
+简体中文: 抛射攻击，投射物越过单位和障碍物。
 
 
 ----
@@ -56,7 +56,7 @@ English: Lobbed Shot
 
 English: Lob a shot over units and obstacles.
 
-简体中文: 抛射​攻击，​投射物​越​过​单位​和​障​碍物。
+简体中文: 抛射攻击，投射物越过单位和障碍物。
 
 
 ----
@@ -71,7 +71,7 @@ English: Short Shot
 
 English: Shoot a unit in your line of sight.
 
-简体中文: 向​视线内​的​1个​单位​射箭。
+简体中文: 向视线内的1个单位射箭。
 
 
 ----
@@ -86,7 +86,7 @@ English: Short Lobbed Shot
 
 English: Lob a shot over units and obstacles.
 
-简体中文: 抛射​攻击，​投射物​越​过​单位​和​障​碍物。
+简体中文: 抛射攻击，投射物越过单位和障碍物。
 
 
 ----
@@ -94,14 +94,14 @@ English: Lob a shot over units and obstacles.
 
 English: Nail Throw
 
-简体中文: 扔​钉子
+简体中文: 扔钉子
 
 
 `ABILITY_NAILTHROW_DESC`
 
 English: Attack a unit in a straight line.
 
-简体中文: 沿​直线​攻击​1​个​单位。
+简体中文: 沿直线攻击1个单位。
 
 
 ----
@@ -109,14 +109,14 @@ English: Attack a unit in a straight line.
 
 English: Melee Attack / Heal
 
-简体中文: 近​身​攻击​/​治疗
+简体中文: 近身攻击/治疗
 
 
 `ABILITY_MELEEHEAL_DESC`
 
 English: Heals allies but damages enemies.
 
-简体中文: 治疗​友方，​但​伤害​敌人。
+简体中文: 治疗友方，但伤害敌人。
 
 
 ----
@@ -124,14 +124,14 @@ English: Heals allies but damages enemies.
 
 English: Ranged Attack / Heal
 
-简体中文: 远程​攻击​/​治疗
+简体中文: 远程攻击/治疗
 
 
 `ABILITY_RANGEDHEAL_DESC`
 
 English: Heals allies but damages enemies.
 
-简体中文: 治疗​友方，​但​伤害​敌人。
+简体中文: 治疗友方，但伤害敌人。
 
 
 ----
@@ -139,14 +139,14 @@ English: Heals allies but damages enemies.
 
 English: Push Attack
 
-简体中文: 冲撞​攻击
+简体中文: 冲撞攻击
 
 
 `ABILITY_PUSHATTACK_DESC`
 
 English: Dash forward one space, then melee attack with Knockback.
 
-简体中文: 向​前突进​1格，​然后​发动​近身​攻击，​可以​击退。
+简体中文: 向前突进1格，然后发动近身攻击，可以击退。
 
 
 ----
@@ -154,14 +154,14 @@ English: Dash forward one space, then melee attack with Knockback.
 
 English: Melee Attack
 
-简体中文: 近​身​攻击
+简体中文: 近身攻击
 
 
 `ABILITY_MONKMELEE_DESC`
 
 English: Attack an adjacent unit.
 
-简体中文: 攻击​前​后​左右​相邻​的​1个​单位。
+简体中文: 攻击前后左右相邻的1个单位。
 
 
 ----
@@ -176,7 +176,7 @@ English: Lobbed Shot
 
 English: Lob a shot over units and obstacles.
 
-简体中文: 抛射​攻击，​投射物​越​过​单位​和​障​碍物。
+简体中文: 抛射攻击，投射物越过单位和障碍物。
 
 
 ----
@@ -191,7 +191,7 @@ English: Cleave
 
 English: Attack a unit adjacent or diagonally with Cleave.
 
-简体中文: 狠剁​攻击​前​后​左右​或​对角线​相邻​的​1个​单位。
+简体中文: 狠剁攻击前后左右或对角线相邻的1个单位。
 
 
 ----
@@ -199,14 +199,14 @@ English: Attack a unit adjacent or diagonally with Cleave.
 
 English: Wide Cleave
 
-简体中文: 横​扫千军
+简体中文: 横扫千军
 
 
 `ABILITY_BUTCHERWIDE_DESC`
 
 English: Attack a wide area with Cleave.
 
-简体中文: 对​1​大片​区域​进行​狠剁​攻击。
+简体中文: 对1大片区域进行狠剁攻击。
 
 
 ----
@@ -214,14 +214,14 @@ English: Attack a wide area with Cleave.
 
 English: Spin Cleave
 
-简体中文: 转圈​砍
+简体中文: 转圈砍
 
 
 `ABILITY_BUTCHERSPIN_DESC`
 
 English: Attack everything around you with Cleave.
 
-简体中文: 狠剁​攻击​你​周围​的​所有​东西。
+简体中文: 狠剁攻击你周围的所有东西。
 
 
 ----
@@ -236,7 +236,7 @@ English: Sing
 
 English: Heal and give +1 Temporary Damage to units in a wide area.
 
-简体中文: 令​1​大片​区域​的​单位​恢复​生命、​临时​伤害​+​1。
+简体中文: 令1大片区域的单位恢复生命、临时伤害+1。
 
 
 ----
@@ -251,7 +251,7 @@ English: Sing
 
 English: Heal and give +1 Temporary Damage to units in a wide area.
 
-简体中文: 令​1​大片​区域​的​单位​恢复​生命、​临时​伤害​+​1。
+简体中文: 令1大片区域的单位恢复生命、临时伤害+1。
 
 
 ----
@@ -259,14 +259,14 @@ English: Heal and give +1 Temporary Damage to units in a wide area.
 
 English: Craft Weapon
 
-简体中文: 制​作武器
+简体中文: 制作武器
 
 
 `ABILITY_CRAFTWEAPON_DESC`
 
 English: Craft and equip a random temporary weapon.
 
-简体中文: 随机制作、​装备​一​件​临时​武器。
+简体中文: 随机制作、装备一件临时武器。
 
 
 ----
@@ -274,14 +274,14 @@ English: Craft and equip a random temporary weapon.
 
 English: Throw Weapon
 
-简体中文: 投掷​武器
+简体中文: 投掷武器
 
 
 `ABILITY_THROWWEAPON_DESC`
 
 English: Throw your weapon at a unit.[s:.7]This breaks the weapon.[/s]
 
-简体中文: 用​你​的​武器​砸​1​个​单位。[s:.7]​这样​会​损​坏​武器。​[/s]
+简体中文: 用你的武器砸1个单位。[s:.7]这样会损坏武器。[/s]
 
 
 ----
@@ -289,14 +289,14 @@ English: Throw your weapon at a unit.[s:.7]This breaks the weapon.[/s]
 
 English: Psychic Pull
 
-简体中文: 念力​牵​引
+简体中文: 念力牵引
 
 
 `ABILITY_PSYCHICPULL_DESC`
 
 English: Pull a unit toward you from anywhere dealing low damage.
 
-简体中文: 把场​上任​一​位置​的​1个​单位​拉向​你，​同时​造成​少量​伤害。
+简体中文: 把场上任一位置的1个单位拉向你，同时造成少量伤害。
 
 
 ----
@@ -311,7 +311,7 @@ English: Leech Shot
 
 English: A lobbed attack that inflicts Leech 1.
 
-简体中文: 抛射​攻击，​施加1层【水​蛭】。
+简体中文: 抛射攻击，施加1层【水蛭】。
 
 
 ----
@@ -319,14 +319,14 @@ English: A lobbed attack that inflicts Leech 1.
 
 English: Drain Attack
 
-简体中文: 吸血​攻击
+简体中文: 吸血攻击
 
 
 `ABILITY_DRAINATTACK_DESC`
 
 English: A melee attack with Lifesteal.
 
-简体中文: 近​身​攻击，​带【​吸血】。
+简体中文: 近身攻击，带【吸血】。
 
 
 ----
@@ -341,7 +341,7 @@ English: Hook
 
 English: Pull an enemy to you.
 
-简体中文: 把​1​个​敌人​拉到​你​身边。
+简体中文: 把1个敌人拉到你身边。
 
 
 ----
@@ -349,14 +349,14 @@ English: Pull an enemy to you.
 
 English: Magic Missile
 
-简体中文: 魔法​飞弹
+简体中文: 魔法飞弹
 
 
 `ABILITY_BASICMAGICMISSILE_DESC`
 
 English: Shoot an infinite-range projectile that can't miss.[s:.7](This attack's damage scales with your [img:int])[/s]
 
-简体中文: 发射​1​个​射程​无限​的​投射物，​不​会​落空。[s:.7]​（这​次​攻击​的​伤害​随​你​的​[img:int]​变化）​[/s]
+简体中文: 发射1个射程无限的投射物，不会落空。[s:.7]（这次攻击的伤害随你的[img:int]变化）[/s]
 
 
 ----
@@ -371,14 +371,14 @@ English: Suplex
 
 English: Grab a unit in front of you and slam it into the tile behind you.
 
-简体中文: 抓​住​前方​的​1个​单位，​把​它​摔到​身后​的​方格。
+简体中文: 抓住前方的1个单位，把它摔到身后的方格。
 
 
 `ABILITY_SUPLEX2_DESC`
 
 English: Grab a unit in front of you and slam it into the tile behind you, inflicting Bruise 3 and Immobile.
 
-简体中文: 抓​住​前方​的​1个​单位，​把​它​摔到​身后​的​方格，​施加【​移动​受限】​和​3层​【瘀​伤】。
+简体中文: 抓住前方的1个单位，把它摔到身后的方格，施加【移动受限】和3层【瘀伤】。
 
 
 ----
@@ -393,7 +393,7 @@ English: Move
 
 English: {he} go
 
-简体中文: {he}​走
+简体中文: {he}走
 
 
 ----
@@ -408,7 +408,7 @@ English: Jump
 
 English: {he} jump
 
-简体中文: {he}​跳
+简体中文: {he}跳
 
 
 ----
@@ -423,7 +423,7 @@ English: Teleport
 
 English: {he} teleport
 
-简体中文: {he}​传送
+简体中文: {he}传送
 
 
 ----
@@ -431,14 +431,14 @@ English: {he} teleport
 
 English: Dig
 
-简体中文: 挖​地
+简体中文: 挖地
 
 
 `ABILITY_DIG_DESC`
 
 English: {he} dig
 
-简体中文: {he}​挖​地
+简体中文: {he}挖地
 
 
 ----
@@ -453,7 +453,7 @@ English: Shadowstep
 
 English: {he} teleport
 
-简体中文: {he}​传送
+简体中文: {he}传送
 
 
 ----
@@ -461,14 +461,14 @@ English: {he} teleport
 
 English: Swap
 
-简体中文: 交换​位​置
+简体中文: 交换位置
 
 
 `ABILITY_SWAP_DESC`
 
 English: {he} swap
 
-简体中文: {he}​交换​位​置
+简体中文: {he}交换位置
 
 
 ----
@@ -483,7 +483,7 @@ English: Move
 
 English: {he} go
 
-简体中文: {he}​走
+简体中文: {he}走
 
 
 ----
@@ -498,7 +498,7 @@ English: Move
 
 English: {he} go
 
-简体中文: {he}​走
+简体中文: {he}走
 
 
 ----
@@ -513,7 +513,7 @@ English: Move
 
 English: {he} go
 
-简体中文: {he}​走
+简体中文: {he}走
 
 
 ----
@@ -528,7 +528,7 @@ English: Teleport
 
 English: {he} teleport
 
-简体中文: {he}​传送
+简体中文: {he}传送
 
 
 ----
@@ -543,7 +543,7 @@ English: Move
 
 English: {he} go
 
-简体中文: {he}​走
+简体中文: {he}走
 
 
 ----
@@ -551,14 +551,14 @@ English: {he} go
 
 English: Magic Dart
 
-简体中文: 魔法​飞镖
+简体中文: 魔法飞镖
 
 
 `ABILITY_BASICMAGICSHORTRANGED_DESC`
 
 English: Shoot a charged projectile within your line of sight. This attack counts as both magical and physical.
 
-简体中文: 向​你​的​视线​内射​出1​枚​蓄能​的​投射物。​这​次​攻击​同时​算作​魔法​伤害​和​物理​伤害。
+简体中文: 向你的视线内射出1枚蓄能的投射物。这次攻击同时算作魔法伤害和物理伤害。
 
 
 ----
@@ -566,14 +566,14 @@ English: Shoot a charged projectile within your line of sight. This attack count
 
 English: Two-Hit Melee Attack
 
-简体中文: 近​身二​连​攻击
+简体中文: 近身二连攻击
 
 
 `ABILITY_BASICTWOHITMELEE_DESC`
 
 English: Hits twice
 
-简体中文: 攻击​2次
+简体中文: 攻击2次
 
 
 ----
@@ -588,7 +588,7 @@ English: Gerd Shot
 
 English: Lob a puke projectile that does splash damage to neighboring units. Damages you for 2 on use.
 
-简体中文: 抛射，​吐出​一​团​东西，​对​前​后​左右​相邻​的​单位​造成​溅射​伤害。​每​次​发动​对​自己​造成​2点​伤害。
+简体中文: 抛射，吐出一团东西，对前后左右相邻的单位造成溅射伤害。每次发动对自己造成2点伤害。
 
 
 ----
@@ -596,11 +596,11 @@ English: Lob a puke projectile that does splash damage to neighboring units. Dam
 
 English: Spin Attack
 
-简体中文: 旋转​攻击
+简体中文: 旋转攻击
 
 
 `ABILITY_BASICSPIN_DESC`
 
 English: Attack all adjacent units.
 
-简体中文: 攻击​前​后​左右​相邻​的​所有​单位。
+简体中文: 攻击前后左右相邻的所有单位。

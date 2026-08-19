@@ -4,7 +4,7 @@
 
 English: "Cleric Collar" is now available!
 
-简体中文: 能​用​“​牧师​项​圈​”​啦！
+简体中文: 能用“牧师项圈”啦！
 
 
 ----
@@ -12,7 +12,7 @@ English: "Cleric Collar" is now available!
 
 English: "Thief Collar" is now available!
 
-简体中文: 能​用​“​盗贼​项​圈​”​啦！
+简体中文: 能用“盗贼项圈”啦！
 
 
 ----
@@ -20,7 +20,7 @@ English: "Thief Collar" is now available!
 
 English: "Necromancer Collar" is now available!
 
-简体中文: 能​用​“​死​灵法师​项​圈​”​啦！
+简体中文: 能用“死灵法师项圈”啦！
 
 
 ----
@@ -28,7 +28,7 @@ English: "Necromancer Collar" is now available!
 
 English: "Butcher Collar" is now available!
 
-简体中文: 能​用​“​屠户​项​圈​”​啦！
+简体中文: 能用“屠户项圈”啦！
 
 
 ----
@@ -36,7 +36,7 @@ English: "Butcher Collar" is now available!
 
 English: "Psychic Collar" is now available!
 
-简体中文: 能​用​“​灵​能士​项​圈​”​啦！
+简体中文: 能用“灵能士项圈”啦！
 
 
 ----
@@ -44,7 +44,7 @@ English: "Psychic Collar" is now available!
 
 English: "Tinkerer Collar" is now available!
 
-简体中文: 能​用​“​工匠​项​圈​”​啦！
+简体中文: 能用“工匠项圈”啦！
 
 
 ----
@@ -52,7 +52,7 @@ English: "Tinkerer Collar" is now available!
 
 English: "Druid Collar" is now available!
 
-简体中文: 能​用​“​德鲁​伊​项​圈​”​啦！
+简体中文: 能用“德鲁伊项圈”啦！
 
 
 ----
@@ -60,7 +60,7 @@ English: "Druid Collar" is now available!
 
 English: "Monk Collar" is now available!
 
-简体中文: 能​用​“​武僧​项​圈​”​啦！
+简体中文: 能用“武僧项圈”啦！
 
 
 ----
@@ -68,7 +68,7 @@ English: "Monk Collar" is now available!
 
 English: "Jester Collar" is now available!
 
-简体中文: 能​用​“​小丑​项​圈​”​啦！
+简体中文: 能用“小丑项圈”啦！
 
 
 ----
@@ -76,7 +76,7 @@ English: "Jester Collar" is now available!
 
 English: You can now adventure to The Sewers!
 
-简体中文: 能​去​下​水道​冒险啦！
+简体中文: 能去下水道冒险啦！
 
 
 ----
@@ -84,7 +84,7 @@ English: You can now adventure to The Sewers!
 
 English: You can now adventure to The Junkyard!
 
-简体中文: 能​去​汽车​坟场​冒险​啦！
+简体中文: 能去汽车坟场冒险啦！
 
 
 ----
@@ -92,7 +92,7 @@ English: You can now adventure to The Junkyard!
 
 English: You can now adventure to The Caves!
 
-简体中文: 能​去山洞​冒险啦！
+简体中文: 能去山洞冒险啦！
 
 
 ----
@@ -100,7 +100,7 @@ English: You can now adventure to The Caves!
 
 English: You can now adventure to The Boneyard!
 
-简体中文: 能​去​墓园​冒险​啦！
+简体中文: 能去墓园冒险啦！
 
 
 ----
@@ -108,7 +108,7 @@ English: You can now adventure to The Boneyard!
 
 English: You can now adventure to The Desert!
 
-简体中文: 能​去​沙漠​冒险啦！
+简体中文: 能去沙漠冒险啦！
 
 
 ----
@@ -116,7 +116,7 @@ English: You can now adventure to The Desert!
 
 English: You can now adventure to The Crater!
 
-简体中文: 能​去​陨石坑​冒险啦！
+简体中文: 能去陨石坑冒险啦！
 
 
 ----
@@ -124,7 +124,7 @@ English: You can now adventure to The Crater!
 
 English: You can now adventure to The Bunker!
 
-简体中文: 能​去​地​堡​冒险啦！
+简体中文: 能去地堡冒险啦！
 
 
 ----
@@ -132,7 +132,7 @@ English: You can now adventure to The Bunker!
 
 English: You can now adventure to The Core!
 
-简体中文: 能​去​地​核​冒险啦！
+简体中文: 能去地核冒险啦！
 
 
 ----
@@ -140,7 +140,7 @@ English: You can now adventure to The Core!
 
 English: You can now adventure to The Moon!
 
-简体中文: 能​去月​球​冒险啦！
+简体中文: 能去月球冒险啦！
 
 
 ----
@@ -148,7 +148,7 @@ English: You can now adventure to The Moon!
 
 English: You can now adventure to The Lab!
 
-简体中文: 能​去​实验室​冒险啦！
+简体中文: 能去实验室冒险啦！
 
 
 ----
@@ -156,7 +156,7 @@ English: You can now adventure to The Lab!
 
 English: You can now adventure to the past!
 
-简体中文: 能​到​过去​冒险啦！
+简体中文: 能到过去冒险啦！
 
 
 ----
@@ -164,7 +164,7 @@ English: You can now adventure to the past!
 
 English: You can now adventure even further into the past!
 
-简体中文: 能​到​更​久远​的​过去​冒险啦！
+简体中文: 能到更久远的过去冒险啦！
 
 
 ----
@@ -172,7 +172,7 @@ English: You can now adventure even further into the past!
 
 English: You can now adventure to the future!
 
-简体中文: 能​去​未来​冒险啦！
+简体中文: 能去未来冒险啦！
 
 
 ----
@@ -180,7 +180,7 @@ English: You can now adventure to the future!
 
 English: You can now adventure even further into the future!
 
-简体中文: 能​去​更​遥远​的​未来​冒险啦！
+简体中文: 能去更遥远的未来冒险啦！
 
 
 ----
@@ -188,7 +188,7 @@ English: You can now adventure even further into the future!
 
 English: You can now adventure to The Rift!
 
-简体中文: 能​去​裂隙​冒险啦！
+简体中文: 能去裂隙冒险啦！
 
 
 ----
@@ -196,7 +196,7 @@ English: You can now adventure to The Rift!
 
 English: You can now adventure to The Throbbing Domain!
 
-简体中文: 能​去​搏动​之​地​冒险啦！
+简体中文: 能去搏动之地冒险啦！
 
 
 ----
@@ -204,7 +204,7 @@ English: You can now adventure to The Throbbing Domain!
 
 English: The Throbbing King requests your audience. You now have full access to his domain!
 
-简体中文: 搏动​的​王召见​你，​现在​可以​自由​进入​他​的​领地​啦！
+简体中文: 搏动的王召见你，现在可以自由进入他的领地啦！
 
 
 ----
@@ -212,7 +212,7 @@ English: The Throbbing King requests your audience. You now have full access to 
 
 English: The time machine can now travel to The Infinite!
 
-简体中文: 时间​机器​能​去​无限​世界​啦！
+简体中文: 时间机器能去无限世界啦！
 
 
 ----
@@ -220,7 +220,7 @@ English: The time machine can now travel to The Infinite!
 
 English: "Throbbing Gristle" found and added to Quest Items!
 
-简体中文: 找到​了​“​搏动​的​软骨​”​，​加进​任务​物品啦！
+简体中文: 找到了“搏动的软骨”，加进任务物品啦！
 
 
 ----
@@ -228,7 +228,7 @@ English: "Throbbing Gristle" found and added to Quest Items!
 
 English: "Putrid Leech" found and added to Quest Items!
 
-简体中文: 找到​了​“​烂臭水蛭​”​，​加进​任务​物品啦！
+简体中文: 找到了“烂臭水蛭”，加进任务物品啦！
 
 
 ----
@@ -236,7 +236,7 @@ English: "Putrid Leech" found and added to Quest Items!
 
 English: "Guillotina's Head" found and added to Quest Items!
 
-简体中文: 找到​了​“​断头​泰娜​的​头​”​，​加进​任务​物品啦！
+简体中文: 找到了“断头泰娜的头”，加进任务物品啦！
 
 
 ----
@@ -244,7 +244,7 @@ English: "Guillotina's Head" found and added to Quest Items!
 
 English: "Scalding Orb" found and added to Quest Items!
 
-简体中文: 找到​了​“​烫爪魔珠​”​，​加进​任务​物品啦！
+简体中文: 找到了“烫爪魔珠”，加进任务物品啦！
 
 
 ----
@@ -252,7 +252,7 @@ English: "Scalding Orb" found and added to Quest Items!
 
 English: "Black Shard" found and added to Quest Items!
 
-简体中文: 找到​了​“​黑色​碎片​”​，​加进​任务​物品啦！
+简体中文: 找到了“黑色碎片”，加进任务物品啦！
 
 
 ----
@@ -260,7 +260,7 @@ English: "Black Shard" found and added to Quest Items!
 
 English: Pyrophina thanks you for helping her defeat Zaratana!"Pyrophina's Collar" added to Quest Items!
 
-简体中文: 皮洛菲娜​感谢​你​帮​她​打败​了​扎拉坦​娜！“​皮洛菲娜​的​项圈​”​加进​任务​物品啦！
+简体中文: 皮洛菲娜感谢你帮她打败了扎拉坦娜！“皮洛菲娜的项圈”加进任务物品啦！
 
 
 ----
@@ -268,7 +268,7 @@ English: Pyrophina thanks you for helping her defeat Zaratana!"Pyrophina's Colla
 
 English: Zaratana thanks you for helping her defeat Pyrophina!"Zaratana's Collar" added to Quest Items!
 
-简体中文: 扎拉坦​娜​感谢​你​帮​她​打败​了​皮洛菲娜！“​扎拉坦娜​的​项圈​”​加进​任务​物品啦！
+简体中文: 扎拉坦娜感谢你帮她打败了皮洛菲娜！“扎拉坦娜的项圈”加进任务物品啦！
 
 
 ----
@@ -276,7 +276,7 @@ English: Zaratana thanks you for helping her defeat Pyrophina!"Zaratana's Collar
 
 English: "Cryogenic Time Chamber" added to Quest Items!
 
-简体中文: “​低温​时间​舱​”​加进​任务​物品啦！
+简体中文: “低温时间舱”加进任务物品啦！
 
 
 ----
@@ -284,7 +284,7 @@ English: "Cryogenic Time Chamber" added to Quest Items!
 
 English: "Receiver Antenna" found and added to Quest Items!
 
-简体中文: 找到​了​“​接​收​天线​”​，​加进​任务​物品啦！
+简体中文: 找到了“接收天线”，加进任务物品啦！
 
 
 ----
@@ -292,7 +292,7 @@ English: "Receiver Antenna" found and added to Quest Items!
 
 English: "Transmitter Antenna" found and added to Quest Items!
 
-简体中文: 找到​了​“​发射​天线​”​，​加进​任务​物品啦！
+简体中文: 找到了“发射天线”，加进任务物品啦！
 
 
 ----
@@ -300,7 +300,7 @@ English: "Transmitter Antenna" found and added to Quest Items!
 
 English: "Signal Amplifier" found and added to Quest Items!
 
-简体中文: 找到​了​“​信号​放​大器​”​，​加进​任务​物品啦！
+简体中文: 找到了“信号放大器”，加进任务物品啦！
 
 
 ----
@@ -308,7 +308,7 @@ English: "Signal Amplifier" found and added to Quest Items!
 
 English: "Jar of Radiation!" added to Quest Items!
 
-简体中文: “​一​罐​辐射​”​加进​任务​物品啦！
+简体中文: “一罐辐射”加进任务物品啦！
 
 
 ----
@@ -316,7 +316,7 @@ English: "Jar of Radiation!" added to Quest Items!
 
 English: "Nuke" added to Quest Items!
 
-简体中文: “​核弹​”​加进​任务​物品啦！
+简体中文: “核弹”加进任务物品啦！
 
 
 ----
@@ -324,7 +324,7 @@ English: "Nuke" added to Quest Items!
 
 English: Fighters can now learn "Pawbreaker"!
 
-简体中文: 战士​可以​学​“​断​爪拳​”​了！
+简体中文: 战士可以学“断爪拳”了！
 
 
 ----
@@ -332,7 +332,7 @@ English: Fighters can now learn "Pawbreaker"!
 
 English: Hunters can now learn "Ball of Spiders"!
 
-简体中文: 猎手​可以​学​“​一​团​蜘蛛​”​了！
+简体中文: 猎手可以学“一团蜘蛛”了！
 
 
 ----
@@ -340,7 +340,7 @@ English: Hunters can now learn "Ball of Spiders"!
 
 English: Mages can now learn "Hyper Beam"!
 
-简体中文: 法师​可以​学​“​破坏​光线​”​了！
+简体中文: 法师可以学“破坏光线”了！
 
 
 ----
@@ -348,7 +348,7 @@ English: Mages can now learn "Hyper Beam"!
 
 English: Clerics can now learn "Ethereal"
 
-简体中文: 牧师​可以​学​“​灵体​”​了！
+简体中文: 牧师可以学“灵体”了！
 
 
 ----
@@ -356,7 +356,7 @@ English: Clerics can now learn "Ethereal"
 
 English: Thieves can now learn "Nail Flurry"!
 
-简体中文: 盗贼​可以​学​“​钉如雨下​”​了！
+简体中文: 盗贼可以学“钉如雨下”了！
 
 
 ----
@@ -364,7 +364,7 @@ English: Thieves can now learn "Nail Flurry"!
 
 English: Tanks can now learn "Suplex"!
 
-简体中文: 坦克​可以​学​“​背摔​”​了！
+简体中文: 坦克可以学“背摔”了！
 
 
 ----
@@ -372,7 +372,7 @@ English: Tanks can now learn "Suplex"!
 
 English: Necromancers can now learn "Summon Shade"!
 
-简体中文: 死​灵法师​可以​学​“​召唤​影子​”​了！
+简体中文: 死灵法师可以学“召唤影子”了！
 
 
 ----
@@ -380,7 +380,7 @@ English: Necromancers can now learn "Summon Shade"!
 
 English: Psychics can now learn "Supernova"!
 
-简体中文: 灵​能士​可以​学​“​超​新​星​”​了！
+简体中文: 灵能士可以学“超新星”了！
 
 
 ----
@@ -388,7 +388,7 @@ English: Psychics can now learn "Supernova"!
 
 English: Tinkerers can now learn "Mech Suit"!
 
-简体中文: 工匠​可以​学​“​机甲​”​了！
+简体中文: 工匠可以学“机甲”了！
 
 
 ----
@@ -396,7 +396,7 @@ English: Tinkerers can now learn "Mech Suit"!
 
 English: Butchers can now learn "Slice and Dice"!
 
-简体中文: 屠户​可以​学​“​细细切丁​”​了！
+简体中文: 屠户可以学“细细切丁”了！
 
 
 ----
@@ -404,7 +404,7 @@ English: Butchers can now learn "Slice and Dice"!
 
 English: Druids can now learn "Summon Bear"!
 
-简体中文: 德鲁​伊​可以​学​“​召唤熊​”​了！
+简体中文: 德鲁伊可以学“召唤熊”了！
 
 
 ----
@@ -412,7 +412,7 @@ English: Druids can now learn "Summon Bear"!
 
 English: Monks can now learn "Hundred Hand Slap"!
 
-简体中文: 武僧​可以​学​“​百裂​张手​”​了！
+简体中文: 武僧可以学“百裂张手”了！
 
 
 ----
@@ -420,7 +420,7 @@ English: Monks can now learn "Hundred Hand Slap"!
 
 English: All cats can now learn "Metronome"!
 
-简体中文: 所有​猫​都​可以​学​“​节​拍器​”​了！
+简体中文: 所有猫都可以学“节拍器”了！
 
 
 ----
@@ -428,7 +428,7 @@ English: All cats can now learn "Metronome"!
 
 English: Jesters have some more tricks up their sleeves!
 
-简体中文: 小丑​又​学会​了​几​个​把​戏！
+简体中文: 小丑又学会了几个把戏！
 
 
 ----
@@ -436,7 +436,7 @@ English: Jesters have some more tricks up their sleeves!
 
 English: Fighters can now learn "Dual Wield"!
 
-简体中文: 战士​可以​学​“​双持​”​了！
+简体中文: 战士可以学“双持”了！
 
 
 ----
@@ -444,7 +444,7 @@ English: Fighters can now learn "Dual Wield"!
 
 English: Hunters can now learn "Thrill of the Hunt"!
 
-简体中文: 猎手​可以​学​“​狩猎​快​感​”​了！
+简体中文: 猎手可以学“狩猎快感”了！
 
 
 ----
@@ -452,7 +452,7 @@ English: Hunters can now learn "Thrill of the Hunt"!
 
 English: Mages can now learn "Three"!
 
-简体中文: 法师​可以​学​“​叁​”​了！
+简体中文: 法师可以学“叁”了！
 
 
 ----
@@ -460,7 +460,7 @@ English: Mages can now learn "Three"!
 
 English: Clerics can now learn "Evil Patron"!
 
-简体中文: 牧师​可以​学​“​邪恶​庇护​主​”​了！
+简体中文: 牧师可以学“邪恶庇护主”了！
 
 
 ----
@@ -468,7 +468,7 @@ English: Clerics can now learn "Evil Patron"!
 
 English: Thieves can now learn "First Strike"!
 
-简体中文: 盗贼​可以​学​“​先​爪​”​了！
+简体中文: 盗贼可以学“先爪”了！
 
 
 ----
@@ -476,7 +476,7 @@ English: Thieves can now learn "First Strike"!
 
 English: Tanks can now learn "Bouncer"!
 
-简体中文: 坦克​可以​学​“​夜店​保安​”​了！
+简体中文: 坦克可以学“夜店保安”了！
 
 
 ----
@@ -484,7 +484,7 @@ English: Tanks can now learn "Bouncer"!
 
 English: Necromancers can now learn "Servus Mortem"!
 
-简体中文: 死​灵法师​可以​学​“​死​神奴仆​”​了！
+简体中文: 死灵法师可以学“死神奴仆”了！
 
 
 ----
@@ -492,7 +492,7 @@ English: Necromancers can now learn "Servus Mortem"!
 
 English: Psychics can now learn "Gravity Well"!
 
-简体中文: 灵​能士​可以​学​“​引力​井​”​了！
+简体中文: 灵能士可以学“引力井”了！
 
 
 ----
@@ -500,7 +500,7 @@ English: Psychics can now learn "Gravity Well"!
 
 English: Tinkerers can now learn "Armor Specialist"!
 
-简体中文: 工匠​可以​学​“​防护​专家​”​了！
+简体中文: 工匠可以学“防护专家”了！
 
 
 ----
@@ -508,7 +508,7 @@ English: Tinkerers can now learn "Armor Specialist"!
 
 English: Butchers can now learn "Indigestion"!
 
-简体中文: 屠户​可以​学​“​消化​不​良​”​了！
+简体中文: 屠户可以学“消化不良”了！
 
 
 ----
@@ -516,7 +516,7 @@ English: Butchers can now learn "Indigestion"!
 
 English: Druids can now learn "Suicide Squad"!
 
-简体中文: 德鲁​伊​可以​学​“​自杀​小队​”​了！
+简体中文: 德鲁伊可以学“自杀小队”了！
 
 
 ----
@@ -524,7 +524,7 @@ English: Druids can now learn "Suicide Squad"!
 
 English: Monks can now learn "Unstoppable"!
 
-简体中文: 武僧​可以​学​“​势​不​可​当！​”​了！
+简体中文: 武僧可以学“势不可当！”了！
 
 
 ----
@@ -532,7 +532,7 @@ English: Monks can now learn "Unstoppable"!
 
 English: All cats can now learn "Skill Share"!
 
-简体中文: 所有​猫​都​能​学​“​技​能​共​享​”​了！
+简体中文: 所有猫都能学“技能共享”了！
 
 
 ----
@@ -540,7 +540,7 @@ English: All cats can now learn "Skill Share"!
 
 English: Jesters have some more tricks up their sleeves!
 
-简体中文: 小丑​又​学会​了​几​个​把​戏！
+简体中文: 小丑又学会了几个把戏！
 
 
 ----
@@ -548,7 +548,7 @@ English: Jesters have some more tricks up their sleeves!
 
 English: All cats can now learn "Path of the Fighter"!
 
-简体中文: 所有​猫​都​能​学​“​战士​之道​”​了！
+简体中文: 所有猫都能学“战士之道”了！
 
 
 ----
@@ -556,7 +556,7 @@ English: All cats can now learn "Path of the Fighter"!
 
 English: All cats can now learn "Path of the Hunter"!
 
-简体中文: 所有​猫​都​能​学​“​猎手​之道​”​了！
+简体中文: 所有猫都能学“猎手之道”了！
 
 
 ----
@@ -564,7 +564,7 @@ English: All cats can now learn "Path of the Hunter"!
 
 English: All cats can now learn "Path of the Mage"!
 
-简体中文: 所有​猫​都​能​学​“​法师​之道​”​了！
+简体中文: 所有猫都能学“法师之道”了！
 
 
 ----
@@ -572,7 +572,7 @@ English: All cats can now learn "Path of the Mage"!
 
 English: All cats can now learn "Path of the Cleric"!
 
-简体中文: 所有​猫​都​能​学​“​牧师​之道​”​了！
+简体中文: 所有猫都能学“牧师之道”了！
 
 
 ----
@@ -580,7 +580,7 @@ English: All cats can now learn "Path of the Cleric"!
 
 English: All cats can now learn "Path of the Thief"!
 
-简体中文: 所有​猫​都​能​学​“​盗贼​之道​”​了！
+简体中文: 所有猫都能学“盗贼之道”了！
 
 
 ----
@@ -588,7 +588,7 @@ English: All cats can now learn "Path of the Thief"!
 
 English: All cats can now learn "Path of the Tank"!
 
-简体中文: 所有​猫​都​能​学​“​坦克​之道​”​了！
+简体中文: 所有猫都能学“坦克之道”了！
 
 
 ----
@@ -596,7 +596,7 @@ English: All cats can now learn "Path of the Tank"!
 
 English: All cats can now learn "Path of the Necromancer"!
 
-简体中文: 所有​猫​都​能​学​“​死灵​之道​”​了！
+简体中文: 所有猫都能学“死灵之道”了！
 
 
 ----
@@ -604,7 +604,7 @@ English: All cats can now learn "Path of the Necromancer"!
 
 English: All cats can now learn "Path of the Psychic"!
 
-简体中文: 所有​猫​都​能​学​“​灵能​之道​”​了！
+简体中文: 所有猫都能学“灵能之道”了！
 
 
 ----
@@ -612,7 +612,7 @@ English: All cats can now learn "Path of the Psychic"!
 
 English: All cats can now learn "Path of the Tinkerer"!
 
-简体中文: 所有​猫​都​能​学​“​工匠​之道​”​了！
+简体中文: 所有猫都能学“工匠之道”了！
 
 
 ----
@@ -620,7 +620,7 @@ English: All cats can now learn "Path of the Tinkerer"!
 
 English: All cats can now learn "Path of the Butcher"!
 
-简体中文: 所有​猫​都​能​学​“​屠户​之道​”​了！
+简体中文: 所有猫都能学“屠户之道”了！
 
 
 ----
@@ -628,7 +628,7 @@ English: All cats can now learn "Path of the Butcher"!
 
 English: All cats can now learn "Path of the Druid"!
 
-简体中文: 所有​猫​都​能​学​“​德鲁伊​之道​”​了！
+简体中文: 所有猫都能学“德鲁伊之道”了！
 
 
 ----
@@ -636,7 +636,7 @@ English: All cats can now learn "Path of the Druid"!
 
 English: All cats can now learn "Path of the Monk"!
 
-简体中文: 所有​猫​都​能​学​“​武僧​之道​”​了！
+简体中文: 所有猫都能学“武僧之道”了！
 
 
 ----
@@ -644,7 +644,7 @@ English: All cats can now learn "Path of the Monk"!
 
 English: All cats can now learn "Path of the Void"!
 
-简体中文: 所有​猫​都​能​学​“​虚空​之道​”​了！
+简体中文: 所有猫都能学“虚空之道”了！
 
 
 ----
@@ -652,7 +652,7 @@ English: All cats can now learn "Path of the Void"!
 
 English: All cats can now learn "Path of the Jester"!
 
-简体中文: 所有​猫​都​能​学​“​小丑​之道​”​了！
+简体中文: 所有猫都能学“小丑之道”了！
 
 
 ----
@@ -660,7 +660,7 @@ English: All cats can now learn "Path of the Jester"!
 
 English: All cats can now learn "Fighter's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​战士​之​魂​”​了！
+简体中文: 所有猫都能学“战士之魂”了！
 
 
 ----
@@ -668,7 +668,7 @@ English: All cats can now learn "Fighter's Soul"!
 
 English: All cats can now learn "Hunter's Soul"!
 
-简体中文: 所有​猫​都​能​学​”​猎手​之​魂​“​了！
+简体中文: 所有猫都能学”猎手之魂“了！
 
 
 ----
@@ -676,7 +676,7 @@ English: All cats can now learn "Hunter's Soul"!
 
 English: All cats can now learn "Mage's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​法师​之​魂​”​了！
+简体中文: 所有猫都能学“法师之魂”了！
 
 
 ----
@@ -684,7 +684,7 @@ English: All cats can now learn "Mage's Soul"!
 
 English: All cats can now learn "Cleric's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​牧师​之​魂​”​了！
+简体中文: 所有猫都能学“牧师之魂”了！
 
 
 ----
@@ -692,7 +692,7 @@ English: All cats can now learn "Cleric's Soul"!
 
 English: All cats can now learn "Thief's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​盗贼​之​魂​”​了！
+简体中文: 所有猫都能学“盗贼之魂”了！
 
 
 ----
@@ -700,7 +700,7 @@ English: All cats can now learn "Thief's Soul"!
 
 English: All cats can now learn "Tank's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​坦克​之​魂​”​了！
+简体中文: 所有猫都能学“坦克之魂”了！
 
 
 ----
@@ -708,7 +708,7 @@ English: All cats can now learn "Tank's Soul"!
 
 English: All cats can now learn "Necromancer's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​死​灵​法师​之​魂​”​了！
+简体中文: 所有猫都能学“死灵法师之魂”了！
 
 
 ----
@@ -716,7 +716,7 @@ English: All cats can now learn "Necromancer's Soul"!
 
 English: All cats can now learn "Psychic's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​灵​能士​之​魂​”​了！
+简体中文: 所有猫都能学“灵能士之魂”了！
 
 
 ----
@@ -724,7 +724,7 @@ English: All cats can now learn "Psychic's Soul"!
 
 English: All cats can now learn "Tinkerer's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​工匠​之​魂​”​了！
+简体中文: 所有猫都能学“工匠之魂”了！
 
 
 ----
@@ -732,7 +732,7 @@ English: All cats can now learn "Tinkerer's Soul"!
 
 English: All cats can now learn "Butcher's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​屠户​之​魂​”​了！
+简体中文: 所有猫都能学“屠户之魂”了！
 
 
 ----
@@ -740,7 +740,7 @@ English: All cats can now learn "Butcher's Soul"!
 
 English: All cats can now learn "Druid's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​德鲁伊之​魂​”​了！
+简体中文: 所有猫都能学“德鲁伊之魂”了！
 
 
 ----
@@ -748,7 +748,7 @@ English: All cats can now learn "Druid's Soul"!
 
 English: All cats can now learn "Monk's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​武僧​之​魂​”​了！
+简体中文: 所有猫都能学“武僧之魂”了！
 
 
 ----
@@ -756,7 +756,7 @@ English: All cats can now learn "Monk's Soul"!
 
 English: All cats can now learn "Void Soul"!
 
-简体中文: 所有​猫​都​能​学​“​虚空​之​魂​”​了！
+简体中文: 所有猫都能学“虚空之魂”了！
 
 
 ----
@@ -764,7 +764,7 @@ English: All cats can now learn "Void Soul"!
 
 English: All cats can now learn "Jester's Soul"!
 
-简体中文: 所有​猫​都​能​学​“​小丑​之​魂​”​了！
+简体中文: 所有猫都能学“小丑之魂”了！
 
 
 ----
@@ -772,7 +772,7 @@ English: All cats can now learn "Jester's Soul"!
 
 English: "Eatin' Rats" is now in the radio playlist!
 
-简体中文: 《​Eatin' Rats​》​（《吃​老鼠》）​加进​电台​歌单啦！
+简体中文: 《Eatin' Rats》（《吃老鼠》）加进电台歌单啦！
 
 
 ----
@@ -780,7 +780,7 @@ English: "Eatin' Rats" is now in the radio playlist!
 
 English: "Flush" is now in the radio playlist!
 
-简体中文: 《​Flush​》​（《冲水》）​加进​电台​歌单啦！
+简体中文: 《Flush》（《冲水》）加进电台歌单啦！
 
 
 ----
@@ -788,7 +788,7 @@ English: "Flush" is now in the radio playlist!
 
 English: "Chumbucket Kitty" is now in the radio playlist!
 
-简体中文: 《​Chumbucket Kitty​》​（《鱼杂​桶​小猫》）​加进​电台​歌单啦！
+简体中文: 《Chumbucket Kitty》（《鱼杂桶小猫》）加进电台歌单啦！
 
 
 ----
@@ -796,7 +796,7 @@ English: "Chumbucket Kitty" is now in the radio playlist!
 
 English: "Crystalline Dreams" is now in the radio playlist!
 
-简体中文: 《​Crystalline Dreams​》​（《晶莹​的​梦》）​加进​电台​歌单啦！
+简体中文: 《Crystalline Dreams》（《晶莹的梦》）加进电台歌单啦！
 
 
 ----
@@ -804,7 +804,7 @@ English: "Crystalline Dreams" is now in the radio playlist!
 
 English: "Them Kitty Bones" is now in the radio playlist!
 
-简体中文: 《​Them Kitty Bones​》​（《那些​猫咪​骨头》）​加进​电台​歌单啦！
+简体中文: 《Them Kitty Bones》（《那些猫咪骨头》）加进电台歌单啦！
 
 
 ----
@@ -812,7 +812,7 @@ English: "Them Kitty Bones" is now in the radio playlist!
 
 English: "Sweet Delicious" is now in the radio playlist!
 
-简体中文: 《​Sweet Delicious​》​（《甘甜​可口》）​加进​电台​歌单啦！
+简体中文: 《Sweet Delicious》（《甘甜可口》）加进电台歌单啦！
 
 
 ----
@@ -820,7 +820,7 @@ English: "Sweet Delicious" is now in the radio playlist!
 
 English: "Throbbing King" is now in the radio playlist!
 
-简体中文: 《​Throbbing King​》​（《搏动​的​王》）​加进​电台​歌单啦！
+简体中文: 《Throbbing King》（《搏动的王》）加进电台歌单啦！
 
 
 ----
@@ -828,7 +828,7 @@ English: "Throbbing King" is now in the radio playlist!
 
 English: "Guillotina" is now in the radio playlist!
 
-简体中文: 《​Guillotina​》​（《断头​泰娜》）​加进​电台​歌单啦！
+简体中文: 《Guillotina》（《断头泰娜》）加进电台歌单啦！
 
 
 ----
@@ -836,7 +836,7 @@ English: "Guillotina" is now in the radio playlist!
 
 English: "Lonesome Road" is now in the radio playlist!
 
-简体中文: 《​Lonesome Road​》​（《孤独​的​路》）​加进​电台​歌单啦！
+简体中文: 《Lonesome Road》（《孤独的路》）加进电台歌单啦！
 
 
 ----
@@ -844,7 +844,7 @@ English: "Lonesome Road" is now in the radio playlist!
 
 English: "Feline Invader" is now in the radio playlist!
 
-简体中文: 《​Feline Invader​》​（《猫科入​侵者》）​加进​电台​歌单啦！
+简体中文: 《Feline Invader》（《猫科入侵者》）加进电台歌单啦！
 
 
 ----
@@ -852,7 +852,7 @@ English: "Feline Invader" is now in the radio playlist!
 
 English: "Alone in the Dark" is now in the radio playlist!
 
-简体中文: 《​Alone in the Dark​》​（《独自​在​黑暗​中》）​加进​电台​歌单啦！
+简体中文: 《Alone in the Dark》（《独自在黑暗中》）加进电台歌单啦！
 
 
 ----
@@ -860,7 +860,7 @@ English: "Alone in the Dark" is now in the radio playlist!
 
 English: "So High" is now in the radio playlist!
 
-简体中文: 《​So High​》​（《嗨​上​天》）​加进​电台​歌单啦！
+简体中文: 《So High》（《嗨上天》）加进电台歌单啦！
 
 
 ----
@@ -868,7 +868,7 @@ English: "So High" is now in the radio playlist!
 
 English: "Down with the Devil" is now in the radio playlist!
 
-简体中文: 《​Down with the Devil​》​（《地狱​苦工》）​加进​电台​歌单啦！
+简体中文: 《Down with the Devil》（《地狱苦工》）加进电台歌单啦！
 
 
 ----
@@ -876,7 +876,7 @@ English: "Down with the Devil" is now in the radio playlist!
 
 English: "Chaos" is now in the radio playlist!
 
-简体中文: 《​Chaos​》​（《混沌》）​加进​电台​歌单啦！
+简体中文: 《Chaos》（《混沌》）加进电台歌单啦！
 
 
 ----
@@ -884,7 +884,7 @@ English: "Chaos" is now in the radio playlist!
 
 English: "Scrambled" is now in the radio playlist!
 
-简体中文: 《​Scrambled​》​（《乱七​八糟》）​加进​电台​歌单啦！
+简体中文: 《Scrambled》（《乱七八糟》）加进电台歌单啦！
 
 
 ----
@@ -892,7 +892,7 @@ English: "Scrambled" is now in the radio playlist!
 
 English: "Brush Your Teeth" is now in the radio playlist!
 
-简体中文: 《歯を​磨​いて》​（《快去​刷牙》）​加进​电台​歌单啦！
+简体中文: 《歯を磨いて》（《快去刷牙》）加进电台歌单啦！
 
 
 ----
@@ -900,7 +900,7 @@ English: "Brush Your Teeth" is now in the radio playlist!
 
 English: "Endless Misery" is now in the radio playlist!
 
-简体中文: 《​Endless Misery​》​（《无止境​的​苦难》）​加进​电台​歌单啦！
+简体中文: 《Endless Misery》（《无止境的苦难》）加进电台歌单啦！
 
 
 ----
@@ -908,7 +908,7 @@ English: "Endless Misery" is now in the radio playlist!
 
 English: "Humanicide" is now in the radio playlist!
 
-简体中文: 《​Humanicide​》​（《人类​大屠杀》）​加进​电台​歌单啦！
+简体中文: 《Humanicide》（《人类大屠杀》）加进电台歌单啦！
 
 
 ----
@@ -916,7 +916,7 @@ English: "Humanicide" is now in the radio playlist!
 
 English: "Mom I Really Hate You" is now in the radio playlist!
 
-简体中文: 《​Mom I Really Hate You​》​（《妈，​我​真的​恨​你》）​加进​电台​歌单啦！
+简体中文: 《Mom I Really Hate You》（《妈，我真的恨你》）加进电台歌单啦！
 
 
 ----
@@ -924,7 +924,7 @@ English: "Mom I Really Hate You" is now in the radio playlist!
 
 English: "We're Dead" is now in the radio playlist!
 
-简体中文: 《​We're Dead​》​（《我们​死啦》）​加进​电台​歌单啦！
+简体中文: 《We're Dead》（《我们死啦》）加进电台歌单啦！
 
 
 ----
@@ -932,7 +932,7 @@ English: "We're Dead" is now in the radio playlist!
 
 English: "Tuff" is now in the radio playlist!
 
-简体中文: 《​Tuff​》​（《硬派》）​加进​电台​歌单啦！
+简体中文: 《Tuff》（《硬派》）加进电台歌单啦！
 
 
 ----
@@ -940,7 +940,7 @@ English: "Tuff" is now in the radio playlist!
 
 English: "Angel Wings" is now in the radio playlist!
 
-简体中文: 《​Angel Wings​》​（《天使​的​翅膀》）​加进​电台​歌单啦！
+简体中文: 《Angel Wings》（《天使的翅膀》）加进电台歌单啦！
 
 
 ----
@@ -948,7 +948,7 @@ English: "Angel Wings" is now in the radio playlist!
 
 English: "Dig Your Own Grave" is now in the radio playlist!
 
-简体中文: 《​Dig Your Own Grave​》​（《自掘​坟墓》）​加进​电台​歌单啦！
+简体中文: 《Dig Your Own Grave》（《自掘坟墓》）加进电台歌单啦！
 
 
 ----
@@ -956,7 +956,7 @@ English: "Dig Your Own Grave" is now in the radio playlist!
 
 English: "Taser Paws" is now in the radio playlist!
 
-简体中文: 《​Taser Paws​》​（《电爪》）​加进​电台​歌单啦！
+简体中文: 《Taser Paws》（《电爪》）加进电台歌单啦！
 
 
 ----
@@ -964,7 +964,7 @@ English: "Taser Paws" is now in the radio playlist!
 
 English: "Crack of Doom" is now in the radio playlist!
 
-简体中文: 《​Crack of Doom​》​（《末日​巨响》）​加进​电台​歌单啦！
+简体中文: 《Crack of Doom》（《末日巨响》）加进电台歌单啦！
 
 
 ----
@@ -972,7 +972,7 @@ English: "Crack of Doom" is now in the radio playlist!
 
 English: "Crazy Days" is now in the radio playlist!
 
-简体中文: 《​Crazy Days​》​（《疯天​疯地》）​加进​电台​歌单啦！
+简体中文: 《Crazy Days》（《疯天疯地》）加进电台歌单啦！
 
 
 ----
@@ -980,7 +980,7 @@ English: "Crazy Days" is now in the radio playlist!
 
 English: "Bolt of Lightning" is now in the radio playlist!
 
-简体中文: 《​Bolt of Lightning​》​（《天雷》）​加进​电台​歌单啦！
+简体中文: 《Bolt of Lightning》（《天雷》）加进电台歌单啦！
 
 
 ----
@@ -988,7 +988,7 @@ English: "Bolt of Lightning" is now in the radio playlist!
 
 English: "{item}" has been unlocked!
 
-简体中文: “{item}”​解锁​啦！
+简体中文: “{item}”解锁啦！
 
 
 ----
@@ -996,7 +996,7 @@ English: "{item}" has been unlocked!
 
 English: Guillotina is coming for you!
 
-简体中文: 断头​泰娜​来​找​你​了！
+简体中文: 断头泰娜来找你了！
 
 
 ----
@@ -1004,7 +1004,7 @@ English: Guillotina is coming for you!
 
 English: Guillotina is coming for you!
 
-简体中文: 断头​泰娜​来​找​你​了！
+简体中文: 断头泰娜来找你了！
 
 
 ----
@@ -1012,7 +1012,7 @@ English: Guillotina is coming for you!
 
 English: Guillotina is returning!
 
-简体中文: 断头​泰娜​回来​了！
+简体中文: 断头泰娜回来了！
 
 
 ----
@@ -1020,7 +1020,7 @@ English: Guillotina is returning!
 
 English: Guillotina is returning!
 
-简体中文: 断头​泰娜​回来​了！
+简体中文: 断头泰娜回来了！
 
 
 ----
@@ -1028,7 +1028,7 @@ English: Guillotina is returning!
 
 English: Guillotina is out for revenge!
 
-简体中文: 断头​泰娜​来​报仇​了！
+简体中文: 断头泰娜来报仇了！
 
 
 ----
@@ -1036,7 +1036,7 @@ English: Guillotina is out for revenge!
 
 English: Guillotina is out for revenge!
 
-简体中文: 断头​泰娜​来​报仇​了！
+简体中文: 断头泰娜来报仇了！
 
 
 ----
@@ -1044,7 +1044,7 @@ English: Guillotina is out for revenge!
 
 English: Pyrophina is on the way!
 
-简体中文: 皮洛菲娜​要​来​了！
+简体中文: 皮洛菲娜要来了！
 
 
 ----
@@ -1052,7 +1052,7 @@ English: Pyrophina is on the way!
 
 English: Pyrophina is on the way!
 
-简体中文: 皮洛菲娜​要​来​了！
+简体中文: 皮洛菲娜要来了！
 
 
 ----
@@ -1060,7 +1060,7 @@ English: Pyrophina is on the way!
 
 English: Zaratana is on the way!
 
-简体中文: 扎拉坦​娜​过来​了！
+简体中文: 扎拉坦娜过来了！
 
 
 ----
@@ -1068,7 +1068,7 @@ English: Zaratana is on the way!
 
 English: Zaratana is on the way!
 
-简体中文: 扎拉坦​娜​过来​了！
+简体中文: 扎拉坦娜过来了！
 
 
 ----
@@ -1076,7 +1076,7 @@ English: Zaratana is on the way!
 
 English: The kaijus are bringing the fight to you!
 
-简体中文: 两​个​怪兽​打到​你​家​门口​了！
+简体中文: 两个怪兽打到你家门口了！
 
 
 ----
@@ -1084,7 +1084,7 @@ English: The kaijus are bringing the fight to you!
 
 English: The kaijus are bringing the fight to you!
 
-简体中文: 两​个​怪兽​打到​你​家​门口​了！
+简体中文: 两个怪兽打到你家门口了！
 
 
 ----
@@ -1092,7 +1092,7 @@ English: The kaijus are bringing the fight to you!
 
 English: The C-800 seeks you!
 
-简体中文: C-800​在​找​你​！
+简体中文: C-800在找你！
 
 
 ----
@@ -1100,7 +1100,7 @@ English: The C-800 seeks you!
 
 English: The C-800 seeks you!
 
-简体中文: C-800​在​找​你​！
+简体中文: C-800在找你！
 
 
 ----
@@ -1108,7 +1108,7 @@ English: The C-800 seeks you!
 
 English: The C-1000 is on the prowl!
 
-简体中文: C-1000​在​行动！
+简体中文: C-1000在行动！
 
 
 ----
@@ -1116,7 +1116,7 @@ English: The C-1000 is on the prowl!
 
 English: The C-1000 is on the prowl!
 
-简体中文: C-1000​在​行动！
+简体中文: C-1000在行动！
 
 
 ----
@@ -1124,7 +1124,7 @@ English: The C-1000 is on the prowl!
 
 English: Hitler is back!
 
-简体中文: 希特勒​又​来​了！
+简体中文: 希特勒又来了！
 
 
 ----
@@ -1132,4 +1132,4 @@ English: Hitler is back!
 
 English: Hitler is back!
 
-简体中文: 希特勒​又​来​了！
+简体中文: 希特勒又来了！

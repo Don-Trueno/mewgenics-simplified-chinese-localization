@@ -4,14 +4,14 @@
 
 English: {SpawnedBy}'s Crow
 
-简体中文: {SpawnedBy}​的​乌鸦
+简体中文: {SpawnedBy}的乌鸦
 
 
 `ENTITY_CROW_DESC`
 
 English: Inherits its owner's stats.Basic attack modifiers on its owner also get applied to the Crow.Flying.
 
-简体中文: 继​承主人​的​属性。主人​普通​攻击​的​修正​也​会​在​乌鸦身​上​生效。飞行。
+简体中文: 继承主人的属性。主人普通攻击的修正也会在乌鸦身上生效。飞行。
 
 
 ----
@@ -75,14 +75,14 @@ English: Bear
 
 English: Caterpillar
 
-简体中文: 毛毛​虫
+简体中文: 毛毛虫
 
 
 `ENTITY_CATERPILLAR_DESC`
 
 English: Gains All Stats Up each turn.Evolves into a Moth when it reaches All Stats Up 5.
 
-简体中文: 每​个​回合​所​有​属性​提升​1次。所有​属性​提升​5​次​时，​进化​成​飞蛾。
+简体中文: 每个回合所有属性提升1次。所有属性提升5次时，进化成飞蛾。
 
 
 ----
@@ -105,7 +105,7 @@ English: Egg
 
 English: What could it hatch into?
 
-简体中文: 会​孵​出来​什么​呢？
+简体中文: 会孵出来什么呢？
 
 
 ----
@@ -113,18 +113,18 @@ English: What could it hatch into?
 
 English: Glowing Mushroom
 
-简体中文: 发光​蘑菇
+简体中文: 发光蘑菇
 
 
 `ENTITY_GLOWMUSHROOM_DESC`
 
 English: Grants Mana to nearby units on its turn.
 
-简体中文: 在​它​的​回合，​会令​附近​的​单位​魔能​增加。
+简体中文: 在它的回合，会令附近的单位魔能增加。
 
 
 `ENTITY_GLOWMUSHROOM2_DESC`
 
 English: Grants Mana and health to nearby units on its turn.
 
-简体中文: 在​它​的​回合，​会令​附近​的​单位​魔能​和​生命​增加。
+简体中文: 在它的回合，会令附近的单位魔能和生命增加。

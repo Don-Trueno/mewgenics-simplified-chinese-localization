@@ -28,7 +28,7 @@ English: Loot
 
 English: Examine
 
-简体中文: 查​看
+简体中文: 查看
 
 
 ----
@@ -36,7 +36,7 @@ English: Examine
 
 English: Lick
 
-简体中文: 舔​一​舔
+简体中文: 舔一舔
 
 
 ----
@@ -52,7 +52,7 @@ English: Leave
 
 English: Bash
 
-简体中文: 用力​砸
+简体中文: 用力砸
 
 
 ----
@@ -84,7 +84,7 @@ English: Attack
 
 English: Sneak by
 
-简体中文: 悄悄溜​走
+简体中文: 悄悄溜走
 
 
 ----
@@ -148,7 +148,7 @@ English: Run!
 
 English: Run away
 
-简体中文: 逃​跑
+简体中文: 逃跑
 
 
 ----
@@ -164,7 +164,7 @@ English: Talk to
 
 English: No thanks
 
-简体中文: 还​是​算​了
+简体中文: 还是算了
 
 
 ----
@@ -196,7 +196,7 @@ English: Buy
 
 English: Some Old Book
 
-简体中文: 旧​书
+简体中文: 旧书
 
 
 ----
@@ -204,7 +204,7 @@ English: Some Old Book
 
 English: Makeup
 
-简体中文: 化​妆
+简体中文: 化妆
 
 
 ----
@@ -212,7 +212,7 @@ English: Makeup
 
 English: Pirouette
 
-简体中文: 单腿​转圈
+简体中文: 单腿转圈
 
 
 ----
@@ -220,7 +220,7 @@ English: Pirouette
 
 English: Tappy toes
 
-简体中文: 踢​踏碎步
+简体中文: 踢踏碎步
 
 
 ----
@@ -228,7 +228,7 @@ English: Tappy toes
 
 English: Feebis
 
-简体中文: 菲​比斯
+简体中文: 菲比斯
 
 
 ----
@@ -268,7 +268,7 @@ English: Pull lever
 
 English: Push button
 
-简体中文: 按​按​钮
+简体中文: 按按钮
 
 
 ----
@@ -292,7 +292,7 @@ English: Red
 
 English: Intimidation
 
-简体中文: 给​下马威
+简体中文: 给下马威
 
 
 ----
@@ -300,7 +300,7 @@ English: Intimidation
 
 English: Surprise
 
-简体中文: 出其​不​意
+简体中文: 出其不意
 
 
 ----
@@ -308,7 +308,7 @@ English: Surprise
 
 English: Protection
 
-简体中文: 扛​得​住​一点
+简体中文: 扛得住一点
 
 
 ----
@@ -316,7 +316,7 @@ English: Protection
 
 English: Damage
 
-简体中文: 打得​疼​一点
+简体中文: 打得疼一点
 
 
 ----
@@ -332,7 +332,7 @@ English: Smash
 
 English: Open
 
-简体中文: 打​开
+简体中文: 打开
 
 
 ----
@@ -340,7 +340,7 @@ English: Open
 
 English: Pick
 
-简体中文: 撬​开
+简体中文: 撬开
 
 
 ----
@@ -348,7 +348,7 @@ English: Pick
 
 English: Drink
 
-简体中文: 喝​一口
+简体中文: 喝一口
 
 
 ----
@@ -380,7 +380,7 @@ English: Ignore
 
 English: Go around
 
-简体中文: 绕​过去
+简体中文: 绕过去
 
 
 ----
@@ -388,7 +388,7 @@ English: Go around
 
 English: Turn on TV
 
-简体中文: 打开​电视
+简体中文: 打开电视
 
 
 ----
@@ -396,7 +396,7 @@ English: Turn on TV
 
 English: Kiss
 
-简体中文: 亲​一口
+简体中文: 亲一口
 
 
 ----
@@ -412,7 +412,7 @@ English: Scabs
 
 English: Cuts
 
-简体中文: 新​伤口
+简体中文: 新伤口
 
 
 ----
@@ -420,7 +420,7 @@ English: Cuts
 
 English: Catch
 
-简体中文: 抓​过​来
+简体中文: 抓过来
 
 
 ----
@@ -428,7 +428,7 @@ English: Catch
 
 English: Pull out the knife
 
-简体中文: 把​刀拔​出来
+简体中文: 把刀拔出来
 
 
 ----
@@ -436,7 +436,7 @@ English: Pull out the knife
 
 English: Walk away
 
-简体中文: 一​走​了​之
+简体中文: 一走了之
 
 
 ----
@@ -444,7 +444,7 @@ English: Walk away
 
 English: Jump over
 
-简体中文: 跳​过去
+简体中文: 跳过去
 
 
 ----
@@ -452,7 +452,7 @@ English: Jump over
 
 English: Swim across
 
-简体中文: 游​过去
+简体中文: 游过去
 
 
 ----
@@ -460,7 +460,7 @@ English: Swim across
 
 English: Disarm
 
-简体中文: 拆掉​它
+简体中文: 拆掉它
 
 
 ----
@@ -476,7 +476,7 @@ English: Rest
 
 English: Listen
 
-简体中文: 听​一​听
+简体中文: 听一听
 
 
 ----
@@ -484,7 +484,7 @@ English: Listen
 
 English: Inspect
 
-简体中文: 查​看
+简体中文: 查看
 
 
 ----
@@ -492,7 +492,7 @@ English: Inspect
 
 English: Read
 
-简体中文: 看​看字
+简体中文: 看看字
 
 
 ----
@@ -500,7 +500,7 @@ English: Read
 
 English: Communicate
 
-简体中文: 交流​一下
+简体中文: 交流一下
 
 
 ----
@@ -516,7 +516,7 @@ English: Pilfer
 
 English: Remove
 
-简体中文: 拽​出来
+简体中文: 拽出来
 
 
 ----
@@ -524,7 +524,7 @@ English: Remove
 
 English: Keep going
 
-简体中文: 继续​前​进
+简体中文: 继续前进
 
 
 ----
@@ -532,7 +532,7 @@ English: Keep going
 
 English: Find another way
 
-简体中文: 另​找​出路
+简体中文: 另找出路
 
 
 ----
@@ -556,7 +556,7 @@ English: Patch up
 
 English: Put it out of its misery
 
-简体中文: 帮​它​解脱
+简体中文: 帮它解脱
 
 
 ----
@@ -564,7 +564,7 @@ English: Put it out of its misery
 
 English: Crack open
 
-简体中文: 把​它​弄​开
+简体中文: 把它弄开
 
 
 ----
@@ -596,7 +596,7 @@ English: Enter
 
 English: Cross
 
-简体中文: 去​另​一​头
+简体中文: 去另一头
 
 
 ----
@@ -620,4 +620,4 @@ English: Hack
 
 English: Follow
 
-简体中文: 跟​上​去
+简体中文: 跟上去

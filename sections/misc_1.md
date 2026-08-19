@@ -28,7 +28,7 @@ English: The Alley
 
 English: The Sewers
 
-简体中文: 下​水道
+简体中文: 下水道
 
 
 ----
@@ -36,7 +36,7 @@ English: The Sewers
 
 English: The Junkyard
 
-简体中文: 汽车​坟场
+简体中文: 汽车坟场
 
 
 ----
@@ -60,7 +60,7 @@ English: The Boneyard
 
 English: The Throbbing Domain
 
-简体中文: 搏动​之​地
+简体中文: 搏动之地
 
 
 ----
@@ -84,7 +84,7 @@ English: The Crater
 
 English: The Bunker
 
-简体中文: 地​堡
+简体中文: 地堡
 
 
 ----
@@ -92,7 +92,7 @@ English: The Bunker
 
 English: The Moon
 
-简体中文: 月​球
+简体中文: 月球
 
 
 ----
@@ -100,7 +100,7 @@ English: The Moon
 
 English: The Core
 
-简体中文: 地​核
+简体中文: 地核
 
 
 ----
@@ -124,7 +124,7 @@ English: The Lab
 
 English: The Ice Age
 
-简体中文: 冰河​时代
+简体中文: 冰河时代
 
 
 ----
@@ -148,7 +148,7 @@ English: Das Füture
 
 English: The End
 
-简体中文: 终​结
+简体中文: 终结
 
 
 ----
@@ -156,7 +156,7 @@ English: The End
 
 English: The Infinite
 
-简体中文: 无限​世界
+简体中文: 无限世界
 
 
 ----
@@ -164,7 +164,7 @@ English: The Infinite
 
 English: Somewhere
 
-简体中文: 某​个​地方
+简体中文: 某个地方
 
 
 ----
@@ -172,7 +172,7 @@ English: Somewhere
 
 English: No Data
 
-简体中文: 没有​数​据
+简体中文: 没有数据
 
 
 ----
@@ -180,21 +180,21 @@ English: No Data
 
 English: Fighting Guillotina
 
-简体中文: 正在​打断头​泰娜
+简体中文: 正在打断头泰娜
 
 
 `SAVE_FILE_FIGHT_HOUSEBOSS_GUILLOTINA_2`
 
 English: Fighting Guillotina
 
-简体中文: 正在​打断头​泰娜
+简体中文: 正在打断头泰娜
 
 
 `SAVE_FILE_FIGHT_HOUSEBOSS_GUILLOTINA_3`
 
 English: Fighting Guillotina
 
-简体中文: 正在​打断头​泰娜
+简体中文: 正在打断头泰娜
 
 
 ----
@@ -202,7 +202,7 @@ English: Fighting Guillotina
 
 English: Fighting Pyrophina
 
-简体中文: 正在​打皮​洛菲娜
+简体中文: 正在打皮洛菲娜
 
 
 ----
@@ -210,7 +210,7 @@ English: Fighting Pyrophina
 
 English: Fighting Zaratana
 
-简体中文: 正在​打扎拉坦​娜
+简体中文: 正在打扎拉坦娜
 
 
 ----
@@ -218,7 +218,7 @@ English: Fighting Zaratana
 
 English: Watching some kaijus duke it out
 
-简体中文: 正​在​旁观怪​兽​对​打
+简体中文: 正在旁观怪兽对打
 
 
 ----
@@ -226,21 +226,21 @@ English: Watching some kaijus duke it out
 
 English: Fighting the C-800
 
-简体中文: 正在​打​C-800
+简体中文: 正在打C-800
 
 
 `SAVE_FILE_FIGHT_HOUSEBOSS_TERMINATOR_2`
 
 English: Fighting the C-1000
 
-简体中文: 正在​打​C-1000
+简体中文: 正在打C-1000
 
 
 `SAVE_FILE_FIGHT_HOUSEBOSS_TERMINATOR_3`
 
 English: Fighting Hitler's Robot Army
 
-简体中文: 正在​打希​特勒​的​机器​军团
+简体中文: 正在打希特勒的机器军团
 
 
 ----
@@ -256,7 +256,7 @@ English: THE ALLEY
 
 English: SEWERS
 
-简体中文: 下​水道
+简体中文: 下水道
 
 
 ----
@@ -264,7 +264,7 @@ English: SEWERS
 
 English: JUNKYARD
 
-简体中文: 汽车​坟场
+简体中文: 汽车坟场
 
 
 ----
@@ -288,7 +288,7 @@ English: BONEYARD
 
 English: THROBBING DOMAIN
 
-简体中文: 搏动​之​地
+简体中文: 搏动之地
 
 
 ----
@@ -312,7 +312,7 @@ English: THE CRATER
 
 English: BUNKER
 
-简体中文: 地​堡
+简体中文: 地堡
 
 
 ----
@@ -320,7 +320,7 @@ English: BUNKER
 
 English: THE MOON
 
-简体中文: 月​球
+简体中文: 月球
 
 
 ----
@@ -328,7 +328,7 @@ English: THE MOON
 
 English: THE CORE
 
-简体中文: 地​核
+简体中文: 地核
 
 
 ----
@@ -352,7 +352,7 @@ English: THE LAB
 
 English: ICE AGE
 
-简体中文: 冰河​时代
+简体中文: 冰河时代
 
 
 ----
@@ -376,7 +376,7 @@ English: THE FUTURE
 
 English: THE END
 
-简体中文: 终​结
+简体中文: 终结
 
 
 ----

@@ -76,7 +76,7 @@ English: Alpha
 
 English: Punchy
 
-简体中文: 劲​爆
+简体中文: 劲爆
 
 
 ----
@@ -92,7 +92,7 @@ English: Bruised
 
 English: Fightin'
 
-简体中文: 好​斗
+简体中文: 好斗
 
 
 ----
@@ -116,7 +116,7 @@ English: Cocky
 
 English: Dim
 
-简体中文: 缺​根筋​的
+简体中文: 缺根筋的
 
 
 ----
@@ -132,7 +132,7 @@ English: Brooding
 
 English: Patient
 
-简体中文: 沉稳​的
+简体中文: 沉稳的
 
 
 ----
@@ -148,7 +148,7 @@ English: Accurate
 
 English: Focused
 
-简体中文: 专注​的
+简体中文: 专注的
 
 
 ----
@@ -172,7 +172,7 @@ English: Mangy
 
 English: Infested
 
-简体中文: 生​虫
+简体中文: 生虫
 
 
 ----
@@ -188,7 +188,7 @@ English: Ranged
 
 English: Trapping
 
-简体中文: 下​套
+简体中文: 下套
 
 
 ----
@@ -204,7 +204,7 @@ English: Keen
 
 English: Wilding
 
-简体中文: 野​外派
+简体中文: 野外派
 
 
 ----
@@ -220,7 +220,7 @@ English: Untamed
 
 English: Outdoor
 
-简体中文: 户​外派
+简体中文: 户外派
 
 
 ----
@@ -236,7 +236,7 @@ English: Caring
 
 English: Loving
 
-简体中文: 博爱​的
+简体中文: 博爱的
 
 
 ----
@@ -260,7 +260,7 @@ English: Holy
 
 English: Pious
 
-简体中文: 虔诚​的
+简体中文: 虔诚的
 
 
 ----
@@ -276,7 +276,7 @@ English: Devout
 
 English: Godly
 
-简体中文: 敬神​的
+简体中文: 敬神的
 
 
 ----
@@ -292,7 +292,7 @@ English: Righteous
 
 English: Divine
 
-简体中文: 天​赐
+简体中文: 天赐
 
 
 ----
@@ -308,7 +308,7 @@ English: Faithful
 
 English: Anointed
 
-简体中文: 受​膏
+简体中文: 受膏
 
 
 ----
@@ -324,7 +324,7 @@ English: Magical
 
 English: Elemental
 
-简体中文: 元​素
+简体中文: 元素
 
 
 ----
@@ -340,7 +340,7 @@ English: Attuned
 
 English: Spell Slingin'
 
-简体中文: 甩​法术
+简体中文: 甩法术
 
 
 ----
@@ -348,7 +348,7 @@ English: Spell Slingin'
 
 English: Big Brained
 
-简体中文: 学​霸
+简体中文: 学霸
 
 
 ----
@@ -356,7 +356,7 @@ English: Big Brained
 
 English: Smart
 
-简体中文: 聪明​的
+简体中文: 聪明的
 
 
 ----
@@ -372,7 +372,7 @@ English: Enchanted
 
 English: Spellbound
 
-简体中文: 着​咒
+简体中文: 着咒
 
 
 ----
@@ -380,7 +380,7 @@ English: Spellbound
 
 English: Mana Filled
 
-简体中文: 魔力​满满
+简体中文: 魔力满满
 
 
 ----
@@ -388,7 +388,7 @@ English: Mana Filled
 
 English: Academic
 
-简体中文: 学院​派
+简体中文: 学院派
 
 
 ----
@@ -508,7 +508,7 @@ English: Dense
 
 English: Round
 
-简体中文: 圆圆​的
+简体中文: 圆圆的
 
 
 ----
@@ -532,7 +532,7 @@ English: Lazy
 
 English: Slow
 
-简体中文: 慢半​拍
+简体中文: 慢半拍
 
 
 ----
@@ -564,7 +564,7 @@ English: Sly
 
 English: Hidden
 
-简体中文: 偷​偷摸摸
+简体中文: 偷偷摸摸
 
 
 ----
@@ -572,7 +572,7 @@ English: Hidden
 
 English: Lying
 
-简体中文: 满​嘴​假话
+简体中文: 满嘴假话
 
 
 ----
@@ -620,7 +620,7 @@ English: Thieving
 
 English: Mercin'
 
-简体中文: 收钱​办事
+简体中文: 收钱办事
 
 
 ----
@@ -628,7 +628,7 @@ English: Mercin'
 
 English: Stabbin'
 
-简体中文: 捅​刀子
+简体中文: 捅刀子
 
 
 ----
@@ -644,7 +644,7 @@ English: Dark
 
 English: Quiet
 
-简体中文: 无​声息
+简体中文: 无声息
 
 
 ----
@@ -716,7 +716,7 @@ English: Enlightened
 
 English: Blissful
 
-简体中文: 极​乐
+简体中文: 极乐
 
 
 ----
@@ -724,7 +724,7 @@ English: Blissful
 
 English: Inner
 
-简体中文: 内​修
+简体中文: 内修
 
 
 ----
@@ -748,7 +748,7 @@ English: Flying
 
 English: Karmic
 
-简体中文: 业​报
+简体中文: 业报
 
 
 ----
@@ -788,7 +788,7 @@ English: Natural
 
 English: Peaceful
 
-简体中文: 祥​和
+简体中文: 祥和
 
 
 ----
@@ -804,7 +804,7 @@ English: Musical
 
 English: Squirrely
 
-简体中文: 活​泼
+简体中文: 活泼
 
 
 ----
@@ -836,7 +836,7 @@ English: High
 
 English: Dancing
 
-简体中文: 起​舞
+简体中文: 起舞
 
 
 ----
@@ -844,7 +844,7 @@ English: Dancing
 
 English: Whistling
 
-简体中文: 吹口​哨
+简体中文: 吹口哨
 
 
 ----
@@ -860,7 +860,7 @@ English: A Capella
 
 English: Three-Eyed
 
-简体中文: 三​眼
+简体中文: 三眼
 
 
 ----
@@ -908,7 +908,7 @@ English: Fortune Telling
 
 English: Psychic
 
-简体中文: 灵​能
+简体中文: 灵能
 
 
 ----
@@ -940,7 +940,7 @@ English: Manipulative
 
 English: All Knowing
 
-简体中文: 全​知
+简体中文: 全知
 
 
 ----
@@ -964,7 +964,7 @@ English: Catatonic
 
 English: Hungry
 
-简体中文: 饿​肚子
+简体中文: 饿肚子
 
 
 ----
@@ -1012,7 +1012,7 @@ English: Bleeding
 
 English: Never Full
 
-简体中文: 吃​不饱​的
+简体中文: 吃不饱的
 
 
 ----
@@ -1116,7 +1116,7 @@ English: Evil
 
 English: Doomed
 
-简体中文: 厄​运缠​身
+简体中文: 厄运缠身
 
 
 ----
@@ -1124,7 +1124,7 @@ English: Doomed
 
 English: Drained
 
-简体中文: 生力​耗竭
+简体中文: 生力耗竭
 
 
 ----
@@ -1132,7 +1132,7 @@ English: Drained
 
 English: Midnight
 
-简体中文: 午​夜
+简体中文: 午夜
 
 
 ----
@@ -1164,7 +1164,7 @@ English: Crafty
 
 English: Scrappy
 
-简体中文: 破烂​王
+简体中文: 破烂王
 
 
 ----
@@ -1172,7 +1172,7 @@ English: Scrappy
 
 English: Inventive
 
-简体中文: 爱​发明
+简体中文: 爱发明
 
 
 ----
@@ -1196,7 +1196,7 @@ English: Fried
 
 English: Electric
 
-简体中文: 带​电
+简体中文: 带电
 
 
 ----
@@ -1308,7 +1308,7 @@ English: Wacky
 
 English: Lucky
 
-简体中文: 好​运
+简体中文: 好运
 
 
 ----
@@ -1324,7 +1324,7 @@ English: Goofy
 
 English: Giggling
 
-简体中文: 嘻嘻​哈哈
+简体中文: 嘻嘻哈哈
 
 
 ----
@@ -1340,7 +1340,7 @@ English: Laughing
 
 English: Funny
 
-简体中文: 搞​笑
+简体中文: 搞笑
 
 
 ----
@@ -1404,7 +1404,7 @@ English: Smiling
 
 English: Gay
 
-简体中文: 欢​快
+简体中文: 欢快
 
 
 ----
@@ -1428,7 +1428,7 @@ English: Fluffy
 
 English: format2|{Catname's}
 
-简体中文: format2|{Catname}​的
+简体中文: format2|{Catname}的
 
 
 ----
@@ -1436,7 +1436,7 @@ English: format2|{Catname's}
 
 English: format2|{Catname} and the
 
-简体中文: format2|{Catname}​跟
+简体中文: format2|{Catname}跟
 
 
 ----
@@ -1444,7 +1444,7 @@ English: format2|{Catname} and the
 
 English: Lunks
 
-简体中文: 愣头​青
+简体中文: 愣头青
 
 
 ----
@@ -1460,7 +1460,7 @@ English: Bros
 
 English: Fists
 
-简体中文: 铁拳​组
+简体中文: 铁拳组
 
 
 ----
@@ -1476,7 +1476,7 @@ English: Bruisers
 
 English: Fists
 
-简体中文: 拳头​帮
+简体中文: 拳头帮
 
 
 ----
@@ -1484,7 +1484,7 @@ English: Fists
 
 English: Dolts
 
-简体中文: 傻​缺团
+简体中文: 傻缺团
 
 
 ----
@@ -1492,7 +1492,7 @@ English: Dolts
 
 English: Heroes
 
-简体中文: 英雄​队
+简体中文: 英雄队
 
 
 ----
@@ -1500,7 +1500,7 @@ English: Heroes
 
 English: Alphas
 
-简体中文: 头​猫​组
+简体中文: 头猫组
 
 
 ----
@@ -1508,7 +1508,7 @@ English: Alphas
 
 English: Jocks
 
-简体中文: 健​将​会
+简体中文: 健将会
 
 
 ----
@@ -1524,7 +1524,7 @@ English: Daddies
 
 English: Bullies
 
-简体中文: 恶霸​帮
+简体中文: 恶霸帮
 
 
 ----
@@ -1532,7 +1532,7 @@ English: Bullies
 
 English: Beaters
 
-简体中文: 暴​打团
+简体中文: 暴打团
 
 
 ----
@@ -1540,7 +1540,7 @@ English: Beaters
 
 English: Stalkers
 
-简体中文: 跟​踪狂
+简体中文: 跟踪狂
 
 
 ----
@@ -1548,7 +1548,7 @@ English: Stalkers
 
 English: Rangers
 
-简体中文: 游​侠队
+简体中文: 游侠队
 
 
 ----
@@ -1572,7 +1572,7 @@ English: Arrowheads
 
 English: Skinners
 
-简体中文: 剥皮​帮
+简体中文: 剥皮帮
 
 
 ----
@@ -1580,7 +1580,7 @@ English: Skinners
 
 English: Traps
 
-简体中文: 陷​阱队
+简体中文: 陷阱队
 
 
 ----
@@ -1612,7 +1612,7 @@ English: singular|Pack
 
 English: Wildlings
 
-简体中文: 野​崽子
+简体中文: 野崽子
 
 
 ----
@@ -1620,7 +1620,7 @@ English: Wildlings
 
 English: Nature Kids
 
-简体中文: 野​孩子
+简体中文: 野孩子
 
 
 ----
@@ -1660,7 +1660,7 @@ English: Priests
 
 English: Crusaders
 
-简体中文: 十字​军
+简体中文: 十字军
 
 
 ----
@@ -1668,7 +1668,7 @@ English: Crusaders
 
 English: Bible Thumpers
 
-简体中文: 传教​狂
+简体中文: 传教狂
 
 
 ----
@@ -1676,7 +1676,7 @@ English: Bible Thumpers
 
 English: God Warriors
 
-简体中文: 神​战士
+简体中文: 神战士
 
 
 ----
@@ -1692,7 +1692,7 @@ English: Saints
 
 English: Servants
 
-简体中文: 侍​从
+简体中文: 侍从
 
 
 ----
@@ -1716,7 +1716,7 @@ English: Paladins
 
 English: Chosen
 
-简体中文: 神​选
+简体中文: 神选
 
 
 ----
@@ -1724,7 +1724,7 @@ English: Chosen
 
 English: Students
 
-简体中文: 学​徒
+简体中文: 学徒
 
 
 ----
@@ -1740,7 +1740,7 @@ English: Wizards
 
 English: Occultists
 
-简体中文: 玄​秘学会
+简体中文: 玄秘学会
 
 
 ----
@@ -1748,7 +1748,7 @@ English: Occultists
 
 English: Magicians
 
-简体中文: 幻术​师
+简体中文: 幻术师
 
 
 ----
@@ -1756,7 +1756,7 @@ English: Magicians
 
 English: Spell Slingers
 
-简体中文: 咒术​师
+简体中文: 咒术师
 
 
 ----
@@ -1772,7 +1772,7 @@ English: Gathering
 
 English: Know It Alls
 
-简体中文: 万事​通
+简体中文: 万事通
 
 
 ----
@@ -1780,7 +1780,7 @@ English: Know It Alls
 
 English: Bookworms
 
-简体中文: 书​虫
+简体中文: 书虫
 
 
 ----
@@ -1860,7 +1860,7 @@ English: Tanks
 
 English: Big Boys
 
-简体中文: 大​块头
+简体中文: 大块头
 
 
 ----
@@ -1876,7 +1876,7 @@ English: Fatties
 
 English: Loafs
 
-简体中文: 猫​条
+简体中文: 猫条
 
 
 ----
@@ -1884,7 +1884,7 @@ English: Loafs
 
 English: Lumps
 
-简体中文: 肉​块
+简体中文: 肉块
 
 
 ----
@@ -1940,7 +1940,7 @@ English: Scammers
 
 English: Backstabbers
 
-简体中文: 背​刺手
+简体中文: 背刺手
 
 
 ----
@@ -1948,7 +1948,7 @@ English: Backstabbers
 
 English: Thieves
 
-简体中文: 小​偷
+简体中文: 小偷
 
 
 ----
@@ -1956,7 +1956,7 @@ English: Thieves
 
 English: Stealers
 
-简体中文: 惯​偷
+简体中文: 惯偷
 
 
 ----
@@ -1996,7 +1996,7 @@ English: Jackers
 
 English: singular|Dojo
 
-简体中文: singular|​道场
+简体中文: singular|道场
 
 
 ----
@@ -2012,7 +2012,7 @@ English: Chakras
 
 English: Lotuses
 
-简体中文: 莲​花
+简体中文: 莲花
 
 
 ----
@@ -2020,7 +2020,7 @@ English: Lotuses
 
 English: Flying Fists
 
-简体中文: 无​影手
+简体中文: 无影手
 
 
 ----
@@ -2052,7 +2052,7 @@ English: Martial Artists
 
 English: Harmonies
 
-简体中文: 和​鸣
+简体中文: 和鸣
 
 
 ----
@@ -2060,7 +2060,7 @@ English: Harmonies
 
 English: Palms
 
-简体中文: 铁​掌
+简体中文: 铁掌
 
 
 ----
@@ -2076,7 +2076,7 @@ English: Hermits
 
 English: singular|Sect
 
-简体中文: singular|​宗
+简体中文: singular|宗
 
 
 ----
@@ -2116,7 +2116,7 @@ English: Musicians
 
 English: Zookeepers
 
-简体中文: 饲​养员
+简体中文: 饲养员
 
 
 ----
@@ -2124,7 +2124,7 @@ English: Zookeepers
 
 English: singular|Gang
 
-简体中文: singular|​帮
+简体中文: singular|帮
 
 
 ----
@@ -2140,7 +2140,7 @@ English: Collective
 
 English: Hippies
 
-简体中文: 嬉​皮士
+简体中文: 嬉皮士
 
 
 ----
@@ -2148,7 +2148,7 @@ English: Hippies
 
 English: Shapeshifters
 
-简体中文: 变形​喵
+简体中文: 变形喵
 
 
 ----
@@ -2156,7 +2156,7 @@ English: Shapeshifters
 
 English: Critters
 
-简体中文: 小​东西
+简体中文: 小东西
 
 
 ----
@@ -2172,7 +2172,7 @@ English: Singers
 
 English: singular|Choir
 
-简体中文: singular|​合唱队
+简体中文: singular|合唱队
 
 
 ----
@@ -2196,7 +2196,7 @@ English: Friends
 
 English: Clairvoyants
 
-简体中文: 千里​眼
+简体中文: 千里眼
 
 
 ----
@@ -2204,7 +2204,7 @@ English: Clairvoyants
 
 English: Seers
 
-简体中文: 先​知
+简体中文: 先知
 
 
 ----
@@ -2212,7 +2212,7 @@ English: Seers
 
 English: Eyes
 
-简体中文: 神​眼
+简体中文: 神眼
 
 
 ----
@@ -2244,7 +2244,7 @@ English: Mind Readers
 
 English: Con Artists
 
-简体中文: 江湖​骗子
+简体中文: 江湖骗子
 
 
 ----
@@ -2276,7 +2276,7 @@ English: Telepaths
 
 English: Grillmasters
 
-简体中文: 烧烤​大师
+简体中文: 烧烤大师
 
 
 ----
@@ -2332,7 +2332,7 @@ English: Devils
 
 English: Chop Tops
 
-简体中文: 剁刀​帮
+简体中文: 剁刀帮
 
 
 ----
@@ -2340,7 +2340,7 @@ English: Chop Tops
 
 English: singular|Swarm
 
-简体中文: singular|​一​窝​蜂
+简体中文: singular|一窝蜂
 
 
 ----
@@ -2396,7 +2396,7 @@ English: Leeches
 
 English: Suckers
 
-简体中文: 吸血​鬼
+简体中文: 吸血鬼
 
 
 ----
@@ -2404,7 +2404,7 @@ English: Suckers
 
 English: Dead Cats
 
-简体中文: 死​猫
+简体中文: 死猫
 
 
 ----
@@ -2420,7 +2420,7 @@ English: Corpses
 
 English: Cadavers
 
-简体中文: 死​尸
+简体中文: 死尸
 
 
 ----
@@ -2436,7 +2436,7 @@ English: Misfits
 
 English: Maggots
 
-简体中文: 蛆​虫
+简体中文: 蛆虫
 
 
 ----
@@ -2460,7 +2460,7 @@ English: Spooks
 
 English: Robots
 
-简体中文: 机器​猫
+简体中文: 机器猫
 
 
 ----
@@ -2468,7 +2468,7 @@ English: Robots
 
 English: Scientists
 
-简体中文: 科学​猫
+简体中文: 科学猫
 
 
 ----
@@ -2508,7 +2508,7 @@ English: Sparks
 
 English: Automatons
 
-简体中文: 自动​喵
+简体中文: 自动喵
 
 
 ----
@@ -2532,7 +2532,7 @@ English: Batteries
 
 English: Inventors
 
-简体中文: 发明​喵
+简体中文: 发明喵
 
 
 ----
@@ -2540,7 +2540,7 @@ English: Inventors
 
 English: Nerds
 
-简体中文: 书​呆子
+简体中文: 书呆子
 
 
 ----
@@ -2548,7 +2548,7 @@ English: Nerds
 
 English: Geeks
 
-简体中文: 极​客
+简体中文: 极客
 
 
 ----
@@ -2580,7 +2580,7 @@ English: Girls
 
 English: Jokers
 
-简体中文: 逗​比
+简体中文: 逗比
 
 
 ----
@@ -2612,7 +2612,7 @@ English: Stars
 
 English: Comedians
 
-简体中文: 喜剧​演员
+简体中文: 喜剧演员
 
 
 ----
@@ -2636,7 +2636,7 @@ English: Jesters
 
 English: Mimes
 
-简体中文: 默剧​演员
+简体中文: 默剧演员
 
 
 ----
@@ -2652,7 +2652,7 @@ English: Wildcards
 
 English: Rainbows
 
-简体中文: 彩虹​帮
+简体中文: 彩虹帮
 
 
 ----
@@ -2676,7 +2676,7 @@ English: Bozos
 
 English: Dudes
 
-简体中文: 家​伙
+简体中文: 家伙
 
 
 ----
@@ -2684,7 +2684,7 @@ English: Dudes
 
 English: singular|Team
 
-简体中文: singular|​小队
+简体中文: singular|小队
 
 
 ----
@@ -2700,7 +2700,7 @@ English: Cats
 
 English: singular|Gang
 
-简体中文: singular|​帮
+简体中文: singular|帮
 
 
 ----

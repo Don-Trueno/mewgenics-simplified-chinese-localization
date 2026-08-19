@@ -12,7 +12,7 @@ English: ???
 
 English: Becomes a random Fighter starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变成​战士​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成战士的一项初始能力。
 
 
 ----
@@ -20,7 +20,7 @@ English: Becomes a random Fighter starter ability when you lock in your team's c
 
 English: Becomes a random Thief starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变​成​盗贼​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成盗贼的一项初始能力。
 
 
 ----
@@ -28,7 +28,7 @@ English: Becomes a random Thief starter ability when you lock in your team's col
 
 English: Becomes a random Tank starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机变成坦克​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成坦克的一项初始能力。
 
 
 ----
@@ -36,7 +36,7 @@ English: Becomes a random Tank starter ability when you lock in your team's coll
 
 English: Becomes a random Mage starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变​成​法师​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成法师的一项初始能力。
 
 
 ----
@@ -44,7 +44,7 @@ English: Becomes a random Mage starter ability when you lock in your team's coll
 
 English: Becomes a random Cleric starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变​成​牧师​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成牧师的一项初始能力。
 
 
 ----
@@ -52,7 +52,7 @@ English: Becomes a random Cleric starter ability when you lock in your team's co
 
 English: Becomes a random Hunter starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变​成​猎手​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成猎手的一项初始能力。
 
 
 ----
@@ -60,7 +60,7 @@ English: Becomes a random Hunter starter ability when you lock in your team's co
 
 English: Becomes a random Necromancer starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变​成​死​灵​法师​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成死灵法师的一项初始能力。
 
 
 ----
@@ -68,7 +68,7 @@ English: Becomes a random Necromancer starter ability when you lock in your team
 
 English: Becomes a random Butcher starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变成​屠户​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成屠户的一项初始能力。
 
 
 ----
@@ -76,7 +76,7 @@ English: Becomes a random Butcher starter ability when you lock in your team's c
 
 English: Becomes a random Monk starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变​成​武僧​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成武僧的一项初始能力。
 
 
 ----
@@ -84,7 +84,7 @@ English: Becomes a random Monk starter ability when you lock in your team's coll
 
 English: Becomes a random Druid starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变​成​德鲁伊​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成德鲁伊的一项初始能力。
 
 
 ----
@@ -92,7 +92,7 @@ English: Becomes a random Druid starter ability when you lock in your team's col
 
 English: Becomes a random Psychic starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变​成灵​能士​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成灵能士的一项初始能力。
 
 
 ----
@@ -100,7 +100,7 @@ English: Becomes a random Psychic starter ability when you lock in your team's c
 
 English: Becomes a random Tinkerer starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变​成​工匠​的​一​项​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成工匠的一项初始能力。
 
 
 ----
@@ -108,7 +108,7 @@ English: Becomes a random Tinkerer starter ability when you lock in your team's 
 
 English: Becomes a random Collarless starter ability when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变成​一​项​无色​的​初始​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成一项无色的初始能力。
 
 
 ----
@@ -116,7 +116,7 @@ English: Becomes a random Collarless starter ability when you lock in your team'
 
 English: Becomes a random ability from any class when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机变​成​任​一​职业​的​一​项​能力。
+简体中文: 你锁定队伍的项圈时，这个会随机变成任一职业的一项能力。
 
 
 ----
@@ -124,4 +124,4 @@ English: Becomes a random ability from any class when you lock in your team's co
 
 English: Becomes a random class basic attack when you lock in your team's collars.
 
-简体中文: 你​锁定​队伍​的​项圈​时，​这个​会​随机​变成​一​个​职业​的​普通​攻击。
+简体中文: 你锁定队伍的项圈时，这个会随机变成一个职业的普通攻击。

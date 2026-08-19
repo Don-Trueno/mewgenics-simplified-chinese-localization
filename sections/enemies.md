@@ -11,7 +11,7 @@ English: Fly
 
 English: Melee attacker.Flying.
 
-简体中文: 近​身​攻击​单位。飞行。
+简体中文: 近身攻击单位。飞行。
 
 
 ----
@@ -26,7 +26,7 @@ English: Maggot
 
 English: Melee attacker.
 
-简体中文: 近​身​攻击​单位。
+简体中文: 近身攻击单位。
 
 
 ----
@@ -41,7 +41,7 @@ English: Flea
 
 English: Its melee attack damages itself.
 
-简体中文: 近​身​攻击​会​伤害​自己。
+简体中文: 近身攻击会伤害自己。
 
 
 ----
@@ -49,14 +49,14 @@ English: Its melee attack damages itself.
 
 English: Pinky
 
-简体中文: 老鼠​崽子
+简体中文: 老鼠崽子
 
 
 `ENEMY_PINKY_DESC`
 
 English: Melee attacker.Moves randomly.
 
-简体中文: 近​身​攻击​单位。随机​移动。
+简体中文: 近身攻击单位。随机移动。
 
 
 ----
@@ -64,7 +64,7 @@ English: Melee attacker.Moves randomly.
 
 English: Meat Minion
 
-简体中文: 肉仆​从
+简体中文: 肉仆从
 
 
 ----
@@ -79,7 +79,7 @@ English: Dip
 
 English: Melee attacker.
 
-简体中文: 近​身​攻击​单位。
+简体中文: 近身攻击单位。
 
 
 ----
@@ -87,14 +87,14 @@ English: Melee attacker.
 
 English: Rattlesnek
 
-简体中文: 响​尾​虫​它
+简体中文: 响尾虫它
 
 
 `ENEMY_RATTLESNEK_DESC`
 
 English: Ambushes enemies who walk past it.Its attacks inflict Poison.
 
-简体中文: 伏击​身边​路过​的​敌人。攻击​会​施​加【​中​毒】。
+简体中文: 伏击身边路过的敌人。攻击会施加【中毒】。
 
 
 ----
@@ -109,7 +109,7 @@ English: Spiderling
 
 English: Burrows inside its victims, inflicting Infested.
 
-简体中文: 钻进​受害者​体内，​施加【滋生】。
+简体中文: 钻进受害者体内，施加【滋生】。
 
 
 ----
@@ -124,7 +124,7 @@ English: Wisp
 
 English: Its melee attack inflicts Burn.Dodges one attack per turn.
 
-简体中文: 近​身​攻击​会​施​加【灼​烧】。每​个​回合闪​避1次​攻击。
+简体中文: 近身攻击会施加【灼烧】。每个回合闪避1次攻击。
 
 
 ----
@@ -132,14 +132,14 @@ English: Its melee attack inflicts Burn.Dodges one attack per turn.
 
 English: Moon Worm
 
-简体中文: 月​虫
+简体中文: 月虫
 
 
 `ENEMY_MOONWORM_DESC`
 
 English: Lobs shots at all of its enemies within range.Gains +1 Brace when damaged.
 
-简体中文: 抛射​攻击​范围内​的​所有​敌人。受到​伤害​时，​【招​架】​+​1。
+简体中文: 抛射攻击范围内的所有敌人。受到伤害时，【招架】+1。
 
 
 ----
@@ -147,14 +147,14 @@ English: Lobs shots at all of its enemies within range.Gains +1 Brace when damag
 
 English: Schpidenbot
 
-简体中文: 施​皮​登博​特
+简体中文: 施皮登博特
 
 
 `ENEMY_INVADER_DESC`
 
 English: Melee attacker that inflicts Poison.
 
-简体中文: 近​身​攻击​单位，​会施​加【​中​毒】。
+简体中文: 近身攻击单位，会施加【中毒】。
 
 
 ----
@@ -162,14 +162,14 @@ English: Melee attacker that inflicts Poison.
 
 English: Tiny Tumor
 
-简体中文: 小​小肿瘤
+简体中文: 小小肿瘤
 
 
 `ENEMY_TINYTUMOR_DESC`
 
 English: Its melee attack causes cats it hits to lose 1 [img:con] permanently and has a chance to give them cancer.
 
-简体中文: 近​身​攻击​打​中​的​猫永​久​[img:con]-​1，​而且​有​一定​几率​令​它​得癌症。
+简体中文: 近身攻击打中的猫永久[img:con]-1，而且有一定几率令它得癌症。
 
 
 ----
@@ -184,7 +184,7 @@ English: Clot
 
 English: Has a chance to become a Stem Cat at the end of its turn.
 
-简体中文: 它​在​回合​结束​时，​有​一定​几率​变成​干​细喵。
+简体中文: 它在回合结束时，有一定几率变成干细喵。
 
 
 ----
@@ -192,7 +192,7 @@ English: Has a chance to become a Stem Cat at the end of its turn.
 
 English: Frank's Bean
 
-简体中文: 弗兰克​的​豆子
+简体中文: 弗兰克的豆子
 
 
 ----
@@ -207,7 +207,7 @@ English: Louse
 
 English: Its melee attacks inflict Bruise.
 
-简体中文: 近​身​攻击​会​施​加【瘀​伤】。
+简体中文: 近身攻击会施加【瘀伤】。
 
 
 ----
@@ -215,14 +215,14 @@ English: Its melee attacks inflict Bruise.
 
 English: Lil' Rat
 
-简体中文: 小​老鼠
+简体中文: 小老鼠
 
 
 `ENEMY_LILRAT_DESC`
 
 English: Dashes in a straight line.
 
-简体中文: 直线​突进。
+简体中文: 直线突进。
 
 
 ----
@@ -230,14 +230,14 @@ English: Dashes in a straight line.
 
 English: Pooter
 
-简体中文: 狙击​蝇
+简体中文: 狙击蝇
 
 
 `ENEMY_POOTER_DESC`
 
 English: Ranged attacker. Flying.
 
-简体中文: 远程​攻击​单位。​飞行。
+简体中文: 远程攻击单位。飞行。
 
 
 ----
@@ -245,14 +245,14 @@ English: Ranged attacker. Flying.
 
 English: Worm
 
-简体中文: 肉​虫
+简体中文: 肉虫
 
 
 `ENEMY_WORM_DESC`
 
 English: Moves away when damaged.
 
-简体中文: 受到​伤害时会​撤退。
+简体中文: 受到伤害时会撤退。
 
 
 ----
@@ -260,7 +260,7 @@ English: Moves away when damaged.
 
 English: Mad Lad
 
-简体中文: 疯​小子
+简体中文: 疯小子
 
 
 ----
@@ -299,7 +299,7 @@ English: Blorb
 
 English: Its ranged attack inflicts Slow in an area.
 
-简体中文: 远程​攻击会​在​1片​区域​内施​加【迟​缓】。
+简体中文: 远程攻击会在1片区域内施加【迟缓】。
 
 
 ----
@@ -314,7 +314,7 @@ English: Florb
 
 English: Its ranged attack inflicts Slow. Flying.
 
-简体中文: 远程​攻击​会​施​加【迟​缓】。​飞行。
+简体中文: 远程攻击会施加【迟缓】。飞行。
 
 
 ----
@@ -322,14 +322,14 @@ English: Its ranged attack inflicts Slow. Flying.
 
 English: Lumpy
 
-简体中文: 肿​包
+简体中文: 肿包
 
 
 `ENEMY_LUMPY_DESC`
 
 English: Its ranged attack creates Creep. Spawns Creep when damaged.
 
-简体中文: 远程​攻击​会​产生​黏液。​受到​伤害​也​会​生成​黏液。
+简体中文: 远程攻击会产生黏液。受到伤害也会生成黏液。
 
 
 ----
@@ -337,14 +337,14 @@ English: Its ranged attack creates Creep. Spawns Creep when damaged.
 
 English: Leaper
 
-简体中文: 跳​跳
+简体中文: 跳跳
 
 
 `ENEMY_LEAPER_DESC`
 
 English: Its leap attack damages and knocks back all adjacent units.
 
-简体中文: 跳跃​攻击​会​伤害、​击退​前​后​左右​相邻​的​所有​单位。
+简体中文: 跳跃攻击会伤害、击退前后左右相邻的所有单位。
 
 
 ----
@@ -359,7 +359,7 @@ English: Bomb Fly
 
 English: Explodes when it dies.
 
-简体中文: 死亡时​会​爆炸。
+简体中文: 死亡时会爆炸。
 
 
 ----
@@ -374,7 +374,7 @@ English: Burfer Maggot
 
 English: Its attack surrounds units with Thorny lumps.
 
-简体中文: 它​的​攻击​会​用​带刺​肿块​包围​单位。
+简体中文: 它的攻击会用带刺肿块包围单位。
 
 
 ----
@@ -382,14 +382,14 @@ English: Its attack surrounds units with Thorny lumps.
 
 English: Chargey Maggot
 
-简体中文: 冲锋​蛆
+简体中文: 冲锋蛆
 
 
 `ENEMY_CHARGEYMAGGOT_DESC`
 
 English: Its dash attack has trample.
 
-简体中文: 突进​攻击​带横​冲​直撞。
+简体中文: 突进攻击带横冲直撞。
 
 
 ----
@@ -397,14 +397,14 @@ English: Its dash attack has trample.
 
 English: Diggy Maggot
 
-简体中文: 钻​地​蛆
+简体中文: 钻地蛆
 
 
 `ENEMY_DIGGYMAGGOT_DESC`
 
 English: Its melee attack has a chance to Stun. Swaps places with a unit to move.
 
-简体中文: 近​身​攻击​有​一定​几率​施​加【眩​晕】。​会​通过​跟​其他​单位​交换​位​置来​移动。
+简体中文: 近身攻击有一定几率施加【眩晕】。会通过跟其他单位交换位置来移动。
 
 
 ----
@@ -419,7 +419,7 @@ English: Tar Baby
 
 English: Its ranged attack creates Tar tiles.Leaves Tar tiles in its path.
 
-简体中文: 远程​攻击​会​产生​焦油​方格。移动会​留下​焦油​方格。
+简体中文: 远程攻击会产生焦油方格。移动会留下焦油方格。
 
 
 ----
@@ -427,14 +427,14 @@ English: Its ranged attack creates Tar tiles.Leaves Tar tiles in its path.
 
 English: Chum Bag
 
-简体中文: 鱼杂​袋子
+简体中文: 鱼杂袋子
 
 
 `ENEMY_CHUMBAG_DESC`
 
 English: Its long range attack spawns Maggots if it hits an empty tile. Becomes a Chummy when killed. Stationary.
 
-简体中文: 远程​攻击​如果​击​中​的​是​空​方格，​那么​生​成蛆。​被​杀时​会​变成​好​大饵。​不​会​移动。
+简体中文: 远程攻击如果击中的是空方格，那么生成蛆。被杀时会变成好大饵。不会移动。
 
 
 ----
@@ -442,14 +442,14 @@ English: Its long range attack spawns Maggots if it hits an empty tile. Becomes 
 
 English: Chummy
 
-简体中文: 好​大饵
+简体中文: 好大饵
 
 
 `ENEMY_CHUMMY_DESC`
 
 English: Dashes in a straight line.
 
-简体中文: 直线​突进。
+简体中文: 直线突进。
 
 
 ----
@@ -464,7 +464,7 @@ English: Host
 
 English: Shoots 3 projectiles in a spread.Reflects projectiles and knocks back units who contact it.Stationary.
 
-简体中文: 会​分散​射出3​发​投​射物。会​【​反弹】​投​射物，​而且​击退​和​它​接触​的​单位。不​会​移动。
+简体中文: 会分散射出3发投射物。会【反弹】投射物，而且击退和它接触的单位。不会移动。
 
 
 ----
@@ -472,14 +472,14 @@ English: Shoots 3 projectiles in a spread.Reflects projectiles and knocks back u
 
 English: Pile
 
-简体中文: 一​坨
+简体中文: 一坨
 
 
 `ENEMY_PILE_DESC`
 
 English: Its ranged attack spawns Dips. Stationary.
 
-简体中文: 远程​攻击​会​生成​小粪。​不​会​移动。
+简体中文: 远程攻击会生成小粪。不会移动。
 
 
 ----
@@ -494,7 +494,7 @@ English: Floater
 
 English: Melee attacker that moves away after it deals damage.
 
-简体中文: 近​身​攻击​单位，​造成​伤害​后​会​走开。
+简体中文: 近身攻击单位，造成伤害后会走开。
 
 
 ----
@@ -509,7 +509,7 @@ English: Water Leech
 
 English: Seeks water when its out of water.While in water, dashes in a straight line with Lifesteal that passes through units.
 
-简体中文: 离开水时​会​找水。在​水里​时，​会​直线​突进，​附带【​吸血】，​可以​穿过​单位。
+简体中文: 离开水时会找水。在水里时，会直线突进，附带【吸血】，可以穿过单位。
 
 
 ----
@@ -524,7 +524,7 @@ English: Daddy Shark
 
 English: Will instantly kill anything it can reach!Takes bonus turns for each bleeding unit.Focuses on bleeding units.
 
-简体中文: 它​不论​能​接触​到​什么，​都​会​立​刻杀​死！场​上​每​有​1​个​单位​【出​血】，​就​会​获得​奖励​回合。专门​攻击​【出​血】​的​单位。
+简体中文: 它不论能接触到什么，都会立刻杀死！场上每有1个单位【出血】，就会获得奖励回合。专门攻击【出血】的单位。
 
 
 ----
@@ -539,7 +539,7 @@ English: Baby Shark
 
 English: Its bite inflicts Bleed but does no damage.Takes bonus turns for each bleeding unit.Focuses on bleeding units.
 
-简体中文: 它​会施​加【​出血】，​但​不​造成​伤害。场​上​每​有​1​个​单位​【出​血】，​就​会​获得​奖励​回合。专门​攻击​【出​血】​的​单位。
+简体中文: 它会施加【出血】，但不造成伤害。场上每有1个单位【出血】，就会获得奖励回合。专门攻击【出血】的单位。
 
 
 ----
@@ -547,14 +547,14 @@ English: Its bite inflicts Bleed but does no damage.Takes bonus turns for each b
 
 English: Ten Tickles
 
-简体中文: 角​虫​手
+简体中文: 角虫手
 
 
 `ENEMY_TENTICKLES_DESC`
 
 English: Can attack any tile adjacent to water.Teleports through water tiles.
 
-简体中文: 可以​攻击​跟​水前​后​左右​相邻​的​任意​方格。能​在​水​方格​之间​传送。
+简体中文: 可以攻击跟水前后左右相邻的任意方格。能在水方格之间传送。
 
 
 ----
@@ -569,7 +569,7 @@ English: Fetus
 
 English: Ranged attacker.Can drink water to heal.
 
-简体中文: 远程​攻击​单位。能​喝水​回血。
+简体中文: 远程攻击单位。能喝水回血。
 
 
 ----
@@ -577,14 +577,14 @@ English: Ranged attacker.Can drink water to heal.
 
 English: Fetus Gusher
 
-简体中文: 喷​水胎儿
+简体中文: 喷水胎儿
 
 
 `ENEMY_FETUSGUSHER_DESC`
 
 English: Its water attack pushes all units in a straight line.Must be in water to attack. Seeks water when out of water.
 
-简体中文: 它​的​水系​攻击会​推开​一​条​直线​上​的​所有​单位。必须​在​水里​才​能​攻击。​离开水时​会​找水。
+简体中文: 它的水系攻击会推开一条直线上的所有单位。必须在水里才能攻击。离开水时会找水。
 
 
 ----
@@ -599,7 +599,7 @@ English: Bat
 
 English: Its melee flurry inflicts Confusion.50% Dodge Chance.Flying.
 
-简体中文: 近​身​连击​会​施​加【混​乱】。50%​闪​避​几率。飞行。
+简体中文: 近身连击会施加【混乱】。50%闪避几率。飞行。
 
 
 ----
@@ -607,14 +607,14 @@ English: Its melee flurry inflicts Confusion.50% Dodge Chance.Flying.
 
 English: Brain Drain
 
-简体中文: 脑力​流失
+简体中文: 脑力流失
 
 
 `ENEMY_BRAINDRAIN_DESC`
 
 English: Infinite ranged magic attacker.Will counter a spell once per turn.If it starts its turn with its counterspell still available, it absorbs it for a buff.
 
-简体中文: 魔法​攻击​单位，​范围​无限。每​个​回合会​反制​1​次​法术。它​在​回合​开始​时，​如果​反制​还​没​用掉，​那么​就​“​吸收​”​这​次​反制，​变成​一​个​增益。
+简体中文: 魔法攻击单位，范围无限。每个回合会反制1次法术。它在回合开始时，如果反制还没用掉，那么就“吸收”这次反制，变成一个增益。
 
 
 ----
@@ -629,7 +629,7 @@ English: Skull Ooze
 
 English: Its ranged attack destroys equipment.
 
-简体中文: 远程​攻击​会​摧毁​装备。
+简体中文: 远程攻击会摧毁装备。
 
 
 ----
@@ -637,14 +637,14 @@ English: Its ranged attack destroys equipment.
 
 English: Korbee
 
-简体中文: 咔​比
+简体中文: 咔比
 
 
 `ENEMY_KORBEE_DESC`
 
 English: Will suck units in, then spit them out as far away as it can.
 
-简体中文: 会​吸入​单位，​然后​吐出，​能​吐​多​远吐​多远。
+简体中文: 会吸入单位，然后吐出，能吐多远吐多远。
 
 
 ----
@@ -652,14 +652,14 @@ English: Will suck units in, then spit them out as far away as it can.
 
 English: Mega Fetus
 
-简体中文: 巨型​胎儿
+简体中文: 巨型胎儿
 
 
 `ENEMY_MEGAFETUS_DESC`
 
 English: Performs a spin attack.Will try to counterattack with its left arm when hit.
 
-简体中文: 会​进行​旋转​攻击。被​命​中​时，​会​用​左手​反击。
+简体中文: 会进行旋转攻击。被命中时，会用左手反击。
 
 
 ----
@@ -674,7 +674,7 @@ English: Tatters
 
 English: Its attack inflicts Leech to all units in an area.Will inflict Hex on units that damage it.Undead.
 
-简体中文: 攻击​会​对​1片​区域​的​所有​单位​施加【水蛭】。对​它​造成​伤害​的​单位​会​被​施加【​咒术】。亡灵。
+简体中文: 攻击会对1片区域的所有单位施加【水蛭】。对它造成伤害的单位会被施加【咒术】。亡灵。
 
 
 ----
@@ -689,7 +689,7 @@ English: Spookie
 
 English: Its melee attack drains mana.Undead.
 
-简体中文: 近​身​攻击​会​吸取​魔能。亡灵。
+简体中文: 近身攻击会吸取魔能。亡灵。
 
 
 ----
@@ -697,14 +697,14 @@ English: Its melee attack drains mana.Undead.
 
 English: Scary
 
-简体中文: 怕​怕
+简体中文: 怕怕
 
 
 `ENEMY_SCARY_DESC`
 
 English: Its melee attacks can inflict Fear or Doom!Undead.
 
-简体中文: 近​身​攻击​有​可能​施​加【害怕】​或​【毁灭】！亡灵。
+简体中文: 近身攻击有可能施加【害怕】或【毁灭】！亡灵。
 
 
 ----
@@ -719,7 +719,7 @@ English: Reaper
 
 English: Performs a spin attack at the start of its turn.Teleports to units that kill its allies.Undead.
 
-简体中文: 它​在​回合​开始​时​进行​旋转​攻击。有​单位​击​杀​它​的​友方​时，​它​会​传送​到​那个​单位​旁边。亡灵。
+简体中文: 它在回合开始时进行旋转攻击。有单位击杀它的友方时，它会传送到那个单位旁边。亡灵。
 
 
 ----
@@ -727,14 +727,14 @@ English: Performs a spin attack at the start of its turn.Teleports to units that
 
 English: Robes
 
-简体中文: 长​袍鬼
+简体中文: 长袍鬼
 
 
 `ENEMY_TALLROBES_DESC`
 
 English: Its ranged attack inflicts Leech.Can summon Wisps.Becomes a Tatters when killed.Undead.
 
-简体中文: 远程​攻击​会​施​加【水蛭】。能​召唤​【鬼​火】。被​击杀时​会​变成​【褴​褛​鬼】。亡灵。
+简体中文: 远程攻击会施加【水蛭】。能召唤【鬼火】。被击杀时会变成【褴褛鬼】。亡灵。
 
 
 ----
@@ -749,7 +749,7 @@ English: Shambler
 
 English: Will throw units it can reach.Lunges in a random direction at the end of its turn.Undead.
 
-简体中文: 会​把​够​得到​的​单位​扔出去。它​在​回合​结束​时，​会​随机​扑​向​一​个​方向。亡灵。
+简体中文: 会把够得到的单位扔出去。它在回合结束时，会随机扑向一个方向。亡灵。
 
 
 ----
@@ -757,14 +757,14 @@ English: Will throw units it can reach.Lunges in a random direction at the end o
 
 English: Grave Worm
 
-简体中文: 墓​虫
+简体中文: 墓虫
 
 
 `ENEMY_GRAVEWORM_DESC`
 
 English: Ranged attacker.Digs away when damaged.
 
-简体中文: 远程​攻击​单位。受到​伤害​时会​打洞​逃走。
+简体中文: 远程攻击单位。受到伤害时会打洞逃走。
 
 
 ----
@@ -772,14 +772,14 @@ English: Ranged attacker.Digs away when damaged.
 
 English: Butt Zombie
 
-简体中文: 屁​股僵尸
+简体中文: 屁股僵尸
 
 
 `ENEMY_BUTTZOMBIE_DESC`
 
 English: Will attack all adjacent units with its melee attack when its backside is underground.Goes upside down when damaged.Undead.
 
-简体中文: 屁股​在​地下​时，​会​近​身​攻击​前​后​左右​相邻​的​所有​单位。受到​伤害​时，​屁股会​翻​出来。亡灵。
+简体中文: 屁股在地下时，会近身攻击前后左右相邻的所有单位。受到伤害时，屁股会翻出来。亡灵。
 
 
 ----
@@ -787,14 +787,14 @@ English: Will attack all adjacent units with its melee attack when its backside 
 
 English: Skeleton Shambler
 
-简体中文: 骷​髅行尸
+简体中文: 骷髅行尸
 
 
 `ENEMY_SKELESHAMBLER_DESC`
 
 English: Will throw units it can reach.Lunges in a random direction at the end of its turn.Comes back from the dead if its body isn't destroyed!Undead.
 
-简体中文: 会​把​够​得到​的​单位​扔出去。它​在​回合​结束​时，​会​随机​扑​向​一​个​方向。如果​它​的​尸体​没有​摧毁，​就​会​起​死​回生！亡灵。
+简体中文: 会把够得到的单位扔出去。它在回合结束时，会随机扑向一个方向。如果它的尸体没有摧毁，就会起死回生！亡灵。
 
 
 ----
@@ -802,14 +802,14 @@ English: Will throw units it can reach.Lunges in a random direction at the end o
 
 English: Skeleton Shambler
 
-简体中文: 骷​髅行尸
+简体中文: 骷髅行尸
 
 
 `ENEMY_SKELESHAMBLERDEAD_DESC`
 
 English: Comes back from the dead if its body isn't destroyed!Undead.
 
-简体中文: 只要​尸体​没有​摧毁，​就​会​起​死​回生！亡灵。
+简体中文: 只要尸体没有摧毁，就会起死回生！亡灵。
 
 
 ----
@@ -817,14 +817,14 @@ English: Comes back from the dead if its body isn't destroyed!Undead.
 
 English: Thump
 
-简体中文: 噗​通
+简体中文: 噗通
 
 
 `ENEMY_THUMP_DESC`
 
 English: Performs a jump attack.Can only be damaged from behind.
 
-简体中文: 跳跃​攻击。只​能​从​身后​对​它​造成​伤害。
+简体中文: 跳跃攻击。只能从身后对它造成伤害。
 
 
 ----
@@ -832,14 +832,14 @@ English: Performs a jump attack.Can only be damaged from behind.
 
 English: Fly Swarm
 
-简体中文: 一​群​苍蝇
+简体中文: 一群苍蝇
 
 
 `ENEMY_FLYSWARM_DESC`
 
 English: Performs a melee attack that hits once for each fly.Each time it's damaged it loses a fly.
 
-简体中文: 可以​近身​攻击，​有​几​个​苍蝇，​就击​中​几​次。每​次​受到​伤害，​就​会​少​一​个​苍蝇。
+简体中文: 可以近身攻击，有几个苍蝇，就击中几次。每次受到伤害，就会少一个苍蝇。
 
 
 ----
@@ -847,14 +847,14 @@ English: Performs a melee attack that hits once for each fly.Each time it's dama
 
 English: Bone Worm
 
-简体中文: 骨​虫
+简体中文: 骨虫
 
 
 `ENEMY_BONEWORM_DESC`
 
 English: Ranged attacker.Gains more range the taller it becomes.Loses height when it takes damage.Can only take 1 damage at a time when tall.Undead.
 
-简体中文: 远程​攻击​单位。个子​越​高，​攻击​范围​越​大。受到​伤害会​变矮。比较​高​时，​每​次​只会​受到​1点​伤害。亡灵。
+简体中文: 远程攻击单位。个子越高，攻击范围越大。受到伤害会变矮。比较高时，每次只会受到1点伤害。亡灵。
 
 
 ----
@@ -869,7 +869,7 @@ English: Carcass
 
 English: Spawns random types of Maggots.
 
-简体中文: 会​生​成蛆，​类型​随机。
+简体中文: 会生成蛆，类型随机。
 
 
 ----
@@ -877,14 +877,14 @@ English: Spawns random types of Maggots.
 
 English: Peashy
 
-简体中文: 皮​希
+简体中文: 皮希
 
 
 `ENEMY_PEASHY_DESC`
 
 English: May attack its own allies.Blocks damage from the front.Becomes enraged when it kills something.
 
-简体中文: 可能​攻击​自己​的​友方。能​挡住​正面​的​伤害。击​杀​单位​后​会​兴奋。
+简体中文: 可能攻击自己的友方。能挡住正面的伤害。击杀单位后会兴奋。
 
 
 ----
@@ -892,14 +892,14 @@ English: May attack its own allies.Blocks damage from the front.Becomes enraged 
 
 English: Baby Deathworm
 
-简体中文: 大肠​虫幼​虫
+简体中文: 大肠虫幼虫
 
 
 `ENEMY_BABYDEATHWORM_DESC`
 
 English: Dash attacks units that end their movement in line with it.Can't dash backwards!
 
-简体中文: 如果​有​单位​停​在​它​所​在​的​直线​上，​它​会​突进​攻击。不​能​倒退突进！
+简体中文: 如果有单位停在它所在的直线上，它会突进攻击。不能倒退突进！
 
 
 ----
@@ -907,14 +907,14 @@ English: Dash attacks units that end their movement in line with it.Can't dash b
 
 English: Death Worm
 
-简体中文: 大肠​虫
+简体中文: 大肠虫
 
 
 `ENEMY_DEATHWORM_DESC`
 
 English: Digs underground after its dash attack.Will eat any unit that ends movement on top of it while it's underground.
 
-简体中文: 突进​攻击​之后​会​钻到​地下。它​在​地下​时，​单位​只要​停​在​它​的​正​上​方，​就​会​被​吃掉。
+简体中文: 突进攻击之后会钻到地下。它在地下时，单位只要停在它的正上方，就会被吃掉。
 
 
 ----
@@ -930,14 +930,14 @@ English: Cultist
 
 English: Cultist Lackey
 
-简体中文: 邪​教​走狗
+简体中文: 邪教走狗
 
 
 `ENEMY_CULTISTLACKEY_DESC`
 
 English: Melee attacker that throws units.Becomes a Zealot when it kills something.
 
-简体中文: 近​身​攻击​单位，​会​把​单位​扔出去。击​杀​单位​之后​会​变成​【狂​热​信​徒】。
+简体中文: 近身攻击单位，会把单位扔出去。击杀单位之后会变成【狂热信徒】。
 
 
 ----
@@ -945,14 +945,14 @@ English: Melee attacker that throws units.Becomes a Zealot when it kills somethi
 
 English: Cultist Zealot
 
-简体中文: 狂热​信​徒
+简体中文: 狂热信徒
 
 
 `ENEMY_CULTISTZEALOT_DESC`
 
 English: Does a multi-stab attack.Gains +1 Damage at the end of its turn.Becomes suicidal when at low HP.
 
-简体中文: 会​进行​多​段​戳刺​攻击。它​在​回合​结束​时，​伤害​+​1。生命低时​会​出现​自杀​倾向。
+简体中文: 会进行多段戳刺攻击。它在回合结束时，伤害+1。生命低时会出现自杀倾向。
 
 
 ----
@@ -960,14 +960,14 @@ English: Does a multi-stab attack.Gains +1 Damage at the end of its turn.Becomes
 
 English: Cultist Zealot
 
-简体中文: 狂热​信​徒
+简体中文: 狂热信徒
 
 
 `ENEMY_BOMBZEALOT_DESC`
 
 English: He's gonna blow!
 
-简体中文: 他​快​要​炸​了！
+简体中文: 他快要炸了！
 
 
 ----
@@ -975,14 +975,14 @@ English: He's gonna blow!
 
 English: Cultist Mutant
 
-简体中文: 突​变教​徒
+简体中文: 突变教徒
 
 
 `ENEMY_CULTISTMUTANT_DESC`
 
 English: Does a wide melee attack that knocks units into the air.Spawns a Tumor when it dies.Brace 2.
 
-简体中文: 会​用近身​范围​攻击​把​单位​打到​空中。死亡时​会​生成​1​个​肿瘤。2层【招​架】。
+简体中文: 会用近身范围攻击把单位打到空中。死亡时会生成1个肿瘤。2层【招架】。
 
 
 ----
@@ -997,7 +997,7 @@ English: Cultist Bishop
 
 English: Its lightning attack has a chance to Stun.Heals its allies. Spawns a Bishop Hat when killed.
 
-简体中文: 它​的​闪电​攻击​有​一定​几率​施​加【眩​晕】。会​治疗​友方。​被击杀会​生成​教主帽子。
+简体中文: 它的闪电攻击有一定几率施加【眩晕】。会治疗友方。被击杀会生成教主帽子。
 
 
 ----
@@ -1005,14 +1005,14 @@ English: Its lightning attack has a chance to Stun.Heals its allies. Spawns a Bi
 
 English: Cultist Lackey
 
-简体中文: 邪​教​走狗
+简体中文: 邪教走狗
 
 
 `ENEMY_CULTISTWASHER_DESC`
 
 English: He's here to cool down Johnny!
 
-简体中文: 他​是​来​给​强尼​降温​的！
+简体中文: 他是来给强尼降温的！
 
 
 ----
@@ -1027,7 +1027,7 @@ English: Bishop Hat
 
 English: Attracts Cultists.Can be picked up by a Cultist to promote them into a Bishop.
 
-简体中文: 会​吸引​教徒。教徒​捡起​之后，​会​升​为​教主。
+简体中文: 会吸引教徒。教徒捡起之后，会升为教主。
 
 
 ----
@@ -1035,14 +1035,14 @@ English: Attracts Cultists.Can be picked up by a Cultist to promote them into a 
 
 English: Love Bot
 
-简体中文: 机器​伴侣
+简体中文: 机器伴侣
 
 
 `ENEMY_LOVEBOT_DESC`
 
 English: Heals and gives +1 [img:spd] to its allies. Its heal can grant an extra turn if healed over max.
 
-简体中文: 会​治疗​友方，​同时​令​友​方​[img:spd]+​1。​它​的​治疗​如果​令​目标生命​超过​上限，​那么​令​目标​获得​1​个额​外​回合。
+简体中文: 会治疗友方，同时令友方[img:spd]+1。它的治疗如果令目标生命超过上限，那么令目标获得1个额外回合。
 
 
 ----
@@ -1050,14 +1050,14 @@ English: Heals and gives +1 [img:spd] to its allies. Its heal can grant an extra
 
 English: Security Bot
 
-简体中文: 安保机器​人
+简体中文: 安保机器人
 
 
 `ENEMY_SECURITYBOT_DESC`
 
 English: When its allies are damaged, it will move towards the attacker and attempt to attack it.Gains +1 movement range at the end of its turn.
 
-简体中文: 友方​受到​伤害​时，​会​朝​攻击者​移动​并尝试​攻击。它​在​回合​结束​时，​移动​范围​+​1。
+简体中文: 友方受到伤害时，会朝攻击者移动并尝试攻击。它在回合结束时，移动范围+1。
 
 
 ----
@@ -1065,14 +1065,14 @@ English: When its allies are damaged, it will move towards the attacker and atte
 
 English: Killdozer
 
-简体中文: 杀戮​推土​机
+简体中文: 杀戮推土机
 
 
 `ENEMY_KILLDOZER_DESC`
 
 English: Moves towards what damages it.Trample.
 
-简体中文: 会​朝伤害​自己​的​单位​移动。横​冲​直撞。
+简体中文: 会朝伤害自己的单位移动。横冲直撞。
 
 
 ----
@@ -1087,7 +1087,7 @@ English: Carnibulb
 
 English: Will instantly kill anything it can reach.Has +1 movement range for each Sprout.Summons a Sprout at the end of its turn.
 
-简体中文: 它​不论​能​接触​到​什么，​都​会​立​刻​杀死。场​上​有​几​棵​嫩芽，​它​的​移动​范围​就​加几。它​在​回合​结束​时，​召唤​1棵​嫩芽。
+简体中文: 它不论能接触到什么，都会立刻杀死。场上有几棵嫩芽，它的移动范围就加几。它在回合结束时，召唤1棵嫩芽。
 
 
 ----
@@ -1102,7 +1102,7 @@ English: Sprout
 
 English: Possesses adjacent units on its turn.
 
-简体中文: 轮​到​它​的​回合​时，​会​附到​前​后​左右​相邻​的​单位​身上。
+简体中文: 轮到它的回合时，会附到前后左右相邻的单位身上。
 
 
 ----
@@ -1110,14 +1110,14 @@ English: Possesses adjacent units on its turn.
 
 English: GeoLad
 
-简体中文: 大力​石
+简体中文: 大力石
 
 
 `ENEMY_GEOLAD_DESC`
 
 English: Performs a jump attack that damages and knocks back all units in an area.
 
-简体中文: 跳跃​攻击，​伤害​并击​退​1片​区域​的​所有​单位。
+简体中文: 跳跃攻击，伤害并击退1片区域的所有单位。
 
 
 ----
@@ -1132,7 +1132,7 @@ English: Bramble Baby
 
 English: Spawns Bramble tiles and pulls units into them.
 
-简体中文: 会​生成​灌木​方格，​然后​把​单位​拉进​灌木。
+简体中文: 会生成灌木方格，然后把单位拉进灌木。
 
 
 ----
@@ -1140,14 +1140,14 @@ English: Spawns Bramble tiles and pulls units into them.
 
 English: Hemlock
 
-简体中文: 毒​参
+简体中文: 毒参
 
 
 `ENEMY_HEMLOCK_DESC`
 
 English: Attacks units that move in range.Knocks back adjacent units when damaged.Heals allies.
 
-简体中文: 会​攻击​进入​范围​的​单位。受到​伤害​时，​会击​退​前​后​左右​相邻​的​单位。会​治疗​友方。
+简体中文: 会攻击进入范围的单位。受到伤害时，会击退前后左右相邻的单位。会治疗友方。
 
 
 ----
@@ -1162,7 +1162,7 @@ English: Nettle
 
 English: Melee attacker.Each time one of its enemies casts a spell, this emits a Sparkle and gains +1 Thorns.
 
-简体中文: 近​身​攻击​单位。每​当​有​敌​人​施放​法术，​它​就​会​放出​1道​【闪​光】，​同时​自身【尖刺】​+​1。
+简体中文: 近身攻击单位。每当有敌人施放法术，它就会放出1道【闪光】，同时自身【尖刺】+1。
 
 
 ----
@@ -1177,7 +1177,7 @@ English: Birthwort
 
 English: Blind. Can melee attack and dash with Trample in random directions.Fires shots that inflict Rot whenever it's attacked.Heals itself and its neighbors at the end of its turn.
 
-简体中文: 【瞎​眼】。​能近​身​攻击，​也​能​随机​朝​1​个​方向​横​冲直​撞​突进。每​次​被​攻击，​都​会​射击，​命中​会​施加【腐​烂】。它​在​回合​结束​时，​会​治疗​自己​和​周围​的​单位。
+简体中文: 【瞎眼】。能近身攻击，也能随机朝1个方向横冲直撞突进。每次被攻击，都会射击，命中会施加【腐烂】。它在回合结束时，会治疗自己和周围的单位。
 
 
 ----
@@ -1185,14 +1185,14 @@ English: Blind. Can melee attack and dash with Trample in random directions.Fire
 
 English: Amoeba
 
-简体中文: 变形​虫
+简体中文: 变形虫
 
 
 `ENEMY_AMOEBA_DESC`
 
 English: Can attach itself to equipment slots on cats, and will break existing equipment if it does.Will attempt to find a rock to defend itself.
 
-简体中文: 能够​趴​在​猫​的​装备​栏位​上，​一旦​趴住，​就​会​损坏​原本​的​装备。会​找​石头​保护​自己。
+简体中文: 能够趴在猫的装备栏位上，一旦趴住，就会损坏原本的装备。会找石头保护自己。
 
 
 ----
@@ -1207,7 +1207,7 @@ English: Tremblo
 
 English: Its melee attack inflicts Stun and spawns rocks.Can suck rocks towards itself and eat them to gain Brace and Shield.
 
-简体中文: 近​身​攻击​会​施​加【眩​晕】，​同时​生成​石头。能​把​石头​吸到​身边，​然后​吃掉，​以​此​获得​【招​架】​和​护盾。
+简体中文: 近身攻击会施加【眩晕】，同时生成石头。能把石头吸到身边，然后吃掉，以此获得【招架】和护盾。
 
 
 ----
@@ -1222,7 +1222,7 @@ English: Crater Creeper
 
 English: Shoots rocks or dashes forward leaving an Amoeba behind.Can only be damaged from the front.
 
-简体中文: 会​射​石头，​或​向​前​突进，​在​身后​留下​1​个​变形​虫。只​能​从​正面​伤害​它。
+简体中文: 会射石头，或向前突进，在身后留下1个变形虫。只能从正面伤害它。
 
 
 `ENEMY_CRATERCREEPER2_NAME`
@@ -1236,7 +1236,7 @@ English: Crater Creeper
 
 English: Its ranged attack spawns an Amoeba.
 
-简体中文: 远程​攻击​会​生成​1​个​变形​虫。
+简体中文: 远程攻击会生成1个变形虫。
 
 
 ----
@@ -1244,14 +1244,14 @@ English: Its ranged attack spawns an Amoeba.
 
 English: Core Freak
 
-简体中文: 地​核​怪物
+简体中文: 地核怪物
 
 
 `ENEMY_COREFREAK_DESC`
 
 English: Can perform a flurry melee attack or a headbutt that inflicts Stun.Blind.
 
-简体中文: 能​进行​近身​连击，​或​用头​槌施​加【眩​晕】。【瞎​眼】。
+简体中文: 能进行近身连击，或用头槌施加【眩晕】。【瞎眼】。
 
 
 ----
@@ -1266,7 +1266,7 @@ English: Hot Poker
 
 English: Has 2 melee attacks, one with Immobilize, the other with Burn that knocks a unit in the direction it's facing.Can give its allies extra turns.Immune to Fire.
 
-简体中文: 有​2​种​近身​攻击：​一​种​带【​移动​受限】，​另​一​种​带【​灼​烧】，​还​能​把​单位​朝​它​自己​面朝​的​方向​推开。能​令​友​方​获得额​外​回合。免​疫火焰。
+简体中文: 有2种近身攻击：一种带【移动受限】，另一种带【灼烧】，还能把单位朝它自己面朝的方向推开。能令友方获得额外回合。免疫火焰。
 
 
 ----
@@ -1281,7 +1281,7 @@ English: Whisperer
 
 English: Its ranged attack inflicts Bruise and -2 [img:spd] to enemies, and Brace and +2 [img:spd] to allies.Its melee attack inflicts Charm.
 
-简体中文: 远程​攻击​会​施​加【瘀​伤】，​令敌​人​[img:spd]-​2，​令​友​方​获得​【招​架】​和​[img:spd]+​2。近​身​攻击​会​施​加【洗脑】。
+简体中文: 远程攻击会施加【瘀伤】，令敌人[img:spd]-2，令友方获得【招架】和[img:spd]+2。近身攻击会施加【洗脑】。
 
 
 ----
@@ -1296,7 +1296,7 @@ English: Cloaked Demon
 
 English: Casts an area spell that inflicts Burn 3 to enemies and gives +1 Damage to allies.Inflicts Hex on units that damage it.Immune to Fire.
 
-简体中文: 会​施放​区域​法术，​对敌​人​施​加3层【灼​烧】，​同时​令​友​方伤害​+​1。单位​如果​对​它​造成​伤害，​会​被​施加【​咒术】。免​疫火焰。
+简体中文: 会施放区域法术，对敌人施加3层【灼烧】，同时令友方伤害+1。单位如果对它造成伤害，会被施加【咒术】。免疫火焰。
 
 
 ----
@@ -1311,7 +1311,7 @@ English: Brute
 
 English: Throws rocks that have a chance inflict Stun when at range.Will uppercut units above 50% health.Will instantly kill units below 50% health.Immune to Fire.
 
-简体中文: 会​扔​石头，​如果​是​远​距​离命​中，​那么​有​一定​几率​施​加【眩​晕】。会​对​生命​高于​50%​的​单位​使用​上​勾拳。会​秒杀​生命​低于​50%​的​单位。免​疫火焰。
+简体中文: 会扔石头，如果是远距离命中，那么有一定几率施加【眩晕】。会对生命高于50%的单位使用上勾拳。会秒杀生命低于50%的单位。免疫火焰。
 
 
 ----
@@ -1319,14 +1319,14 @@ English: Throws rocks that have a chance inflict Stun when at range.Will uppercu
 
 English: Mega Tumor
 
-简体中文: 巨型​肿瘤
+简体中文: 巨型肿瘤
 
 
 `ENEMY_MEGATUMOR_DESC`
 
 English: Trample.Gains +1 movement range at the end of its turns.Immune to Fire.
 
-简体中文: 横​冲​直撞。它​在​回合​结束​时，​移动​范围​+​1。免​疫火焰。
+简体中文: 横冲直撞。它在回合结束时，移动范围+1。免疫火焰。
 
 
 ----
@@ -1341,7 +1341,7 @@ English: Tumorhead
 
 English: Its melee attack knocks units back 3 tiles.Dashes forward when damaged.
 
-简体中文: 近​身​攻击会​把​单位​击退​3格。受到​伤害时​会​向​前​突进。
+简体中文: 近身攻击会把单位击退3格。受到伤害时会向前突进。
 
 
 ----
@@ -1349,14 +1349,14 @@ English: Its melee attack knocks units back 3 tiles.Dashes forward when damaged.
 
 English: Tall Tumor
 
-简体中文: 高​个子​肿瘤
+简体中文: 高个子肿瘤
 
 
 `ENEMY_TALLTUMOR_DESC`
 
 English: Drains unspent mana from its enemies when they end their turn. Deals damage equal to the mana drained.Counterattacks with a spin attack when damaged.
 
-简体中文: 在​敌人​回合​结束​时，​会​吸取​它​没有​耗费​的​魔能。​造成​伤害，​数值​等​于​吸取​的​魔能​数量。受到​伤害时​会​用​旋转​攻击​反击。
+简体中文: 在敌人回合结束时，会吸取它没有耗费的魔能。造成伤害，数值等于吸取的魔能数量。受到伤害时会用旋转攻击反击。
 
 
 ----
@@ -1364,14 +1364,14 @@ English: Drains unspent mana from its enemies when they end their turn. Deals da
 
 English: Big Asteroid
 
-简体中文: 大​小行​星
+简体中文: 大小行星
 
 
 `ENEMY_BIGASTEROID_DESC`
 
 English: Its attack spawns a boulder.Gets knocked back with Chain Knockback when hit.Can only recieve 1 damage at a time.Immune to status effects.
 
-简体中文: 攻击​会​生成​一​块​大​石头。被​击​中会​被​击退，​可以​造成​连​锁击退。每​次​最多​只​会​受到​1点​伤害。免​疫​状态​效果。
+简体中文: 攻击会生成一块大石头。被击中会被击退，可以造成连锁击退。每次最多只会受到1点伤害。免疫状态效果。
 
 
 ----
@@ -1379,14 +1379,14 @@ English: Its attack spawns a boulder.Gets knocked back with Chain Knockback when
 
 English: Small Asteroid
 
-简体中文: 小​小​行​星
+简体中文: 小小行星
 
 
 `ENEMY_SMALLASTEROID_DESC`
 
 English: Its attack shoots rocks at random tiles in an area.Gets knocked back with Chain Knockback when hit.Can only recieve 1 damage at a time.Immune to status effects.
 
-简体中文: 攻击​会​随机​朝​1​片​区域​的​方格​射出​石头。被​击​中会​被​击退，​可以​造成​连​锁击退。每​次​最多​只​会​受到​1点​伤害。免​疫​状态​效果。
+简体中文: 攻击会随机朝1片区域的方格射出石头。被击中会被击退，可以造成连锁击退。每次最多只会受到1点伤害。免疫状态效果。
 
 
 ----
@@ -1394,14 +1394,14 @@ English: Its attack shoots rocks at random tiles in an area.Gets knocked back wi
 
 English: Saucie
 
-简体中文: 小​飞碟
+简体中文: 小飞碟
 
 
 `ENEMY_SAUCIE_DESC`
 
 English: Fires energy shots in an X shape.Can inflict Marked on enemies or gain [img:divineshield].Explodes when killed.
 
-简体中文: 会​以​叉形​发射​能量。能​对敌​人​施​加【​标记】，​或​获得​[img:divineshield]​。被​击杀时​会​爆炸。
+简体中文: 会以叉形发射能量。能对敌人施加【标记】，或获得[img:divineshield]。被击杀时会爆炸。
 
 
 ----
@@ -1409,14 +1409,14 @@ English: Fires energy shots in an X shape.Can inflict Marked on enemies or gain 
 
 English: Megasaucer
 
-简体中文: 巨型​飞碟
+简体中文: 巨型飞碟
 
 
 `ENEMY_MEGASAUCER_DESC`
 
 English: Performs a random action on its turn.Has a dash attack that inflicts Stun.Has a charge up laser attack that instakills.Has the ability to summon B-Probers.Explodes when killed.
 
-简体中文: 每​个​回合随​机​行动​1次。有​突进​攻击，​会施​加【眩​晕】。有​【蓄​能​】​激光，​会​秒杀​目标。能​召唤​小​绿人。被​击杀时​会​爆炸。
+简体中文: 每个回合随机行动1次。有突进攻击，会施加【眩晕】。有【蓄能】激光，会秒杀目标。能召唤小绿人。被击杀时会爆炸。
 
 
 ----
@@ -1424,14 +1424,14 @@ English: Performs a random action on its turn.Has a dash attack that inflicts St
 
 English: Y-Blaster
 
-简体中文: 小​黄人
+简体中文: 小黄人
 
 
 `ENEMY_YBLASTER_DESC`
 
 English: Shoots at units that cross its path.Gains +1 Damage at the end of its turn.Moves away when in danger.
 
-简体中文: 如果​有​单位​从​它​前​后​左右​走​过，​它​会​射击。它​在​回合​结束​时，​伤害​+​1。陷入​危险​时会​拉开​距离。
+简体中文: 如果有单位从它前后左右走过，它会射击。它在回合结束时，伤害+1。陷入危险时会拉开距离。
 
 
 ----
@@ -1446,7 +1446,7 @@ English: G-Alien
 
 English: Its ranged attack has Knockback.Primes a Counterspell at the end of its turn.Is powered up when Counterspell is primed.
 
-简体中文: 远程​攻击​带击退。它​在​回合​结束​时，​会​准备​施放​反制​法术。反制​法术​准备​好​时，​会​进入​强化​状态。
+简体中文: 远程攻击带击退。它在回合结束时，会准备施放反制法术。反制法术准备好时，会进入强化状态。
 
 
 ----
@@ -1461,7 +1461,7 @@ English: B-Prober
 
 English: Melee attacker. If it can melee attack a cat from behind it will inflict Charm.This Charm lasts until the Charmed cat takes damage.
 
-简体中文: 近​身​攻击​单位。​如果​能​从​身后​近身​攻击猫，​就​会​施​加【洗脑】。这个​猫​受​到​伤害​之后​才​会​脱离​【洗​脑】​的​状态。
+简体中文: 近身攻击单位。如果能从身后近身攻击猫，就会施加【洗脑】。这个猫受到伤害之后才会脱离【洗脑】的状态。
 
 
 ----
@@ -1476,7 +1476,7 @@ English: Waggle
 
 English: Melee attacker.Will turn enemy familiars and low health allies into Waggles!
 
-简体中文: 近​身​攻击​单位。会​把​敌方​的​跟班​和​生命少​的​友方​变成​扭扭！
+简体中文: 近身攻击单位。会把敌方的跟班和生命少的友方变成扭扭！
 
 
 ----
@@ -1484,7 +1484,7 @@ English: Melee attacker.Will turn enemy familiars and low health allies into Wag
 
 English: HOLY FUCKING SHIT
 
-简体中文: 这​他​妈​是​什么​鬼
+简体中文: 这他妈是什么鬼
 
 
 ----
@@ -1499,7 +1499,7 @@ English: Half-Rat
 
 English: Does a chaining dash attack with a chance to spread diseases.
 
-简体中文: 会​进行​连锁突进​攻击，​有​一定​几率​传播​疾病。
+简体中文: 会进行连锁突进攻击，有一定几率传播疾病。
 
 
 ----
@@ -1514,7 +1514,7 @@ English: Gamete
 
 English: Spawns random units.
 
-简体中文: 会​随机生成​单位。
+简体中文: 会随机生成单位。
 
 
 ----
@@ -1529,7 +1529,7 @@ English: Half-Dog
 
 English: Has a leap attack with Knockback.Leap attacks in the direction it's facing when damaged.
 
-简体中文: 跳扑​攻击​可以​击退。受到​伤害时​会​朝​自己​面向​的​方向​跳扑​攻击。
+简体中文: 跳扑攻击可以击退。受到伤害时会朝自己面向的方向跳扑攻击。
 
 
 ----
@@ -1544,7 +1544,7 @@ English: Half-Human λ
 
 English: Spawns Kittens.Its melee attack inflicts injuries.Can howl to Immobilize units.
 
-简体中文: 会​生成​小猫。近​身​攻击​会​施​加伤残。嚎叫会​令​单位​【​移动​受限】。
+简体中文: 会生成小猫。近身攻击会施加伤残。嚎叫会令单位【移动受限】。
 
 
 ----
@@ -1559,14 +1559,14 @@ English: Half-Human δ
 
 English: Melee attacker that Immobilizes. May dodge attacks unless attacked from the human side.
 
-简体中文: 近​身​攻击​单位，​会施​加【​移动​受限】。​除非​是​人类​那​一头​受到​攻击，​不然​有​可能​闪避​攻击。
+简体中文: 近身攻击单位，会施加【移动受限】。除非是人类那一头受到攻击，不然有可能闪避攻击。
 
 
 `ENEMY_HUMANCAT2_DESC`
 
 English: Has a spin attack with Knockback.
 
-简体中文: 旋转​攻击​可以​击退。
+简体中文: 旋转攻击可以击退。
 
 
 ----
@@ -1574,14 +1574,14 @@ English: Has a spin attack with Knockback.
 
 English: Cop Bot
 
-简体中文: 警用​机器​人
+简体中文: 警用机器人
 
 
 `ENEMY_COPBOT_DESC`
 
 English: Melee attacker. Will shoot at enemies who damage its allies.
 
-简体中文: 近​身​攻击​单位。​友方​受到​伤害​时，​会​向​伤害​它​的​敌人​射击。
+简体中文: 近身攻击单位。友方受到伤害时，会向伤害它的敌人射击。
 
 
 ----
@@ -1589,14 +1589,14 @@ English: Melee attacker. Will shoot at enemies who damage its allies.
 
 English: Dr. Ditto
 
-简体中文: 百变​博士
+简体中文: 百变博士
 
 
 `ENEMY_DRDITTO_DESC`
 
 English: Fires explosive rockets that hit a random tile in an area.Will Fear units near it at the start of its turn.Its body revives at the end of the round.
 
-简体中文: 会​发射​爆炸​火箭，​随机命​中​1片​区域​的​1个​方格。它​在​回合​开始​时，​会​令​附近​的​单位​【害​怕】。它​的​尸体​会​在​一​轮​结束​时复活。
+简体中文: 会发射爆炸火箭，随机命中1片区域的1个方格。它在回合开始时，会令附近的单位【害怕】。它的尸体会在一轮结束时复活。
 
 
 ----
@@ -1612,14 +1612,14 @@ English: Poison Frog
 
 English: Mega Mutant
 
-简体中文: 超级​突​变体
+简体中文: 超级突变体
 
 
 `ENEMY_MEGAMUTANT_DESC`
 
 English: Melee attacks adjacent units with Knockback 10 at the start of its turn.Performs a straight, long-range quake attack.Can grab and instakill units if it can reach them.Gains +99 Brace until its next turn when damaged.
 
-简体中文: 它​在​回合​开始​时，​会​对​前​后​左右​相邻​的​单位​进行​带10点击退​的​近身​攻击。会​进行​1​次​远​距​离​直线震荡​攻击。只要​是​够​得到​的​单位，​就​会​抓​住​秒杀。受到​伤害​后，​在​它​下​个​回合​开始​之前，​招架​+​99。
+简体中文: 它在回合开始时，会对前后左右相邻的单位进行带10点击退的近身攻击。会进行1次远距离直线震荡攻击。只要是够得到的单位，就会抓住秒杀。受到伤害后，在它下个回合开始之前，招架+99。
 
 
 ----
@@ -1634,7 +1634,7 @@ English: Caveman
 
 English: Has a multi-hit melee attack.Hates Cats!
 
-简体中文: 有​多​段​近​身​攻击。讨厌猫！
+简体中文: 有多段近身攻击。讨厌猫！
 
 
 ----
@@ -1642,14 +1642,14 @@ English: Has a multi-hit melee attack.Hates Cats!
 
 English: Caveman Baby
 
-简体中文: 穴​居宝宝
+简体中文: 穴居宝宝
 
 
 `ENEMY_CAVEBABY_DESC`
 
 English: Has a melee attack with Lifesteal. Seeks food. Will grow up when it reaches full health.
 
-简体中文: 近​身​攻击​带【​吸血】。​会​找​食物。​生命​回满时​会​长​大。
+简体中文: 近身攻击带【吸血】。会找食物。生命回满时会长大。
 
 
 ----
@@ -1657,14 +1657,14 @@ English: Has a melee attack with Lifesteal. Seeks food. Will grow up when it rea
 
 English: Caveman Man
 
-简体中文: 穴​居​男人
+简体中文: 穴居男人
 
 
 `ENEMY_CAVEMANMAN_DESC`
 
 English: Has a multi-hit melee attack. Will attempt to pick up spears.Hates Cats!
 
-简体中文: 有​多​段​近​身​攻击。​会​想​着​捡​起​长矛。讨厌猫！
+简体中文: 有多段近身攻击。会想着捡起长矛。讨厌猫！
 
 
 ----
@@ -1672,14 +1672,14 @@ English: Has a multi-hit melee attack. Will attempt to pick up spears.Hates Cats
 
 English: Caveman Man
 
-简体中文: 穴​居​男人
+简体中文: 穴居男人
 
 
 `ENEMY_SPEARCAVEMAN_DESC`
 
 English: Can throw its spear to inflict Stun.Hates Cats!
 
-简体中文: 能​投掷长矛，​施加【眩​晕】。讨厌猫！
+简体中文: 能投掷长矛，施加【眩晕】。讨厌猫！
 
 
 ----
@@ -1687,28 +1687,28 @@ English: Can throw its spear to inflict Stun.Hates Cats!
 
 English: Caveman Woman
 
-简体中文: 穴​居女​人
+简体中文: 穴居女人
 
 
 `ENEMY_CAVEMANWOMAN_DESC`
 
 English: Will use cats as weapons.Pregnant!
 
-简体中文: 会​把​猫​当武器用。怀孕​了！
+简体中文: 会把猫当武器用。怀孕了！
 
 
 `ENEMY_CAVEMANWOMAN2_NAME`
 
 English: Caveman Woman
 
-简体中文: 穴​居女​人
+简体中文: 穴居女人
 
 
 `ENEMY_CAVEMANWOMAN2_DESC`
 
 English: Will use cats as weapons.Pregnant!
 
-简体中文: 会​把​猫​当武器用。怀孕​了！
+简体中文: 会把猫当武器用。怀孕了！
 
 
 ----
@@ -1723,7 +1723,7 @@ English: Wereman
 
 English: Has a multi-hit melee attack.Will jump-attack units in range.Hates Cavemen!
 
-简体中文: 有​多​段​近​身​攻击。会​跳跃​攻击​范围内​的​单位。讨厌​穴居人！
+简体中文: 有多段近身攻击。会跳跃攻击范围内的单位。讨厌穴居人！
 
 
 ----
@@ -1731,14 +1731,14 @@ English: Has a multi-hit melee attack.Will jump-attack units in range.Hates Cave
 
 English: Caveman Chief
 
-简体中文: 穴居人​酋长
+简体中文: 穴居人酋长
 
 
 `ENEMY_CAVEMANCHIEF_DESC`
 
 English: Its melee attack inflicts Stun.Goes for killing blows against enemies with 10 or fewer HP.Buffs its humanoid allies.Hates Cats!
 
-简体中文: 近​身​攻击​会​施​加【眩​晕】。攻击​生命​不​多​于​10​的​敌人​时，​会​下​死手。会​强化​人​形​友方。讨厌猫！
+简体中文: 近身攻击会施加【眩晕】。攻击生命不多于10的敌人时，会下死手。会强化人形友方。讨厌猫！
 
 
 ----
@@ -1753,7 +1753,7 @@ English: Yeti
 
 English: Has a triple-hit melee attack and a close-range Freeze attack.
 
-简体中文: 有​3段​近​身​攻击，​还​有​近​距离​【冻​住】​攻击。
+简体中文: 有3段近身攻击，还有近距离【冻住】攻击。
 
 
 ----
@@ -1768,7 +1768,7 @@ English: Fuzzer
 
 English: Melee attacker that inflicts Confusion, then runs away. Units that contact this gain Confusion.Heals whenever an enemy damages itself with Confusion.
 
-简体中文: 会​用近身​攻击施​加【混​乱】，​然后​逃跑。​单位​接触​它​时会​【混​乱】。只要​有【混​乱】​的​敌人​伤到​自己，​它​就​会​恢复​生命。
+简体中文: 会用近身攻击施加【混乱】，然后逃跑。单位接触它时会【混乱】。只要有【混乱】的敌人伤到自己，它就会恢复生命。
 
 
 ----
@@ -1776,14 +1776,14 @@ English: Melee attacker that inflicts Confusion, then runs away. Units that cont
 
 English: Wooly Mammoth
 
-简体中文: 长​毛猛犸
+简体中文: 长毛猛犸
 
 
 `ENEMY_WOOLYMAMMOTH_DESC`
 
 English: Has a melee attack that knocks units into the air, and a dash attack.Will Bruise and Knockback adjacent units at the start of its turn.Trample.
 
-简体中文: 近​身​攻击会​把​单位​击飞，​还​会​突进​攻击。它​在​回合​开始​时，​会​对​前​后​左右​相邻​的​单位​施加【瘀伤】​并击退。横​冲​直撞。
+简体中文: 近身攻击会把单位击飞，还会突进攻击。它在回合开始时，会对前后左右相邻的单位施加【瘀伤】并击退。横冲直撞。
 
 
 ----
@@ -1791,14 +1791,14 @@ English: Has a melee attack that knocks units into the air, and a dash attack.Wi
 
 English: Bunga's Champion
 
-简体中文: 邦加​的​勇士
+简体中文: 邦加的勇士
 
 
 `ENEMY_BUNGACHAMP_DESC`
 
 English: One of Lord Bunga's top guys!
 
-简体中文: 邦​加大人​的​强力​干​将！
+简体中文: 邦加大人的强力干将！
 
 
 ----
@@ -1806,14 +1806,14 @@ English: One of Lord Bunga's top guys!
 
 English: T-Rex
 
-简体中文: 霸​王龙
+简体中文: 霸王龙
 
 
 `ENEMY_TREX_DESC`
 
 English: Will seek out the last unit that damaged it and attempt to eat it.Will stomp and inflict Immobile on adjacent units at the end of its turn.Trample.
 
-简体中文: 谁​最后​伤害​过​它，​它​就​会​去​追谁，​追上​就​会​吃掉。它​在​回合​结束​时，​会​跺脚，​对​前​后​左右​相邻​的​单位​施加【​移动​受限】。横​冲​直撞。
+简体中文: 谁最后伤害过它，它就会去追谁，追上就会吃掉。它在回合结束时，会跺脚，对前后左右相邻的单位施加【移动受限】。横冲直撞。
 
 
 ----
@@ -1828,7 +1828,7 @@ English: Stegosaurus
 
 English: Does a spin attack at the start of its turn.Will seek grass to consume.Will counterattack units that attack it from behind.Trample.
 
-简体中文: 它​在​回合​开始​时，​会​进行​旋转​攻击。会​去​找草地​吃草。如果​有​单位​在​身后​攻击，​它​会​反击。横​冲​直撞。
+简体中文: 它在回合开始时，会进行旋转攻击。会去找草地吃草。如果有单位在身后攻击，它会反击。横冲直撞。
 
 
 ----
@@ -1836,14 +1836,14 @@ English: Does a spin attack at the start of its turn.Will seek grass to consume.
 
 English: Triceratops
 
-简体中文: 三​角​龙
+简体中文: 三角龙
 
 
 `ENEMY_TRICERATOPS_DESC`
 
 English: Has a dash attack.Counterattacks units that damage it and flings them backwards.Trample.
 
-简体中文: 有​突进​攻击。受到​单位​伤害时会​反击，​把​对​方甩​到​身后。横​冲​直撞。
+简体中文: 有突进攻击。受到单位伤害时会反击，把对方甩到身后。横冲直撞。
 
 
 ----
@@ -1858,7 +1858,7 @@ English: Pterodactyl
 
 English: Will pick up cats and peck them.Flying.
 
-简体中文: 会​抓起​猫​然后​啄​它。飞行。
+简体中文: 会抓起猫然后啄它。飞行。
 
 
 ----
@@ -1866,14 +1866,14 @@ English: Will pick up cats and peck them.Flying.
 
 English: Prehistoric Pooter
 
-简体中文: 史​前​狙击​蝇
+简体中文: 史前狙击蝇
 
 
 `ENEMY_PREHISTORICPOOTER_DESC`
 
 English: Its ranged attack inflicts Stun.Flying.
 
-简体中文: 远程​攻击​会​施​加【眩​晕】。飞行。
+简体中文: 远程攻击会施加【眩晕】。飞行。
 
 
 ----
@@ -1881,14 +1881,14 @@ English: Its ranged attack inflicts Stun.Flying.
 
 English: Dino Nest
 
-简体中文: 恐龙​窝
+简体中文: 恐龙窝
 
 
 `ENEMY_DINONEST_DESC`
 
 English: Spawns baby Raptors.
 
-简体中文: 会​生成​幼年​迅​猛龙。
+简体中文: 会生成幼年迅猛龙。
 
 
 ----
@@ -1896,14 +1896,14 @@ English: Spawns baby Raptors.
 
 English: Überman
 
-简体中文: 于​伯曼
+简体中文: 于伯曼
 
 
 `ENEMY_FATMAN_DESC`
 
 English: Melee attacker with Knockback.Reflects projectiles. Units that contact it get knocked back.Trample.
 
-简体中文: 近​身​攻击​单位，​能够​击退。可以​反弹​投​射物。​不论​是​谁，​接触​到​它​都​会​被​击退。横​冲​直撞。
+简体中文: 近身攻击单位，能够击退。可以反弹投射物。不论是谁，接触到它都会被击退。横冲直撞。
 
 
 ----
@@ -1911,7 +1911,7 @@ English: Melee attacker with Knockback.Reflects projectiles. Units that contact 
 
 English: Überwoman
 
-简体中文: 于​伯乌​曼
+简体中文: 于伯乌曼
 
 
 ----
@@ -1919,14 +1919,14 @@ English: Überwoman
 
 English: Schutzbot
 
-简体中文: 舒​茨博特
+简体中文: 舒茨博特
 
 
 `ENEMY_SCHUTZBOT_DESC`
 
 English: Ranged attacker with limited ammo.Shoots at enemies that damage its allies.Expends the rest of its ammo and reloads at the end of its turn.Backflips one attack per turn.
 
-简体中文: 远程​攻击​单位，​弹药​有限。友方​受到​伤害​时，​会​朝​攻击者​射击。它​在​回合​结束​时，​会​把​剩余​弹药​打完，​然后​填弹。每​个​回合​可以​后​空翻​闪​避1次​攻击。
+简体中文: 远程攻击单位，弹药有限。友方受到伤害时，会朝攻击者射击。它在回合结束时，会把剩余弹药打完，然后填弹。每个回合可以后空翻闪避1次攻击。
 
 
 ----
@@ -1934,14 +1934,14 @@ English: Ranged attacker with limited ammo.Shoots at enemies that damage its all
 
 English: Hängenbot
 
-简体中文: 亨​根博​特
+简体中文: 亨根博特
 
 
 `ENEMY_HANGERBOT_DESC`
 
 English: Its melee attack inflicts Short Circuit.Retracts when damaged.Spawns Invaders.
 
-简体中文: 近​身​攻击​会​施​加【​短​路】。受到​伤害会​回缩。会​生​成施​皮​登博特。
+简体中文: 近身攻击会施加【短路】。受到伤害会回缩。会生成施皮登博特。
 
 
 ----
@@ -1949,7 +1949,7 @@ English: Its melee attack inflicts Short Circuit.Retracts when damaged.Spawns In
 
 English: Hängenbot friend
 
-简体中文: 友好​的​亨根博​特
+简体中文: 友好的亨根博特
 
 
 ----
@@ -1957,14 +1957,14 @@ English: Hängenbot friend
 
 English: Doktorbot
 
-简体中文: 道柯​特博​特
+简体中文: 道柯特博特
 
 
 `ENEMY_DOKTORBOT_DESC`
 
 English: Heals its allies and gives them random buffs.Spawns Invaders.Collects Pickups.
 
-简体中文: 会​治疗​友方，​同时​随机​赋予​增益。会​生​成施​皮​登博特。会​捡起​物品。
+简体中文: 会治疗友方，同时随机赋予增益。会生成施皮登博特。会捡起物品。
 
 
 ----
@@ -1972,14 +1972,14 @@ English: Heals its allies and gives them random buffs.Spawns Invaders.Collects P
 
 English: Krughead
 
-简体中文: 克吕​戈海德
+简体中文: 克吕戈海德
 
 
 `ENEMY_KRUGHEAD_DESC`
 
 English: Melee attacker. Gives its allies extra turns.Immune to Magic and Debuffs.
 
-简体中文: 近​身​攻击​单位。​能​令​友​方​获得额​外​回合。免​疫魔法​和​减益。
+简体中文: 近身攻击单位。能令友方获得额外回合。免疫魔法和减益。
 
 
 ----
@@ -1987,14 +1987,14 @@ English: Melee attacker. Gives its allies extra turns.Immune to Magic and Debuff
 
 English: Fötusjar
 
-简体中文: 弗图​司格拉斯
+简体中文: 弗图司格拉斯
 
 
 `ENEMY_FETUSJAR_DESC`
 
 English: Multi-hit melee attacker. Immune to Magic and Debuffs.
 
-简体中文: 多​段近​身​攻击​单位。​免​疫魔法​和​减益。
+简体中文: 多段近身攻击单位。免疫魔法和减益。
 
 
 ----
@@ -2002,14 +2002,14 @@ English: Multi-hit melee attacker. Immune to Magic and Debuffs.
 
 English: Der Fötus
 
-简体中文: 德​·​弗图司
+简体中文: 德·弗图司
 
 
 `ENEMY_FETUSNOJAR_DESC`
 
 English: Multi-hit melee attacker.Calls an airstrike when at low health.
 
-简体中文: 多​段近​身​攻击​单位。生命低​时​会​呼叫​空袭。
+简体中文: 多段近身攻击单位。生命低时会呼叫空袭。
 
 
 ----
@@ -2017,14 +2017,14 @@ English: Multi-hit melee attacker.Calls an airstrike when at low health.
 
 English: Fernsehbot
 
-简体中文: 芬​塞博特
+简体中文: 芬塞博特
 
 
 `ENEMY_TVBOT_DESC`
 
 English: Its commands restrict the actions of its enemies.
 
-简体中文: 它​的​指令​会​限制​敌人​的​行动。
+简体中文: 它的指令会限制敌人的行动。
 
 
 ----
@@ -2032,14 +2032,14 @@ English: Its commands restrict the actions of its enemies.
 
 English: OBEY
 
-简体中文: OBEY​（服从）
+简体中文: OBEY（服从）
 
 
 `ENEMY_TVBOT_OBEY_DESC`
 
 English: Basic attacks of its enemies are disabled.
 
-简体中文: 敌人​不​能​进行​普通​攻击。
+简体中文: 敌人不能进行普通攻击。
 
 
 ----
@@ -2047,14 +2047,14 @@ English: Basic attacks of its enemies are disabled.
 
 English: STOP
 
-简体中文: STOP​（停止）
+简体中文: STOP（停止）
 
 
 `ENEMY_TVBOT_STOP_DESC`
 
 English: Basic movement of its enemies is disabled.
 
-简体中文: 敌人​不​能​进行​基础​移动。
+简体中文: 敌人不能进行基础移动。
 
 
 ----
@@ -2062,14 +2062,14 @@ English: Basic movement of its enemies is disabled.
 
 English: DUMB
 
-简体中文: DUMB​（沉默）
+简体中文: DUMB（沉默）
 
 
 `ENEMY_TVBOT_DUMB_DESC`
 
 English: Spells of its enemies are disabled.
 
-简体中文: 敌人​不​能​施放​法术。
+简体中文: 敌人不能施放法术。
 
 
 ----
@@ -2077,14 +2077,14 @@ English: Spells of its enemies are disabled.
 
 English: DIE
 
-简体中文: DIE​（死）
+简体中文: DIE（死）
 
 
 `ENEMY_TVBOT_DIE_DESC`
 
 English: It is too late. Win now or die.
 
-简体中文: 太​晚​了，​要么​马​上赢，​不然​就​去死。
+简体中文: 太晚了，要么马上赢，不然就去死。
 
 
 ----
@@ -2099,7 +2099,7 @@ English: Großerbot
 
 English: Its suplex attack can Stun or Immobilize.Primes Airstrikes.
 
-简体中文: 背摔​攻击​能​令​目标【​眩晕】​或​【移动​受限】。会​准备​空袭。
+简体中文: 背摔攻击能令目标【眩晕】或【移动受限】。会准备空袭。
 
 
 ----
@@ -2107,14 +2107,14 @@ English: Its suplex attack can Stun or Immobilize.Primes Airstrikes.
 
 English: Herald
 
-简体中文: 先​驱
+简体中文: 先驱
 
 
 `ENEMY_HERALD_DESC`
 
 English: Melee attacker that summons shadows of itself.
 
-简体中文: 近​身​攻击​单位，​会​召唤​自己​的​影子。
+简体中文: 近身攻击单位，会召唤自己的影子。
 
 
 ----
@@ -2122,14 +2122,14 @@ English: Melee attacker that summons shadows of itself.
 
 English: Herald's Shadow
 
-简体中文: 先驱​的​影子
+简体中文: 先驱的影子
 
 
 `ENEMY_HERALDSHADOW_DESC`
 
 English: Melee attacker. Dies when the original dies.
 
-简体中文: 近​身​攻击​单位。​本体​死​了，​它​也​会​死。
+简体中文: 近身攻击单位。本体死了，它也会死。
 
 
 ----
@@ -2144,7 +2144,7 @@ English: Gasper
 
 English: Creates Poison clouds when it attacks or is damaged.Primes an explosion when killed.
 
-简体中文: 它​攻击​或​受到​伤害时​会​产生​一​团​毒气。被​击杀时​会​准备​爆炸。
+简体中文: 它攻击或受到伤害时会产生一团毒气。被击杀时会准备爆炸。
 
 
 ----
@@ -2152,7 +2152,7 @@ English: Creates Poison clouds when it attacks or is damaged.Primes an explosion
 
 English: It's about to blow!
 
-简体中文: 马上​就​要​炸​了！
+简体中文: 马上就要炸了！
 
 
 ----
@@ -2167,7 +2167,7 @@ English: Floast
 
 English: Has a melee throw attack and a ranged hook attack.
 
-简体中文: 可以​近身​投掷​攻击，​也​可以​远程​拖钩​攻击。
+简体中文: 可以近身投掷攻击，也可以远程拖钩攻击。
 
 
 ----
@@ -2182,7 +2182,7 @@ English: Gorger
 
 English: Its melee attack consumes what it hits.Runs all the way towards its next target at the end of its turn.Trample.
 
-简体中文: 近​身​攻击​会​吞下命​中​的​目标。它​在​回合​结束​时，​会​冲​到​下​一​个​目标​旁边。横​冲​直撞。
+简体中文: 近身攻击会吞下命中的目标。它在回合结束时，会冲到下一个目标旁边。横冲直撞。
 
 
 ----
@@ -2197,7 +2197,7 @@ English: Slag
 
 English: Does a ranged area attack. Spawns Edemas when damaged by a melee attack and Fly Swarms when damaged by a ranged attack.
 
-简体中文: 会​进行​远程​区域​攻击。​被​近身​攻击命​中​时，​会​生成​水肿；​被​远程​攻击命​中​时，​会​产生​一​群​苍蝇。
+简体中文: 会进行远程区域攻击。被近身攻击命中时，会生成水肿；被远程攻击命中时，会产生一群苍蝇。
 
 
 ----
@@ -2221,7 +2221,7 @@ English: Führerfötus
 
 English: Has a multi-hit melee attack. Follows orders.
 
-简体中文: 多​段近​身​攻击。​遵​从​命令。
+简体中文: 多段近身攻击。遵从命令。
 
 
 ----
@@ -2236,7 +2236,7 @@ English: Edema
 
 English: Evolves into a Husk when its timer reaches 0.Spawns Thorny tumors when killed.
 
-简体中文: 计时​归零时，​会​进化​成​躯壳。被​击杀时​会​生成​带刺​肿瘤。
+简体中文: 计时归零时，会进化成躯壳。被击杀时会生成带刺肿瘤。
 
 
 ----
@@ -2251,7 +2251,7 @@ English: Husk
 
 English: Has a multi-hit melee attack. Turns into an Edema when killed.
 
-简体中文: 多​段近​身​攻击。​被击杀时​会​变成​水肿。
+简体中文: 多段近身攻击。被击杀时会变成水肿。
 
 
 ----
@@ -2259,14 +2259,14 @@ English: Has a multi-hit melee attack. Turns into an Edema when killed.
 
 English: Conjoined Husk
 
-简体中文: 连体​躯壳
+简体中文: 连体躯壳
 
 
 `ENEMY_CONJOINEDHUSK_DESC`
 
 English: Its melee attack picks up cats.Creates evil copies of cats it's holding.
 
-简体中文: 近​身​攻击会​把​猫抓​起来。手​上​抓​着​什么​猫，​就​会​生成​什么​猫​的​邪恶复​制体。
+简体中文: 近身攻击会把猫抓起来。手上抓着什么猫，就会生成什么猫的邪恶复制体。
 
 
 ----
@@ -2274,14 +2274,14 @@ English: Its melee attack picks up cats.Creates evil copies of cats it's holding
 
 English: Heraldess
 
-简体中文: 女​先​驱
+简体中文: 女先驱
 
 
 `ENEMY_HERALDESS_DESC`
 
 English: Melee attacker. Becomes scary when damaged.
 
-简体中文: 近​身​攻击​单位。​受到​伤害​后​会​变得​恐怖。
+简体中文: 近身攻击单位。受到伤害后会变得恐怖。
 
 
 ----
@@ -2296,7 +2296,7 @@ English: Meat Slime
 
 English: Splits into Clots on death.
 
-简体中文: 死亡时​会​分裂​成​血块。
+简体中文: 死亡时会分裂成血块。
 
 
 ----
@@ -2304,14 +2304,14 @@ English: Splits into Clots on death.
 
 English: Throbbing Turret
 
-简体中文: 搏动​的​炮台
+简体中文: 搏动的炮台
 
 
 `ENEMY_THROBBINGTURRET_DESC`
 
 English: Ranged area attack that inflicts Bleed. Spawns Clots if nothing is in range.
 
-简体中文: 远程​区域​攻击，​会施​加【​出​血】。​如果​范围​内​没​目标，​那么​生成​血块。
+简体中文: 远程区域攻击，会施加【出血】。如果范围内没目标，那么生成血块。
 
 
 ----
@@ -2319,14 +2319,14 @@ English: Ranged area attack that inflicts Bleed. Spawns Clots if nothing is in r
 
 English: Throbbing Servant
 
-简体中文: 搏动​的​仆从
+简体中文: 搏动的仆从
 
 
 `ENEMY_THROBSERVANT_DESC`
 
 English: Ranged attacker that has a chance to destroy equipment and attach a parasite. Spawns Maggots.
 
-简体中文: 远程​攻击​单位，​有​一定​几率​摧毁​装备，​同时​附上​寄​生体。​会​产生蛆。
+简体中文: 远程攻击单位，有一定几率摧毁装备，同时附上寄生体。会产生蛆。
 
 
 ----
@@ -2334,14 +2334,14 @@ English: Ranged attacker that has a chance to destroy equipment and attach a par
 
 English: Flesh Lad
 
-简体中文: 肉肉​小子
+简体中文: 肉肉小子
 
 
 `ENEMY_FLESHLAD_DESC`
 
 English: Attacks as many times as it can, then uppercuts and inflicts Bruise. Gains an extra attack per turn each time it takes damage.Gains Speed at the end of its turn.
 
-简体中文: 会​尽​全力​多​次​攻击，​然后​上勾​拳施​加【瘀​伤】。​它​每​受​一​次​伤害，​每​个​回合​就​会额​外​攻击​1次。它​在​回合​结束​时，​速度​提升。
+简体中文: 会尽全力多次攻击，然后上勾拳施加【瘀伤】。它每受一次伤害，每个回合就会额外攻击1次。它在回合结束时，速度提升。
 
 
 ----
@@ -2356,7 +2356,7 @@ English: Fleshy Mind
 
 English: Has a ranged attack that inflicts Muted. Inflicts Confusion on units that attack it.
 
-简体中文: 有​远程​攻击，​会施​加【沉默】。​攻击​它​的​单位​会​【混​乱】。
+简体中文: 有远程攻击，会施加【沉默】。攻击它的单位会【混乱】。
 
 
 ----
@@ -2364,14 +2364,14 @@ English: Has a ranged attack that inflicts Muted. Inflicts Confusion on units th
 
 English: Butch & Tink
 
-简体中文: 布奇​和​汀可
+简体中文: 布奇和汀可
 
 
 `ENEMY_BUTCHTINK_DESC`
 
 English: Moves 1 tile toward whatever damages them.Will dash on their last turn.Trample.
 
-简体中文: 会​朝​着​伤害​自己​的​目标​移动​1格。他们​会​在​自己​的​最后​一​个​回合​突进。横​冲​直撞。
+简体中文: 会朝着伤害自己的目标移动1格。他们会在自己的最后一个回合突进。横冲直撞。
 
 
 ----
@@ -2379,14 +2379,14 @@ English: Moves 1 tile toward whatever damages them.Will dash on their last turn.
 
 English: Tracy
 
-简体中文: 特蕾​茜
+简体中文: 特蕾茜
 
 
 `ENEMY_TRACY_DESC`
 
 English: Performs a spin attack.Will try to counterattack with her left arm when hit.
 
-简体中文: 会​进行​旋转​攻击。被​命​中​时，​会​用​左手​反击。
+简体中文: 会进行旋转攻击。被命中时，会用左手反击。
 
 
 ----
@@ -2394,7 +2394,7 @@ English: Performs a spin attack.Will try to counterattack with her left arm when
 
 English: Dr. Beanies
 
-简体中文: 比尼斯​博士
+简体中文: 比尼斯博士
 
 
 ----
@@ -2402,7 +2402,7 @@ English: Dr. Beanies
 
 English: Tosses bombs that explode at the end of the round.
 
-简体中文: 会​扔出​炸弹，​炸弹会​在​一​轮​结束​时​爆炸。
+简体中文: 会扔出炸弹，炸弹会在一轮结束时爆炸。
 
 
 ----
@@ -2417,7 +2417,7 @@ English: Frank
 
 English: Will suck units in, then spit them out.Becomes Frank's Bean when killed.
 
-简体中文: 会​吸入​单位，​然后​吐出去。被​击杀​时，​会​变成​弗兰克​的​豆子。
+简体中文: 会吸入单位，然后吐出去。被击杀时，会变成弗兰克的豆子。
 
 
 ----
@@ -2425,14 +2425,14 @@ English: Will suck units in, then spit them out.Becomes Frank's Bean when killed
 
 English: Cherubim
 
-简体中文: 大智​天​使
+简体中文: 大智天使
 
 
 `ENEMY_CHERUBIUM_DESC`
 
 English: Gives its allies [img:divineshield].Primes an area attack when damaged.Immune to Holy. Gains All Stats Up when struck with Holy Element.
 
-简体中文: 令​友方​获得​[img:divineshield]​。受到​伤害时​会​准备​区域​攻击。免​疫神圣​元素。​被​神圣​元​素命​中​时，​所有​属性​提升。
+简体中文: 令友方获得[img:divineshield]。受到伤害时会准备区域攻击。免疫神圣元素。被神圣元素命中时，所有属性提升。
 
 
 ----
@@ -2440,14 +2440,14 @@ English: Gives its allies [img:divineshield].Primes an area attack when damaged.
 
 English: Seraphim
 
-简体中文: 炽​天​使
+简体中文: 炽天使
 
 
 `ENEMY_SERAPHIM_DESC`
 
 English: Has a diagonal Holy attack.Can revive its downed allies.Units that contact or attack this get knocked back 5 tiles.Immune to Holy. Gains All Stats Up when struck with Holy Element.
 
-简体中文: 会​向​对​角线​方向​进行​神圣系​攻击。能​复活​倒地​的​友方。攻击​或​接触​到​它​的​单位​会​被​击退​5格。免​疫神​圣系。​被​神圣​元​素命​中​时，​所有​属性​提升。
+简体中文: 会向对角线方向进行神圣系攻击。能复活倒地的友方。攻击或接触到它的单位会被击退5格。免疫神圣系。被神圣元素命中时，所有属性提升。
 
 
 ----
@@ -2455,14 +2455,14 @@ English: Has a diagonal Holy attack.Can revive its downed allies.Units that cont
 
 English: Angelic Kitten
 
-简体中文: 天​使​小猫
+简体中文: 天使小猫
 
 
 `ENEMY_ANGELICKITTEN_DESC`
 
 English: Attracts units. Dooms what kills it.Immune to Holy. Gains All Stats Up when struck with Holy Element.
 
-简体中文: 会​吸引​单位。​击杀​它​的​单位​会​获得​【毁​灭】。免​疫神圣​元素。​被​神圣​元​素命​中​时，​所有​属性​提升。
+简体中文: 会吸引单位。击杀它的单位会获得【毁灭】。免疫神圣元素。被神圣元素命中时，所有属性提升。
 
 
 ----
@@ -2477,4 +2477,4 @@ English: Gatekeeper
 
 English: Goes after the cat with the lowest max health.Sucks the soul out of its target, instantly killing it and permanently lowering their [img:con] by 2.Summons Skeletons.Undead.
 
-简体中文: 会​追赶生命​上限​最低​的​猫。会​吸走​目标​的​灵魂，​直接​秒杀，​同时​令​其​永久​[img:con]-​2。会​召唤​骷髅。亡灵。
+简体中文: 会追赶生命上限最低的猫。会吸走目标的灵魂，直接秒杀，同时令其永久[img:con]-2。会召唤骷髅。亡灵。

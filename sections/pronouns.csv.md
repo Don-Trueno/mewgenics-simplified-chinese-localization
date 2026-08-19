@@ -36,7 +36,7 @@ English: He's
 
 English: his
 
-简体中文: 他​的
+简体中文: 他的
 
 
 ----
@@ -44,7 +44,7 @@ English: his
 
 English: His
 
-简体中文: 他​的
+简体中文: 他的
 
 
 ----
@@ -116,7 +116,7 @@ English: She's
 
 English: her
 
-简体中文: 她​的
+简体中文: 她的
 
 
 ----
@@ -124,7 +124,7 @@ English: her
 
 English: Her
 
-简体中文: 她​的
+简体中文: 她的
 
 
 ----
@@ -196,7 +196,7 @@ English: They're
 
 English: their
 
-简体中文: 彵​的
+简体中文: 彵的
 
 
 ----
@@ -204,7 +204,7 @@ English: their
 
 English: Their
 
-简体中文: 彵​的
+简体中文: 彵的
 
 
 ----
@@ -244,7 +244,7 @@ English: Themself
 
 English: Unknown
 
-简体中文: 未​知
+简体中文: 未知
 
 
 ----
@@ -252,7 +252,7 @@ English: Unknown
 
 English: Unknown's
 
-简体中文: 未知​的
+简体中文: 未知的
 
 
 ----
@@ -260,4 +260,4 @@ English: Unknown's
 
 English: {Catname}'s
 
-简体中文: {Catname}​的
+简体中文: {Catname}的

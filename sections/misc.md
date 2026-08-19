@@ -11,4 +11,4 @@ English: Cry
 
 English: Shoot a tear.
 
-简体中文: 射出​眼泪。
+简体中文: 射出眼泪。

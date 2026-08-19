@@ -4,14 +4,14 @@
 
 English: Adrenaline
 
-简体中文: 肾​上​腺素
+简体中文: 肾上腺素
 
 
 `KEYWORD_ADRENALINE_DESC`
 
 English: Keeps Exhaustion at 0.+25% Crit Chance.+25% Block Chance.
 
-简体中文: 令​【累瘫】始终​是​0。暴击​几率​+25%​。格​挡​几率​+25%​。
+简体中文: 令【累瘫】始终是0。暴击几率+25%。格挡几率+25%。
 
 
 ----
@@ -19,14 +19,14 @@ English: Keeps Exhaustion at 0.+25% Crit Chance.+25% Block Chance.
 
 English: All Stats Up
 
-简体中文: 所有​属性​提升
+简体中文: 所有属性提升
 
 
 `KEYWORD_ALLSTATSUP_DESC`
 
 English: All Stats increased by {stacks}
 
-简体中文: 所有​属性​提升​{stacks}
+简体中文: 所有属性提升{stacks}
 
 
 ----
@@ -34,14 +34,14 @@ English: All Stats increased by {stacks}
 
 English: All Stats Down
 
-简体中文: 所有​属性​下降
+简体中文: 所有属性下降
 
 
 `KEYWORD_ALLSTATSDOWN_DESC`
 
 English: All Stats decreased by {absstacks}
 
-简体中文: 所有​属性​下降​{absstacks}
+简体中文: 所有属性下降{absstacks}
 
 
 ----
@@ -49,14 +49,14 @@ English: All Stats decreased by {absstacks}
 
 English: The Alpha
 
-简体中文: 头​猫
+简体中文: 头猫
 
 
 `KEYWORD_ALPHA_DESC`
 
 English: This is the Alpha. Certain abilities care about this.
 
-简体中文: 这​是​头猫。​有些​能力​会​受​这个​影响。
+简体中文: 这是头猫。有些能力会受这个影响。
 
 
 ----
@@ -64,7 +64,7 @@ English: This is the Alpha. Certain abilities care about this.
 
 English: No effects on its own. Only one unit can be The Alpha. Certain spells and abilities provide bonuses for The Alpha.
 
-简体中文: 本身​没有​效果。​每​个​队伍​只​能​有​1​个​头猫。​头猫​有​些​法术​和​能力​会​获得​加成。
+简体中文: 本身没有效果。每个队伍只能有1个头猫。头猫有些法术和能力会获得加成。
 
 
 ----
@@ -72,14 +72,14 @@ English: No effects on its own. Only one unit can be The Alpha. Certain spells a
 
 English: Ammo
 
-简体中文: 子​弹
+简体中文: 子弹
 
 
 `KEYWORD_AMMO_DESC`
 
 English: {stacks} shots left.
 
-简体中文: 还​剩​{stacks}​发。
+简体中文: 还剩{stacks}发。
 
 
 ----
@@ -87,7 +87,7 @@ English: {stacks} shots left.
 
 English: Certain abilities require ammo to use.
 
-简体中文: 有些​能力​需要​子弹。
+简体中文: 有些能力需要子弹。
 
 
 ----
@@ -111,7 +111,7 @@ English: Attraction
 
 English: Moves towards {applier} at the start of its turn.
 
-简体中文: {applier}​的​回合​开始​时，​向​其​移动。
+简体中文: {applier}的回合开始时，向其移动。
 
 
 ----
@@ -119,7 +119,7 @@ English: Moves towards {applier} at the start of its turn.
 
 English: The thing attracting you is gone. Does nothing.
 
-简体中文: 吸引​你​的​东西​没​了。​没有​效果。
+简体中文: 吸引你的东西没了。没有效果。
 
 
 ----
@@ -127,7 +127,7 @@ English: The thing attracting you is gone. Does nothing.
 
 English: Moves towards you at the start of its turn.
 
-简体中文: 它​在​回合​开始​时，​向​你​移动。
+简体中文: 它在回合开始时，向你移动。
 
 
 ----
@@ -135,14 +135,14 @@ English: Moves towards you at the start of its turn.
 
 English: Backflip
 
-简体中文: 后​空翻
+简体中文: 后空翻
 
 
 `KEYWORD_BACKFLIP_DESC`
 
 English: Backflips out of the way the next time it's targeted.
 
-简体中文: 下​次​被​选作​目标​时，​会​后​空翻​躲避。
+简体中文: 下次被选作目标时，会后空翻躲避。
 
 
 ----
@@ -157,7 +157,7 @@ English: Bleed
 
 English: Takes {stacks} damage at the end of the round, then increase Bleed by 1.
 
-简体中文: 一​轮​结束​时，​受到​{stacks}​点​伤害，​然后​【出血】层数​+​1。
+简体中文: 一轮结束时，受到{stacks}点伤害，然后【出血】层数+1。
 
 
 ----
@@ -165,7 +165,7 @@ English: Takes {stacks} damage at the end of the round, then increase Bleed by 1
 
 English: Takes damage at the end of the round, then increase Bleed by 1.
 
-简体中文: 一​轮​结束​时，​受到​伤害，​然后​【出血】层数​+​1。
+简体中文: 一轮结束时，受到伤害，然后【出血】层数+1。
 
 
 ----
@@ -180,7 +180,7 @@ English: Bleed Thorns
 
 English: Deals {stacks} damage and inflicts Bleed {stacks} to units that contact you.
 
-简体中文: 接触​到​你​的​单位​受到​{stacks}​点​伤害，​同时​获得​{stacks}​层​【出​血】。
+简体中文: 接触到你的单位受到{stacks}点伤害，同时获得{stacks}层【出血】。
 
 
 ----
@@ -188,7 +188,7 @@ English: Deals {stacks} damage and inflicts Bleed {stacks} to units that contact
 
 English: Deals damage and inflicts Bleed to units that contact you.
 
-简体中文: 接触​到​你​的​单位​受到​伤害，​同时​获得​【出​血】。
+简体中文: 接触到你的单位受到伤害，同时获得【出血】。
 
 
 ----
@@ -203,7 +203,7 @@ English: Blessing of Peace
 
 English: Gain +{stacks} [img:divineshield] at the end of your turn. Lose this when you deal damage.
 
-简体中文: 在​你​的​回合​结束​时​[img:divineshield]+{stacks}​。​如果​你​造成​伤害，​那么​失去​这个​效果。
+简体中文: 在你的回合结束时[img:divineshield]+{stacks}。如果你造成伤害，那么失去这个效果。
 
 
 ----
@@ -211,7 +211,7 @@ English: Gain +{stacks} [img:divineshield] at the end of your turn. Lose this wh
 
 English: Gain [img:divineshield] at the end of your turn. Lose this when you deal damage.
 
-简体中文: 在​你​的​回合​结束​时​获得​[img:divineshield]​。​如果​你​造成​伤害，​那么​失去​这个​效果。
+简体中文: 在你的回合结束时获得[img:divineshield]。如果你造成伤害，那么失去这个效果。
 
 
 ----
@@ -219,14 +219,14 @@ English: Gain [img:divineshield] at the end of your turn. Lose this when you dea
 
 English: Blind
 
-简体中文: 瞎​眼
+简体中文: 瞎眼
 
 
 `KEYWORD_BLIND_DESC`
 
 English: 30% miss chance for the next {stacks} turns.
 
-简体中文: 接​下来​{stacks}​个​回合​有​30%​的​几率​落空。
+简体中文: 接下来{stacks}个回合有30%的几率落空。
 
 
 ----
@@ -234,7 +234,7 @@ English: 30% miss chance for the next {stacks} turns.
 
 English: 30% miss chance for the next turn.
 
-简体中文: 下​个​回合落​空几率​增加​30%​。
+简体中文: 下个回合落空几率增加30%。
 
 
 ----
@@ -249,7 +249,7 @@ English: Bloodzerked
 
 English: When you deal health damage to a bleeding unit, heal that much health.
 
-简体中文: 你​对​【出血】​单位​的​生命​造成​多​少​伤害，​就​恢复​多​少​生命。
+简体中文: 你对【出血】单位的生命造成多少伤害，就恢复多少生命。
 
 
 ----
@@ -257,14 +257,14 @@ English: When you deal health damage to a bleeding unit, heal that much health.
 
 English: Body Guard
 
-简体中文: 贴身​保镖
+简体中文: 贴身保镖
 
 
 `KEYWORD_BODYGUARD_DESC`
 
 English: The next time an ally is targeted, swap places with them first.
 
-简体中文: 下​次​有​友方​被​选作​目标时，​先​跟​它​调换​位置。
+简体中文: 下次有友方被选作目标时，先跟它调换位置。
 
 
 ----
@@ -279,7 +279,7 @@ English: Bounty
 
 English: Takes 25% extra damage. If killed, gain {stacks} coins.
 
-简体中文: 所​受​伤害​增加​25%​。​如果​被​击杀，​获得​{stacks}​块钱。
+简体中文: 所受伤害增加25%。如果被击杀，获得{stacks}块钱。
 
 
 ----
@@ -287,7 +287,7 @@ English: Takes 25% extra damage. If killed, gain {stacks} coins.
 
 English: Takes 25% extra damage. If killed, gain coins.
 
-简体中文: 所​受​伤害​增加​25%​。​如果​被​击杀，​获得​钱。
+简体中文: 所受伤害增加25%。如果被击杀，获得钱。
 
 
 ----
@@ -302,7 +302,7 @@ English: Brace
 
 English: Takes {stacks} less damage from all sources.
 
-简体中文: 不论​所​受​伤害​来自​哪​里，​全部​减少​{stacks}​。
+简体中文: 不论所受伤害来自哪里，全部减少{stacks}。
 
 
 ----
@@ -310,7 +310,7 @@ English: Takes {stacks} less damage from all sources.
 
 English: Reduces all incoming damage.
 
-简体中文: 受到​的​各​类​伤害​减少。
+简体中文: 受到的各类伤害减少。
 
 
 ----
@@ -325,7 +325,7 @@ English: Bruise
 
 English: Takes {stacks} more damage from physical sources.
 
-简体中文: 所​受物理伤害​增加​{stacks}​。
+简体中文: 所受物理伤害增加{stacks}。
 
 
 ----
@@ -333,7 +333,7 @@ English: Takes {stacks} more damage from physical sources.
 
 English: Increases all incoming physical damage.
 
-简体中文: 受到​的​各​类​物理伤害​增加。
+简体中文: 受到的各类物理伤害增加。
 
 
 ----
@@ -348,7 +348,7 @@ English: Burn
 
 English: Takes {stacks} damage at start of its turn, then decrease Burn by 1.
 
-简体中文: 回合​开始​时，​受到​{stacks}​点​伤害，​然后​【灼​烧】层数​-​1。
+简体中文: 回合开始时，受到{stacks}点伤害，然后【灼烧】层数-1。
 
 
 ----
@@ -356,7 +356,7 @@ English: Takes {stacks} damage at start of its turn, then decrease Burn by 1.
 
 English: Takes damage at start of its turn, then decrease Burn by 1.
 
-简体中文: 回合​开始​时​受到​伤害，​然后​【灼​烧】层数​-​1。
+简体中文: 回合开始时受到伤害，然后【灼烧】层数-1。
 
 
 ----
@@ -371,21 +371,21 @@ English: Promote
 
 English: The next familiar you spawn is upgraded into a [img:champion] Champion.
 
-简体中文: 你​召唤​的​下​一​个​跟班会​是​[img:champion]​勇士。
+简体中文: 你召唤的下一个跟班会是[img:champion]勇士。
 
 
 `KEYWORD_PROMOTE2_NAME`
 
 English: Promote+
 
-简体中文: 晋升​+
+简体中文: 晋升+
 
 
 `KEYWORD_PROMOTE2_DESC`
 
 English: The next familiar you spawn is upgraded into an [img:elite] Elite.
 
-简体中文: 你​召唤​的​下​一​个​跟班会​是​[img:elite]​精英。
+简体中文: 你召唤的下一个跟班会是[img:elite]精英。
 
 
 ----
@@ -393,14 +393,14 @@ English: The next familiar you spawn is upgraded into an [img:elite] Elite.
 
 English: Charge
 
-简体中文: 蓄​能
+简体中文: 蓄能
 
 
 `KEYWORD_CHARGE_DESC`
 
 English: Gains {stacks} mana at the start of its next turn.
 
-简体中文: 下​个​回合​开始​时，​魔​能​+{stacks}​。
+简体中文: 下个回合开始时，魔能+{stacks}。
 
 
 ----
@@ -408,7 +408,7 @@ English: Gains {stacks} mana at the start of its next turn.
 
 English: Gains mana at the start of its next turn.
 
-简体中文: 下​个​回合​开始​时，​魔能​增加。
+简体中文: 下个回合开始时，魔能增加。
 
 
 ----
@@ -416,14 +416,14 @@ English: Gains mana at the start of its next turn.
 
 English: Charge Fists
 
-简体中文: 蓄​能​拳
+简体中文: 蓄能拳
 
 
 `KEYWORD_CHARGEFISTS_DESC`
 
 English: Your basic attack emits {stacks} Sparkles until the end of the turn.
 
-简体中文: 回合​结束​之前，​你​的​普通​攻击​会​放出​{stacks}​道​【闪​光】。
+简体中文: 回合结束之前，你的普通攻击会放出{stacks}道【闪光】。
 
 
 ----
@@ -431,7 +431,7 @@ English: Your basic attack emits {stacks} Sparkles until the end of the turn.
 
 English: Your basic attack emits a Sparkle until the end of the turn.
 
-简体中文: 回合​结束​之前，​你​的​普通​攻击​会​放出​1道​【闪​光】。
+简体中文: 回合结束之前，你的普通攻击会放出1道【闪光】。
 
 
 ----
@@ -439,7 +439,7 @@ English: Your basic attack emits a Sparkle until the end of the turn.
 
 English: Your basic attack emits Sparkles until the end of the turn.
 
-简体中文: 回合​结束​之前，​你​的​普通​攻击​会​放出【​闪​光】。
+简体中文: 回合结束之前，你的普通攻击会放出【闪光】。
 
 
 ----
@@ -447,14 +447,14 @@ English: Your basic attack emits Sparkles until the end of the turn.
 
 English: Charisma Up
 
-简体中文: 魅力​提升
+简体中文: 魅力提升
 
 
 `KEYWORD_CHAUP_DESC`
 
 English: Charisma increased by {stacks}.Charisma affects max mana and initial mana.
 
-简体中文: 魅力​提升​{stacks}​。魅力​影响​魔​能​上限​和​初始​魔能。
+简体中文: 魅力提升{stacks}。魅力影响魔能上限和初始魔能。
 
 
 ----
@@ -462,14 +462,14 @@ English: Charisma increased by {stacks}.Charisma affects max mana and initial ma
 
 English: Charisma Down
 
-简体中文: 魅力​下降
+简体中文: 魅力下降
 
 
 `KEYWORD_CHADOWN_DESC`
 
 English: Charisma decreased by {absstacks}.Charisma affects max mana and initial mana.
 
-简体中文: 魅力​下降​{absstacks}​。魅力​影响​魔​能​上限​和​初始​魔能。
+简体中文: 魅力下降{absstacks}。魅力影响魔能上限和初始魔能。
 
 
 ----
@@ -484,7 +484,7 @@ English: Cleave
 
 English: Cuts a chunk of meat off what it hits.
 
-简体中文: 砍​到​什么，​就​从​什么​身​上​剁​下​一​块肉。
+简体中文: 砍到什么，就从什么身上剁下一块肉。
 
 
 ----
@@ -499,7 +499,7 @@ English: Charmed
 
 English: It's brainwashed!
 
-简体中文: 它​被​洗脑​啦！
+简体中文: 它被洗脑啦！
 
 
 ----
@@ -507,7 +507,7 @@ English: It's brainwashed!
 
 English: Behaves as if it's on your team.
 
-简体中文: 像​是​你​的​队员​一样。
+简体中文: 像是你的队员一样。
 
 
 ----
@@ -515,14 +515,14 @@ English: Behaves as if it's on your team.
 
 English: Probed
 
-简体中文: 探针​植入
+简体中文: 探针植入
 
 
 `KEYWORD_PROBED_DESC`
 
 English: It's being controlled! Attack it to break the probe!
 
-简体中文: 它​被​操控​啦！​攻击​它​可以​破坏​探针！
+简体中文: 它被操控啦！攻击它可以破坏探针！
 
 
 ----
@@ -530,7 +530,7 @@ English: It's being controlled! Attack it to break the probe!
 
 English: Behaves as if it's on your team. Attacks from allies will break the probe.
 
-简体中文: 像​是​你​的​队员​一样。​友方​攻击​它​会​破坏​探针。
+简体中文: 像是你的队员一样。友方攻击它会破坏探针。
 
 
 ----
@@ -545,7 +545,7 @@ English: Confusion
 
 English: When performing an action, 33% chance to instead hit itself equal to its strength. Lasts {stacks} turns.
 
-简体中文: 行动​时，​有​33%​的​几率​改为​攻击​自己，​造成​的​伤害​等于​自身​力量​的​数值。​效果​持续​{stacks}​个​回合。
+简体中文: 行动时，有33%的几率改为攻击自己，造成的伤害等于自身力量的数值。效果持续{stacks}个回合。
 
 
 ----
@@ -553,7 +553,7 @@ English: When performing an action, 33% chance to instead hit itself equal to it
 
 English: When performing an action, 33% chance to instead hit itself equal to its strength.
 
-简体中文: 行动​时，​有​33%​的​几率​改为​攻击​自己，​造成​的​伤害​等于​自身​力量​的​数值。
+简体中文: 行动时，有33%的几率改为攻击自己，造成的伤害等于自身力量的数值。
 
 
 ----
@@ -561,14 +561,14 @@ English: When performing an action, 33% chance to instead hit itself equal to it
 
 English: Constitution Up
 
-简体中文: 体质​提升
+简体中文: 体质提升
 
 
 `KEYWORD_CONUP_DESC`
 
 English: Constitution increased by {stacks}.Constitution affects max health and post-battle health regen.
 
-简体中文: 体质​提升​{stacks}​。体​质​影响​生命​上限​和​生命​在​战场​之外​的​自然​恢复。
+简体中文: 体质提升{stacks}。体质影响生命上限和生命在战场之外的自然恢复。
 
 
 ----
@@ -576,14 +576,14 @@ English: Constitution increased by {stacks}.Constitution affects max health and 
 
 English: Constitution Down
 
-简体中文: 体​质​下​降
+简体中文: 体质下降
 
 
 `KEYWORD_CONDOWN_DESC`
 
 English: Constitution decreased by {absstacks}.Constitution affects max health and post-battle health regen.
 
-简体中文: 体​质​下​降​{absstacks}​。体​质​影响​生命​上限​和​生命​在​战场​之外​的​自然​恢复。
+简体中文: 体质下降{absstacks}。体质影响生命上限和生命在战场之外的自然恢复。
 
 
 ----
@@ -598,7 +598,7 @@ English: Counter Attack
 
 English: Attack the next thing that damages you automatically.
 
-简体中文: 下​一​次​受到​伤害​时，​自动​攻击​对​你​造成​伤害​的​东西。
+简体中文: 下一次受到伤害时，自动攻击对你造成伤害的东西。
 
 
 ----
@@ -606,7 +606,7 @@ English: Attack the next thing that damages you automatically.
 
 English: Attack the next {stacks} things that damage you automatically.
 
-简体中文: 接​下来​{stacks}​次​受到​伤害​时，​自动​攻击​对​你​造成​伤害​的​东西。
+简体中文: 接下来{stacks}次受到伤害时，自动攻击对你造成伤害的东西。
 
 
 ----
@@ -614,14 +614,14 @@ English: Attack the next {stacks} things that damage you automatically.
 
 English: Crit Chance Up
 
-简体中文: 暴击​几率​增加
+简体中文: 暴击几率增加
 
 
 `KEYWORD_CRITCHANCE_DESC`
 
 English: Crit Chance increased by {stacks}%
 
-简体中文: 暴击​几率​增加​{stacks}%
+简体中文: 暴击几率增加{stacks}%
 
 
 ----
@@ -629,14 +629,14 @@ English: Crit Chance increased by {stacks}%
 
 English: Damage Up
 
-简体中文: 伤害​提升
+简体中文: 伤害提升
 
 
 `KEYWORD_DAMAGEUP_DESC`
 
 English: Basic attack damage increased by {stacks}.
 
-简体中文: 普通​攻击​伤害​提升​{stacks}​。
+简体中文: 普通攻击伤害提升{stacks}。
 
 
 ----
@@ -644,7 +644,7 @@ English: Basic attack damage increased by {stacks}.
 
 English: Increases the damage (or heal) of its basic attack.
 
-简体中文: 普通​攻击​的​伤害​（或​治疗​效果）​提升。
+简体中文: 普通攻击的伤害（或治疗效果）提升。
 
 
 ----
@@ -652,14 +652,14 @@ English: Increases the damage (or heal) of its basic attack.
 
 English: Damage Down
 
-简体中文: 伤害​下降
+简体中文: 伤害下降
 
 
 `KEYWORD_DAMAGEDOWN_DESC`
 
 English: Basic attack damage decreased by {absstacks}.
 
-简体中文: 普通​攻击​伤害​下降​{absstacks}​。
+简体中文: 普通攻击伤害下降{absstacks}。
 
 
 ----
@@ -667,7 +667,7 @@ English: Basic attack damage decreased by {absstacks}.
 
 English: Decreases the damage (or heal) of its basic attack.
 
-简体中文: 普通​攻击​的​伤害​（或​治疗​效果）​下降。
+简体中文: 普通攻击的伤害（或治疗效果）下降。
 
 
 ----
@@ -675,14 +675,14 @@ English: Decreases the damage (or heal) of its basic attack.
 
 English: Late Bloomer
 
-简体中文: 大器​晚成
+简体中文: 大器晚成
 
 
 `KEYWORD_LATEBLOOMER_DESC`
 
 English: Gain All Stats Up 3 in {stacks} turns.
 
-简体中文: {stacks}​个​回合​之后​所有​属性​提升​3。
+简体中文: {stacks}个回合之后所有属性提升3。
 
 
 ----
@@ -690,7 +690,7 @@ English: Gain All Stats Up 3 in {stacks} turns.
 
 English: Gain All Stats Up 3 next turn.
 
-简体中文: 下​个​回合​所​有​属性​提升​3。
+简体中文: 下个回合所有属性提升3。
 
 
 ----
@@ -705,7 +705,7 @@ English: Delayed Pain
 
 English: Takes {stacks} damage at the end of its turn.
 
-简体中文: 回合​结束​时​受到​{stacks}​点​伤害。
+简体中文: 回合结束时受到{stacks}点伤害。
 
 
 ----
@@ -713,7 +713,7 @@ English: Takes {stacks} damage at the end of its turn.
 
 English: Delayed damage is taken all at once at the end of your turn.
 
-简体中文: 所​受​伤害​延迟，​在​你​回合​结束​时​一​次​性​结算。
+简体中文: 所受伤害延迟，在你回合结束时一次性结算。
 
 
 ----
@@ -721,14 +721,14 @@ English: Delayed damage is taken all at once at the end of your turn.
 
 English: Dexterity Up
 
-简体中文: 协调性​提升
+简体中文: 协调性提升
 
 
 `KEYWORD_DEXUP_DESC`
 
 English: Dexterity increased by {stacks}.Dexterity affects ranged attack and ranged ability damage.
 
-简体中文: 协调性​提升​{stacks}​。协调性​影响​远程​攻击​和​远程​能力​的​伤害。
+简体中文: 协调性提升{stacks}。协调性影响远程攻击和远程能力的伤害。
 
 
 ----
@@ -736,14 +736,14 @@ English: Dexterity increased by {stacks}.Dexterity affects ranged attack and ran
 
 English: Dexterity Down
 
-简体中文: 协调性​下降
+简体中文: 协调性下降
 
 
 `KEYWORD_DEXDOWN_DESC`
 
 English: Dexterity decreased by {absstacks}.Dexterity affects ranged attack and ranged ability damage.
 
-简体中文: 协调性​下降​{absstacks}​。协调性​影响​远程​攻击​和​远程​能力​的​伤害。
+简体中文: 协调性下降{absstacks}。协调性影响远程攻击和远程能力的伤害。
 
 
 ----
@@ -751,14 +751,14 @@ English: Dexterity decreased by {absstacks}.Dexterity affects ranged attack and 
 
 English: Health Regen (Diminishing)
 
-简体中文: 生命​自然​恢复​（递减）
+简体中文: 生命自然恢复（递减）
 
 
 `KEYWORD_DIMINISHREGEN_DESC`
 
 English: Regen {stacks} health at the end of its turn, then decreases Health Regen by 1.
 
-简体中文: 回合​结束​时，​自然​恢复​{stacks}​点​生命，​然后​生命​自然​恢复​幅度​-​1。
+简体中文: 回合结束时，自然恢复{stacks}点生命，然后生命自然恢复幅度-1。
 
 
 ----
@@ -766,7 +766,7 @@ English: Regen {stacks} health at the end of its turn, then decreases Health Reg
 
 English: Regen health at the end of its turn, then decreases Health Regen by 1.
 
-简体中文: 回合​结束​时，​恢复​生命，​然后​生命​自然​恢复​幅度​-​1。
+简体中文: 回合结束时，恢复生命，然后生命自然恢复幅度-1。
 
 
 ----
@@ -781,7 +781,7 @@ English: Holy Shield
 
 English: Blocks an entire instance of incoming damage.
 
-简体中文: 完全​挡​住​1​段​伤害，​伤害​来源​不限。
+简体中文: 完全挡住1段伤害，伤害来源不限。
 
 
 ----
@@ -796,7 +796,7 @@ English: Dodge
 
 English: Dodges the next {stacks} attacks.
 
-简体中文: 躲​开接​下来​的​{stacks}​次​攻击。
+简体中文: 躲开接下来的{stacks}次攻击。
 
 
 ----
@@ -804,7 +804,7 @@ English: Dodges the next {stacks} attacks.
 
 English: Dodges the next attack.
 
-简体中文: 躲​开下​一​次​攻击。
+简体中文: 躲开下一次攻击。
 
 
 ----
@@ -812,14 +812,14 @@ English: Dodges the next attack.
 
 English: Dodge Chance
 
-简体中文: 闪​避​几率
+简体中文: 闪避几率
 
 
 `KEYWORD_DODGECHANCE_DESC`
 
 English: Dodge Chance increased by {stacks}%.
 
-简体中文: 闪​避​几率​增加​{stacks}%​。
+简体中文: 闪避几率增加{stacks}%。
 
 
 ----
@@ -827,14 +827,14 @@ English: Dodge Chance increased by {stacks}%.
 
 English: Doomed
 
-简体中文: 必死​无疑
+简体中文: 必死无疑
 
 
 `KEYWORD_DOOMED_DESC`
 
 English: Ticks down at the end of your turn. When it hits 0, Die.
 
-简体中文: 在​你​回合​结束​时​倒数​一​次，​数​到​0时，​死亡。
+简体中文: 在你回合结束时倒数一次，数到0时，死亡。
 
 
 ----
@@ -842,14 +842,14 @@ English: Ticks down at the end of your turn. When it hits 0, Die.
 
 English: Double Action
 
-简体中文: 二​次​行动
+简体中文: 二次行动
 
 
 `KEYWORD_DOUBLECAST_DESC`
 
 English: The next ability you use is used an additional time for free.
 
-简体中文: 你​下​一​次​用​的​能力​会​免​费额​外​使用​一次。
+简体中文: 你下一次用的能力会免费额外使用一次。
 
 
 ----
@@ -857,14 +857,14 @@ English: The next ability you use is used an additional time for free.
 
 English: Double Cast
 
-简体中文: 二​次​施法
+简体中文: 二次施法
 
 
 `KEYWORD_DOUBLECASTSPELL_DESC`
 
 English: The next spell you cast is cast an additional time for free.
 
-简体中文: 你​下一​次​施放​法术​会​免​费额​外施​放​一​次。
+简体中文: 你下一次施放法术会免费额外施放一次。
 
 
 ----
@@ -872,14 +872,14 @@ English: The next spell you cast is cast an additional time for free.
 
 English: Double Cast (This Turn)
 
-简体中文: 二​次​施法​（回合限定）
+简体中文: 二次施法（回合限定）
 
 
 `KEYWORD_DOUBLECASTTHISTURN_DESC`
 
 English: The next spell you cast this turn is cast an additional time for free.
 
-简体中文: 你​这个​回合​下​一​次​施放​的​法术​会​免​费额​外施​放​一​次。
+简体中文: 你这个回合下一次施放的法术会免费额外施放一次。
 
 
 ----
@@ -887,14 +887,14 @@ English: The next spell you cast this turn is cast an additional time for free.
 
 English: Drowsy
 
-简体中文: 昏昏欲​睡
+简体中文: 昏昏欲睡
 
 
 `KEYWORD_DROWSY_DESC`
 
 English: Falls asleep at the end of its turn.
 
-简体中文: 自己​回合​结束​时会​睡着。
+简体中文: 自己回合结束时会睡着。
 
 
 ----
@@ -902,14 +902,14 @@ English: Falls asleep at the end of its turn.
 
 English: Possessed by Dybbuk
 
-简体中文: 附鬼​上​身
+简体中文: 附鬼上身
 
 
 `KEYWORD_DYBBUKED_DESC`
 
 English: This cat is possessed by Dybbuk. Down this cat to exorcise him.
 
-简体中文: 附鬼​上​了​这​只​猫​的​身，​把猫​打倒，​就​能​把​他​赶​出来。
+简体中文: 附鬼上了这只猫的身，把猫打倒，就能把他赶出来。
 
 
 ----
@@ -924,7 +924,7 @@ English: Empty Mind
 
 English: Spells are disabled. Whenever it gets a kill, it takes an extra turn.
 
-简体中文: 不​能​施放​法术。​每​当击​杀​单位，​就​获得​1​个额​外​回合。
+简体中文: 不能施放法术。每当击杀单位，就获得1个额外回合。
 
 
 ----
@@ -939,7 +939,7 @@ English: Bounty
 
 English: Hunted by the bounty hunter.
 
-简体中文: 正​被​赏金​猎手​追捕。
+简体中文: 正被赏金猎手追捕。
 
 
 ----
@@ -954,7 +954,7 @@ English: Exhaustion
 
 English: Takes {stacks} unblockable damage at the start of its turn, then increase Exhaustion by 1. Whenever it would gain mana or health, gain {stacks} less mana or health. Combat regen disabled. Cannot be removed. It's time to finish the fight.
 
-简体中文: 自己​回合​开始​时​受到​挡​不住​的​{stacks}​点​伤害，​然后​累瘫​层数​+​1。​每​次​魔能​或​生命​增加​时，​增加​幅度​缩小​{stacks}​，​战斗​期间​不​能​自然​恢复。​这个​效果​不​能​移除。​该​结束​战斗​了。
+简体中文: 自己回合开始时受到挡不住的{stacks}点伤害，然后累瘫层数+1。每次魔能或生命增加时，增加幅度缩小{stacks}，战斗期间不能自然恢复。这个效果不能移除。该结束战斗了。
 
 
 ----
@@ -962,7 +962,7 @@ English: Takes {stacks} unblockable damage at the start of its turn, then increa
 
 English: Takes unblockable damage at the start of its turn, then increase Exhaustion by 1. Decreases mana and health gain. Combat regen disabled.
 
-简体中文: 自己​回合​开始​时​受到​挡​不​住​的​伤害，​然后​累瘫​层数​+​1。​魔能​和​生命​增加​幅度​缩小，​战斗​期间​不​能​自然​恢复。
+简体中文: 自己回合开始时受到挡不住的伤害，然后累瘫层数+1。魔能和生命增加幅度缩小，战斗期间不能自然恢复。
 
 
 ----
@@ -970,14 +970,14 @@ English: Takes unblockable damage at the start of its turn, then increase Exhaus
 
 English: Extra Attacks
 
-简体中文: 额​外​攻击
+简体中文: 额外攻击
 
 
 `KEYWORD_EXTRAATTACK_DESC`
 
 English: Can attack {stacks} extra times each turn.
 
-简体中文: 每​个​回合​可以​额​外​攻击​{stacks}​次。
+简体中文: 每个回合可以额外攻击{stacks}次。
 
 
 ----
@@ -985,14 +985,14 @@ English: Can attack {stacks} extra times each turn.
 
 English: Extra Moves
 
-简体中文: 额​外​移动
+简体中文: 额外移动
 
 
 `KEYWORD_EXTRAMOVE_DESC`
 
 English: Can move {stacks} extra times each turn.
 
-简体中文: 每​个​回合​可以​额​外​移动​{stacks}​次。
+简体中文: 每个回合可以额外移动{stacks}次。
 
 
 ----
@@ -1007,7 +1007,7 @@ English: Fear
 
 English: Moves as far away from enemies as it can at the start of its turn.
 
-简体中文: 自己​回合​开始​时，​会​努力​远离​敌人。
+简体中文: 自己回合开始时，会努力远离敌人。
 
 
 ----
@@ -1015,14 +1015,14 @@ English: Moves as far away from enemies as it can at the start of its turn.
 
 English: Free Spell
 
-简体中文: 免费​法术
+简体中文: 免费法术
 
 
 `KEYWORD_FREESPELL_DESC`
 
 English: The next spell you cast costs 0 mana.
 
-简体中文: 你​下一​次​施放​法术​耗费0点​魔能。
+简体中文: 你下一次施放法术耗费0点魔能。
 
 
 ----
@@ -1030,14 +1030,14 @@ English: The next spell you cast costs 0 mana.
 
 English: Freeze
 
-简体中文: 冻​住
+简体中文: 冻住
 
 
 `KEYWORD_FREEZE_DESC`
 
 English: Cannot take damage. Unfreezes at the start of its turn.
 
-简体中文: 不​会​受到​伤害。​自己​回合​开始​时​解冻。
+简体中文: 不会受到伤害。自己回合开始时解冻。
 
 
 ----
@@ -1045,14 +1045,14 @@ English: Cannot take damage. Unfreezes at the start of its turn.
 
 English: Grappled
 
-简体中文: 被​擒
+简体中文: 被擒
 
 
 `KEYWORD_GRAPPLED_DESC`
 
 English: Immobile as long as it's next to the thing that grappled it.
 
-简体中文: 只要​擒抱​它​的​单位​就​在​旁边，​它​就​【​移动​受限】。
+简体中文: 只要擒抱它的单位就在旁边，它就【移动受限】。
 
 
 ----
@@ -1060,14 +1060,14 @@ English: Immobile as long as it's next to the thing that grappled it.
 
 English: Health Regen
 
-简体中文: 生命​自然​恢复
+简体中文: 生命自然恢复
 
 
 `KEYWORD_HEALTHREGEN_DESC`
 
 English: Regenerate {stacks} health at the end of its turn.
 
-简体中文: 自己​回合​结束​时，​恢复​{stacks}​点​生命。
+简体中文: 自己回合结束时，恢复{stacks}点生命。
 
 
 ----
@@ -1075,7 +1075,7 @@ English: Regenerate {stacks} health at the end of its turn.
 
 English: Regenerates health at the end of its turn.
 
-简体中文: 自己​回合​结束​时，​恢复​生命。
+简体中文: 自己回合结束时，恢复生命。
 
 
 ----
@@ -1083,7 +1083,7 @@ English: Regenerates health at the end of its turn.
 
 English: Heavier Hits
 
-简体中文: 出爪​更​重
+简体中文: 出爪更重
 
 
 ----
@@ -1091,7 +1091,7 @@ English: Heavier Hits
 
 English: Physical damage inflicts Bruise {stacks} this turn.
 
-简体中文: 这个​回合​物​理​伤害​会​施​加​{stacks}​层​【瘀​伤】。
+简体中文: 这个回合物理伤害会施加{stacks}层【瘀伤】。
 
 
 ----
@@ -1107,7 +1107,7 @@ English: Heavy Hits
 
 English: Basic attack inflicts Bruise {stacks} this turn.
 
-简体中文: 这个​回合​普通​攻击​会​施​加​{stacks}​层​【瘀​伤】。
+简体中文: 这个回合普通攻击会施加{stacks}层【瘀伤】。
 
 
 ----
@@ -1122,7 +1122,7 @@ English: Hex
 
 English: Spells cost {stacks} more mana to cast.
 
-简体中文: 施放​法术​需要​额​外耗费​{stacks}​点​魔能。
+简体中文: 施放法术需要额外耗费{stacks}点魔能。
 
 
 ----
@@ -1130,7 +1130,7 @@ English: Spells cost {stacks} more mana to cast.
 
 English: Spells cost more mana to cast.
 
-简体中文: 施放​法术​需要​额​外耗费​魔能。
+简体中文: 施放法术需要额外耗费魔能。
 
 
 ----
@@ -1138,14 +1138,14 @@ English: Spells cost more mana to cast.
 
 English: Immobile
 
-简体中文: 移动​受限
+简体中文: 移动受限
 
 
 `KEYWORD_IMMOBILE_DESC`
 
 English: Cannot move.
 
-简体中文: 不​能​移动。
+简体中文: 不能移动。
 
 
 ----
@@ -1160,7 +1160,7 @@ English: Infested
 
 English: The things infesting this pop out when it dies, destroying its corpse.
 
-简体中文: 自身​死亡​时，​体内​寄生​的​东西​会​爆​出来，​同时​摧毁​尸体。
+简体中文: 自身死亡时，体内寄生的东西会爆出来，同时摧毁尸体。
 
 
 ----
@@ -1168,14 +1168,14 @@ English: The things infesting this pop out when it dies, destroying its corpse.
 
 English: Intelligence Up
 
-简体中文: 智力​提升
+简体中文: 智力提升
 
 
 `KEYWORD_INTUP_DESC`
 
 English: Intelligence increased by {stacks}.Intelligence affects mana regen.
 
-简体中文: 智力​提升​{stacks}​。智力​影响​魔能​自然​恢复。
+简体中文: 智力提升{stacks}。智力影响魔能自然恢复。
 
 
 ----
@@ -1183,14 +1183,14 @@ English: Intelligence increased by {stacks}.Intelligence affects mana regen.
 
 English: Intelligence Down
 
-简体中文: 智力​下降
+简体中文: 智力下降
 
 
 `KEYWORD_INTDOWN_DESC`
 
 English: Intelligence decreased by {absstacks}.Intelligence affects mana regen.
 
-简体中文: 智力​下降​{absstacks}​。智力​影响​魔能​自然​恢复。
+简体中文: 智力下降{absstacks}。智力影响魔能自然恢复。
 
 
 ----
@@ -1205,7 +1205,7 @@ English: Invulnerable
 
 English: Does not take damage.
 
-简体中文: 不​会​受到​伤害。
+简体中文: 不会受到伤害。
 
 
 ----
@@ -1213,14 +1213,14 @@ English: Does not take damage.
 
 English: Kinetic Spikes
 
-简体中文: 动​能​尖刺
+简体中文: 动能尖刺
 
 
 `KEYWORD_KINETICSPPIKES_DESC`
 
 English: When this takes damage, emit {stacks} Sparkles.
 
-简体中文: 受到​伤害​时，​会​放出​{stacks}​道​【闪​光】。
+简体中文: 受到伤害时，会放出{stacks}道【闪光】。
 
 
 ----
@@ -1228,7 +1228,7 @@ English: When this takes damage, emit {stacks} Sparkles.
 
 English: When this takes damage, emit a Sparkle.
 
-简体中文: 受到​伤害​时，​会​放出​一道​【闪​光】。
+简体中文: 受到伤害时，会放出一道【闪光】。
 
 
 ----
@@ -1236,7 +1236,7 @@ English: When this takes damage, emit a Sparkle.
 
 English: When this takes damage, emit Sparkles.
 
-简体中文: 受到​伤害​时，​会​放出【​闪​光】。
+简体中文: 受到伤害时，会放出【闪光】。
 
 
 ----
@@ -1252,7 +1252,7 @@ English: Leeches
 
 English: {applier's} Leeches.
 
-简体中文: {applier's}​的​水蛭。
+简体中文: {applier's}的水蛭。
 
 
 ----
@@ -1260,7 +1260,7 @@ English: {applier's} Leeches.
 
 English: Drains {stacks} health at the end of the round.
 
-简体中文: 一​轮​结束​时，​吸取​{stacks}​点​生命。
+简体中文: 一轮结束时，吸取{stacks}点生命。
 
 
 ----
@@ -1268,7 +1268,7 @@ English: Drains {stacks} health at the end of the round.
 
 English: Drains {stacks} health at the end of {applier's} turn and gives it to {applier}.
 
-简体中文: 在​{applier's}​的​回合​结束​时，​吸取​{stacks}​点​生命，​转给​{applier}​。
+简体中文: 在{applier's}的回合结束时，吸取{stacks}点生命，转给{applier}。
 
 
 ----
@@ -1276,7 +1276,7 @@ English: Drains {stacks} health at the end of {applier's} turn and gives it to {
 
 English: Drains health from the leeched unit at the end of your turn.
 
-简体中文: 你​的​回合​结束​时，​从​有​水蛭​的​单位​身上​吸取​生命。
+简体中文: 你的回合结束时，从有水蛭的单位身上吸取生命。
 
 
 ----
@@ -1291,7 +1291,7 @@ English: Lifesteal
 
 English: The next {stacks} basic attacks you do heal you for the amount of health damage they inflict.
 
-简体中文: 你​接下来​{stacks}​次​普通​攻击​对​目标​的​生命​造成​多​少​伤害，​你​就​恢复​多​少​生命。
+简体中文: 你接下来{stacks}次普通攻击对目标的生命造成多少伤害，你就恢复多少生命。
 
 
 ----
@@ -1299,7 +1299,7 @@ English: The next {stacks} basic attacks you do heal you for the amount of healt
 
 English: Your next basic attack heals you for the amount of health damage it inflicts.
 
-简体中文: 你​下​一​次​普通​攻击​对​目标​的​生命​造成​多​少​伤害，​你​就​恢复​多​少​生命。
+简体中文: 你下一次普通攻击对目标的生命造成多少伤害，你就恢复多少生命。
 
 
 ----
@@ -1307,7 +1307,7 @@ English: Your next basic attack heals you for the amount of health damage it inf
 
 English: Heals you equal to the amount of health damage dealt.
 
-简体中文: 你​对​目标​的​生命​造成​多​少​伤害，​就​恢复​多​少​生命。
+简体中文: 你对目标的生命造成多少伤害，就恢复多少生命。
 
 
 ----
@@ -1315,14 +1315,14 @@ English: Heals you equal to the amount of health damage dealt.
 
 English: Luck Up
 
-简体中文: 运气​提升
+简体中文: 运气提升
 
 
 `KEYWORD_LCKUP_DESC`
 
 English: Luck increased by {stacks}.Luck affects base crit chance and all randomness.
 
-简体中文: 运气​提升​{stacks}​。运气​影响​基础​暴击​几率​和​所有​随机​几率。
+简体中文: 运气提升{stacks}。运气影响基础暴击几率和所有随机几率。
 
 
 ----
@@ -1330,14 +1330,14 @@ English: Luck increased by {stacks}.Luck affects base crit chance and all random
 
 English: Luck Down
 
-简体中文: 运气​下降
+简体中文: 运气下降
 
 
 `KEYWORD_LCKDOWN_DESC`
 
 English: Luck decreased by {absstacks}.Luck affects base crit chance and all randomness.
 
-简体中文: 运气​下降​{absstacks}​。运气​影响​基础​暴击​几率​和​所有​随机​几率。
+简体中文: 运气下降{absstacks}。运气影响基础暴击几率和所有随机几率。
 
 
 ----
@@ -1352,7 +1352,7 @@ English: Madness
 
 English: Thinks everything is an enemy. Uncontrollable.
 
-简体中文: 觉得​所有​东西​都​是​敌人。​不​受​控制。
+简体中文: 觉得所有东西都是敌人。不受控制。
 
 
 ----
@@ -1367,7 +1367,7 @@ English: Magic Weakness
 
 English: Incoming magic damage has 100% Crit Chance and can't miss.
 
-简体中文: 受到​魔法​伤害​时，​这​类​伤害​的​暴击​几率​为​100%​而且​不​会​落空。
+简体中文: 受到魔法伤害时，这类伤害的暴击几率为100%而且不会落空。
 
 
 ----
@@ -1375,7 +1375,7 @@ English: Incoming magic damage has 100% Crit Chance and can't miss.
 
 English: Mana Leeches
 
-简体中文: 魔​能​水蛭
+简体中文: 魔能水蛭
 
 
 ----
@@ -1383,7 +1383,7 @@ English: Mana Leeches
 
 English: {applier's} Mana Leeches
 
-简体中文: {applier's}​的​魔能​水蛭
+简体中文: {applier's}的魔能水蛭
 
 
 ----
@@ -1391,7 +1391,7 @@ English: {applier's} Mana Leeches
 
 English: Drains {stacks} mana at the end of the round.
 
-简体中文: 一​轮​结束​时，​吸取​{stacks}​点​魔能。
+简体中文: 一轮结束时，吸取{stacks}点魔能。
 
 
 ----
@@ -1399,7 +1399,7 @@ English: Drains {stacks} mana at the end of the round.
 
 English: Drains {stacks} mana at the end of {applier's} turn and gives it to {applier}.
 
-简体中文: 在​{applier's}​的​回合​结束​时，​吸取​{stacks}​点​魔能，​转给​{applier}​。
+简体中文: 在{applier's}的回合结束时，吸取{stacks}点魔能，转给{applier}。
 
 
 ----
@@ -1407,7 +1407,7 @@ English: Drains {stacks} mana at the end of {applier's} turn and gives it to {ap
 
 English: Drains mana from the leeched unit at the end of your turn.
 
-简体中文: 你​的​回合​结束​时，​从​有​水蛭​的​单位​身上​吸取​魔能。
+简体中文: 你的回合结束时，从有水蛭的单位身上吸取魔能。
 
 
 ----
@@ -1422,7 +1422,7 @@ English: Marked
 
 English: Incoming physical damage has 100% Crit Chance, ignores shield, and can't miss.
 
-简体中文: 受​到​物理​伤害​时，​这​类​伤害​的​暴击​几率​为​100%​，​无视​护盾，​而且​不​会​落空。
+简体中文: 受到物理伤害时，这类伤害的暴击几率为100%，无视护盾，而且不会落空。
 
 
 ----
@@ -1437,7 +1437,7 @@ English: Meaty
 
 English: Turns into meat when it dies.
 
-简体中文: 死亡时​会​变成​肉块。
+简体中文: 死亡时会变成肉块。
 
 
 ----
@@ -1445,14 +1445,14 @@ English: Turns into meat when it dies.
 
 English: Miss Chance
 
-简体中文: 落​空几率
+简体中文: 落空几率
 
 
 `KEYWORD_MISSCHANCE_DESC`
 
 English: Miss chance increased by {stacks}%.
 
-简体中文: 落​空几率​增加​{stacks}%​。
+简体中文: 落空几率增加{stacks}%。
 
 
 ----
@@ -1460,14 +1460,14 @@ English: Miss chance increased by {stacks}%.
 
 English: Movement Up
 
-简体中文: 移动​提升
+简体中文: 移动提升
 
 
 `KEYWORD_MOVEMENTUP_DESC`
 
 English: Basic movement range increased by {stacks}.
 
-简体中文: 基础​移动​范围​扩大​{stacks}​格。
+简体中文: 基础移动范围扩大{stacks}格。
 
 
 ----
@@ -1475,7 +1475,7 @@ English: Basic movement range increased by {stacks}.
 
 English: Increases your basic movement's range.
 
-简体中文: 你​的​基础​移动​范围​扩大。
+简体中文: 你的基础移动范围扩大。
 
 
 ----
@@ -1483,14 +1483,14 @@ English: Increases your basic movement's range.
 
 English: Movement Down
 
-简体中文: 移动​下降
+简体中文: 移动下降
 
 
 `KEYWORD_MOVEMENTDOWN_DESC`
 
 English: Basic movement range decreased by {stacks}.
 
-简体中文: 基础​移动​范围​缩​小​{stacks}​格。
+简体中文: 基础移动范围缩小{stacks}格。
 
 
 ----
@@ -1498,7 +1498,7 @@ English: Basic movement range decreased by {stacks}.
 
 English: Decreases your basic movement's range.
 
-简体中文: 你​的​基础​移动​范围​缩小。
+简体中文: 你的基础移动范围缩小。
 
 
 ----
@@ -1506,14 +1506,14 @@ English: Decreases your basic movement's range.
 
 English: Bonus Move
 
-简体中文: 奖励​移动
+简体中文: 奖励移动
 
 
 `KEYWORD_BONUSMOVE_DESC`
 
 English: An extra basic move that is saved across turns if unused.
 
-简体中文: 基础​移动​可以​额​外​使用​1次，​这个​次​数​可以​保留​到​后面​的​回合。
+简体中文: 基础移动可以额外使用1次，这个次数可以保留到后面的回合。
 
 
 ----
@@ -1521,7 +1521,7 @@ English: An extra basic move that is saved across turns if unused.
 
 English: {stacks} extra basic moves that are saved across turns if unused.
 
-简体中文: 基础​移动​可以​额​外​使用​{stacks}​次，​这个​次​数​可以​保留​到​后面​的​回合。
+简体中文: 基础移动可以额外使用{stacks}次，这个次数可以保留到后面的回合。
 
 
 ----
@@ -1536,7 +1536,7 @@ English: Muted
 
 English: {stacks} of your spells are disabled until {applier} dies.
 
-简体中文: 只要​{applier}​没​死，​你​就​有​{stacks}​个​法术​不​能​施放。
+简体中文: 只要{applier}没死，你就有{stacks}个法术不能施放。
 
 
 ----
@@ -1544,7 +1544,7 @@ English: {stacks} of your spells are disabled until {applier} dies.
 
 English: One of your spells is disabled until {applier} dies.
 
-简体中文: 只要​{applier}​没​死，​你​就​有​1​个​法术​不​能​施放。
+简体中文: 只要{applier}没死，你就有1个法术不能施放。
 
 
 ----
@@ -1552,7 +1552,7 @@ English: One of your spells is disabled until {applier} dies.
 
 English: Disables a random spell until the applier is killed.
 
-简体中文: 只​要​施加​这个​效果​的​单位​没死，​你​就​会​随机​有​法术​不​能​施放。
+简体中文: 只要施加这个效果的单位没死，你就会随机有法术不能施放。
 
 
 ----
@@ -1560,14 +1560,14 @@ English: Disables a random spell until the applier is killed.
 
 English: Bonus Range
 
-简体中文: 距离​加成
+简体中文: 距离加成
 
 
 `KEYWORD_BONUSRANGE_DESC`
 
 English: Your next basic attack has +{stacks} range.
 
-简体中文: 你​下​一​次​普通​攻击​的​范围​+{stacks}​。
+简体中文: 你下一次普通攻击的范围+{stacks}。
 
 
 ----
@@ -1575,7 +1575,7 @@ English: Your next basic attack has +{stacks} range.
 
 English: Increases the range of your next basic attack.
 
-简体中文: 你​下​一​次​普通​攻击​的​范围​扩大。
+简体中文: 你下一次普通攻击的范围扩大。
 
 
 ----
@@ -1583,14 +1583,14 @@ English: Increases the range of your next basic attack.
 
 English: Double Ranged Damage
 
-简体中文: 远程​伤害翻​倍
+简体中文: 远程伤害翻倍
 
 
 `KEYWORD_DOUBLERANGEDDMG_DESC`
 
 English: All ranged physical attacks and abilities deal double damage.
 
-简体中文: 远程​的​物理​攻击​和​能力​伤害​全部​翻​倍。
+简体中文: 远程的物理攻击和能力伤害全部翻倍。
 
 
 ----
@@ -1598,14 +1598,14 @@ English: All ranged physical attacks and abilities deal double damage.
 
 English: No Health Regen
 
-简体中文: 禁止​生命​自然​恢复
+简体中文: 禁止生命自然恢复
 
 
 `KEYWORD_NOHEALTHREGEN_DESC`
 
 English: Health won't regen automatically and does not regen at the end of battle.
 
-简体中文: 生命​不​会​自然​恢复，​战斗​结束​时​也​不​会​恢复。
+简体中文: 生命不会自然恢复，战斗结束时也不会恢复。
 
 
 ----
@@ -1613,14 +1613,14 @@ English: Health won't regen automatically and does not regen at the end of battl
 
 English: No Mana Regen
 
-简体中文: 禁止​魔能​自然​恢复
+简体中文: 禁止魔能自然恢复
 
 
 `KEYWORD_NOMANAREGEN_DESC`
 
 English: Mana won't regen automatically.
 
-简体中文: 魔​能​不​会​自然​恢复。
+简体中文: 魔能不会自然恢复。
 
 
 ----
@@ -1635,7 +1635,7 @@ English: Ostracized
 
 English: Every unit sees this as an enemy and will attack it with priority.
 
-简体中文: 所有​单位​都​把​它​当成​敌人，​都​会​优先​攻击​它。
+简体中文: 所有单位都把它当成敌人，都会优先攻击它。
 
 
 ----
@@ -1643,14 +1643,14 @@ English: Every unit sees this as an enemy and will attack it with priority.
 
 English: Captured Familiar
 
-简体中文: 附录​跟​班
+简体中文: 附录跟班
 
 
 `KEYWORD_CAPTUREDFAMILIAR_DESC`
 
 English: Was once an enemy, is now on your team. Will follow you to future battles if it doesn't die.
 
-简体中文: 之前​是​敌方，​现在​是​友方。​只要​没死，​就​会​跟​着​你​参加​以后​的​战斗。
+简体中文: 之前是敌方，现在是友方。只要没死，就会跟着你参加以后的战斗。
 
 
 ----
@@ -1665,7 +1665,7 @@ English: Petrify
 
 English: It's a rock for {stacks} turns.
 
-简体中文: 当​{stacks}​个​回合​的​石头。
+简体中文: 当{stacks}个回合的石头。
 
 
 ----
@@ -1673,7 +1673,7 @@ English: It's a rock for {stacks} turns.
 
 English: It's a rock for 1 turn.
 
-简体中文: 当​1​个​回合​的​石头。
+简体中文: 当1个回合的石头。
 
 
 ----
@@ -1681,7 +1681,7 @@ English: It's a rock for 1 turn.
 
 English: Becomes a rock temporarily.
 
-简体中文: 暂时​变成​石头。
+简体中文: 暂时变成石头。
 
 
 ----
@@ -1689,14 +1689,14 @@ English: Becomes a rock temporarily.
 
 English: Poison
 
-简体中文: 中​毒
+简体中文: 中毒
 
 
 `KEYWORD_POISON_DESC`
 
 English: Takes {stacks} damage at the start of each of its turns. Incoming healing is less effective but cures 1 Poison.
 
-简体中文: 自己​的​每个​回合​开始​时，​受到​{stacks}​点​伤害。​受到​治疗​时，​效果​降低，​但​会​移除​1层【​中​毒】。
+简体中文: 自己的每个回合开始时，受到{stacks}点伤害。受到治疗时，效果降低，但会移除1层【中毒】。
 
 
 ----
@@ -1704,7 +1704,7 @@ English: Takes {stacks} damage at the start of each of its turns. Incoming heali
 
 English: Takes damage at the start of every turn. Incoming healing is less effective but cures 1 Poison.
 
-简体中文: 自己​的​每个​回合​开始​时，​受到​伤害。​受到​治疗​时，​效果​降低，​但​会​移除​1层【​中​毒】。
+简体中文: 自己的每个回合开始时，受到伤害。受到治疗时，效果降低，但会移除1层【中毒】。
 
 
 ----
@@ -1719,7 +1719,7 @@ English: Poison Lace
 
 English: Basic attack inflicts +{stacks} Poison.
 
-简体中文: 普通​攻击会​多施​加​{stacks}​层【​中​毒】。
+简体中文: 普通攻击会多施加{stacks}层【中毒】。
 
 
 ----
@@ -1727,7 +1727,7 @@ English: Basic attack inflicts +{stacks} Poison.
 
 English: Basic attack inflicts Poison.
 
-简体中文: 普通​攻击​会​施​加【​中​毒】。
+简体中文: 普通攻击会施加【中毒】。
 
 
 ----
@@ -1735,14 +1735,14 @@ English: Basic attack inflicts Poison.
 
 English: Poison Lace (Weapon)
 
-简体中文: 淬毒​（武器）
+简体中文: 淬毒（武器）
 
 
 `KEYWORD_WPOISONLACE_DESC`
 
 English: Your weapon inflicts +{stacks} Poison.
 
-简体中文: 你​的​武器​会​多施​加​{stacks}​层【​中​毒】。
+简体中文: 你的武器会多施加{stacks}层【中毒】。
 
 
 ----
@@ -1750,7 +1750,7 @@ English: Your weapon inflicts +{stacks} Poison.
 
 English: Your weapon inflicts Poison.
 
-简体中文: 你​的​武器​会​施加​中毒。
+简体中文: 你的武器会施加中毒。
 
 
 ----
@@ -1758,14 +1758,14 @@ English: Your weapon inflicts Poison.
 
 English: Poisonous
 
-简体中文: 有​毒
+简体中文: 有毒
 
 
 `KEYWORD_POISONOUS_DESC`
 
 English: Inflicts Poison {stacks} to units that contact you.
 
-简体中文: 接触​到​你​的​单位​会​获得​{stacks}​层【​中​毒】。
+简体中文: 接触到你的单位会获得{stacks}层【中毒】。
 
 
 ----
@@ -1773,7 +1773,7 @@ English: Inflicts Poison {stacks} to units that contact you.
 
 English: Inflicts Poison to units that contact you.
 
-简体中文: 接触​到​你​的​单位​会​获得​【​中​毒】。
+简体中文: 接触到你的单位会获得【中毒】。
 
 
 ----
@@ -1781,7 +1781,7 @@ English: Inflicts Poison to units that contact you.
 
 English: Possessed
 
-简体中文: 上​身
+简体中文: 上身
 
 
 ----
@@ -1789,7 +1789,7 @@ English: Possessed
 
 English: Takes {stacks} extra turns and is uncontrollable and charmed on those turns.
 
-简体中文: 额​外​行动​{stacks}​个​回合，​而且​这些​回合​期间​不​受​控制，​处于​【洗​脑】​状态。
+简体中文: 额外行动{stacks}个回合，而且这些回合期间不受控制，处于【洗脑】状态。
 
 
 ----
@@ -1797,7 +1797,7 @@ English: Takes {stacks} extra turns and is uncontrollable and charmed on those t
 
 English: Takes an extra turn and is uncontrollable and charmed on that turn.
 
-简体中文: 获得​1​个额​外​回合，​而且​那个​回合​期间​不​受​控制，​处于​【洗​脑】​状态。
+简体中文: 获得1个额外回合，而且那个回合期间不受控制，处于【洗脑】状态。
 
 
 ----
@@ -1805,7 +1805,7 @@ English: Takes an extra turn and is uncontrollable and charmed on that turn.
 
 English: Takes an extra Charmed turn.
 
-简体中文: 额​外​行动​1​个​回合，​处于​【洗​脑】​状态。
+简体中文: 额外行动1个回合，处于【洗脑】状态。
 
 
 ----
@@ -1813,14 +1813,14 @@ English: Takes an extra Charmed turn.
 
 English: Preemptive Counter
 
-简体中文: 先​发制​敌
+简体中文: 先发制敌
 
 
 `KEYWORD_PREEMTIVECOUNTER_DESC`
 
 English: Attack the next {stacks} things that target you before they attack you, automatically.
 
-简体中文: 你​接下来​{stacks}​次​成为​目标​时，​会​在​对方​攻击​之前​自动​反击。
+简体中文: 你接下来{stacks}次成为目标时，会在对方攻击之前自动反击。
 
 
 ----
@@ -1828,7 +1828,7 @@ English: Attack the next {stacks} things that target you before they attack you,
 
 English: Attack the next thing that targets you before it attacks you, automatically.
 
-简体中文: 你​下​一​次​成为​攻击​目标时，​在​对方​攻击​之前​自动​先行​反击。
+简体中文: 你下一次成为攻击目标时，在对方攻击之前自动先行反击。
 
 
 ----
@@ -1836,14 +1836,14 @@ English: Attack the next thing that targets you before it attacks you, automatic
 
 English: Bonus Attack
 
-简体中文: 奖励​攻击
+简体中文: 奖励攻击
 
 
 `KEYWORD_QUIVERED_DESC`
 
 English: {stacks} extra basic attacks that are saved across turns if unused.
 
-简体中文: 普通​攻击​可以​额​外​使用​{stacks}​次，​次​数​可以​保留​到​后面​的​回合。
+简体中文: 普通攻击可以额外使用{stacks}次，次数可以保留到后面的回合。
 
 
 ----
@@ -1851,7 +1851,7 @@ English: {stacks} extra basic attacks that are saved across turns if unused.
 
 English: An extra basic attack that is saved across turns if unused.
 
-简体中文: 普通​攻击​可以​额​外​使用​1次，​次​数​可以​保留​到​后面​的​回合。
+简体中文: 普通攻击可以额外使用1次，次数可以保留到后面的回合。
 
 
 ----
@@ -1859,14 +1859,14 @@ English: An extra basic attack that is saved across turns if unused.
 
 English: Range Up
 
-简体中文: 范围​扩大
+简体中文: 范围扩大
 
 
 `KEYWORD_RANGEUP_DESC`
 
 English: Range increased by {stacks}.
 
-简体中文: 范围​阔​大​{stacks}​。
+简体中文: 范围阔大{stacks}。
 
 
 ----
@@ -1874,7 +1874,7 @@ English: Range increased by {stacks}.
 
 English: Increases the range of your basic attack and projectile abilities.
 
-简体中文: 普通​攻击​和​投射​能力​的​范围​扩大。
+简体中文: 普通攻击和投射能力的范围扩大。
 
 
 ----
@@ -1882,14 +1882,14 @@ English: Increases the range of your basic attack and projectile abilities.
 
 English: Random Injury
 
-简体中文: 随机伤​残
+简体中文: 随机伤残
 
 
 `KEYWORD_RANDOMINJURY_DESC`
 
 English: Gain a random injury that lowers one of your stats by 1, permanently.
 
-简体中文: 随机​获得​1处​伤残，​1​项​属性​永久​降低​1点。
+简体中文: 随机获得1处伤残，1项属性永久降低1点。
 
 
 ----
@@ -1897,14 +1897,14 @@ English: Gain a random injury that lowers one of your stats by 1, permanently.
 
 English: Cure Random Injury
 
-简体中文: 伤​残随​机​治​好
+简体中文: 伤残随机治好
 
 
 `KEYWORD_HEALRANDOMINJURY_DESC`
 
 English: Cure a random injury that was permanently lowering one of your stats, if you have any.
 
-简体中文: 如果​身​上​有​伤残​永久​降​低​属性，​那​就​随机​治​好​其中​1处。
+简体中文: 如果身上有伤残永久降低属性，那就随机治好其中1处。
 
 
 ----
@@ -1919,7 +1919,7 @@ English: Sparkle
 
 English: A projectile that deals 1 magic damage to a random enemy.
 
-简体中文: 这​种​投射物​会​随机​对​1​个​敌人​造成​1点​魔法​伤害。
+简体中文: 这种投射物会随机对1个敌人造成1点魔法伤害。
 
 
 ----
@@ -1927,14 +1927,14 @@ English: A projectile that deals 1 magic damage to a random enemy.
 
 English: Temporary Item
 
-简体中文: 临时​物品
+简体中文: 临时物品
 
 
 `KEYWORD_TEMPITEM_DESC`
 
 English: Is lost at the end of the battle.
 
-简体中文: 战斗​结束​时会​失去。
+简体中文: 战斗结束时会失去。
 
 
 ----
@@ -1942,14 +1942,14 @@ English: Is lost at the end of the battle.
 
 English: Range Up (Temporary)
 
-简体中文: 范围​扩大​（临时）
+简体中文: 范围扩大（临时）
 
 
 `KEYWORD_TEMPRANGE_DESC`
 
 English: Range increased by {stacks} until the end of the turn.
 
-简体中文: 本​回合​结束​之前，​范围​扩大​{stacks}​格。
+简体中文: 本回合结束之前，范围扩大{stacks}格。
 
 
 ----
@@ -1957,7 +1957,7 @@ English: Range increased by {stacks} until the end of the turn.
 
 English: Increases the range of your basic attack and projectile abilities until the end of the turn.
 
-简体中文: 本​回合​结束​之前，​普通​攻击​和​投射​能力​的​范围​扩大。
+简体中文: 本回合结束之前，普通攻击和投射能力的范围扩大。
 
 
 ----
@@ -1972,7 +1972,7 @@ English: Insight
 
 English: Spells cost {stacks} less mana to cast.
 
-简体中文: 法术​的​魔能​耗费​减少​{stacks}​。
+简体中文: 法术的魔能耗费减少{stacks}。
 
 
 ----
@@ -1980,7 +1980,7 @@ English: Spells cost {stacks} less mana to cast.
 
 English: Spells cost less mana to cast.
 
-简体中文: 法术​的​魔能​耗费​减少。
+简体中文: 法术的魔能耗费减少。
 
 
 ----
@@ -1995,7 +1995,7 @@ English: Insight
 
 English: Spells cost {stacks} less mana to cast, excluding Brainstorm.
 
-简体中文: 除​脑力​激荡​以​外​的​法术​魔​能​耗费​减少​{stacks}​。
+简体中文: 除脑力激荡以外的法术魔能耗费减少{stacks}。
 
 
 ----
@@ -2003,7 +2003,7 @@ English: Spells cost {stacks} less mana to cast, excluding Brainstorm.
 
 English: Spells cost less mana to cast, excluding Brainstorm. (cannot reduce cost to 0).
 
-简体中文: 除​脑力​激荡​以​外​的​法术​魔​能​耗费​减少。​（不​能​减到0）
+简体中文: 除脑力激荡以外的法术魔能耗费减少。（不能减到0）
 
 
 ----
@@ -2018,7 +2018,7 @@ English: Reflect
 
 English: Reflects the next {stacks} projectiles you are hit with back at the attacker.
 
-简体中文: 接下​来击​中​你​的​{stacks}​个​投射物​会​被​反弹​回去。
+简体中文: 接下来击中你的{stacks}个投射物会被反弹回去。
 
 
 ----
@@ -2026,7 +2026,7 @@ English: Reflects the next {stacks} projectiles you are hit with back at the att
 
 English: Reflect the next projectile you're hit with back at the attacker.
 
-简体中文: 下​一​个​击​中​你​的​投射物​会​被​反弹​回去。
+简体中文: 下一个击中你的投射物会被反弹回去。
 
 
 ----
@@ -2034,14 +2034,14 @@ English: Reflect the next projectile you're hit with back at the attacker.
 
 English: Auto Revive
 
-简体中文: 自动​复活
+简体中文: 自动复活
 
 
 `KEYWORD_AUTOREVIVE_DESC`
 
 English: Revives at the end of the next round.
 
-简体中文: 下​一​轮​结束​时复活。
+简体中文: 下一轮结束时复活。
 
 
 ----
@@ -2049,7 +2049,7 @@ English: Revives at the end of the next round.
 
 English: Revives at the end of the round.
 
-简体中文: 一​轮​结束​时复活。
+简体中文: 一轮结束时复活。
 
 
 ----
@@ -2057,14 +2057,14 @@ English: Revives at the end of the round.
 
 English: Energized
 
-简体中文: 活力​迸​发
+简体中文: 活力迸发
 
 
 `KEYWORD_ENERGIZED_DESC`
 
 English: Takes an extra turn. Cannot be Energized again until after that turn ends.
 
-简体中文: 获得​1​个额​外​回合，​那个​回合​结束​之前​不​能​再次​活力​迸发。
+简体中文: 获得1个额外回合，那个回合结束之前不能再次活力迸发。
 
 
 ----
@@ -2079,7 +2079,7 @@ English: Rot
 
 English: Hatches a Fly at the end of its turn. Damage from worms and bugs always crits against this.
 
-简体中文: 自己​回合​结束​时​孵​出​1​个​苍蝇。​肉虫​和​昆​虫​对​存在​这个​减益​的​目标​造成​伤害​时，​一定​暴击。
+简体中文: 自己回合结束时孵出1个苍蝇。肉虫和昆虫对存在这个减益的目标造成伤害时，一定暴击。
 
 
 ----
@@ -2087,14 +2087,14 @@ English: Hatches a Fly at the end of its turn. Damage from worms and bugs always
 
 English: Doomed
 
-简体中文: 必死​无疑
+简体中文: 必死无疑
 
 
 `KEYWORD_SAFEDOOMED_DESC`
 
 English: Ticks down at the end of your turn. When it hits 0, Die (without being injured).
 
-简体中文: 在​你​回合​结束​时​倒数​一​次，​数​到​0时，​死亡。​（不​会​落下​伤残）
+简体中文: 在你回合结束时倒数一次，数到0时，死亡。（不会落下伤残）
 
 
 ----
@@ -2102,14 +2102,14 @@ English: Ticks down at the end of your turn. When it hits 0, Die (without being 
 
 English: Scrambled
 
-简体中文: 乱七八​糟
+简体中文: 乱七八糟
 
 
 `KEYWORD_SCRAMBLED_DESC`
 
 English: Abilities are scrambled, temporarily.
 
-简体中文: 能力​暂时​打乱。
+简体中文: 能力暂时打乱。
 
 
 ----
@@ -2124,7 +2124,7 @@ English: Serrated Claws
 
 English: Basic attack inflicts +{stacks} Bleed.
 
-简体中文: 普通​攻击会​多施​加​{stacks}​层​【出​血】。
+简体中文: 普通攻击会多施加{stacks}层【出血】。
 
 
 ----
@@ -2132,7 +2132,7 @@ English: Basic attack inflicts +{stacks} Bleed.
 
 English: Basic attack inflicts Bleed.
 
-简体中文: 普通​攻击施加【​出​血】。
+简体中文: 普通攻击施加【出血】。
 
 
 ----
@@ -2140,7 +2140,7 @@ English: Basic attack inflicts Bleed.
 
 English: Shield
 
-简体中文: 护​盾
+简体中文: 护盾
 
 
 ----
@@ -2148,7 +2148,7 @@ English: Shield
 
 English: Blocks incoming damage.
 
-简体中文: 挡住​所​受​伤害。
+简体中文: 挡住所受伤害。
 
 
 ----
@@ -2163,7 +2163,7 @@ English: Short Circuit
 
 English: All actions are disabled. Cast Break Circuit to break.
 
-简体中文: 所有​行动​都​不​能​使用。​施放​“​断​路​”​才​能​中断。
+简体中文: 所有行动都不能使用。施放“断路”才能中断。
 
 
 ----
@@ -2171,14 +2171,14 @@ English: All actions are disabled. Cast Break Circuit to break.
 
 English: Sleep
 
-简体中文: 睡​着
+简体中文: 睡着
 
 
 `KEYWORD_SLEEP_DESC`
 
 English: Skip the next {stacks} turns. Being attacked has a chance to wake you up.
 
-简体中文: 跳​过​接​下来​{stacks}​个​回合。​受到​攻击​有​一定​几率​醒来。
+简体中文: 跳过接下来{stacks}个回合。受到攻击有一定几率醒来。
 
 
 ----
@@ -2186,7 +2186,7 @@ English: Skip the next {stacks} turns. Being attacked has a chance to wake you u
 
 English: Skip the next turn. Being attacked has a chance to wake you up.
 
-简体中文: 跳​过​下​个​回合。​受到​攻击​有​一定​几率​醒来。
+简体中文: 跳过下个回合。受到攻击有一定几率醒来。
 
 
 ----
@@ -2201,7 +2201,7 @@ English: Sleep (Paralysis)
 
 English: You are asleep until your sleep paralysis demon is killed.
 
-简体中文: 你​的​梦魇​被​击杀​之前，​你​会​始终处于​【睡​着​】​状态。
+简体中文: 你的梦魇被击杀之前，你会始终处于【睡着】状态。
 
 
 ----
@@ -2216,7 +2216,7 @@ English: Slow
 
 English: Movement range is reduced to 2 for the next {stacks} turns. Takes its turn later.
 
-简体中文: 接​下来​{stacks}​个​回合，​移动​范围​缩短​到​2。​行动​次​序延后。
+简体中文: 接下来{stacks}个回合，移动范围缩短到2。行动次序延后。
 
 
 ----
@@ -2224,7 +2224,7 @@ English: Movement range is reduced to 2 for the next {stacks} turns. Takes its t
 
 English: Movement range is reduced to 2. Takes its turn later.
 
-简体中文: 移动​范围​缩短​到​2。​回合延后。
+简体中文: 移动范围缩短到2。回合延后。
 
 
 ----
@@ -2239,7 +2239,7 @@ English: Soul Link
 
 English: Whenever a soul linked character loses health, all soul linked characters lose that health as well.
 
-简体中文: 只要​存在​【灵​魂链​接】​的​角色​失去​生命，​所有​存在​【灵​魂链​接】​的​角色​都​会​失去​等量​生命。
+简体中文: 只要存在【灵魂链接】的角色失去生命，所有存在【灵魂链接】的角色都会失去等量生命。
 
 
 ----
@@ -2247,14 +2247,14 @@ English: Whenever a soul linked character loses health, all soul linked characte
 
 English: Speed Up
 
-简体中文: 速度​提升
+简体中文: 速度提升
 
 
 `KEYWORD_SPDUP_DESC`
 
 English: Speed increased by {stacks}.Speed affects movement range and turn order.
 
-简体中文: 速度​提升​{stacks}​。速度​影响​移动​范围​和​回合​次​序。
+简体中文: 速度提升{stacks}。速度影响移动范围和回合次序。
 
 
 ----
@@ -2262,7 +2262,7 @@ English: Speed increased by {stacks}.Speed affects movement range and turn order
 
 English: Speed Down
 
-简体中文: 速度​下降
+简体中文: 速度下降
 
 
 ----
@@ -2270,7 +2270,7 @@ English: Speed Down
 
 English: Speed decreased by {absstacks}.Speed affects movement range and turn order.
 
-简体中文: 速度​下降​{absstacks}​。速度​影响​移动​范围​和​回合​次​序。
+简体中文: 速度下降{absstacks}。速度影响移动范围和回合次序。
 
 
 ----
@@ -2278,14 +2278,14 @@ English: Speed decreased by {absstacks}.Speed affects movement range and turn or
 
 English: Magic Damage Up
 
-简体中文: 魔法​伤害​提升
+简体中文: 魔法伤害提升
 
 
 `KEYWORD_MAGICDMGUP_DESC`
 
 English: Magic damage you inflict does {stacks} extra damage.
 
-简体中文: 你​造成​的​魔法​伤害​增加​{stacks}​。
+简体中文: 你造成的魔法伤害增加{stacks}。
 
 
 ----
@@ -2293,7 +2293,7 @@ English: Magic damage you inflict does {stacks} extra damage.
 
 English: Increases any magical damage you deal.
 
-简体中文: 你​造成​的​各​类​魔法​伤害​增加。
+简体中文: 你造成的各类魔法伤害增加。
 
 
 ----
@@ -2308,7 +2308,7 @@ English: Infested
 
 English: The spiders infesting this pop out when it dies, destroying its corpse.
 
-简体中文: 自身​死亡​时，​体内​寄生​的​蜘蛛​会​爆​出来，​同时​摧毁​尸体。
+简体中文: 自身死亡时，体内寄生的蜘蛛会爆出来，同时摧毁尸体。
 
 
 ----
@@ -2316,14 +2316,14 @@ English: The spiders infesting this pop out when it dies, destroying its corpse.
 
 English: Stat Bounty
 
-简体中文: 属性​赏金
+简体中文: 属性赏金
 
 
 `KEYWORD_STATBOUNTY_DESC`
 
 English: Whoever kills this gets All Stats Up {stacks}.
 
-简体中文: 谁​击杀​这个​单位，​谁​的​所有​属性​就​提升​{stacks}​。
+简体中文: 谁击杀这个单位，谁的所有属性就提升{stacks}。
 
 
 ----
@@ -2331,7 +2331,7 @@ English: Whoever kills this gets All Stats Up {stacks}.
 
 English: Whoever kills this gets All Stats Up.
 
-简体中文: 谁​击杀​这个​单位，​谁​的​所有​属性​就​提升。
+简体中文: 谁击杀这个单位，谁的所有属性就提升。
 
 
 ----
@@ -2346,7 +2346,7 @@ English: Stealth
 
 English: 50% Dodge Chance. Lose Stealth when you get hit.
 
-简体中文: 闪​避​几率​+50%​。​被击​中会​失去​【隐​匿】。
+简体中文: 闪避几率+50%。被击中会失去【隐匿】。
 
 
 ----
@@ -2361,7 +2361,7 @@ English: Stealth
 
 English: 50% Dodge Chance. Lose Stealth when you get hit or use your basic attack.
 
-简体中文: 闪​避​几率​+50%​。​被击中​或​使用​普通​攻击​会​失去​【隐​匿】。
+简体中文: 闪避几率+50%。被击中或使用普通攻击会失去【隐匿】。
 
 
 ----
@@ -2369,14 +2369,14 @@ English: 50% Dodge Chance. Lose Stealth when you get hit or use your basic attac
 
 English: Strength Up
 
-简体中文: 力量​提升
+简体中文: 力量提升
 
 
 `KEYWORD_STRUP_DESC`
 
 English: Strength increased by {stacks}.Strength affects melee attack and melee ability damage.
 
-简体中文: 力量​提升​{stacks}​。力量​影响​近​身​攻击​和​近身​能力​的​伤害。
+简体中文: 力量提升{stacks}。力量影响近身攻击和近身能力的伤害。
 
 
 ----
@@ -2384,14 +2384,14 @@ English: Strength increased by {stacks}.Strength affects melee attack and melee 
 
 English: Strength Down
 
-简体中文: 力量​下​降
+简体中文: 力量下降
 
 
 `KEYWORD_STRDOWN_DESC`
 
 English: Strength decreased by {absstacks}.Strength affects melee attack and melee ability damage.
 
-简体中文: 力量​下​降​{absstacks}​。力量​影响​近​身​攻击​和​近身​能力​的​伤害。
+简体中文: 力量下降{absstacks}。力量影响近身攻击和近身能力的伤害。
 
 
 ----
@@ -2406,7 +2406,7 @@ English: Stun
 
 English: Skip the next {stacks} turns.
 
-简体中文: 跳​过​接​下来​{stacks}​个​回合。
+简体中文: 跳过接下来{stacks}个回合。
 
 
 ----
@@ -2414,7 +2414,7 @@ English: Skip the next {stacks} turns.
 
 English: Skip the next turn.
 
-简体中文: 跳​过​下​个​回合。
+简体中文: 跳过下个回合。
 
 
 ----
@@ -2422,14 +2422,14 @@ English: Skip the next turn.
 
 English: Tarred
 
-简体中文: 浑身​是​油
+简体中文: 浑身是油
 
 
 `KEYWORD_TARRED_DESC`
 
 English: Speed decreased by {stacks}. Flammable.Speed affects movement range and turn order.
 
-简体中文: 速度​下降​{stacks}​。​易燃。速度​影响​移动​范围​和​回合​次​序。
+简体中文: 速度下降{stacks}。易燃。速度影响移动范围和回合次序。
 
 
 ----
@@ -2437,7 +2437,7 @@ English: Speed decreased by {stacks}. Flammable.Speed affects movement range and
 
 English: Decreases speed. Flammable.
 
-简体中文: 速度​减缓。​易燃。
+简体中文: 速度减缓。易燃。
 
 
 ----
@@ -2452,7 +2452,7 @@ English: Tech
 
 English: Increases the quality of the next item you craft or the next familiar you spawn.Up to 3 Tech can be used at a time.
 
-简体中文: 你​下​一​次​制作​的​道具​或​召唤​的​跟班品质​提升。一​次​最多​可以​使用​3点​【​科技】。
+简体中文: 你下一次制作的道具或召唤的跟班品质提升。一次最多可以使用3点【科技】。
 
 
 ----
@@ -2460,14 +2460,14 @@ English: Increases the quality of the next item you craft or the next familiar y
 
 English: Backstab Bonus
 
-简体中文: 背刺​加成
+简体中文: 背刺加成
 
 
 `KEYWORD_TEMPBACKSTAB_DESC`
 
 English: +{stacks}% Backstab Damage this turn. (Plus the default 25% backstab bonus.)
 
-简体中文: 这个​回合​背​刺​伤害​+{stacks}%​。​（外加默认​的​25%​背刺​加成）
+简体中文: 这个回合背刺伤害+{stacks}%。（外加默认的25%背刺加成）
 
 
 ----
@@ -2475,7 +2475,7 @@ English: +{stacks}% Backstab Damage this turn. (Plus the default 25% backstab bo
 
 English: Increases the damage your Backstabs deal.
 
-简体中文: 你​背刺​所​造成​的​伤害​提升。
+简体中文: 你背刺所造成的伤害提升。
 
 
 ----
@@ -2490,7 +2490,7 @@ English: Counter Attack
 
 English: Attack things that damage you automatically.
 
-简体中文: 受到​伤害​时，​自动​攻击​对方。
+简体中文: 受到伤害时，自动攻击对方。
 
 
 ----
@@ -2498,14 +2498,14 @@ English: Attack things that damage you automatically.
 
 English: Initiative Up
 
-简体中文: 先​攻​提升
+简体中文: 先攻提升
 
 
 `KEYWORD_TEMPINIT_DESC`
 
 English: You take your turn earlier in the round.
 
-简体中文: 你​在​这​一​轮​的​回合​提前。
+简体中文: 你在这一轮的回合提前。
 
 
 ----
@@ -2513,14 +2513,14 @@ English: You take your turn earlier in the round.
 
 English: Initiative Down
 
-简体中文: 先​攻​下降
+简体中文: 先攻下降
 
 
 `KEYWORD_TEMPINITDOWN_DESC`
 
 English: You take your turn later in the round.
 
-简体中文: 你​这​一​轮​的​回合​延后。
+简体中文: 你这一轮的回合延后。
 
 
 ----
@@ -2528,14 +2528,14 @@ English: You take your turn later in the round.
 
 English: Injury Immunity
 
-简体中文: 伤残免​疫
+简体中文: 伤残免疫
 
 
 `KEYWORD_TEMPIMMUNE_DESC`
 
 English: Cannot receive Injuries for any reason. Lasts {stacks} turns.
 
-简体中文: 完全​不​会​落下​伤残。​效果​持续​{stacks}​个​回合。
+简体中文: 完全不会落下伤残。效果持续{stacks}个回合。
 
 
 ----
@@ -2543,7 +2543,7 @@ English: Cannot receive Injuries for any reason. Lasts {stacks} turns.
 
 English: Cannot receive Injuries for any reason. Lasts 1 turn.
 
-简体中文: 完全​不​会​落下​伤残。​效果​持续​1​个​回合。
+简体中文: 完全不会落下伤残。效果持续1个回合。
 
 
 ----
@@ -2558,7 +2558,7 @@ English: Insight
 
 English: Spells cost {stacks} less mana to cast until the end of the turn.
 
-简体中文: 回合​结束​之前，​法术​的​魔能​耗费​减少​{stacks}​。
+简体中文: 回合结束之前，法术的魔能耗费减少{stacks}。
 
 
 ----
@@ -2566,7 +2566,7 @@ English: Spells cost {stacks} less mana to cast until the end of the turn.
 
 English: Spells cost less mana to cast until the end of the turn.
 
-简体中文: 回合​结束​之前，​法术​的​魔能​耗费​减少。
+简体中文: 回合结束之前，法术的魔能耗费减少。
 
 
 ----
@@ -2574,14 +2574,14 @@ English: Spells cost less mana to cast until the end of the turn.
 
 English: Preemptive Counter
 
-简体中文: 先​发制​敌
+简体中文: 先发制敌
 
 
 `KEYWORD_PRECOUNTER_DESC`
 
 English: Attack things that target you before they attack you, automatically.
 
-简体中文: 你​成为​攻击​目标​时，​会​在​对方​攻击​之前​自动​先行​反击。
+简体中文: 你成为攻击目标时，会在对方攻击之前自动先行反击。
 
 
 ----
@@ -2596,7 +2596,7 @@ English: Thorns
 
 English: Deals {stacks} damage to units that contact you.
 
-简体中文: 接触​到​你​的​单位​受到​{stacks}​点​伤害。
+简体中文: 接触到你的单位受到{stacks}点伤害。
 
 
 ----
@@ -2604,7 +2604,7 @@ English: Deals {stacks} damage to units that contact you.
 
 English: Deals damage to units that contact you.
 
-简体中文: 接触​到​你​的​单位​受到​伤害。
+简体中文: 接触到你的单位受到伤害。
 
 
 ----
@@ -2612,14 +2612,14 @@ English: Deals damage to units that contact you.
 
 English: Sentry Mode
 
-简体中文: 哨兵​模式
+简体中文: 哨兵模式
 
 
 `KEYWORD_SENTRY_DESC`
 
 English: The next time an enemy ends its movement in your basic attack range, attack it.
 
-简体中文: 下​一​次​有​敌人​停​在​你​普通​攻击​的​范围​内​时，​攻击​这个​敌人。
+简体中文: 下一次有敌人停在你普通攻击的范围内时，攻击这个敌人。
 
 
 ----
@@ -2627,14 +2627,14 @@ English: The next time an enemy ends its movement in your basic attack range, at
 
 English: Sentry Mode+
 
-简体中文: 哨兵​模式​+
+简体中文: 哨兵模式+
 
 
 `KEYWORD_SENTRYPLUS_DESC`
 
 English: When an enemy ends its movement in your basic attack range, attack it. Lasts {stacks} turns.
 
-简体中文: {stacks}​个​回合​之​内，​有​敌人​停​在​你​普通​攻击​的​范围​内​时，​攻击​这个​敌人。
+简体中文: {stacks}个回合之内，有敌人停在你普通攻击的范围内时，攻击这个敌人。
 
 
 ----
@@ -2642,7 +2642,7 @@ English: When an enemy ends its movement in your basic attack range, attack it. 
 
 English: When an enemy ends its movement in your basic attack range, attack it.
 
-简体中文: 有​敌人​停​在​你​普通​攻击​的​范围​内​时，​攻击​这个​敌人。
+简体中文: 有敌人停在你普通攻击的范围内时，攻击这个敌人。
 
 
 ----
@@ -2657,7 +2657,7 @@ English: Transformation
 
 English: Transforms when the timer hits 0.
 
-简体中文: 计时​归零时​变形。
+简体中文: 计时归零时变形。
 
 
 ----
@@ -2672,7 +2672,7 @@ English: Weakness
 
 English: -2 [img:dex], -2 [img:str], -2 [img:spd]. Lasts {stacks} turns.
 
-简体中文: {stacks}​个​回合​之​内，​[img:dex]-​2、​[img:str]-​2、​[img:spd]-​2。
+简体中文: {stacks}个回合之内，[img:dex]-2、[img:str]-2、[img:spd]-2。
 
 
 ----
@@ -2680,7 +2680,7 @@ English: -2 [img:dex], -2 [img:str], -2 [img:spd]. Lasts {stacks} turns.
 
 English: -2 [img:dex], -2 [img:str], -2 [img:spd]. Lasts 1 turn.
 
-简体中文: 1​个​回合​之​内，​[img:dex]-​2、​[img:str]-​2、​[img:spd]-​2。
+简体中文: 1个回合之内，[img:dex]-2、[img:str]-2、[img:spd]-2。
 
 
 ----
@@ -2688,7 +2688,7 @@ English: -2 [img:dex], -2 [img:str], -2 [img:spd]. Lasts 1 turn.
 
 English: -2 [img:dex], -2 [img:str], -2 [img:spd], temporarily.
 
-简体中文: 暂时​[img:dex]-​2、​[img:str]-​2、​[img:spd]-​2。
+简体中文: 暂时[img:dex]-2、[img:str]-2、[img:spd]-2。
 
 
 ----
@@ -2703,7 +2703,7 @@ English: Webbed
 
 English: Immobile. Use basic attack to break free.
 
-简体中文: 【​移动​受限】。​使用​普通​攻击​可以​挣脱。
+简体中文: 【移动受限】。使用普通攻击可以挣脱。
 
 
 ----
@@ -2711,14 +2711,14 @@ English: Immobile. Use basic attack to break free.
 
 English: Entangled
 
-简体中文: 缠​住
+简体中文: 缠住
 
 
 `KEYWORD_TANGLED_DESC`
 
 English: Immobile. Use basic attack to break free.
 
-简体中文: 【​移动​受限】。​使用​普通​攻击​可以​挣脱。
+简体中文: 【移动受限】。使用普通攻击可以挣脱。
 
 
 ----
@@ -2748,4 +2748,4 @@ English: Zombie
 
 English: -2 [img:str]. -2 [img:int]. Takes damage from Holy Element heals. Does not get injured when downed.
 
-简体中文: [img:str]-​2。​[img:int]-​2。​受到​神圣系​治疗​时​反而​会​受​伤害。​倒地​时​不​会​获得​伤残。
+简体中文: [img:str]-2。[img:int]-2。受到神圣系治疗时反而会受伤害。倒地时不会获得伤残。

@@ -4,14 +4,14 @@
 
 English: Ice Cube
 
-简体中文: 冰​块
+简体中文: 冰块
 
 
 `OBJECT_ICECUBE_DESC`
 
 English: Slides when attacked.
 
-简体中文: 被​攻击​时会​滑动。
+简体中文: 被攻击时会滑动。
 
 
 ----
@@ -26,7 +26,7 @@ English: Gas Cloud
 
 English: Poisons units that walk through it.
 
-简体中文: 穿​过​它​的​单位​会​【​中​毒】。
+简体中文: 穿过它的单位会【中毒】。
 
 
 ----
@@ -42,14 +42,14 @@ English: Dust Cloud
 
 English: Rat Bomb
 
-简体中文: 老鼠​炸弹
+简体中文: 老鼠炸弹
 
 
 `OBJECT_RATBOMB_DESC`
 
 English: Explodes on its turn or when hit with fire.Attack to disarm!
 
-简体中文: 会​在​它​的​回合​或​被​火焰命​中​时​爆炸。攻击​它​可以​拆除！
+简体中文: 会在它的回合或被火焰命中时爆炸。攻击它可以拆除！
 
 
 ----
@@ -73,7 +73,7 @@ English: Junk
 
 English: Dead Angel
 
-简体中文: 死​天​使
+简体中文: 死天使
 
 
 ----
@@ -96,7 +96,7 @@ English: Trash Bag
 
 English: Spawns random Pickups when damaged.
 
-简体中文: 受到​伤害时​会​随机生​成​可以​捡起​的​物品。
+简体中文: 受到伤害时会随机生成可以捡起的物品。
 
 
 ----
@@ -111,7 +111,7 @@ English: Dumpster
 
 English: Spawns random Pickups when damaged.
 
-简体中文: 受到​伤害时​会​随机生​成​可以​捡起​的​物品。
+简体中文: 受到伤害时会随机生成可以捡起的物品。
 
 
 ----
@@ -119,14 +119,14 @@ English: Spawns random Pickups when damaged.
 
 English: Small Rock
 
-简体中文: 小​石头
+简体中文: 小石头
 
 
 `OBJECT_SMALLROCK_DESC`
 
 English: Attack it to knock it forward in a straight line. It deals 5 damage to units it hits.
 
-简体中文: 攻击​它​可以​让​它​向​前​直线​移动，​撞到​什么​单位，​就​会​造成​5点​伤害。
+简体中文: 攻击它可以让它向前直线移动，撞到什么单位，就会造成5点伤害。
 
 
 ----
@@ -134,7 +134,7 @@ English: Attack it to knock it forward in a straight line. It deals 5 damage to 
 
 English: Hot Rock
 
-简体中文: 滚烫​的​石头
+简体中文: 滚烫的石头
 
 
 ----
@@ -142,14 +142,14 @@ English: Hot Rock
 
 English: Pet Rock
 
-简体中文: 宠物​石头
+简体中文: 宠物石头
 
 
 `OBJECT_PETROCK_DESC`
 
 English: Attack it to knock it forward in a straight line. It deals 5 damage to units it hits.
 
-简体中文: 攻击​它​可以​让​它​向​前​直线​移动，​撞到​什么​单位，​就​会​造成​5点​伤害。
+简体中文: 攻击它可以让它向前直线移动，撞到什么单位，就会造成5点伤害。
 
 
 ----
@@ -157,7 +157,7 @@ English: Attack it to knock it forward in a straight line. It deals 5 damage to 
 
 English: Hot Pet Rock <3
 
-简体中文: 滚烫​的​宠物​石头​<3
+简体中文: 滚烫的宠物石头<3
 
 
 ----
@@ -165,14 +165,14 @@ English: Hot Pet Rock <3
 
 English: Sharp Pet Rock
 
-简体中文: 尖锐​的​宠物​石头
+简体中文: 尖锐的宠物石头
 
 
 `OBJECT_SHARPPETROCK_DESC`
 
 English: Attack it to knock it forward in a straight line. It deals 5 damage to units it hits.
 
-简体中文: 攻击​它​可以​让​它​向​前​直线​移动，​撞到​什么​单位，​就​会​造成​5点​伤害。
+简体中文: 攻击它可以让它向前直线移动，撞到什么单位，就会造成5点伤害。
 
 
 ----
@@ -187,7 +187,7 @@ English: Boulder
 
 English: Attack it to push it 1 tile. It deals 9 damage to units it hits.
 
-简体中文: 攻击​它​可以​令​它​移动​1格，​并​对​撞到​的​单位​造成​9点​伤害。
+简体中文: 攻击它可以令它移动1格，并对撞到的单位造成9点伤害。
 
 
 ----
@@ -195,7 +195,7 @@ English: Attack it to push it 1 tile. It deals 9 damage to units it hits.
 
 English: Hot Boulder
 
-简体中文: 滚烫​的​巨石
+简体中文: 滚烫的巨石
 
 
 ----
@@ -203,14 +203,14 @@ English: Hot Boulder
 
 English: Pet Boulder
 
-简体中文: 宠物​巨石
+简体中文: 宠物巨石
 
 
 `OBJECT_PETBOULDER_DESC`
 
 English: Attack it to push it 1 tile. It deals 9 damage to units it hits.
 
-简体中文: 攻击​它​可以​令​它​移动​1格，​并​对​撞到​的​单位​造成​9点​伤害。
+简体中文: 攻击它可以令它移动1格，并对撞到的单位造成9点伤害。
 
 
 ----
@@ -218,7 +218,7 @@ English: Attack it to push it 1 tile. It deals 9 damage to units it hits.
 
 English: Hot Pet Boulder <3
 
-简体中文: 滚烫​的​宠物​巨石​<3
+简体中文: 滚烫的宠物巨石<3
 
 
 ----
@@ -233,7 +233,7 @@ English: Tire
 
 English: Knocks back all adjacent units when this takes damage.
 
-简体中文: 受到​伤害时​会​击​退​前​后​左右​相邻​的​所有​单位。
+简体中文: 受到伤害时会击退前后左右相邻的所有单位。
 
 
 ----
@@ -241,7 +241,7 @@ English: Knocks back all adjacent units when this takes damage.
 
 English: Attack it to send it rolling.
 
-简体中文: 攻击​它​会令​它​滚动。
+简体中文: 攻击它会令它滚动。
 
 
 ----
@@ -249,14 +249,14 @@ English: Attack it to send it rolling.
 
 English: Crate
 
-简体中文: 板​条箱
+简体中文: 板条箱
 
 
 `OBJECT_CRATE_DESC`
 
 English: What could be inside?
 
-简体中文: 里面​会​有​什么​呢？
+简体中文: 里面会有什么呢？
 
 
 ----
@@ -272,7 +272,7 @@ English: Gas Can
 
 English: Poop
 
-简体中文: 便​便
+简体中文: 便便
 
 
 ----
@@ -280,7 +280,7 @@ English: Poop
 
 English: Fire Hydrant
 
-简体中文: 消防​栓
+简体中文: 消防栓
 
 
 ----
@@ -303,7 +303,7 @@ English: D6
 
 English: Attack to re-roll.
 
-简体中文: 攻击​它​会​重掷。
+简体中文: 攻击它会重掷。
 
 
 ----
@@ -318,7 +318,7 @@ English: Phylactery
 
 English: When its owner dies, this breaks and revives them.
 
-简体中文: 主人​死亡时​会​碎裂，​复活​主人。
+简体中文: 主人死亡时会碎裂，复活主人。
 
 
 ----
@@ -326,14 +326,14 @@ English: When its owner dies, this breaks and revives them.
 
 English: Bloated Corpse
 
-简体中文: 浮肿​的​尸体
+简体中文: 浮肿的尸体
 
 
 `OBJECT_BLOATEDCORPSE_DESC`
 
 English: Explodes into Maggots when destroyed.
 
-简体中文: 摧毁时会​爆开，​产生蛆。
+简体中文: 摧毁时会爆开，产生蛆。
 
 
 ----
@@ -348,7 +348,7 @@ English: TNT
 
 English: Explodes when destroyed.
 
-简体中文: 摧毁时​会​爆炸。
+简体中文: 摧毁时会爆炸。
 
 
 ----
@@ -363,7 +363,7 @@ English: Harpoon Trap
 
 English: Harpoons units that end movement in front of it.
 
-简体中文: 会​叉住​停​在​正​前方​的​单位。
+简体中文: 会叉住停在正前方的单位。
 
 
 ----
@@ -371,7 +371,7 @@ English: Harpoons units that end movement in front of it.
 
 English: Spiky Rock
 
-简体中文: 带刺​石头
+简体中文: 带刺石头
 
 
 ----
@@ -379,7 +379,7 @@ English: Spiky Rock
 
 English: Spiky Cactus
 
-简体中文: 带刺仙人​球
+简体中文: 带刺仙人球
 
 
 ----
@@ -394,7 +394,7 @@ English: Decoy
 
 English: Explodes when it dies.
 
-简体中文: 死亡时​会​爆炸。
+简体中文: 死亡时会爆炸。
 
 
 ----
@@ -402,14 +402,14 @@ English: Explodes when it dies.
 
 English: Electric Nail
 
-简体中文: 带​电钉
+简体中文: 带电钉
 
 
 `OBJECT_ELECTRICNAIL_DESC`
 
 English: It arcs electricity to neighboring tiles whenever any unit spends mana.
 
-简体中文: 每​当​有​单位​耗费​魔​能​时，​就​会​向​前​后​左右​相邻​的​方格​放电。
+简体中文: 每当有单位耗费魔能时，就会向前后左右相邻的方格放电。
 
 
 ----
@@ -417,14 +417,14 @@ English: It arcs electricity to neighboring tiles whenever any unit spends mana.
 
 English: Rubber Fist Bot
 
-简体中文: 橡胶​拳头​机器​人
+简体中文: 橡胶拳头机器人
 
 
 `OBJECT_RUBBERFISTBOT_DESC`
 
 English: It punches anything that gets near it.
 
-简体中文: 不论​什么​东西，​只要​凑到​它​旁边，​就​会​挨揍。
+简体中文: 不论什么东西，只要凑到它旁边，就会挨揍。
 
 
 ----
@@ -439,7 +439,7 @@ English: Tombstone
 
 English: Summons a Zombie Cat at the end of each round.
 
-简体中文: 每​轮​结束​时，​会​召​唤​1​个​僵尸猫。
+简体中文: 每轮结束时，会召唤1个僵尸猫。
 
 
 ----
@@ -447,7 +447,7 @@ English: Summons a Zombie Cat at the end of each round.
 
 English: Could something be inside?
 
-简体中文: 里面​会​不​会​有​什么​东西？
+简体中文: 里面会不会有什么东西？
 
 
 ----
@@ -455,7 +455,7 @@ English: Could something be inside?
 
 English: Drains mana from units when they end their turn.
 
-简体中文: 单位​结束​自己​的​回合​时，​墓碑会​吸取​其​魔能。
+简体中文: 单位结束自己的回合时，墓碑会吸取其魔能。
 
 
 ----
@@ -463,7 +463,7 @@ English: Drains mana from units when they end their turn.
 
 English: Cactus
 
-简体中文: 仙人​球
+简体中文: 仙人球
 
 
 ----
@@ -471,14 +471,14 @@ English: Cactus
 
 English: Twister
 
-简体中文: 龙​卷风
+简体中文: 龙卷风
 
 
 `OBJECT_TWISTER_DESC`
 
 English: Moves towards its enemies. Tosses what it touches.
 
-简体中文: 会​朝敌人​移动。​把​碰到​的​东西​甩出去。
+简体中文: 会朝敌人移动。把碰到的东西甩出去。
 
 
 ----
@@ -486,7 +486,7 @@ English: Moves towards its enemies. Tosses what it touches.
 
 English: Moves randomly. Tosses what it touches.
 
-简体中文: 会​向​随机​方向​移动，​把​碰到​的​东西​甩出去。
+简体中文: 会向随机方向移动，把碰到的东西甩出去。
 
 
 ----
@@ -494,14 +494,14 @@ English: Moves randomly. Tosses what it touches.
 
 English: Mini Nuke
 
-简体中文: 迷​你​核弹
+简体中文: 迷你核弹
 
 
 `OBJECT_MININUKE_DESC`
 
 English: Explodes when destroyed.
 
-简体中文: 摧毁时​会​爆炸。
+简体中文: 摧毁时会爆炸。
 
 
 ----
@@ -509,14 +509,14 @@ English: Explodes when destroyed.
 
 English: Neutron Star
 
-简体中文: 中子​星
+简体中文: 中子星
 
 
 `OBJECT_NEUTRONSTAR_DESC`
 
 English: May go supernova...
 
-简体中文: 可能​会​发生​超​新​星爆发​……
+简体中文: 可能会发生超新星爆发……
 
 
 ----
@@ -531,7 +531,7 @@ English: Black Hole
 
 English: Pulls units towards it. Destroys anything that touches it.
 
-简体中文: 会​把​单位​拉向​自己。​只要​有​东西​碰​到​它，​就​会​被​摧毁。
+简体中文: 会把单位拉向自己。只要有东西碰到它，就会被摧毁。
 
 
 ----
@@ -539,14 +539,14 @@ English: Pulls units towards it. Destroys anything that touches it.
 
 English: Hell Hand
 
-简体中文: 地狱​之​手
+简体中文: 地狱之手
 
 
 `OBJECT_HELLHAND_DESC`
 
 English: Grapples its enemies if they walk past it.
 
-简体中文: 敌人​从​它​身边​经过​时，​会​被​擒抱。
+简体中文: 敌人从它身边经过时，会被擒抱。
 
 
 ----
@@ -561,7 +561,7 @@ English: Cloning Vat
 
 English: Something is moving inside...
 
-简体中文: 里面​有​什么​在​动​……
+简体中文: 里面有什么在动……
 
 
 ----
@@ -576,7 +576,7 @@ English: Spear
 
 English: Attack to send it flying.
 
-简体中文: 攻击​会​令​它​飞出去。
+简体中文: 攻击会令它飞出去。
 
 
 ----
@@ -584,14 +584,14 @@ English: Attack to send it flying.
 
 English: Support Pillar
 
-简体中文: 承重立​柱
+简体中文: 承重立柱
 
 
 `OBJECT_SUPPORTPILLAR_DESC`
 
 English: When destroyed will drop random things down around it.
 
-简体中文: 摧毁​时，​周围​会​随机掉​落​一些​东西。
+简体中文: 摧毁时，周围会随机掉落一些东西。
 
 
 ----
@@ -623,7 +623,7 @@ English: Tar Pill
 
 English: Heals and changes the form of Spewer when eaten.
 
-简体中文: 喷喷​吃下​之后，​会​恢复​生命，​还​会​改变​形态。
+简体中文: 喷喷吃下之后，会恢复生命，还会改变形态。
 
 
 ----
@@ -631,14 +631,14 @@ English: Heals and changes the form of Spewer when eaten.
 
 English: Pill Tube
 
-简体中文: 给​药管
+简体中文: 给药管
 
 
 `OBJECT_SPEWERTUBE_DESC`
 
 English: Spawns pills for Spewer.
 
-简体中文: 会​为​喷喷​吐出​胶囊。
+简体中文: 会为喷喷吐出胶囊。
 
 
 ----
@@ -646,14 +646,14 @@ English: Spawns pills for Spewer.
 
 English: Mini Volcano
 
-简体中文: 迷​你​火山
+简体中文: 迷你火山
 
 
 `OBJECT_MINIVOLCANO_DESC`
 
 English: Spawns lava rocks when attacked.
 
-简体中文: 受到​攻击​时会​产生​熔岩​石头。
+简体中文: 受到攻击时会产生熔岩石头。
 
 
 ----
@@ -661,7 +661,7 @@ English: Spawns lava rocks when attacked.
 
 English: Punching Bag
 
-简体中文: 受​气​包
+简体中文: 受气包
 
 
 ----
@@ -676,7 +676,7 @@ English: Grenade
 
 English: Explodes on its turn or if it's destroyed. Explosion shreds 5 stacks of random buffs off of whatever it hits.
 
-简体中文: 会​在​它​的​回合​或​摧毁时​爆炸。​爆炸会​令命​中​的​目标随机失​去​5层​增益。
+简体中文: 会在它的回合或摧毁时爆炸。爆炸会令命中的目标随机失去5层增益。
 
 
 ----
@@ -691,7 +691,7 @@ English: Slot Machine
 
 English: Attack to play! Explodes when destroyed.
 
-简体中文: 攻击​它​可以​玩！​摧毁时​会​爆炸。
+简体中文: 攻击它可以玩！摧毁时会爆炸。
 
 
 ----
@@ -707,11 +707,11 @@ English: Candle
 
 English: Peeper
 
-简体中文: 窥​眼
+简体中文: 窥眼
 
 
 `OBJECT_BLOATEYE_DESC`
 
 English: Moves 1 tile towards units each time they take an action. Trample.
 
-简体中文: 每​当​有​单位​行动​时，​它​就​会​朝​这个​单位​移动​1格。​横冲​直撞。
+简体中文: 每当有单位行动时，它就会朝这个单位移动1格。横冲直撞。

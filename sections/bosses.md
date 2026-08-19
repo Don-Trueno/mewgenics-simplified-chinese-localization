@@ -4,14 +4,14 @@
 
 English: Radical Rat
 
-简体中文: 带劲​老鼠
+简体中文: 带劲老鼠
 
 
 `ENEMY_RADICALRAT_DESC`
 
 English: Tosses bombs that explode at the end of the round.
 
-简体中文: 会​扔出​炸弹，​炸弹会​在​一​轮​结束​时​爆炸。
+简体中文: 会扔出炸弹，炸弹会在一轮结束时爆炸。
 
 
 ----
@@ -19,14 +19,14 @@ English: Tosses bombs that explode at the end of the round.
 
 English: Boris
 
-简体中文: 鲍​里斯
+简体中文: 鲍里斯
 
 
 `ENEMY_BORIS_DESC`
 
 English: Moves 1 tile towards whatever damages it.Will Dash on its last turn.Trample.
 
-简体中文: 会​朝伤害​它​的​目标​移动​1格。会​在​它​最后​一​个​回合​突进。横​冲​直撞。
+简体中文: 会朝伤害它的目标移动1格。会在它最后一个回合突进。横冲直撞。
 
 
 ----
@@ -49,7 +49,7 @@ English: Dust Devil
 
 English: He's got the power of an upright in his goddamn hand!
 
-简体中文: 他​他​妈手​上​的​力气​比​立式​吸尘器​还​大！
+简体中文: 他他妈手上的力气比立式吸尘器还大！
 
 
 ----
@@ -65,7 +65,7 @@ English: Wizard
 
 English: Gemini Cats
 
-简体中文: 双子​猫
+简体中文: 双子猫
 
 
 ----
@@ -97,7 +97,7 @@ English: Ultra Smough
 
 English: Ultra Ornstein
 
-简体中文: 究极​奥恩斯坦
+简体中文: 究极奥恩斯坦
 
 
 ----
@@ -120,7 +120,7 @@ English: Bumblefoot
 
 English: Its leap attack will turn it upside down.When upside down it performs an area attack.Will eat any bodies in play, and living things if there are no bodies left.
 
-简体中文: 跳扑​攻击​会​栽进​地里。头​在​地​里​时会​进行​区域​攻击。会​吃​掉场​上​的​尸体，​如果​没有​尸体​就​吃活​的。
+简体中文: 跳扑攻击会栽进地里。头在地里时会进行区域攻击。会吃掉场上的尸体，如果没有尸体就吃活的。
 
 
 ----
@@ -135,7 +135,7 @@ English: Rocky Bobo
 
 English: Moves towards what damages it.Does a body slam attack in the direction he's facing.Can levitate rocks!
 
-简体中文: 会​朝伤害​它​的​目标​移动。会​朝​自己​面向​的​方向​使出泰山​压顶。能​让​石头​漂​起来！
+简体中文: 会朝伤害它的目标移动。会朝自己面向的方向使出泰山压顶。能让石头漂起来！
 
 
 ----
@@ -150,7 +150,7 @@ English: Chubs
 
 English: Blind.Shoots a Poison shot when damaged.Does a melee spin attack.
 
-简体中文: 【瞎​眼】。受到​伤害时​会​喷毒。会​进行​近​身旋​转​攻击。
+简体中文: 【瞎眼】。受到伤害时会喷毒。会进行近身旋转攻击。
 
 
 ----
@@ -165,7 +165,7 @@ English: Nubs
 
 English: Blind.Lobs a Poison creep shot when damaged.Does a leap attack with Knockback.
 
-简体中文: 【瞎​眼】。受到​伤害时​会​抛射​有​毒黏液。跳扑​攻击​会击​退​目标。
+简体中文: 【瞎眼】。受到伤害时会抛射有毒黏液。跳扑攻击会击退目标。
 
 
 ----
@@ -173,14 +173,14 @@ English: Blind.Lobs a Poison creep shot when damaged.Does a leap attack with Kno
 
 English: Spinnerette
 
-简体中文: 蜘蛛女​王
+简体中文: 蜘蛛女王
 
 
 `ENEMY_SPIDERQUEEN_DESC`
 
 English: Does a bite attack.Has a chance to spawn Spiderlings when damaged.Enrages when hit from behind.Can spawn Spider Cats.
 
-简体中文: 会​啃咬​目标。受到​伤害​时​有​一定​几率​生成​小​蜘蛛。身后​被​命​中​会​暴怒。能​生成​蜘​蛛猫。
+简体中文: 会啃咬目标。受到伤害时有一定几率生成小蜘蛛。身后被命中会暴怒。能生成蜘蛛猫。
 
 
 ----
@@ -195,7 +195,7 @@ English: Johnny
 
 English: Calls in Cultists for help.Can only use his psychic spells while being washed.
 
-简体中文: 会​呼叫​教徒​帮忙。只​有​擦澡​的​时候​才​能​使用​灵​能士​法术。
+简体中文: 会呼叫教徒帮忙。只有擦澡的时候才能使用灵能士法术。
 
 
 ----
@@ -203,14 +203,14 @@ English: Calls in Cultists for help.Can only use his psychic spells while being 
 
 English: Crater Maker
 
-简体中文: 陨坑女​王
+简体中文: 陨坑女王
 
 
 `ENEMY_CRATERMAKER_DESC`
 
 English: Changes its primed attack whenever it takes damage.Shoots from its sides when damaged.
 
-简体中文: 每​次​受到​伤害时​都​会​改变​准备​好​的​攻击。受到​伤害​时，​身体​两​侧​会​射出​投​射物。
+简体中文: 每次受到伤害时都会改变准备好的攻击。受到伤害时，身体两侧会射出投射物。
 
 
 ----
@@ -218,14 +218,14 @@ English: Changes its primed attack whenever it takes damage.Shoots from its side
 
 English: The Coven
 
-简体中文: 女​巫集会
+简体中文: 女巫集会
 
 
 `ENEMY_COVEN_DESC`
 
 English: Attempts to finish its ritual...
 
-简体中文: 企图​完成​仪式​……
+简体中文: 企图完成仪式……
 
 
 ----
@@ -240,7 +240,7 @@ English: Tormentor
 
 English: Its demonic runes grant it powers and abilities.
 
-简体中文: 恶魔符文​赋予​了​它​力量​和​能力。
+简体中文: 恶魔符文赋予了它力量和能力。
 
 
 ----
@@ -248,14 +248,14 @@ English: Its demonic runes grant it powers and abilities.
 
 English: Man In The Moon
 
-简体中文: 月​中人
+简体中文: 月中人
 
 
 `ENEMY_MANINTHEMOON_DESC`
 
 English: Its breath attack will push all units back 10 tiles.Loses its Brace if it punches itself.What could be inside?
 
-简体中文: 吹气​攻击会​把​所有​单位​击​退10格。如果​它​打​了​自己，​就​失​去​【招​架】。里面​能​有​什么​呢？
+简体中文: 吹气攻击会把所有单位击退10格。如果它打了自己，就失去【招架】。里面能有什么呢？
 
 
 ----
@@ -263,14 +263,14 @@ English: Its breath attack will push all units back 10 tiles.Loses its Brace if 
 
 English: Moon Hand
 
-简体中文: 月​之​手
+简体中文: 月之手
 
 
 `ENEMY_MOONHAND_DESC`
 
 English: Will grab units that end movement directly in front of it.Attack it to turn it away from you.Attacking it from behind will force it to dash attack or drop what its holding.
 
-简体中文: 会​抓住​停​在​自己​正​前方​的​单位。攻击​这个​单位，​令​它​背​对​自己。如果​身后​受到​攻击，​会​被​迫突进​攻击，​或​丢掉​手里​的​东西。
+简体中文: 会抓住停在自己正前方的单位。攻击这个单位，令它背对自己。如果身后受到攻击，会被迫突进攻击，或丢掉手里的东西。
 
 
 ----
@@ -285,7 +285,7 @@ English: Throne
 
 English: Built from the bones of his enemies.
 
-简体中文: 用​敌人​的​骨头​搭​出来​的。
+简体中文: 用敌人的骨头搭出来的。
 
 
 ----
@@ -293,14 +293,14 @@ English: Built from the bones of his enemies.
 
 English: Lord Bunga
 
-简体中文: 邦​加领主
+简体中文: 邦加领主
 
 
 `ENEMY_LORDBUNGA_DESC`
 
 English: Retaliates when hit.Consumes adjacent units at the start of his turn.Blind to units behind him.
 
-简体中文: 被​命中​时会​反击。他​的​回合​开始​时，​会​吞​下​前​后​左右​相邻​的​单位。看​不​到​身后​的​单位。
+简体中文: 被命中时会反击。他的回合开始时，会吞下前后左右相邻的单位。看不到身后的单位。
 
 
 ----
@@ -308,14 +308,14 @@ English: Retaliates when hit.Consumes adjacent units at the start of his turn.Bl
 
 English: Queen Hippo
 
-简体中文: 河马女​王
+简体中文: 河马女王
 
 
 `ENEMY_QUEENHIPPO_DESC`
 
 English: Its melee attack deals Chain Knockback.Uppercuts any adjacent units at the start of its turn.Has heart problems...
 
-简体中文: 近​身​攻击​会​造成​连​锁击退。它​在​回合​开始​时，​会​用​上勾​拳击​飞前​后​左右​相邻​的​单位。心脏​不​太​好​……
+简体中文: 近身攻击会造成连锁击退。它在回合开始时，会用上勾拳击飞前后左右相邻的单位。心脏不太好……
 
 
 ----
@@ -330,7 +330,7 @@ English: Trampy
 
 English: Does a series of seemingly random things, but not in a random order!Drunk.
 
-简体中文: 行动​看​起来​莫名​其妙，​但​其实​顺序​并​不​随机！喝多​了。
+简体中文: 行动看起来莫名其妙，但其实顺序并不随机！喝多了。
 
 
 ----
@@ -345,7 +345,7 @@ English: Dybbuk
 
 English: Avoids your attacks! Will get revenge on the cat who kills it!
 
-简体中文: 会​躲​开​你​的​攻击！​被杀​之后，​会​找​杀害​自己​的​猫复​仇！
+简体中文: 会躲开你的攻击！被杀之后，会找杀害自己的猫复仇！
 
 
 ----
@@ -360,7 +360,7 @@ English: Hitler
 
 English: Grows his army of Hitlers!
 
-简体中文: 会​培育​他​的​希特勒大军！
+简体中文: 会培育他的希特勒大军！
 
 
 ----
@@ -375,7 +375,7 @@ English: Hitler
 
 English: Rallies his army. Has a ranged attack and Trample.
 
-简体中文: 会​鼓舞​自己​的​军队。​会​远程​攻击，​也​会​横​冲​直撞。
+简体中文: 会鼓舞自己的军队。会远程攻击，也会横冲直撞。
 
 
 ----
@@ -390,7 +390,7 @@ English: Dreadnoughtus
 
 English: Stomps towards units that damage it. Lifts when it takes enough damage.
 
-简体中文: 哪​个​单位​伤害​它，​它​就​会​踩​哪​个​单位。​受到​足够​的​伤害​之后，​会​抬​起来。
+简体中文: 哪个单位伤害它，它就会踩哪个单位。受到足够的伤害之后，会抬起来。
 
 
 ----
@@ -405,7 +405,7 @@ English: Dreadnoughtus
 
 English: Now's your opportunity! Get him before he gets back up!
 
-简体中文: 机​会​来​了！​趁​他​还​没​爬​起来，​干​他！
+简体中文: 机会来了！趁他还没爬起来，干他！
 
 
 ----
@@ -420,7 +420,7 @@ English: The Mother
 
 English: Grabs units and pulls them towards The Mother.
 
-简体中文: 会​抓住​单位，​同时​把​它​拉到​母亲​身边。
+简体中文: 会抓住单位，同时把它拉到母亲身边。
 
 
 ----
@@ -435,7 +435,7 @@ English: The Mother
 
 English: The mother will take back what's hers...
 
-简体中文: 母亲​会​拿回​属于​她​的​一切​……
+简体中文: 母亲会拿回属于她的一切……
 
 
 ----
@@ -451,14 +451,14 @@ English: The Mother
 
 English: The Creator
 
-简体中文: 造物​主
+简体中文: 造物主
 
 
 `ENEMY_THECREATOR_DESC`
 
 English: Nosce te Ipsum!
 
-简体中文: 认识​你​自己！
+简体中文: 认识你自己！
 
 
 ----
@@ -466,7 +466,7 @@ English: Nosce te Ipsum!
 
 English: Good {Catname}
 
-简体中文: 善良​的​{Catname}
+简体中文: 善良的{Catname}
 
 
 ----
@@ -481,7 +481,7 @@ English: The Destroyer
 
 English: Memento Mori!
 
-简体中文: 勿忘​你​终​有​一​死！
+简体中文: 勿忘你终有一死！
 
 
 `ENEMY_DESTROYER2_DESC`
@@ -503,7 +503,7 @@ English: The Child
 
 English: Respice Finem!
 
-简体中文: 勿​忘终时！
+简体中文: 勿忘终时！
 
 
 ----
@@ -519,7 +519,7 @@ English: The Father
 
 English: Guillotina
 
-简体中文: 断头​泰娜
+简体中文: 断头泰娜
 
 
 ----
@@ -527,7 +527,7 @@ English: Guillotina
 
 English: She lusts with a never ending hunger!
 
-简体中文: 她​的​欲望​无尽，​饥饿​难厌！
+简体中文: 她的欲望无尽，饥饿难厌！
 
 
 ----
@@ -535,7 +535,7 @@ English: She lusts with a never ending hunger!
 
 English: It may be separated from her body, but they are still working together.
 
-简体中文: 头​虽然​离开​了​身体，​但​还​在​并肩​作战。
+简体中文: 头虽然离开了身体，但还在并肩作战。
 
 
 ----
@@ -543,7 +543,7 @@ English: It may be separated from her body, but they are still working together.
 
 English: It may be separated from her head, but they are still working together.
 
-简体中文: 身体​虽然​离开​了​头，​但​还​在​并肩​作战。
+简体中文: 身体虽然离开了头，但还在并肩作战。
 
 
 ----
@@ -551,7 +551,7 @@ English: It may be separated from her head, but they are still working together.
 
 English: It's trying to find it's head...
 
-简体中文: 它​在​找​自己​的​头​……
+简体中文: 它在找自己的头……
 
 
 ----
@@ -559,7 +559,7 @@ English: It's trying to find it's head...
 
 English: Sorry I'm dead...
 
-简体中文: 对​不起，​我​死​了​……
+简体中文: 对不起，我死了……
 
 
 ----
@@ -575,7 +575,7 @@ English: Pyrophina
 
 English: Pyrophina was baptized in the fires of hell and survived!
 
-简体中文: 皮洛菲娜​在​地狱​之​火​中​受洗，​而且​活​了​下来！
+简体中文: 皮洛菲娜在地狱之火中受洗，而且活了下来！
 
 
 ----
@@ -583,7 +583,7 @@ English: Pyrophina was baptized in the fires of hell and survived!
 
 English: She wants to kill Zaratana!
 
-简体中文: 她​想杀​了​扎拉坦​娜！
+简体中文: 她想杀了扎拉坦娜！
 
 
 ----
@@ -591,7 +591,7 @@ English: She wants to kill Zaratana!
 
 English: Pyrophina (Friendly)
 
-简体中文: 皮洛菲娜​（友好）
+简体中文: 皮洛菲娜（友好）
 
 
 ----
@@ -599,7 +599,7 @@ English: Pyrophina (Friendly)
 
 English: Zaratana
 
-简体中文: 扎拉坦​娜
+简体中文: 扎拉坦娜
 
 
 ----
@@ -607,7 +607,7 @@ English: Zaratana
 
 English: Zaratana's body radiates with galactic energy!
 
-简体中文: 扎拉坦娜​的​身体​散​发​着​星河​的​能量！
+简体中文: 扎拉坦娜的身体散发着星河的能量！
 
 
 ----
@@ -615,7 +615,7 @@ English: Zaratana's body radiates with galactic energy!
 
 English: She wants to kill Pyrophina!
 
-简体中文: 她​想杀​了​皮洛菲娜！
+简体中文: 她想杀了皮洛菲娜！
 
 
 ----
@@ -623,7 +623,7 @@ English: She wants to kill Pyrophina!
 
 English: Zaratana (Friendly)
 
-简体中文: 扎拉坦娜​（友好）
+简体中文: 扎拉坦娜（友好）
 
 
 ----
@@ -631,7 +631,7 @@ English: Zaratana (Friendly)
 
 English: Shes here to help, and trying her best!
 
-简体中文: 她​是​来​帮忙​的，​而且​会​尽​全力！
+简体中文: 她是来帮忙的，而且会尽全力！
 
 
 ----
@@ -655,7 +655,7 @@ English: Steven
 
 English: Melee attacker.Splits into 4 medium Stevens on death.
 
-简体中文: 近​身​攻击​单位。死亡时​会​分裂​成​4​个​中型​史蒂文。
+简体中文: 近身攻击单位。死亡时会分裂成4个中型史蒂文。
 
 
 ----
@@ -663,7 +663,7 @@ English: Melee attacker.Splits into 4 medium Stevens on death.
 
 English: Melee attacker.Splits into 4 small Stevens on death.
 
-简体中文: 近​身​攻击​单位。死亡时​会​分裂​成4​个​小型​史蒂文。
+简体中文: 近身攻击单位。死亡时会分裂成4个小型史蒂文。
 
 
 ----
@@ -671,7 +671,7 @@ English: Melee attacker.Splits into 4 small Stevens on death.
 
 English: Melee attacker.Becomes a glitch tile on death.
 
-简体中文: 近​身​攻击​单位。死亡时​会​变成​故障​方格。
+简体中文: 近身攻击单位。死亡时会变成故障方格。
 
 
 ----
@@ -686,7 +686,7 @@ English: Soahc
 
 English: Stropelet eh emit hcae egnahc seitiliba sih.
 
-简体中文: 变​改会​都​力​能，​时送​传​次​每​他。
+简体中文: 变改会都力能，时送传次每他。
 
 
 ----
@@ -701,7 +701,7 @@ English: C-800
 
 English: Primary objective: Destroy all cats.
 
-简体中文: 主要​目标：​消灭​所有猫。
+简体中文: 主要目标：消灭所有猫。
 
 
 `ENEMY_TERMINATOR2_NAME`
@@ -715,7 +715,7 @@ English: C-1000
 
 English: Primary objective: Destroy all cats, again!
 
-简体中文: 主要​目标：​再次​消灭​所有​猫！
+简体中文: 主要目标：再次消灭所有猫！
 
 
 ----
@@ -723,14 +723,14 @@ English: Primary objective: Destroy all cats, again!
 
 English: Robo-Maisie
 
-简体中文: 机械​麦茜
+简体中文: 机械麦茜
 
 
 `ENEMY_TERMINATOR3_TANK_DESC`
 
 English: Protects her allies when they are attacked.
 
-简体中文: 友方​被​攻击​时，​她​会​保护​友方。
+简体中文: 友方被攻击时，她会保护友方。
 
 
 ----
@@ -738,7 +738,7 @@ English: Protects her allies when they are attacked.
 
 English: Robo-Lucy
 
-简体中文: 机​械​露西
+简体中文: 机械露西
 
 
 ----
@@ -753,7 +753,7 @@ English: Robo-Fenrir
 
 English: Tosses bear traps!Has an affinity for tall grass.Swats away melee attackes.
 
-简体中文: 会​扔捕​兽夹！喜欢​钻​草丛。会​击​退近​身​攻击​单位。
+简体中文: 会扔捕兽夹！喜欢钻草丛。会击退近身攻击单位。
 
 
 ----
@@ -769,7 +769,7 @@ English: Robo-Dack
 
 English: Robo-Marshmallow
 
-简体中文: 机械​棉​花糖
+简体中文: 机械棉花糖
 
 
 ----
@@ -777,7 +777,7 @@ English: Robo-Marshmallow
 
 English: Robo-Magnus
 
-简体中文: 机械​马格努斯
+简体中文: 机械马格努斯
 
 
 ----
@@ -785,7 +785,7 @@ English: Robo-Magnus
 
 English: Robo-Pebbles
 
-简体中文: 机械​石头
+简体中文: 机械石头
 
 
 ----
@@ -793,7 +793,7 @@ English: Robo-Pebbles
 
 English: Robo-Morana
 
-简体中文: 机​械莫拉娜
+简体中文: 机械莫拉娜
 
 
 ----
@@ -809,7 +809,7 @@ English: Robo-Franklin
 
 English: Robo-Gein
 
-简体中文: 机械​盖恩
+简体中文: 机械盖恩
 
 
 ----
@@ -817,7 +817,7 @@ English: Robo-Gein
 
 English: Robo-Alice
 
-简体中文: 机械​爱丽​丝
+简体中文: 机械爱丽丝
 
 
 ----
@@ -833,7 +833,7 @@ English: Robo-Draven
 
 English: Robo-Draven's Crow
 
-简体中文: 机械德莱文​的​乌鸦
+简体中文: 机械德莱文的乌鸦
 
 
 ----
@@ -841,7 +841,7 @@ English: Robo-Draven's Crow
 
 English: Robo-Chan Hung
 
-简体中文: 机械​陈雄
+简体中文: 机械陈雄
 
 
 ----
@@ -872,7 +872,7 @@ English: Ich bin hier, um diese Katzen zu töten und die Kontrolle über diese w
 
 English: SMASH THAT HEAD!!!
 
-简体中文: 砸烂​那​颗头！！！
+简体中文: 砸烂那颗头！！！
 
 
 ----
@@ -880,21 +880,21 @@ English: SMASH THAT HEAD!!!
 
 English: Throbbing King
 
-简体中文: 搏动​的​王
+简体中文: 搏动的王
 
 
 `ENEMY_THROBBINGKING_DESC`
 
 English: Follow his orders! OR ELSE!
 
-简体中文: 听​他​的​号令！​否则​后果​自负！
+简体中文: 听他的号令！否则后果自负！
 
 
 `ENEMY_THROBBINGKING2_DESC`
 
 English: Oh no, now hes agile!
 
-简体中文: 坏​了，​他​现在​非常​灵活！
+简体中文: 坏了，他现在非常灵活！
 
 
 ----
@@ -902,14 +902,14 @@ English: Oh no, now hes agile!
 
 English: Glowing Bear
 
-简体中文: 发光​的​熊
+简体中文: 发光的熊
 
 
 `ENEMY_GLOWINGBEAR_DESC`
 
 English: It glows with an eternal light.
 
-简体中文: 它​散​发​着​永恒​不灭​的​光。
+简体中文: 它散发着永恒不灭的光。
 
 
 ----
@@ -917,11 +917,11 @@ English: It glows with an eternal light.
 
 English: Death!
 
-简体中文: 死​神！
+简体中文: 死神！
 
 
 `ENEMY_DEATH_DESC`
 
 English: He's here to take what he's owed.
 
-简体中文: 他​来​索命​了。
+简体中文: 他来索命了。

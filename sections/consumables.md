@@ -4,14 +4,14 @@
 
 English: Antidote
 
-简体中文: 解毒​剂
+简体中文: 解毒剂
 
 
 `ITEM_ANTIDOTE_DESC`
 
 English: Use: Cleanse all debuffs.This can be used on adjacent units.
 
-简体中文: 使用：​清除​所有​减益。这个​可以​对​前​后​左右​相邻​的​单位​使用。
+简体中文: 使用：清除所有减益。这个可以对前后左右相邻的单位使用。
 
 
 ----
@@ -26,7 +26,7 @@ English: A Snack
 
 English: Use: Heal {aux} HP.
 
-简体中文: 使用：​恢复​{aux}​点​生命。
+简体中文: 使用：恢复{aux}点生命。
 
 
 ----
@@ -34,14 +34,14 @@ English: Use: Heal {aux} HP.
 
 English: Bag of Grass
 
-简体中文: 一​袋​草
+简体中文: 一袋草
 
 
 `ITEM_BAGOFGRASS_DESC`
 
 English: Use: Gain {aux} mana.
 
-简体中文: 使用：​魔​能​+{aux}​。
+简体中文: 使用：魔能+{aux}。
 
 
 ----
@@ -56,7 +56,7 @@ English: Big Toe
 
 English: Use: Heal 6, gain +1 Health Regen and cleanse your debuffs.
 
-简体中文: 使用：​恢复​6点​生命，​生命​自然​恢复​+​1，​同时​清除​你​的​减益。
+简体中文: 使用：恢复6点生命，生命自然恢复+1，同时清除你的减益。
 
 
 ----
@@ -64,14 +64,14 @@ English: Use: Heal 6, gain +1 Health Regen and cleanse your debuffs.
 
 English: Brain Candy
 
-简体中文: 开心​糖
+简体中文: 开心糖
 
 
 `ITEM_BRAINCANDY_DESC`
 
 English: Use: Gain +{aux} [img:int] for the rest of the battle.
 
-简体中文: 使用：​本场​战​斗​期间，​[img:int]+{aux}​。
+简体中文: 使用：本场战斗期间，[img:int]+{aux}。
 
 
 ----
@@ -86,7 +86,7 @@ English: Bullseye
 
 English: Use: All damage you deal until the end of the turn is critical and can't miss.
 
-简体中文: 使用：​这个​回合​结束​之前，​你​造成​的​所有​伤害​一定​暴击，​而且​不​会​落空。
+简体中文: 使用：这个回合结束之前，你造成的所有伤害一定暴击，而且不会落空。
 
 
 ----
@@ -94,14 +94,14 @@ English: Use: All damage you deal until the end of the turn is critical and can'
 
 English: Butcher Seal
 
-简体中文: 屠户​符​印
+简体中文: 屠户符印
 
 
 `ITEM_BUTCHERSEAL_DESC`
 
 English: Use: Permanently turn into a Butcher.
 
-简体中文: 使用：​永久​变成​屠户。
+简体中文: 使用：永久变成屠户。
 
 
 ----
@@ -116,7 +116,7 @@ English: Cat Food
 
 English: Use: Heal {aux} HP.
 
-简体中文: 使用：​恢复​{aux}​点​生命。
+简体中文: 使用：恢复{aux}点生命。
 
 
 ----
@@ -124,14 +124,14 @@ English: Use: Heal {aux} HP.
 
 English: Cleric Seal
 
-简体中文: 牧师​符​印
+简体中文: 牧师符印
 
 
 `ITEM_CLERICSEAL_DESC`
 
 English: Use: Permanently turn into a Cleric.
 
-简体中文: 使用：​永久​变成​牧师。
+简体中文: 使用：永久变成牧师。
 
 
 ----
@@ -139,14 +139,14 @@ English: Use: Permanently turn into a Cleric.
 
 English: Clover
 
-简体中文: 车​轴草​提取​物
+简体中文: 车轴草提取物
 
 
 `ITEM_CLOVER_DESC`
 
 English: Use: Gain +{aux} [img:lck] for the rest of the battle.
 
-简体中文: 使用：​本场​战​斗​期间，​[img:lck]+{aux}​。
+简体中文: 使用：本场战斗期间，[img:lck]+{aux}。
 
 
 ----
@@ -154,14 +154,14 @@ English: Use: Gain +{aux} [img:lck] for the rest of the battle.
 
 English: Void Seal
 
-简体中文: 虚空符​印
+简体中文: 虚空符印
 
 
 `ITEM_COLORLESSSEAL_DESC`
 
 English: Use: Permanently turn into a Collarless cat.
 
-简体中文: 使用：​永久​变成​无色​猫咪。
+简体中文: 使用：永久变成无色猫咪。
 
 
 ----
@@ -169,14 +169,14 @@ English: Use: Permanently turn into a Collarless cat.
 
 English: Dead Hummingbird
 
-简体中文: 死​蜂鸟
+简体中文: 死蜂鸟
 
 
 `ITEM_DEADHUMMINGBIRD_DESC`
 
 English: Use: Gain +20 [img:spd] and +50% Dodge Chance.
 
-简体中文: 使用：​[img:spd]+​20、​闪避​几率​+50%​。
+简体中文: 使用：[img:spd]+20、闪避几率+50%。
 
 
 ----
@@ -184,14 +184,14 @@ English: Use: Gain +20 [img:spd] and +50% Dodge Chance.
 
 English: Disco Biscuit
 
-简体中文: 摇头​丸
+简体中文: 摇头丸
 
 
 `ITEM_DISCOBISCUIT_DESC`
 
 English: Use: Gain +{aux} [img:cha] for the rest of the battle and gain 6 mana.
 
-简体中文: 使用：​本场​战​斗​期间，​[img:cha]+{aux}​，​同时​魔​能​+​6。
+简体中文: 使用：本场战斗期间，[img:cha]+{aux}，同时魔能+6。
 
 
 ----
@@ -199,14 +199,14 @@ English: Use: Gain +{aux} [img:cha] for the rest of the battle and gain 6 mana.
 
 English: Druid Seal
 
-简体中文: 德鲁​伊符​印
+简体中文: 德鲁伊符印
 
 
 `ITEM_DRUIDSEAL_DESC`
 
 English: Use: Permanently turn into a Druid.
 
-简体中文: 使用：​永久​变成​德鲁伊。
+简体中文: 使用：永久变成德鲁伊。
 
 
 ----
@@ -214,14 +214,14 @@ English: Use: Permanently turn into a Druid.
 
 English: Enema
 
-简体中文: 灌肠​剂
+简体中文: 灌肠剂
 
 
 `ITEM_ENEMA_DESC`
 
 English: Use: Cleanse all buffs and debuffs.
 
-简体中文: 使用：​清除​所有​增益​和​减益。
+简体中文: 使用：清除所有增益和减益。
 
 
 ----
@@ -229,7 +229,7 @@ English: Use: Cleanse all buffs and debuffs.
 
 English: Experiment X
 
-简体中文: 实验品​X
+简体中文: 实验品X
 
 
 `ITEM_EXPERIMENTX_DESC`
@@ -251,7 +251,7 @@ English: Eyeball
 
 English: Use: Heal {aux} HP.
 
-简体中文: 使用：​恢复​{aux}​点​生命。
+简体中文: 使用：恢复{aux}点生命。
 
 
 ----
@@ -259,14 +259,14 @@ English: Use: Heal {aux} HP.
 
 English: Fighter Seal
 
-简体中文: 战士​符​印
+简体中文: 战士符印
 
 
 `ITEM_FIGHTERSEAL_DESC`
 
 English: Use: Permanently turn into a Fighter.
 
-简体中文: 使用：​永久​变成​战士。
+简体中文: 使用：永久变成战士。
 
 
 ----
@@ -281,7 +281,7 @@ English: Forbidden Fruit
 
 English: Use: Heal to full, restore all your mana, and gain All Stats Up 2.There will be permanent consequences for eating this fruit...
 
-简体中文: 使用：​生命​回满、​魔能​回满，​同时​所有​属性​+​2。吃​了​会​造成​永久​的​后果​……
+简体中文: 使用：生命回满、魔能回满，同时所有属性+2。吃了会造成永久的后果……
 
 
 ----
@@ -289,14 +289,14 @@ English: Use: Heal to full, restore all your mana, and gain All Stats Up 2.There
 
 English: Forbidden Pill
 
-简体中文: 禁​药
+简体中文: 禁药
 
 
 `ITEM_FORBIDDENPILL_DESC`
 
 English: Use: Temporarily upgrade all of your active abilities.There will be permanent consequences for taking this pill.
 
-简体中文: 使用：​临时​强化​你​的​所有​主动​能力。吃​了​会​造成​永久​的​后果​……
+简体中文: 使用：临时强化你的所有主动能力。吃了会造成永久的后果……
 
 
 ----
@@ -311,7 +311,7 @@ English: Gizzard
 
 English: Use: Enter Mockingbird Form. Gain a random bird mutation at the end of the battle.
 
-简体中文: 使用：​变成​反舌鸟。​战斗​结束​时，​随机​获得​1​项​鸟类​突变。
+简体中文: 使用：变成反舌鸟。战斗结束时，随机获得1项鸟类突变。
 
 
 ----
@@ -319,14 +319,14 @@ English: Use: Enter Mockingbird Form. Gain a random bird mutation at the end of 
 
 English: Hunter Seal
 
-简体中文: 猎手符​印
+简体中文: 猎手符印
 
 
 `ITEM_HUNTERSEAL_DESC`
 
 English: Use: Permanently turn into a Hunter.
 
-简体中文: 使用：​永久​变成​猎手。
+简体中文: 使用：永久变成猎手。
 
 
 ----
@@ -334,14 +334,14 @@ English: Use: Permanently turn into a Hunter.
 
 English: Jester Seal
 
-简体中文: 小丑符​印
+简体中文: 小丑符印
 
 
 `ITEM_JESTERSEAL_DESC`
 
 English: Use: Permanently turn into a Jester.
 
-简体中文: 使用：​永久​变成​小丑。
+简体中文: 使用：永久变成小丑。
 
 
 ----
@@ -356,7 +356,7 @@ English: Joker Card
 
 English: Use: Duplicate one of your equipped items.
 
-简体中文: 使用：​复制​你​装备​的​1件​物品。
+简体中文: 使用：复制你装备的1件物品。
 
 
 ----
@@ -371,7 +371,7 @@ English: Kidney
 
 English: Use: Use to heal 10, gain +2 Health Regen, and cleanse debuffs.
 
-简体中文: 使用：​恢复​10点​生命，​生命​自然​恢复​+​2，​同时​清除​减益。
+简体中文: 使用：恢复10点生命，生命自然恢复+2，同时清除减益。
 
 
 ----
@@ -379,14 +379,14 @@ English: Use: Use to heal 10, gain +2 Health Regen, and cleanse debuffs.
 
 English: Kilo of Catnip
 
-简体中文: 一​公斤​猫薄荷
+简体中文: 一公斤猫薄荷
 
 
 `ITEM_KILOOFCATNIP_DESC`
 
 English: Use: Restore all your mana.
 
-简体中文: 使用：​魔​能​全部​恢复。
+简体中文: 使用：魔能全部恢复。
 
 
 ----
@@ -394,14 +394,14 @@ English: Use: Restore all your mana.
 
 English: Big Bucket of Lard
 
-简体中文: 大桶​猪油
+简体中文: 大桶猪油
 
 
 `ITEM_LARD_DESC`
 
 English: Use: Heal yourself and all adjacent units to full HP.
 
-简体中文: 使用：​令​你​和​前后​左右​所有​相邻​单位​的​生命​回满。
+简体中文: 使用：令你和前后左右所有相邻单位的生命回满。
 
 
 ----
@@ -416,7 +416,7 @@ English: Large Catnip Baggy
 
 English: Use: Gain {aux} mana.
 
-简体中文: 使用：​魔​能​+{aux}​。
+简体中文: 使用：魔能+{aux}。
 
 
 ----
@@ -424,14 +424,14 @@ English: Use: Gain {aux} mana.
 
 English: Mage Seal
 
-简体中文: 法师​符​印
+简体中文: 法师符印
 
 
 `ITEM_MAGESEAL_DESC`
 
 English: Use: Permanently turn into a Mage.
 
-简体中文: 使用：​永久​变成​法师。
+简体中文: 使用：永久变成法师。
 
 
 ----
@@ -439,14 +439,14 @@ English: Use: Permanently turn into a Mage.
 
 English: Metal Coat
 
-简体中文: 金属​膜
+简体中文: 金属膜
 
 
 `ITEM_METALCOAT_DESC`
 
 English: Use: Make your weapon unbreakable for the rest of the adventure.
 
-简体中文: 使用：​令​你​的​武器​在​本次​冒险​期间​不​会​损坏。
+简体中文: 使用：令你的武器在本次冒险期间不会损坏。
 
 
 ----
@@ -461,7 +461,7 @@ English: Missing Nipple
 
 English: Use: Give an adjacent unit +1 Health Regen.
 
-简体中文: 使用：​令​前​后​左右​相邻​的​1个​单位​生命​自然​恢复​+​1。
+简体中文: 使用：令前后左右相邻的1个单位生命自然恢复+1。
 
 
 ----
@@ -469,14 +469,14 @@ English: Use: Give an adjacent unit +1 Health Regen.
 
 English: Monk Seal
 
-简体中文: 武僧符​印
+简体中文: 武僧符印
 
 
 `ITEM_MONKSEAL_DESC`
 
 English: Use: Permanently turn into a Monk.
 
-简体中文: 使用：​永久​变成​武僧。
+简体中文: 使用：永久变成武僧。
 
 
 ----
@@ -491,7 +491,7 @@ English: Mushrooms
 
 English: Use: Gain All Stats Up 2.
 
-简体中文: 使用：​所有​属性​+​2。
+简体中文: 使用：所有属性+2。
 
 
 ----
@@ -499,14 +499,14 @@ English: Use: Gain All Stats Up 2.
 
 English: Necromancer Seal
 
-简体中文: 死​灵法师​符​印
+简体中文: 死灵法师符印
 
 
 `ITEM_NECROMANCERSEAL_DESC`
 
 English: Use: Permanently turn into a Necromancer.
 
-简体中文: 使用：​永久​变成​死​灵​法师。
+简体中文: 使用：永久变成死灵法师。
 
 
 ----
@@ -514,14 +514,14 @@ English: Use: Permanently turn into a Necromancer.
 
 English: PCP
 
-简体中文: 天​使​尘
+简体中文: 天使尘
 
 
 `ITEM_PCP_DESC`
 
 English: Use: Gain +5 Damage and Madness 3.This can be used on adjacent units.
 
-简体中文: 使用：​伤害​+​5，​3层​【癫​狂】。可以​对​前​后​左右​相邻​的​单位​使用。
+简体中文: 使用：伤害+5，3层【癫狂】。可以对前后左右相邻的单位使用。
 
 
 ----
@@ -536,7 +536,7 @@ English: Pearl
 
 English: Use: Gain 10-30 coins.
 
-简体中文: 使用：​获得​10​到​30​块钱。
+简体中文: 使用：获得10到30块钱。
 
 
 ----
@@ -544,14 +544,14 @@ English: Use: Gain 10-30 coins.
 
 English: Percs
 
-简体中文: 止​痛​药
+简体中文: 止痛药
 
 
 `ITEM_PERCS_DESC`
 
 English: Use: Gain +{aux} [img:shield].
 
-简体中文: 使用：​[img:shield]+{aux}​。
+简体中文: 使用：[img:shield]+{aux}。
 
 
 ----
@@ -559,14 +559,14 @@ English: Use: Gain +{aux} [img:shield].
 
 English: Psychic Seal
 
-简体中文: 灵​能士​符​印
+简体中文: 灵能士符印
 
 
 `ITEM_PSYCHICSEAL_DESC`
 
 English: Use: Permanently turn into a Psychic.
 
-简体中文: 使用：​永久​变成灵​能士。
+简体中文: 使用：永久变成灵能士。
 
 
 ----
@@ -574,14 +574,14 @@ English: Use: Permanently turn into a Psychic.
 
 English: Raptor Egg
 
-简体中文: 迅​猛龙​蛋
+简体中文: 迅猛龙蛋
 
 
 `ITEM_RAPTOREGG_DESC`
 
 English: Use: Heal to full.10% chance at the end of each turn to break and summon a Charmed Raptor Kitten.
 
-简体中文: 使用：​把​生命​回满。每​个​回合​结束​时，​有​10%​的​几率​破壳，​召唤​1​个​【洗​脑】​的​迅猛​小猫。
+简体中文: 使用：把生命回满。每个回合结束时，有10%的几率破壳，召唤1个【洗脑】的迅猛小猫。
 
 
 ----
@@ -589,14 +589,14 @@ English: Use: Heal to full.10% chance at the end of each turn to break and summo
 
 English: Roid Rage
 
-简体中文: 类​固醇狂暴
+简体中文: 类固醇狂暴
 
 
 `ITEM_ROIDRAGE_DESC`
 
 English: Use: Gain +{aux} [img:str] for the rest of the battle.
 
-简体中文: 使用：​本场​战​斗​期间，​[img:str]+{aux}​。
+简体中文: 使用：本场战斗期间，[img:str]+{aux}。
 
 
 ----
@@ -604,14 +604,14 @@ English: Use: Gain +{aux} [img:str] for the rest of the battle.
 
 English: Rotisserie Chicken
 
-简体中文: 转炉​烤鸡
+简体中文: 转炉烤鸡
 
 
 `ITEM_ROTISSERIECHICKEN_DESC`
 
 English: Use: Heal {aux} HP.
 
-简体中文: 使用：​恢复​{aux}​点​生命。
+简体中文: 使用：恢复{aux}点生命。
 
 
 ----
@@ -626,7 +626,7 @@ English: Rotten Meat
 
 English: Use: Gain Poison 1, then your basic attack becomes Puke Shot.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：​获得​1层【​中​毒】，​然后​你​的​普通​攻击​变成​“​呕射​”​。[s:.7]​（每场​战斗​可以​用​1次）​[/s]
+简体中文: 使用：获得1层【中毒】，然后你的普通攻击变成“呕射”。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -641,7 +641,7 @@ English: Shoe Polish
 
 English: Use: Fully repair your weapon. Refresh your weapon action.
 
-简体中文: 使用：​把​你​的​武器​完全​修好。​你​的​武器​行动​刷新。
+简体中文: 使用：把你的武器完全修好。你的武器行动刷新。
 
 
 ----
@@ -656,7 +656,7 @@ English: Citrus Berry
 
 English: Use: Heal 25% HP.Automatically eaten if your HP drops below 50%.
 
-简体中文: 使用：​恢复​25%​的​生命。如果​你​的​生命​降​到​50%​以下，​会​自动​吃掉。
+简体中文: 使用：恢复25%的生命。如果你的生命降到50%以下，会自动吃掉。
 
 
 ----
@@ -664,14 +664,14 @@ English: Use: Heal 25% HP.Automatically eaten if your HP drops below 50%.
 
 English: Sleep Dart
 
-简体中文: 麻醉​飞镖
+简体中文: 麻醉飞镖
 
 
 `ITEM_SLEEPDART_DESC`
 
 English: Use: A straight ranged attack that inflicts Sleep 1.
 
-简体中文: 使用：​直线​远程​攻击，​施加1层【睡​着​】。
+简体中文: 使用：直线远程攻击，施加1层【睡着】。
 
 
 ----
@@ -686,7 +686,7 @@ English: Small Catnip Baggy
 
 English: Use: Gain {aux} mana.
 
-简体中文: 使用：​魔​能​+{aux}​。
+简体中文: 使用：魔能+{aux}。
 
 
 ----
@@ -701,7 +701,7 @@ English: Smelling Salts
 
 English: Use: Revive an adjacent unit at 1 HP.Automatically used on yourself at the end of the round if you're downed.
 
-简体中文: 使用：​令​前​后​左右​相邻​的​1个​单位​以​1点​生命​复活。如果​你​倒地​了，​那么​一​轮​结束​时会​自动​对​自己​使用。
+简体中文: 使用：令前后左右相邻的1个单位以1点生命复活。如果你倒地了，那么一轮结束时会自动对自己使用。
 
 
 ----
@@ -709,14 +709,14 @@ English: Use: Revive an adjacent unit at 1 HP.Automatically used on yourself at 
 
 English: Speedball
 
-简体中文: 混合麻​药
+简体中文: 混合麻药
 
 
 `ITEM_SPEEDBALL_DESC`
 
 English: Use: Gain +{aux} [img:dex] for the rest of the battle.
 
-简体中文: 使用：​本场​战​斗​期间，​[img:dex]+{aux}​。
+简体中文: 使用：本场战斗期间，[img:dex]+{aux}。
 
 
 ----
@@ -731,7 +731,7 @@ English: Star
 
 English: Use: Gain Invincibility, +10 Thorns, and Trample until the start of your next turn. Refresh your movement action.
 
-简体中文: 使用：​你​下​一​回合​开始​之前，​获得​【​无敌】、​【横​冲直​撞】、​【尖​刺】​+​10。​令​你​的​移动​行动​刷新。
+简体中文: 使用：你下一回合开始之前，获得【无敌】、【横冲直撞】、【尖刺】+10。令你的移动行动刷新。
 
 
 ----
@@ -746,7 +746,7 @@ English: Stem Cells
 
 English: Use: Gain +3 Health Regen until the end of the battle.
 
-简体中文: 使用：​战斗​结束​之前，​生命​自然​恢复​+​3。
+简体中文: 使用：战斗结束之前，生命自然恢复+3。
 
 
 ----
@@ -761,7 +761,7 @@ English: Steven
 
 English: Use: Permanently upgrade a random spell or passive ability.
 
-简体中文: 使用：​随机​永久​强化​1​个​法术​或​被动​能力。
+简体中文: 使用：随机永久强化1个法术或被动能力。
 
 
 `ITEM_STEVENSCONSUMABLE2_NAME`
@@ -775,7 +775,7 @@ English: Steven
 
 English: Use: Spawn a controllable copy of yourself.
 
-简体中文: 使用：​给​自己​生​成​1​个​可以​操控​的​复制体。
+简体中文: 使用：给自己生成1个可以操控的复制体。
 
 
 ----
@@ -783,14 +783,14 @@ English: Use: Spawn a controllable copy of yourself.
 
 English: Super Bandage
 
-简体中文: 超级​绷带
+简体中文: 超级绷带
 
 
 `ITEM_SUPERBANDAGE_DESC`
 
 English: Use: Cure a random injury.
 
-简体中文: 使用：​随机​治​好​1处​伤残。
+简体中文: 使用：随机治好1处伤残。
 
 
 ----
@@ -798,14 +798,14 @@ English: Use: Cure a random injury.
 
 English: Tank Seal
 
-简体中文: 坦克符​印
+简体中文: 坦克符印
 
 
 `ITEM_TANKSEAL_DESC`
 
 English: Use: Permanently turn into a Tank.
 
-简体中文: 使用：​永久变成坦克。
+简体中文: 使用：永久变成坦克。
 
 
 ----
@@ -813,14 +813,14 @@ English: Use: Permanently turn into a Tank.
 
 English: Thief Seal
 
-简体中文: 盗贼符​印
+简体中文: 盗贼符印
 
 
 `ITEM_THIEFSEAL_DESC`
 
 English: Use: Permanently turn into a Thief.
 
-简体中文: 使用：​永久​变成​盗贼。
+简体中文: 使用：永久变成盗贼。
 
 
 ----
@@ -828,14 +828,14 @@ English: Use: Permanently turn into a Thief.
 
 English: Tinkerer Seal
 
-简体中文: 工匠符​印
+简体中文: 工匠符印
 
 
 `ITEM_TINKERERSEAL_DESC`
 
 English: Use: Permanently turn into a Tinkerer.
 
-简体中文: 使用：​永久​变成​工匠。
+简体中文: 使用：永久变成工匠。
 
 
 ----
@@ -843,14 +843,14 @@ English: Use: Permanently turn into a Tinkerer.
 
 English: Whole Turkey
 
-简体中文: 整​只​火鸡
+简体中文: 整只火鸡
 
 
 `ITEM_TURKEY_DESC`
 
 English: Use: Heal {aux} HP.
 
-简体中文: 使用：​恢复​{aux}​点​生命。
+简体中文: 使用：恢复{aux}点生命。
 
 
 ----
@@ -858,14 +858,14 @@ English: Use: Heal {aux} HP.
 
 English: Upper
 
-简体中文: 嗨​药
+简体中文: 嗨药
 
 
 `ITEM_UPPER_DESC`
 
 English: Use: Gain +{aux} [img:spd] for the rest of the battle.
 
-简体中文: 使用：​本场​战​斗​期间，​[img:spd]+{aux}​。
+简体中文: 使用：本场战斗期间，[img:spd]+{aux}。
 
 
 ----
@@ -873,14 +873,14 @@ English: Use: Gain +{aux} [img:spd] for the rest of the battle.
 
 English: Viper Bottle
 
-简体中文: 毒蛇烈​酒
+简体中文: 毒蛇烈酒
 
 
 `ITEM_VIPERBOTTLE_DESC`
 
 English: Use: Take 5 damage and gain +1 to a random stat permanently.May have side effects...
 
-简体中文: 使用：​受到​5点​伤害，​同时​随机​1​项​属性​永久​+​1。可能​有​副作用​……
+简体中文: 使用：受到5点伤害，同时随机1项属性永久+1。可能有副作用……
 
 
 ----
@@ -895,7 +895,7 @@ English: Wish Bone
 
 English: Use: Gain +99 [img:lck] until the end of the turn.
 
-简体中文: 使用：​本​回合​结束​之前，​[img:lck]+​99。
+简体中文: 使用：本回合结束之前，[img:lck]+99。
 
 
 ----
@@ -903,11 +903,11 @@ English: Use: Gain +99 [img:lck] until the end of the turn.
 
 English: Witch's Eye
 
-简体中文: 女巫​之​眼
+简体中文: 女巫之眼
 
 
 `ITEM_WITCHSEYE_DESC`
 
 English: Use: Gain Backflip 2.
 
-简体中文: 使用：​获得​2次​后​空翻。
+简体中文: 使用：获得2次后空翻。

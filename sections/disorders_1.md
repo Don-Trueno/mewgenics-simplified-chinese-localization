@@ -4,14 +4,14 @@
 
 English: Rabies
 
-简体中文: 狂犬​病
+简体中文: 狂犬病
 
 
 `DISORDER_RABIES_DESC`
 
 English: Your basic attack is a melee attack. You can't equip face armor.After each battle, gain +2 [img:str] and -1 [img:int].If your [img:int] is 0 or less, you have Madness.
 
-简体中文: 你​的​普通​攻击​变成​近​身​攻击，​你​不​能​装备​脸部​防具。每场​战斗​之后，​[img:str]+​2、​[img:int]-​1。如果​你​的​[img:int]​不​高于0，​那么​获得​【癫​狂】。
+简体中文: 你的普通攻击变成近身攻击，你不能装备脸部防具。每场战斗之后，[img:str]+2、[img:int]-1。如果你的[img:int]不高于0，那么获得【癫狂】。
 
 
 ----
@@ -26,7 +26,7 @@ English: Boils
 
 English: +1 Brace.You spawn a puddle of creep whenever you get hit. You can't equip face armor.
 
-简体中文: 【招架】​+​1。你​每​次​被击​中​时，​生成​一​滩​黏液。​你​不​能​装备​脸部​防具。
+简体中文: 【招架】+1。你每次被击中时，生成一滩黏液。你不能装备脸部防具。
 
 
 ----
@@ -41,7 +41,7 @@ English: Depression
 
 English: Adjacent units get All Stats Down 2.
 
-简体中文: 前​后​左右​相邻​的​单位​所有​属性​下降2。
+简体中文: 前后左右相邻的单位所有属性下降2。
 
 
 ----
@@ -49,14 +49,14 @@ English: Adjacent units get All Stats Down 2.
 
 English: Broken Limb
 
-简体中文: 断​肢
+简体中文: 断肢
 
 
 `DISORDER_BROKENLIMB_DESC`
 
 English: You can't equip trinkets or consumables. +2 Thorns.
 
-简体中文: 你​不​能​装备​小​玩意儿​和​消耗品。​【尖​刺】​+​2。
+简体中文: 你不能装备小玩意儿和消耗品。【尖刺】+2。
 
 
 ----
@@ -64,14 +64,14 @@ English: You can't equip trinkets or consumables. +2 Thorns.
 
 English: Wrenched Neck
 
-简体中文: 脖子​扭伤
+简体中文: 脖子扭伤
 
 
 `DISORDER_WRENCHEDNECK_DESC`
 
 English: You can't equip neck armor. Double the effects of your head armor.
 
-简体中文: 你​不​能​装备​颈部​防具。​头部​防​具​效果​翻​倍。
+简体中文: 你不能装备颈部防具。头部防具效果翻倍。
 
 
 ----
@@ -79,14 +79,14 @@ English: You can't equip neck armor. Double the effects of your head armor.
 
 English: Declawed
 
-简体中文: 去​爪
+简体中文: 去爪
 
 
 `DISORDER_DECLAWED_DESC`
 
 English: You can't equip weapons.
 
-简体中文: 你​不​能​装备​武器。
+简体中文: 你不能装备武器。
 
 
 ----
@@ -94,14 +94,14 @@ English: You can't equip weapons.
 
 English: Head Trauma
 
-简体中文: 头​部​受​伤
+简体中文: 头部受伤
 
 
 `DISORDER_HEADTRAUMA_DESC`
 
 English: You can't equip head armor. Your Collarless spells cost -2 mana.
 
-简体中文: 你​不​能​装备头​部​防​具，​无色​法术​的​魔能​耗费​-​2。
+简体中文: 你不能装备头部防具，无色法术的魔能耗费-2。
 
 
 ----
@@ -116,7 +116,7 @@ English: Deep Cut
 
 English: Bleed 1.You can't equip trinkets or consumables. Bonus ability: Bloodzerk.
 
-简体中文: 1层​【出​血】。你​不​能​装备​小​玩意儿​和​消耗品。奖励​能力：​嗜血​狂暴。
+简体中文: 1层【出血】。你不能装备小玩意儿和消耗品。奖励能力：嗜血狂暴。
 
 
 ----
@@ -124,14 +124,14 @@ English: Bleed 1.You can't equip trinkets or consumables. Bonus ability: Bloodze
 
 English: Punctured Eye
 
-简体中文: 眼球​穿​刺伤
+简体中文: 眼球穿刺伤
 
 
 `DISORDER_PUNCTUREDEYE_DESC`
 
 English: +10% miss chance.You can't equip face armor. Gain an eyeball trinket.
 
-简体中文: 落​空几率​+10%​。你​不​能​装备​脸部​防具，​获得​1​个​眼球​小​玩意儿
+简体中文: 落空几率+10%。你不能装备脸部防具，获得1个眼球小玩意儿
 
 
 ----
@@ -139,14 +139,14 @@ English: +10% miss chance.You can't equip face armor. Gain an eyeball trinket.
 
 English: Obsessive Compulsive Disorder
 
-简体中文: 强迫性​神​经官​能​症
+简体中文: 强迫性神经官能症
 
 
 `DISORDER_OCD_DESC`
 
 English: Bonus Ability: GroomAt the end of your turn, if you didn't use Groom, take 2 damage.
 
-简体中文: 奖励​能力：​理毛。你​的​回合​结束​时，​如果​这个​回合​没有​理毛，​那么​受到​2点​伤害。
+简体中文: 奖励能力：理毛。你的回合结束时，如果这个回合没有理毛，那么受到2点伤害。
 
 
 ----
@@ -161,7 +161,7 @@ English: Distemper
 
 English: At the end of each battle gain +10% crit chance, +25% crit damage, and +5% miss chance. Permanently.You can't equip face armor.
 
-简体中文: 每场​战斗​结束​时，​暴击​几率​+10%​、​暴击​伤害​+25%​、​落空​几率​+5%​，​永久​有效。你​不​能​装备​脸部​防具。
+简体中文: 每场战斗结束时，暴击几率+10%、暴击伤害+25%、落空几率+5%，永久有效。你不能装备脸部防具。
 
 
 ----
@@ -169,7 +169,7 @@ English: At the end of each battle gain +10% crit chance, +25% crit damage, and 
 
 English: +50% Miss Chance, +100% Crit Chance, +250% Crit Damage.Your movement action is used randomly each turn.
 
-简体中文: 落​空几率​+50%​、​暴击​几率​+100%​、​暴击​伤害​+250%​。你​的​移动​行动​每​个​回合​会​随机​使用。
+简体中文: 落空几率+50%、暴击几率+100%、暴击伤害+250%。你的移动行动每个回合会随机使用。
 
 
 ----
@@ -184,7 +184,7 @@ English: Brain Damage
 
 English: You can't use item actions. +2 Brace.
 
-简体中文: 你​不​能​使用​物品​行动。​【招架】​+​2。
+简体中文: 你不能使用物品行动。【招架】+2。
 
 
 ----
@@ -192,14 +192,14 @@ English: You can't use item actions. +2 Brace.
 
 English: Severed Thumb
 
-简体中文: 断​指
+简体中文: 断指
 
 
 `DISORDER_SEVEREDTHUMB_DESC`
 
 English: You can't equip weapons. Spawn a Food pickup at the start of each battle.
 
-简体中文: 你​不​能​装备​武器。​每场​战斗​开始​时，​生成​1份​可以​捡起​的​食物
+简体中文: 你不能装备武器。每场战斗开始时，生成1份可以捡起的食物
 
 
 ----
@@ -207,14 +207,14 @@ English: You can't equip weapons. Spawn a Food pickup at the start of each battl
 
 English: Post-Traumatic Stress Disorder
 
-简体中文: 创伤​后​应激障​碍
+简体中文: 创伤后应激障碍
 
 
 `DISORDER_PTSD_DESC`
 
 English: When you take damage, gain Fear and +2 Damage.
 
-简体中文: 你​受到​伤害​时，​获得​【害​怕】，​同时​伤害​+​2。
+简体中文: 你受到伤害时，获得【害怕】，同时伤害+2。
 
 
 ----
@@ -222,14 +222,14 @@ English: When you take damage, gain Fear and +2 Damage.
 
 English: Irritable Bowel Syndrome
 
-简体中文: 肠​易激综合​征
+简体中文: 肠易激综合征
 
 
 `DISORDER_IBS_DESC`
 
 English: When you take damage, poop.
 
-简体中文: 你​受到​伤害​时会​拉屎。
+简体中文: 你受到伤害时会拉屎。
 
 
 ----
@@ -237,14 +237,14 @@ English: When you take damage, poop.
 
 English: Dyskinesia
 
-简体中文: 运动​障碍
+简体中文: 运动障碍
 
 
 `DISORDER_DYSKINESIA_DESC`
 
 English: When you end your movement, knockback all adjacent units 1 tile.
 
-简体中文: 你​结束​移动​时，​把​前​后​左右​相邻​的​所有​单位​击退​1格。
+简体中文: 你结束移动时，把前后左右相邻的所有单位击退1格。
 
 
 ----
@@ -259,7 +259,7 @@ English: Anemia
 
 English: When you take damage, you have a 10% chance to gain Bleed 1.Gain 2 Charge for each damage you take from Bleed.
 
-简体中文: 你​受到​伤害​时，​有​10%​的​几率​获得​1层​【出​血】。每​次​因为​【出​血】​受到​伤害​时，​【蓄​能​】​+​2。
+简体中文: 你受到伤害时，有10%的几率获得1层【出血】。每次因为【出血】受到伤害时，【蓄能】+2。
 
 
 ----
@@ -267,14 +267,14 @@ English: When you take damage, you have a 10% chance to gain Bleed 1.Gain 2 Char
 
 English: Empath
 
-简体中文: 过度​共​情
+简体中文: 过度共情
 
 
 `DISORDER_EMPATH_DESC`
 
 English: Take 1 damage when you deal damage.Your heals heal for 1 extra.
 
-简体中文: 你​造成​伤害​时，​自身​受到​1点​伤害。你​发起​的​治疗​效果​+​1。
+简体中文: 你造成伤害时，自身受到1点伤害。你发起的治疗效果+1。
 
 
 ----
@@ -282,14 +282,14 @@ English: Take 1 damage when you deal damage.Your heals heal for 1 extra.
 
 English: Infestation
 
-简体中文: 生​虫
+简体中文: 生虫
 
 
 `DISORDER_INFESTATION_DESC`
 
 English: At the start of your turn, you have a 50% chance to spawn a Maggot Familiar and 15% chance to spawn an enemy Flea.
 
-简体中文: 你​的​回合​开始​时，​有​50%​的​几率​生​成​1​个​蛆​跟班，​15%​的​几率​生​成​1​个​敌方​跳蚤。
+简体中文: 你的回合开始时，有50%的几率生成1个蛆跟班，15%的几率生成1个敌方跳蚤。
 
 
 ----
@@ -304,7 +304,7 @@ English: Leprosy
 
 English: Bruise 2. When you get hit, spawn a food pickup.
 
-简体中文: 2层​【瘀​伤】。​你​被击​中​时，​生成​1份​可以​捡起​的​食物。
+简体中文: 2层【瘀伤】。你被击中时，生成1份可以捡起的食物。
 
 
 ----
@@ -312,14 +312,14 @@ English: Bruise 2. When you get hit, spawn a food pickup.
 
 English: Acute Stress Reaction: Fight
 
-简体中文: 急性​应激​反应：​战斗
+简体中文: 急性应激反应：战斗
 
 
 `DISORDER_ASRFIGHT_DESC`
 
 English: Gain +6 [img:str] while you have 5 or fewer HP.
 
-简体中文: 你​生命​不​大于​5时，​[img:str]+​6。
+简体中文: 你生命不大于5时，[img:str]+6。
 
 
 ----
@@ -327,14 +327,14 @@ English: Gain +6 [img:str] while you have 5 or fewer HP.
 
 English: Acute Stress Reaction: Flight
 
-简体中文: 急性​应激​反应：​逃跑
+简体中文: 急性应激反应：逃跑
 
 
 `DISORDER_ASRFLIGHT_DESC`
 
 English: Gain +6 [img:spd] while you have 5 or fewer HP.
 
-简体中文: 你​生命​不​大于​5时，​[img:spd]+​6。
+简体中文: 你生命不大于5时，[img:spd]+6。
 
 
 ----
@@ -349,7 +349,7 @@ English: Blood Frenzy
 
 English: When you kill a unit, take an extra turn with Madness.
 
-简体中文: 你​击杀​单位​时，​带​着​【癫​狂】​获得​1​个额​外​回合。
+简体中文: 你击杀单位时，带着【癫狂】获得1个额外回合。
 
 
 ----
@@ -357,14 +357,14 @@ English: When you kill a unit, take an extra turn with Madness.
 
 English: Shunned
 
-简体中文: 受到​排挤
+简体中文: 受到排挤
 
 
 `DISORDER_SHUNNED_DESC`
 
 English: Take your turn last.Your heals heal for 2 less. +15% dodge chance.
 
-简体中文: 你​最后​行动。你​发起​的​治疗​效果​-​2。​闪避​几率​+15%​。
+简体中文: 你最后行动。你发起的治疗效果-2。闪避几率+15%。
 
 
 ----
@@ -379,7 +379,7 @@ English: Dysentery
 
 English: 50% chance to make a burning poop directly behind you when you end your turn.
 
-简体中文: 你​的​回合​结束​时，​有​50%​的​几率​在​自己​身后​生成​1坨​燃烧​的​大便。
+简体中文: 你的回合结束时，有50%的几率在自己身后生成1坨燃烧的大便。
 
 
 ----
@@ -387,14 +387,14 @@ English: 50% chance to make a burning poop directly behind you when you end your
 
 English: Anxiety
 
-简体中文: 焦虑​症
+简体中文: 焦虑症
 
 
 `DISORDER_ANXIETY_DESC`
 
 English: +10% Dodge chance. When you take damage, run away from the source.
 
-简体中文: 闪​避​几率​+10%​。​你​受到​伤害​时，​远离​伤害​来源。
+简体中文: 闪避几率+10%。你受到伤害时，远离伤害来源。
 
 
 ----
@@ -409,7 +409,7 @@ English: Kamikaze
 
 English: You explode when you are downed.
 
-简体中文: 你​倒地​时​会​爆炸。
+简体中文: 你倒地时会爆炸。
 
 
 ----
@@ -417,14 +417,14 @@ English: You explode when you are downed.
 
 English: Traumatophobia
 
-简体中文: 外伤​恐惧症
+简体中文: 外伤恐惧症
 
 
 `DISORDER_TRAUMATOPHOBIA_DESC`
 
 English: Whenever you take damage, move 1 tile away from the source.
 
-简体中文: 你​每​次​受到​伤害​时，​向​远离​伤害​来源​的​方向​移动​1格。
+简体中文: 你每次受到伤害时，向远离伤害来源的方向移动1格。
 
 
 ----
@@ -432,14 +432,14 @@ English: Whenever you take damage, move 1 tile away from the source.
 
 English: Stockholm Syndrome
 
-简体中文: 斯德哥尔摩综合​征
+简体中文: 斯德哥尔摩综合征
 
 
 `DISORDER_STOCKHOLMSYNDROME_DESC`
 
 English: Whenever you take damage, move toward the source.
 
-简体中文: 你​每​次​受到​伤害​时，​向​着​伤害​来源​的​方向​移动。
+简体中文: 你每次受到伤害时，向着伤害来源的方向移动。
 
 
 ----
@@ -454,7 +454,7 @@ English: Violent Outbursts
 
 English: When you end your turn, dash forward 2 tiles, attack with Knockback, and take 1 damage.
 
-简体中文: 你​的​回合​结束​时，​向​前突进​2格，​发起​可以​击退​的​攻击，​同时​受到​1点​伤害。
+简体中文: 你的回合结束时，向前突进2格，发起可以击退的攻击，同时受到1点伤害。
 
 
 ----
@@ -469,7 +469,7 @@ English: Gambling Addiction
 
 English: +33% miss chance.100% critical hit chance.
 
-简体中文: 落​空几率​+33%​。暴击​几率​100%​。
+简体中文: 落空几率+33%。暴击几率100%。
 
 
 ----
@@ -484,7 +484,7 @@ English: Scleroderma
 
 English: At the start of each battle, you lose all but 1 HP, but gain that much [img:shield].
 
-简体中文: 每场​战斗​开始​时，​你​只​留​1点​生命，​但是​失去​多​少​生命，​就​获得​多​少​[img:shield]​。
+简体中文: 每场战斗开始时，你只留1点生命，但是失去多少生命，就获得多少[img:shield]。
 
 
 ----
@@ -492,14 +492,14 @@ English: At the start of each battle, you lose all but 1 HP, but gain that much 
 
 English: Pacifist
 
-简体中文: 爱好​和平
+简体中文: 爱好和平
 
 
 `DISORDER_PACIFIST_DESC`
 
 English: You can't kill units. If you end your turn without using your basic attack gain 7 mana.
 
-简体中文: 你​不​能​击杀​单位。​你​的​回合​结束​时，​如果​这个​回合​没有​使用​普通​攻击，​那么​魔​能​+​7。
+简体中文: 你不能击杀单位。你的回合结束时，如果这个回合没有使用普通攻击，那么魔能+7。
 
 
 ----
@@ -507,7 +507,7 @@ English: You can't kill units. If you end your turn without using your basic att
 
 English: GIGACHAD
 
-简体中文: 究极​猛​男
+简体中文: 究极猛男
 
 
 ----
@@ -515,14 +515,14 @@ English: GIGACHAD
 
 English: Impostor Syndrome
 
-简体中文: 冒​名​顶替​综合​征
+简体中文: 冒名顶替综合征
 
 
 `DISORDER_IMPOSTERSYNDROME_DESC`
 
 English: You're quite suspicious…
 
-简体中文: 你​怎么​看​都​不​太​对​劲​……
+简体中文: 你怎么看都不太对劲……
 
 
 ----
@@ -537,7 +537,7 @@ English: Vegan
 
 English: You don't eat meat.
 
-简体中文: 你​不​吃肉。
+简体中文: 你不吃肉。
 
 
 ----
@@ -545,14 +545,14 @@ English: You don't eat meat.
 
 English: The Zoomies
 
-简体中文: 疯​跑
+简体中文: 疯跑
 
 
 `DISORDER_ZOOMIES_DESC`
 
 English: Your movement action is a dash attack.
 
-简体中文: 你​的​移动​行动​变成​突进​攻击。
+简体中文: 你的移动行动变成突进攻击。
 
 
 ----
@@ -560,14 +560,14 @@ English: Your movement action is a dash attack.
 
 English: Schrödinger's Syndrome
 
-简体中文: 薛定​谔综合​征
+简体中文: 薛定谔综合征
 
 
 `DISORDER_SCHRODINGERDISORDER_DESC`
 
 English: 50% chance to start each battle dead, or alive with max hp and All Stats Up 2 and an extra turn at the start of the battle.
 
-简体中文: 每场​战斗​开始​时，​有​50%​的​几率​已经​死亡，​还​有​50%​的​几率​活​着，​满血，​所有​属性​提升​2点，​而且​获得​1​个额​外​回合。
+简体中文: 每场战斗开始时，有50%的几率已经死亡，还有50%的几率活着，满血，所有属性提升2点，而且获得1个额外回合。
 
 
 ----
@@ -590,7 +590,7 @@ English: Fatty Liver
 
 English: Whenever you lose HP, you permanently lose 1 [img:con].
 
-简体中文: 你​每​次​损失​生命​时，​[img:con]​永久​-​1。
+简体中文: 你每次损失生命时，[img:con]永久-1。
 
 
 ----
@@ -605,7 +605,7 @@ English: The Common Cold
 
 English: Start each battle with All Stats Down. 30% chance of recovering at the end of each round. Contagious.
 
-简体中文: 战斗​开始​时，​所有​属性​下降。​每​轮​结束​时，​有​30%​的​几率​痊愈。​可以​传染。
+简体中文: 战斗开始时，所有属性下降。每轮结束时，有30%的几率痊愈。可以传染。
 
 
 ----
@@ -620,7 +620,7 @@ English: Pox
 
 English: 10% chance to skip your turn to scratch yourself. Your basic attack has a 50% chance to inflict Poison 1. 5% chance of recovering at the end of each round. Contagious.
 
-简体中文: 有​10%​的​几率​因为​抓痒​跳​过​回合。​你​的​普通​攻击​有​50%​的​几率​施​加1​层【​中​毒】。​每​轮​结束​时，​有​5%​的​几率​痊愈。​可以​传染。
+简体中文: 有10%的几率因为抓痒跳过回合。你的普通攻击有50%的几率施加1层【中毒】。每轮结束时，有5%的几率痊愈。可以传染。
 
 
 ----
@@ -635,7 +635,7 @@ English: Psychosis
 
 English: After your first turn, you have permanent madness.
 
-简体中文: 你​第一​个​回合​之后，​永久​【癫​狂】。
+简体中文: 你第一个回合之后，永久【癫狂】。
 
 
 ----
@@ -643,14 +643,14 @@ English: After your first turn, you have permanent madness.
 
 English: Necrosis
 
-简体中文: 坏​死
+简体中文: 坏死
 
 
 `DISORDER_NECROSIS_DESC`
 
 English: When you take damage, you get -1 [img:con], -1 [img:str], and spawn poisoned food.
 
-简体中文: 你​受到​伤害​时，​[img:con]-​1、​[img:str]-​1，​同时​生成​有毒​的​食物。
+简体中文: 你受到伤害时，[img:con]-1、[img:str]-1，同时生成有毒的食物。
 
 
 ----
@@ -665,7 +665,7 @@ English: Touched
 
 English: You can no longer heal HP.
 
-简体中文: 你​自身​不​能​恢复​生命。
+简体中文: 你自身不能恢复生命。
 
 
 ----
@@ -680,7 +680,7 @@ English: Charred
 
 English: Bruise 1. You cannot be Burned.
 
-简体中文: 1层​【瘀​伤】。​你​不​会​被​【灼​烧】。
+简体中文: 1层【瘀伤】。你不会被【灼烧】。
 
 
 ----
@@ -688,14 +688,14 @@ English: Bruise 1. You cannot be Burned.
 
 English: Immortal
 
-简体中文: 不​朽
+简体中文: 不朽
 
 
 `DISORDER_IMMORTAL_DESC`
 
 English: All damage you take is reduced to 1.When you take damage, suffer a random injury.
 
-简体中文: 你​受到​的​所有​伤害​都​减​为​1。你​受到​伤害​时，​随机​获得​1处​伤残。
+简体中文: 你受到的所有伤害都减为1。你受到伤害时，随机获得1处伤残。
 
 
 ----
@@ -710,7 +710,7 @@ English: Bad Gas
 
 English: On the first round, take your turn last. At the start of that turn, do a Mega Fart attack that inflicts Poison 2.
 
-简体中文: 每场​战斗​第一​轮，​你​会​最后​行动。​你​那​次​行动​之前​会​进行​一​次​超级​屁​攻击，​施加2层【​中​毒】。
+简体中文: 每场战斗第一轮，你会最后行动。你那次行动之前会进行一次超级屁攻击，施加2层【中毒】。
 
 
 ----
@@ -718,14 +718,14 @@ English: On the first round, take your turn last. At the start of that turn, do 
 
 English: Toxoplasmosis
 
-简体中文: 弓形​虫​病
+简体中文: 弓形虫病
 
 
 `DISORDER_TOXOPLASMOSIS_DESC`
 
 English: Start each battle with a Rat Familiar. Your basic attack charms Rat enemies.
 
-简体中文: 每场​战斗​开始​时，​自带​1​个​老鼠​跟班。​你​的​普通​攻击​会​【洗脑】​敌方​老鼠。
+简体中文: 每场战斗开始时，自带1个老鼠跟班。你的普通攻击会【洗脑】敌方老鼠。
 
 
 ----
@@ -740,7 +740,7 @@ English: Ebola
 
 English: Start each battle with Bleed 3. Your basic attack inflicts Bleed 2.5% chance of recovering at the end of each round. Contagious.
 
-简体中文: 每场​战斗​开始​时，​自带3​层​【出​血】。​你​的​普通​攻击​会​施​加2层【出​血】。每​轮​结束​时，​有​5%​的​几率​痊愈。​可以​传染。
+简体中文: 每场战斗开始时，自带3层【出血】。你的普通攻击会施加2层【出血】。每轮结束时，有5%的几率痊愈。可以传染。
 
 
 ----
@@ -755,7 +755,7 @@ English: Fidgety
 
 English: When you end your turn, automatically use your weapon on a random unit in range, for free.
 
-简体中文: 你​的​回合​结束​时，​免费​随机​对​范围内​的​1个​单位​自动​使用​武器。
+简体中文: 你的回合结束时，免费随机对范围内的1个单位自动使用武器。
 
 
 ----
@@ -763,14 +763,14 @@ English: When you end your turn, automatically use your weapon on a random unit 
 
 English: Narcolepsy
 
-简体中文: 发作性​睡病
+简体中文: 发作性睡病
 
 
 `DISORDER_NARCOLEPSY_DESC`
 
 English: At the end of your turn, fall asleep, heal 10 HP and gain 7 mana.
 
-简体中文: 你​的​回合​结束​时，​入睡，​恢复​10点​生命，​同时​魔​能​+​7。
+简体中文: 你的回合结束时，入睡，恢复10点生命，同时魔能+7。
 
 
 ----
@@ -778,14 +778,14 @@ English: At the end of your turn, fall asleep, heal 10 HP and gain 7 mana.
 
 English: Paranoia
 
-简体中文: 妄想​症
+简体中文: 妄想症
 
 
 `DISORDER_PARANOIA_DESC`
 
 English: When a unit ends its movement directly behind you, attack it and gain Fear.
 
-简体中文: 有​单位​在​你​的​正后​方结束​移动​时，​攻击​它，​同时​获得​【害​怕】。
+简体中文: 有单位在你的正后方结束移动时，攻击它，同时获得【害怕】。
 
 
 ----
@@ -793,14 +793,14 @@ English: When a unit ends its movement directly behind you, attack it and gain F
 
 English: Eating Disorder
 
-简体中文: 进食​障碍
+简体中文: 进食障碍
 
 
 `DISORDER_EATINGDISORDER_DESC`
 
 English: Double the effects of your consumables but you are confused on how to eat them.
 
-简体中文: 消​耗品​的​效果​翻​倍，​但​你​不​知道​该​怎么​吃。
+简体中文: 消耗品的效果翻倍，但你不知道该怎么吃。
 
 
 ----
@@ -815,7 +815,7 @@ English: Gastritis
 
 English: At the end of your turn, fart and Poison all adjacent units.
 
-简体中文: 你​的​回合​结束​时，​放屁，​同时​令​前​后​左右​相邻​的​单位​【​中​毒】。
+简体中文: 你的回合结束时，放屁，同时令前后左右相邻的单位【中毒】。
 
 
 ----
@@ -830,7 +830,7 @@ English: Hypomania
 
 English: Start each battle with 3 bonus turns, then never take a turn.
 
-简体中文: 每场​战斗​开始​时，​自带3​个额​外​回​合，​之后​不​再​行动。
+简体中文: 每场战斗开始时，自带3个额外回合，之后不再行动。
 
 
 ----
@@ -845,7 +845,7 @@ English: Hypersomnia
 
 English: Start each battle asleep and with full health.
 
-简体中文: 每场​战斗​开始​时，​满血，​处于​睡眠​状态。
+简体中文: 每场战斗开始时，满血，处于睡眠状态。
 
 
 ----
@@ -853,14 +853,14 @@ English: Start each battle asleep and with full health.
 
 English: Kidney Stone
 
-简体中文: 肾​结石
+简体中文: 肾结石
 
 
 `DISORDER_KIDNEYSTONE_DESC`
 
 English: When you end your turn take 1 damage and pass a kidney stone.
 
-简体中文: 你​的​回合​结束​时，​受到​1点​伤害，​同时​排出​1​颗肾​结石。
+简体中文: 你的回合结束时，受到1点伤害，同时排出1颗肾结石。
 
 
 ----
@@ -875,7 +875,7 @@ English: Cancer
 
 English: At the end of each battle, lose 3 random stats permanently and gain a random mutation.
 
-简体中文: 每场​战斗​结束​时，​随机​永久失去​3点属性，​同时​随机​获得​1​项​突变。
+简体中文: 每场战斗结束时，随机永久失去3点属性，同时随机获得1项突变。
 
 
 ----
@@ -890,7 +890,7 @@ English: Stinky
 
 English: Adjacent units move away from you at the start of their turns.
 
-简体中文: 前​后​左右​相邻​的​单位​在​自己​回合​开始​时，​会​向​远离​你​的​方向​移动。
+简体中文: 前后左右相邻的单位在自己回合开始时，会向远离你的方向移动。
 
 
 ----
@@ -905,7 +905,7 @@ English: Incontinence
 
 English: When you take damage, pee yourself.
 
-简体中文: 你​受到​伤害时​会​尿尿。
+简体中文: 你受到伤害时会尿尿。
 
 
 ----
@@ -920,7 +920,7 @@ English: Fossilized
 
 English: +2 Brace. Slide like a rock whenever you get hit.
 
-简体中文: 【招架】​+​2。​你​每​次​被击​中​时，​像​石头​一样​滑动。
+简体中文: 【招架】+2。你每次被击中时，像石头一样滑动。
 
 
 ----
@@ -928,14 +928,14 @@ English: +2 Brace. Slide like a rock whenever you get hit.
 
 English: Triskaidekaphobia
 
-简体中文: 十三​恐惧症
+简体中文: 十三恐惧症
 
 
 `DISORDER_TRISKAIDEKAPHOBIA_DESC`
 
 English: Your spells cost 0 mana. The 13th spell you cast on an adventure kills you and destroys your body.
 
-简体中文: 你​法术​的​魔能​耗费​为0。​每段​冒​险​期间，​你​第13​次​施放​的​法术​会害死​自己，​而且​摧毁​你​的​尸体。
+简体中文: 你法术的魔能耗费为0。每段冒险期间，你第13次施放的法术会害死自己，而且摧毁你的尸体。
 
 
 ----
@@ -943,14 +943,14 @@ English: Your spells cost 0 mana. The 13th spell you cast on an adventure kills 
 
 English: Autism
 
-简体中文: 自闭​症
+简体中文: 自闭症
 
 
 `DISORDER_AUTISM_DESC`
 
 English: Spells you were born with cost -2 mana. Other spells cost +1 mana.
 
-简体中文: 出生​自带​的​法术​魔​能​耗费​-​2，​其他​法术​的​魔能​耗费​+​1。
+简体中文: 出生自带的法术魔能耗费-2，其他法术的魔能耗费+1。
 
 
 ----
@@ -958,14 +958,14 @@ English: Spells you were born with cost -2 mana. Other spells cost +1 mana.
 
 English: Tourette's Syndrome
 
-简体中文: 抽动​秽语​综合​征
+简体中文: 抽动秽语综合征
 
 
 `DISORDER_TOURETTES_DESC`
 
 English: At the start of your turn, you have a 33% chance to cast one of your spells at a random target for free.
 
-简体中文: 你​的​回合​开始​时，​你​有​33%​的​几率​随机​对​1​个​目标免​费施​放​你​的​1个​法术。
+简体中文: 你的回合开始时，你有33%的几率随机对1个目标免费施放你的1个法术。
 
 
 ----
@@ -973,14 +973,14 @@ English: At the start of your turn, you have a 33% chance to cast one of your sp
 
 English: Albinism
 
-简体中文: 白化​病
+简体中文: 白化病
 
 
 `DISORDER_ALBINISM_DESC`
 
 English: Fire damage you take inflicts +3 Burn.Your basic attack has a 25% chance to inflict Fear.
 
-简体中文: 你​受到​的​火系​伤害​会额​外施​加3层【灼​烧】。你​的​普通​攻击​有​25%​的​几率​施​加【害怕​】
+简体中文: 你受到的火系伤害会额外施加3层【灼烧】。你的普通攻击有25%的几率施加【害怕】
 
 
 ----
@@ -995,7 +995,7 @@ English: Sleep Paralysis
 
 English: When you fall asleep, a Sleep Paralysis Demon with Madness spawns! You can't wake up until it's killed.Learn the spell Rest (if you have a free spell slot).
 
-简体中文: 你​入​睡​时，​会​生​成​1​个​【癫​狂】​的​梦魇！​这个​梦​魇击杀​之前，​你​会​始终处于​【睡​着​】​状态。学会​法术​【睡​觉】。​（前​提是​还​有​空闲​的​法术​栏位）
+简体中文: 你入睡时，会生成1个【癫狂】的梦魇！这个梦魇击杀之前，你会始终处于【睡着】状态。学会法术【睡觉】。（前提是还有空闲的法术栏位）
 
 
 ----
@@ -1010,7 +1010,7 @@ English: Diabetes
 
 English: When you end your turn, if you haven't eaten food, gain All Stats Down and Confusion 1. Each time you eat food, cleanse all your debuffs and gain +1 [img:int].
 
-简体中文: 你​的​回合​结束​时，​如果​没有​吃过​食物，​那么​所有​属性​下降，​同时​获得​1层【混​乱】。​你​每​次​吃​食物​时，​清除​自身​所有​减益，​同时​[img:int]+​1。
+简体中文: 你的回合结束时，如果没有吃过食物，那么所有属性下降，同时获得1层【混乱】。你每次吃食物时，清除自身所有减益，同时[img:int]+1。
 
 
 ----
@@ -1018,14 +1018,14 @@ English: When you end your turn, if you haven't eaten food, gain All Stats Down 
 
 English: Bipolar Disorder
 
-简体中文: 双​相障​碍
+简体中文: 双相障碍
 
 
 `DISORDER_BIPOLARDISORDER_DESC`
 
 English: Start each battle with either +5 [img:int], +5 [img:cha], and +5 [img:spd]or All Stats Down 2.
 
-简体中文: 每场​战斗​开始​时：[img:int]+​5、​[img:cha]+​5、​[img:spd]+5或所有​属性​-​2。
+简体中文: 每场战斗开始时：[img:int]+5、[img:cha]+5、[img:spd]+5或所有属性-2。
 
 
 ----
@@ -1040,7 +1040,7 @@ English: Soulless
 
 English: You are immune to buffs and debuffs. When you die, you don't leave a corpse.
 
-简体中文: 你​免疫​所有​增益​和​减益。​死亡​时​不​会​留下​尸体。
+简体中文: 你免疫所有增益和减益。死亡时不会留下尸体。
 
 
 ----
@@ -1055,7 +1055,7 @@ English: The Shining
 
 English: Your attacks can't miss.+15% dodge chance and +15% chance to gain Fear at the start of each turn.
 
-简体中文: 你​的​攻击​不​会​落空。每​个​回合​开始​时，​闪避​几率​+15%​，​【害​怕】​的​几率​+15%​。
+简体中文: 你的攻击不会落空。每个回合开始时，闪避几率+15%，【害怕】的几率+15%。
 
 
 ----
@@ -1063,14 +1063,14 @@ English: Your attacks can't miss.+15% dodge chance and +15% chance to gain Fear 
 
 English: Addict
 
-简体中文: 药物​成瘾
+简体中文: 药物成瘾
 
 
 `DISORDER_PILLPOPPER_DESC`
 
 English: Start each battle with All Stats Down 2.Gain All Stats Up 3 whenever you eat a pill.You have a 50% chance to find a pill at the end of each battle.
 
-简体中文: 每场​战斗​开始​时，​所有​属性​-​2。每​当​你​吃药​时，​所有​属性​+​3。每场​战斗​结束​时，​你​有​50%​的​几率​得到​1粒药。
+简体中文: 每场战斗开始时，所有属性-2。每当你吃药时，所有属性+3。每场战斗结束时，你有50%的几率得到1粒药。
 
 
 ----
@@ -1085,7 +1085,7 @@ English: Borrowed Time
 
 English: +50% dodge chance. Doomed 3.
 
-简体中文: 闪​避​几率​+50%​。​3层​【必死​无疑】。
+简体中文: 闪避几率+50%。3层【必死无疑】。
 
 
 ----
@@ -1100,7 +1100,7 @@ English: Brave
 
 English: Take your turn earlier.Immune to Fear and Madness.Attacks against you never miss.
 
-简体中文: 你​的​回合​提前。免​疫【害​怕】​和​【癫​狂】。你​受到​的​攻击​不​会​落空。
+简体中文: 你的回合提前。免疫【害怕】和【癫狂】。你受到的攻击不会落空。
 
 
 ----
@@ -1115,7 +1115,7 @@ English: Scatological
 
 English: Heal 5 HP when you damage poop.At the start of your turn, if you're near poop, you automatically move toward it and eat it.
 
-简体中文: 你​对​粪便​造成​伤害​时，​恢复​5点​生命。你​的​回合​开始​时，​如果​附近​有​粪便，​会​自动​移动​过去，​把​它​吃掉。
+简体中文: 你对粪便造成伤害时，恢复5点生命。你的回合开始时，如果附近有粪便，会自动移动过去，把它吃掉。
 
 
 ----
@@ -1130,7 +1130,7 @@ English: Necrophage
 
 English: At the start of your turn, if there's a dead body near you, move towards it and eat it to gain All Stats Up and heal 4 HP.
 
-简体中文: 你​的​回合​开始​时，​如果​附近​有​尸体，​你​会​移动​过去，​把​它​吃掉，​所有​属性​提升，​同时​恢复​4点​生命。
+简体中文: 你的回合开始时，如果附近有尸体，你会移动过去，把它吃掉，所有属性提升，同时恢复4点生命。
 
 
 ----
@@ -1145,7 +1145,7 @@ English: Crohn's Disease
 
 English: At the end of your turn, you have a 20% chance to poop all over the place!
 
-简体中文: 你​的​回合​结束​时，​有​20%​的​几率​到​处拉屎！
+简体中文: 你的回合结束时，有20%的几率到处拉屎！
 
 
 ----
@@ -1160,7 +1160,7 @@ English: Pica
 
 English: When you collect a coin or scrap pickup, heal instead of gaining the pickup's normal effect.
 
-简体中文: 你​捡​起钱​或​边角料​时，​改为​恢复​生命而​不​是​获得​物品​原本​的​效果。
+简体中文: 你捡起钱或边角料时，改为恢复生命而不是获得物品原本的效果。
 
 
 ----
@@ -1175,7 +1175,7 @@ English: Feline Aids
 
 English: Your basic attack inflicts Poison 3 and Weakness 1.Inflict Poison 3 and Weakness 1 on units that contact you.Gain -1 [img:con] and -1 [img:spd] at the end of each battle permanently.
 
-简体中文: 你​的​普通​攻击​会​施​加3​层【​中​毒】​和​1层​【虚​弱】。接触​你​的​单位​会​获得​3层【​中​毒】​和​1层​【虚​弱】。每场​战斗​结束​时，​永久​[img:con]-​1，​[img:spd]-​1。
+简体中文: 你的普通攻击会施加3层【中毒】和1层【虚弱】。接触你的单位会获得3层【中毒】和1层【虚弱】。每场战斗结束时，永久[img:con]-1，[img:spd]-1。
 
 
 ----
@@ -1190,7 +1190,7 @@ English: Dyslexia
 
 English: Swap 3's and 5's in the mana costs and damage values of your spells while in a battle. 6's and 9's are also swapped.
 
-简体中文: 战​斗​期间，​法术​的​魔能​耗费​和​伤害​数值​里​的​数字3​和​5​对​调，​数字6​和​9​也​会​对调。
+简体中文: 战斗期间，法术的魔能耗费和伤害数值里的数字3和5对调，数字6和9也会对调。
 
 
 ----
@@ -1198,14 +1198,14 @@ English: Swap 3's and 5's in the mana costs and damage values of your spells whi
 
 English: Covid
 
-简体中文: 新​冠
+简体中文: 新冠
 
 
 `DISORDER_COVID_DESC`
 
 English: Start each battle with All Stats Down, Poison 1, and Weakness 1.Your basic attack inflicts Poison 1 and Weakness 1.15% chance of recovering at the end of each round. Contagious.
 
-简体中文: 战斗​开始​时，​所有​属性​下降，​获得​1层【​中​毒】​和​1层​【虚​弱】。你​普通​攻击​会​施​加1​层【​中​毒】​和​1层​【虚​弱】。每​轮​结束​时，​有​15%​的​几率​痊愈。​可以​传染。
+简体中文: 战斗开始时，所有属性下降，获得1层【中毒】和1层【虚弱】。你普通攻击会施加1层【中毒】和1层【虚弱】。每轮结束时，有15%的几率痊愈。可以传染。
 
 
 ----
@@ -1220,7 +1220,7 @@ English: The Flu
 
 English: Start each battle with Slow 5 and Weakness 5.Your basic attack inflicts Slow 1 and Weakness 1.20% chance of recovering at the end of each round. Contagious.
 
-简体中文: 战斗​开始​时，​获得​5层【迟​缓】​和​5层​【虚​弱】。你​普通​攻击​会​施​加1层【迟​缓】​和​1层​【虚​弱】。每​轮​结束​时，​有​20%​的​几率​痊愈。​可以​传染。
+简体中文: 战斗开始时，获得5层【迟缓】和5层【虚弱】。你普通攻击会施加1层【迟缓】和1层【虚弱】。每轮结束时，有20%的几率痊愈。可以传染。
 
 
 ----
@@ -1235,7 +1235,7 @@ English: Bird Flu
 
 English: Start each battle in Mockingbird Form.You have a 20% chance to recover at the end of each battle.Contagious.
 
-简体中文: 每场​战斗​开始​时，​变成​反舌鸟。每场​战斗​结束​时，​你​有​20%​的​几率​痊愈。可以​传染。
+简体中文: 每场战斗开始时，变成反舌鸟。每场战斗结束时，你有20%的几率痊愈。可以传染。
 
 
 ----
@@ -1250,7 +1250,7 @@ English: Nudist
 
 English: +50% dodge chance.You can't wear armor.
 
-简体中文: 闪​避​几率​+50%​。你​不​能​穿​戴​防具。
+简体中文: 闪避几率+50%。你不能穿戴防具。
 
 
 ----
@@ -1258,14 +1258,14 @@ English: +50% dodge chance.You can't wear armor.
 
 English: Elephantiasis
 
-简体中文: 象​皮病
+简体中文: 象皮病
 
 
 `DISORDER_ELEPHANTIASIS_DESC`
 
 English: At the end of each battle, gain -1 [img:spd] and +2 starting [img:shield] permanently. After 8 battles, gain Trample.
 
-简体中文: 每场​战斗​结束​时，​永久​[img:spd]-​1，​开场​[img:shield]+​2。​8场​战斗​之后，​获得​横​冲​直撞。
+简体中文: 每场战斗结束时，永久[img:spd]-1，开场[img:shield]+2。8场战斗之后，获得横冲直撞。
 
 
 ----
@@ -1273,14 +1273,14 @@ English: At the end of each battle, gain -1 [img:spd] and +2 starting [img:shiel
 
 English: Gigantism
 
-简体中文: 巨人​症
+简体中文: 巨人症
 
 
 `DISORDER_GIGANTISM_DESC`
 
 English: Trample.
 
-简体中文: 横​冲​直撞。
+简体中文: 横冲直撞。
 
 
 ----
@@ -1295,7 +1295,7 @@ English: Dwarfism
 
 English: +10% dodge chance.
 
-简体中文: 闪​避​几率​+10%​。
+简体中文: 闪避几率+10%。
 
 
 ----
@@ -1311,14 +1311,14 @@ English: Primordial Dwarf
 
 English: Sociopathy
 
-简体中文: 反​社会
+简体中文: 反社会
 
 
 `DISORDER_SOCIOPATHY_DESC`
 
 English: You have Madness on your first turn.
 
-简体中文: 你​第一​个​回合​获得​【癫​狂】。
+简体中文: 你第一个回合获得【癫狂】。
 
 
 ----
@@ -1326,14 +1326,14 @@ English: You have Madness on your first turn.
 
 English: Munchausen by Proxy
 
-简体中文: 代理型​孟乔森综合​征
+简体中文: 代理型孟乔森综合征
 
 
 `DISORDER_SKILLSHAREDISORDER_DESC`
 
 English: If you have a 2nd disorder, all other cats in your party gain it at the start of each battle.
 
-简体中文: 如果​你​存在​2种​毛病，​那么​队​中​其他​猫咪​在​每场​战斗​开始​时​会​出现​你​的​第2​种​毛病。
+简体中文: 如果你存在2种毛病，那么队中其他猫咪在每场战斗开始时会出现你的第2种毛病。
 
 
 ----
@@ -1341,14 +1341,14 @@ English: If you have a 2nd disorder, all other cats in your party gain it at the
 
 English: Schizophrenia
 
-简体中文: 精神​分裂​症
+简体中文: 精神分裂症
 
 
 `DISORDER_SCHIZOPHRENIA_DESC`
 
 English: At the end of your turn, spawn a hallucination. It has Madness, attacks any unit except you, and fades after its turn.
 
-简体中文: 你​的​回合​结束​时，​生成​1​个​【癫​狂】​的​幻觉，​会​攻击​除​你​以外​的​单位，​然后​在​自身​回合​结束​后​消失。
+简体中文: 你的回合结束时，生成1个【癫狂】的幻觉，会攻击除你以外的单位，然后在自身回合结束后消失。
 
 
 ----
@@ -1356,14 +1356,14 @@ English: At the end of your turn, spawn a hallucination. It has Madness, attacks
 
 English: Lycanthropy
 
-简体中文: 狼化​病
+简体中文: 狼化病
 
 
 `DISORDER_LYCANTHROPY_DESC`
 
 English: 33% chance to enter Wolf Form at the start of your turn.
 
-简体中文: 你​的​回合​开始​时，​有​33%​的​几率​变​成狼。
+简体中文: 你的回合开始时，有33%的几率变成狼。
 
 
 ----
@@ -1371,14 +1371,14 @@ English: 33% chance to enter Wolf Form at the start of your turn.
 
 English: Wobbly Cat Syndrome
 
-简体中文: 摇摆猫综合​征
+简体中文: 摇摆猫综合征
 
 
 `DISORDER_WOBBLYCATSYNDROME_DESC`
 
 English: 25% chance to block attacks and get knocked back 10 tiles instead.
 
-简体中文: 有​25%​的​几率​挡住​攻击，​改为​被击​退10格。
+简体中文: 有25%的几率挡住攻击，改为被击退10格。
 
 
 ----
@@ -1386,14 +1386,14 @@ English: 25% chance to block attacks and get knocked back 10 tiles instead.
 
 English: Singleton
 
-简体中文: 归一​症
+简体中文: 归一症
 
 
 `DISORDER_SINGLETON_DESC`
 
 English: Your max HP and mana are reduced to 1.Damage you take is reduced to 1.Your spells cost 1 mana.
 
-简体中文: 你​的​生命​上限​和​魔能​上限​都​变​成1。你​受到​的​伤害​减​为​1。你​的​法术​耗费​1点​魔能。
+简体中文: 你的生命上限和魔能上限都变成1。你受到的伤害减为1。你的法术耗费1点魔能。
 
 
 ----
@@ -1408,7 +1408,7 @@ English: Insomnia
 
 English: You can't fall asleep.You can move an extra time each turn. Exhaustion sets in on round 3.
 
-简体中文: 你​不​能​入睡。你​每​个​回合​获得​1​次​奖励​移动。​第3轮​开始​逐渐​【​累​瘫】。
+简体中文: 你不能入睡。你每个回合获得1次奖励移动。第3轮开始逐渐【累瘫】。
 
 
 ----
@@ -1423,7 +1423,7 @@ English: Phony
 
 English: Start each battle with full mana.You can't regenerate mana.
 
-简体中文: 每场​战斗​开始​时，​魔​能​全满。你​的​魔能​不​能​自然​恢复。
+简体中文: 每场战斗开始时，魔能全满。你的魔能不能自然恢复。
 
 
 ----
@@ -1431,14 +1431,14 @@ English: Start each battle with full mana.You can't regenerate mana.
 
 English: Acid Reflux
 
-简体中文: 胃酸​反流
+简体中文: 胃酸反流
 
 
 `DISORDER_ACIDREFLUX_DESC`
 
 English: Your basic attack becomes a lobbed shot with splash damage but deals 2 damage to you.
 
-简体中文: 你​的​普通​攻击​变成​抛射​攻击，​会​造成​溅射​伤害，​但​会​对​自身​造成​2点​伤害。
+简体中文: 你的普通攻击变成抛射攻击，会造成溅射伤害，但会对自身造成2点伤害。
 
 
 ----
@@ -1453,7 +1453,7 @@ English: Spontaneous Combustion
 
 English: When you take damage from an ability, you have a 15% chance to inflict Burn 5 on yourself and adjacent units.
 
-简体中文: 你​受到​能力​的​伤害​时，​有​15%​的​几率​对​自己​和​前后​左右​相邻​的​单位​施加5层【灼​烧】。
+简体中文: 你受到能力的伤害时，有15%的几率对自己和前后左右相邻的单位施加5层【灼烧】。
 
 
 ----
@@ -1468,7 +1468,7 @@ English: The Hunger
 
 English: Your basic attack has lifesteal.If you don't deal damage to a unit on your turn, gain Madness 1.
 
-简体中文: 你​的​普通​攻击​带​有​【​吸血】。如果​你​没​在​自己​回合伤害​任何​单位，​那么​获得​1层【癫​狂】。
+简体中文: 你的普通攻击带有【吸血】。如果你没在自己回合伤害任何单位，那么获得1层【癫狂】。
 
 
 ----
@@ -1483,7 +1483,7 @@ English: Paraplegic
 
 English: The range of all your movement, dash, and jump abilities are capped at 1 unless they teleport.Enemies won't prioritize attacking you.
 
-简体中文: 你​所有​移动、​突进​和​跳跃​能力​的​范围​上​限​变​成1，​传送​除外。敌人​不​会​优先​攻击​你。
+简体中文: 你所有移动、突进和跳跃能力的范围上限变成1，传送除外。敌人不会优先攻击你。
 
 
 ----
@@ -1491,14 +1491,14 @@ English: The range of all your movement, dash, and jump abilities are capped at 
 
 English: Osteogenesis Imperfecta
 
-简体中文: 成骨​不​全​症
+简体中文: 成骨不全症
 
 
 `DISORDER_OSTEOGENESISIMPERFECTA_DESC`
 
 English: +2 Bruise, +2 Bleed Thorns, and +2 Thorns.When you're downed, you get injured an extra time.
 
-简体中文: 【瘀伤】​+​2、​【出​血尖刺】​+​2、​【尖​刺】​+​2。你​倒地​时，​会额​外​获得​1处​伤残。
+简体中文: 【瘀伤】+2、【出血尖刺】+2、【尖刺】+2。你倒地时，会额外获得1处伤残。
 
 
 ----
@@ -1513,7 +1513,7 @@ English: Gargantuan
 
 English: You are permanently immobile.
 
-简体中文: 你​永久【​移动​受限】。
+简体中文: 你永久【移动受限】。
 
 
 ----
@@ -1521,14 +1521,14 @@ English: You are permanently immobile.
 
 English: Brain Dead
 
-简体中文: 脑​死亡
+简体中文: 脑死亡
 
 
 `DISORDER_BRAINDEAD_DESC`
 
 English: Gain twice as many stats when you level up. +1 Reroll when leveling up.
 
-简体中文: 你​升级​时，​获得​的​属性​翻倍。​升级​时，​重掷​次​数​+​1。
+简体中文: 你升级时，获得的属性翻倍。升级时，重掷次数+1。
 
 
 ----
@@ -1536,7 +1536,7 @@ English: Gain twice as many stats when you level up. +1 Reroll when leveling up.
 
 English: Sensory Overload
 
-简体中文: 感官​过​载
+简体中文: 感官过载
 
 
 ----
@@ -1544,7 +1544,7 @@ English: Sensory Overload
 
 English: All but your face slot is locked. Your face item's effects are tripled!
 
-简体中文: 除​了​脸部​以​外，​其他​栏位​全部​上锁。​脸部​物品​效果​变成​3​倍！
+简体中文: 除了脸部以外，其他栏位全部上锁。脸部物品效果变成3倍！
 
 
 ----
@@ -1552,7 +1552,7 @@ English: All but your face slot is locked. Your face item's effects are tripled!
 
 English: All but your head slot is locked. Your head item's effects are tripled!
 
-简体中文: 除​了​头部​以​外，​其他​栏位​全部​上锁。​头部​物品​效果​变成​3​倍！
+简体中文: 除了头部以外，其他栏位全部上锁。头部物品效果变成3倍！
 
 
 ----
@@ -1560,7 +1560,7 @@ English: All but your head slot is locked. Your head item's effects are tripled!
 
 English: All but your neck slot is locked. Your neck item's effects are tripled!
 
-简体中文: 除​了​颈部​以​外，​其他​栏位​全部​上锁。​颈部​物品​效果​变成​3​倍！
+简体中文: 除了颈部以外，其他栏位全部上锁。颈部物品效果变成3倍！
 
 
 ----
@@ -1568,7 +1568,7 @@ English: All but your neck slot is locked. Your neck item's effects are tripled!
 
 English: All but your trinket slot is locked. Your trinket's effects are tripled!
 
-简体中文: 除了​小玩意儿​以​外，​其他​栏位​全部​上锁。​小玩意儿​效果​变成​3​倍！
+简体中文: 除了小玩意儿以外，其他栏位全部上锁。小玩意儿效果变成3倍！
 
 
 ----
@@ -1576,7 +1576,7 @@ English: All but your trinket slot is locked. Your trinket's effects are tripled
 
 English: All but your weapon slot is locked. Your weapon's effects are tripled!
 
-简体中文: 除了​武器​以​外，​其他​栏位​全部​上锁。​你​的​武器​效果​变成​3​倍！
+简体中文: 除了武器以外，其他栏位全部上锁。你的武器效果变成3倍！
 
 
 ----
@@ -1591,7 +1591,7 @@ English: Tainted Genes
 
 English: At the end of each battle gain a random mutation. When you're downed, your corpse is destroyed.
 
-简体中文: 每场​战斗​结束​时，​随机​获得​1​项​突变。​你​倒地​时，​尸体​会​被​摧毁。
+简体中文: 每场战斗结束时，随机获得1项突变。你倒地时，尸体会被摧毁。
 
 
 ----
@@ -1599,14 +1599,14 @@ English: At the end of each battle gain a random mutation. When you're downed, y
 
 English: Eternal Youth
 
-简体中文: 永葆​青春
+简体中文: 永葆青春
 
 
 `DISORDER_ETERNALYOUTH_DESC`
 
 English: You are a kitten... forever!+1 [img:comfort], +1 [img:stimulation], +1 [img:appeal]
 
-简体中文: 你​变成​了​小猫​……​永远​都​是​小猫！[img:comfort]+​1、​[img:stimulation]+​1、​[img:appeal]+1
+简体中文: 你变成了小猫……永远都是小猫！[img:comfort]+1、[img:stimulation]+1、[img:appeal]+1
 
 
 ----
@@ -1614,14 +1614,14 @@ English: You are a kitten... forever!+1 [img:comfort], +1 [img:stimulation], +1 
 
 English: Dark One
 
-简体中文: 黑暗​之子
+简体中文: 黑暗之子
 
 
 `DISORDER_DARKONE_DESC`
 
 English: At end of your turn, deal 1 damage to all units and heal for the damage dealt. Whenever you down an ally gain All Stats Up.
 
-简体中文: 你​的​回合​结束​时，​对​所有​单位​造成​1点​伤害，​造成​多​少​伤害，​就​恢复​多​少​生命。​你​每​次​击​倒​友方​时，​所有​属性​提升。
+简体中文: 你的回合结束时，对所有单位造成1点伤害，造成多少伤害，就恢复多少生命。你每次击倒友方时，所有属性提升。
 
 
 ----
@@ -1636,7 +1636,7 @@ English: Flaming Fists
 
 English: Your basic attacks inflict Burn 1. Start with Burn 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1层【灼​烧】。​每场​战斗​开始​时，​自带1​层【灼​烧】。
+简体中文: 你的普通攻击会施加1层【灼烧】。每场战斗开始时，自带1层【灼烧】。
 
 
 ----
@@ -1652,7 +1652,7 @@ English: Intestinal Prolapse
 
 English: You receive double damage from behind.
 
-简体中文: 你​受到​的​身后​伤害​翻​倍。
+简体中文: 你受到的身后伤害翻倍。
 
 
 ----
@@ -1660,14 +1660,14 @@ English: You receive double damage from behind.
 
 English: Blessing of Glorg
 
-简体中文: 格​洛格​的​祝福
+简体中文: 格洛格的祝福
 
 
 `DISORDER_BLESSINGOFGLORG_DESC`
 
 English: You can unequip cursed items.
 
-简体中文: 你​可以​卸下​受到​诅咒​的​物品。
+简体中文: 你可以卸下受到诅咒的物品。
 
 
 ----
@@ -1675,14 +1675,14 @@ English: You can unequip cursed items.
 
 English: Deja Vu
 
-简体中文: 既视​感
+简体中文: 既视感
 
 
 `DISORDER_DEJAVU_DESC`
 
 English: 10% chance to cancel actions.[s:.7]Deja Vu will go away when this cat returns to the house.[/s]
 
-简体中文: 你​的​行动​有​10%​的​几率​被​取消。[s:.7]​这​只​猫​回家​之后，​既视​感会​消失。​[/s]
+简体中文: 你的行动有10%的几率被取消。[s:.7]这只猫回家之后，既视感会消失。[/s]
 
 
 ----
@@ -1690,14 +1690,14 @@ English: 10% chance to cancel actions.[s:.7]Deja Vu will go away when this cat r
 
 English: Severe Deja Vu
 
-简体中文: 严重​的​既视​感
+简体中文: 严重的既视感
 
 
 `DISORDER_SEVEREDEJAVU_DESC`
 
 English: Steven has control of you now.[s:.7]Deja Vu will go away when this cat returns to the house.[/s]
 
-简体中文: 你​现在​受史​蒂文​控制。[s:.7]​这​只​猫​回家​之后，​既视​感会​消失。​[/s]
+简体中文: 你现在受史蒂文控制。[s:.7]这只猫回家之后，既视感会消失。[/s]
 
 
 ----
@@ -1705,7 +1705,7 @@ English: Steven has control of you now.[s:.7]Deja Vu will go away when this cat 
 
 English: Down's Syndrome
 
-简体中文: 唐氏综合​征
+简体中文: 唐氏综合征
 
 
 ----
@@ -1713,7 +1713,7 @@ English: Down's Syndrome
 
 English: Tachysensia
 
-简体中文: 视物​显快症
+简体中文: 视物显快症
 
 
 ----
@@ -1721,7 +1721,7 @@ English: Tachysensia
 
 English: Savant Syndrome
 
-简体中文: 学者​综合征
+简体中文: 学者综合征
 
 
 ----
@@ -1736,7 +1736,7 @@ English: Williams Syndrome
 
 English: Your attacks may Charm.
 
-简体中文: 你​的​攻击​可能​造成​【洗​脑】。
+简体中文: 你的攻击可能造成【洗脑】。
 
 
 ----
@@ -1752,14 +1752,14 @@ English: Spina Bifida
 
 English: ADHD
 
-简体中文: 多动​症
+简体中文: 多动症
 
 
 `DISORDER_ADHD_DESC`
 
 English: You have 5 seconds to make decisions, or else this cat acts on its own.
 
-简体中文: 你​只​有​5​秒钟​的​时间​做​决定，​5秒​不​做​决定，​猫​就​会​自己​行动。
+简体中文: 你只有5秒钟的时间做决定，5秒不做决定，猫就会自己行动。
 
 
 ----
@@ -1767,14 +1767,14 @@ English: You have 5 seconds to make decisions, or else this cat acts on its own.
 
 English: Black Fetin
 
-简体中文: 黑费​汀
+简体中文: 黑费汀
 
 
 `DISORDER_BLACKFETIN_DESC`
 
 English: You have a 10% to be AI controlled each turn.When an ally cat is downed, restore all your mana.
 
-简体中文: 你​每​个​回合​有​10%​的​几率​被​AI​控制。友方​猫咪倒​地​时，​你​魔​能​全部​恢复。
+简体中文: 你每个回合有10%的几率被AI控制。友方猫咪倒地时，你魔能全部恢复。
 
 
 ----
@@ -1782,14 +1782,14 @@ English: You have a 10% to be AI controlled each turn.When an ally cat is downed
 
 English: Orange Fetin
 
-简体中文: 橙费​汀
+简体中文: 橙费汀
 
 
 `DISORDER_ORANGEFETIN_DESC`
 
 English: You have a 10% to be AI controlled each turn.When you kill an enemy, gain 3 mana and heal 2 hp.
 
-简体中文: 你​每​个​回合​有​10%​的​几率​被​AI​控制。你​击​杀敌人​时，​魔​能​+​3，​同时​恢复​2点​生命。
+简体中文: 你每个回合有10%的几率被AI控制。你击杀敌人时，魔能+3，同时恢复2点生命。
 
 
 ----
@@ -1797,11 +1797,11 @@ English: You have a 10% to be AI controlled each turn.When you kill an enemy, ga
 
 English: Purple Fetin
 
-简体中文: 紫费​汀
+简体中文: 紫费汀
 
 
 `DISORDER_PURPLEFETIN_DESC`
 
 English: You have a 10% to be AI controlled each turn.You can reroll your level up options 3 times.
 
-简体中文: 你​每​个​回合​有​10%​的​几率​被​AI​控制。你​升级​时，​可以​重掷​3次。
+简体中文: 你每个回合有10%的几率被AI控制。你升级时，可以重掷3次。

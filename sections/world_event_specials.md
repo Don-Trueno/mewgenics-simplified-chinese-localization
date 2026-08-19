@@ -4,7 +4,7 @@
 
 English: Seduced Boulder
 
-简体中文: 被​引诱​的​巨石
+简体中文: 被引诱的巨石
 
 
 ----
@@ -20,7 +20,7 @@ English: Bounty Hunter
 
 English: This poor little guy didn't stand a chance!
 
-简体中文: 这个​可怜​的​小家​伙​根本​毫​无​胜算！
+简体中文: 这个可怜的小家伙根本毫无胜算！
 
 
 ----
@@ -28,11 +28,11 @@ English: This poor little guy didn't stand a chance!
 
 English: Strange Egg
 
-简体中文: 奇怪​的​蛋
+简体中文: 奇怪的蛋
 
 
 `ENEMY_STRANGEEGG_DESC`
 
 English: What could it hatch into?
 
-简体中文: 会​孵​出来​什么​呢？
+简体中文: 会孵出来什么呢？

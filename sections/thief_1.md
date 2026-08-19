@@ -4,21 +4,21 @@
 
 English: Backstabber
 
-简体中文: 背刺​专家
+简体中文: 背刺专家
 
 
 `PASSIVE_BACKSTABBER_DESC`
 
 English: Your backstabs are always critical.
 
-简体中文: 你​的​背刺​一定​暴击。
+简体中文: 你的背刺一定暴击。
 
 
 `PASSIVE_BACKSTABBER2_DESC`
 
 English: Your backstabs are always critical.When you land a critical hit, gain a random stat up.
 
-简体中文: 你​的​背刺​一定​暴击。你​每​次​暴击​时，​随机​1​种​属性​提升。
+简体中文: 你的背刺一定暴击。你每次暴击时，随机1种属性提升。
 
 
 ----
@@ -33,14 +33,14 @@ English: Golden Claws
 
 English: Gain +1 Damage for each coin you collect.
 
-简体中文: 你​每​捡​到​1​块​钱，​伤害​+​1。
+简体中文: 你每捡到1块钱，伤害+1。
 
 
 `PASSIVE_GOLDENCLAWS2_DESC`
 
 English: Gain +2 Damage for each coin you collect.
 
-简体中文: 你​每​捡​到​1​块​钱，​伤害​+​2。
+简体中文: 你每捡到1块钱，伤害+2。
 
 
 ----
@@ -55,14 +55,14 @@ English: Stealthed
 
 English: Start each battle with Stealth.
 
-简体中文: 每场​战斗​开始​时​处于​【隐​匿】​状态。
+简体中文: 每场战斗开始时处于【隐匿】状态。
 
 
 `PASSIVE_STEALTHED2_DESC`
 
 English: Start each battle with Stealth. Gain Stealth when you get a kill.
 
-简体中文: 每场​战斗​开始​时​处于​【隐​匿】​状态。​击杀​单位​时​获得​【隐​匿】。
+简体中文: 每场战斗开始时处于【隐匿】状态。击杀单位时获得【隐匿】。
 
 
 ----
@@ -77,14 +77,14 @@ English: Poison Tips
 
 English: Your basic attack inflicts Poison 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1​层【​中​毒】。
+简体中文: 你的普通攻击会施加1层【中毒】。
 
 
 `PASSIVE_POISONTIPS2_DESC`
 
 English: Your basic attack inflicts Poison 1.Poison you inflict is doubled.
 
-简体中文: 你​的​普通​攻击​会​施​加1​层【​中​毒】。你​施加​的​【中​毒】​翻​倍。
+简体中文: 你的普通攻击会施加1层【中毒】。你施加的【中毒】翻倍。
 
 
 ----
@@ -92,21 +92,21 @@ English: Your basic attack inflicts Poison 1.Poison you inflict is doubled.
 
 English: Burgle
 
-简体中文: 偷​钱
+简体中文: 偷钱
 
 
 `PASSIVE_BURGLE_DESC`
 
 English: Your basic attack gains you 1 coin when it deals damage.
 
-简体中文: 你​普通​攻击​造成​伤害​时，​获得​1​块钱。
+简体中文: 你普通攻击造成伤害时，获得1块钱。
 
 
 `PASSIVE_BURGLE2_DESC`
 
 English: Your basic attack gains you 1 coin and spawns a coin pickup when it deals damage.
 
-简体中文: 你​普通​攻击​造成​伤害​时，​获得​1​块钱，​同时​产生​1​枚​可以​捡起​的​钱。
+简体中文: 你普通攻击造成伤害时，获得1块钱，同时产生1枚可以捡起的钱。
 
 
 ----
@@ -114,21 +114,21 @@ English: Your basic attack gains you 1 coin and spawns a coin pickup when it dea
 
 English: More!
 
-简体中文: 再​来！
+简体中文: 再来！
 
 
 `PASSIVE_SWIFTKILLER_DESC`
 
 English: When you kill a unit, refresh your movement action.
 
-简体中文: 你​击杀​单位​时，​你​的​移动​行动​刷新。
+简体中文: 你击杀单位时，你的移动行动刷新。
 
 
 `PASSIVE_SWIFTKILLER2_DESC`
 
 English: When you kill a unit, refresh your movement and basic attack.
 
-简体中文: 你​击杀​单位​时，​你​的​移动​行动​和​普通​攻击​刷新。
+简体中文: 你击杀单位时，你的移动行动和普通攻击刷新。
 
 
 ----
@@ -136,21 +136,21 @@ English: When you kill a unit, refresh your movement and basic attack.
 
 English: Long Stride
 
-简体中文: 大步​流星
+简体中文: 大步流星
 
 
 `PASSIVE_LONGSTRIDER_DESC`
 
 English: +1 movement range.
 
-简体中文: 移动​范围​+​1。
+简体中文: 移动范围+1。
 
 
 `PASSIVE_LONGSTRIDER2_DESC`
 
 English: +2 movement range.+10% dodge chance.
 
-简体中文: 移动​范围​+​2。闪​避​几率​+10%​。
+简体中文: 移动范围+2。闪避几率+10%。
 
 
 ----
@@ -158,21 +158,21 @@ English: +2 movement range.+10% dodge chance.
 
 English: Double Throw
 
-简体中文: 子​母钉
+简体中文: 子母钉
 
 
 `PASSIVE_DOUBLETHROW_DESC`
 
 English: Your basic attack hits twice for half damage.
 
-简体中文: 你​的​普通​攻击会​打2下，​每​下​只​有​1/2​伤害。
+简体中文: 你的普通攻击会打2下，每下只有1/2伤害。
 
 
 `PASSIVE_DOUBLETHROW2_DESC`
 
 English: Your basic attack hits thrice for 1/3rd damage.
 
-简体中文: 你​的​普通​攻击会​打3下，​每​下​只​有​1/3​伤害。
+简体中文: 你的普通攻击会打3下，每下只有1/3伤害。
 
 
 ----
@@ -187,14 +187,14 @@ English: Bounty Hunter
 
 English: During your turn, one random enemy has a Bounty.
 
-简体中文: 你​的​回合​期间，​随机​有​1​个​敌人头​顶​赏金。
+简体中文: 你的回合期间，随机有1个敌人头顶赏金。
 
 
 `PASSIVE_BOUNTYHUNTER2_DESC`
 
 English: During your turn, 2 random enemies have a large Bounty.
 
-简体中文: 你​的​回合​期间，​随机​有​2​个​敌人​头顶​大额​赏金。
+简体中文: 你的回合期间，随机有2个敌人头顶大额赏金。
 
 
 ----
@@ -202,21 +202,21 @@ English: During your turn, 2 random enemies have a large Bounty.
 
 English: Razor Claws
 
-简体中文: 锐利​之​爪
+简体中文: 锐利之爪
 
 
 `PASSIVE_RAZORCLAWS_DESC`
 
 English: Your basic attack inflicts Bleed 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1层【出​血】。
+简体中文: 你的普通攻击会施加1层【出血】。
 
 
 `PASSIVE_RAZORCLAWS2_DESC`
 
 English: All of your damaging abilities inflict Bleed 1.
 
-简体中文: 你​造成​伤害​的​能力​都​会​施​加1层【出​血】。
+简体中文: 你造成伤害的能力都会施加1层【出血】。
 
 
 ----
@@ -224,21 +224,21 @@ English: All of your damaging abilities inflict Bleed 1.
 
 English: Swift Looter
 
-简体中文: 闪​电扒​手
+简体中文: 闪电扒手
 
 
 `PASSIVE_SWIFTLOOTER_DESC`
 
 English: When you collect a coin pickup, refresh your movement action.1-2 extra coins spawn in each battle.
 
-简体中文: 你​捡​起​钱​时，​你​的​移动​行动​刷新。每场​战斗​会额​外生​成​1–2​块钱。
+简体中文: 你捡起钱时，你的移动行动刷新。每场战斗会额外生成1–2块钱。
 
 
 `PASSIVE_SWIFTLOOTER2_DESC`
 
 English: When you collect a coin pickup, refresh your movement action and gain +1 [img:dex] and +1 [img:spd].2-3 extra coins spawn in each battle.
 
-简体中文: 你​捡​起​钱​时，​你​的​移动​行动​刷新，​同时​[img:dex]+​1、​[img:spd]+​1。每场​战斗​会额​外生​成​2–3​块钱。
+简体中文: 你捡起钱时，你的移动行动刷新，同时[img:dex]+1、[img:spd]+1。每场战斗会额外生成2–3块钱。
 
 
 ----
@@ -246,21 +246,21 @@ English: When you collect a coin pickup, refresh your movement action and gain +
 
 English: First Strike
 
-简体中文: 先​爪
+简体中文: 先爪
 
 
 `PASSIVE_ALPHASTRIKE_DESC`
 
 English: Gain an extra turn at the start of the battle.
 
-简体中文: 战斗​开始​时​获得​1​个额​外​回合。
+简体中文: 战斗开始时获得1个额外回合。
 
 
 `PASSIVE_ALPHASTRIKE2_DESC`
 
 English: Gain an extra turn at the start of the battle. Damage you deal on this turn is always critical.
 
-简体中文: 战斗​开始​时​获得​1​个额​外​回合。​这个​回合​你​造成​的​伤害​一定​暴击。
+简体中文: 战斗开始时获得1个额外回合。这个回合你造成的伤害一定暴击。
 
 
 ----
@@ -275,14 +275,14 @@ English: ZIP!
 
 English: Your movement action is Shadowstep.
 
-简体中文: 你​的​移动​行动​变成​【​暗​影步】。
+简体中文: 你的移动行动变成【暗影步】。
 
 
 `PASSIVE_ZIP2_DESC`
 
 English: Your movement action is Shadowstep.You can use your movement action an extra time each turn.
 
-简体中文: 你​的​移动​行动​变成​【​暗​影步】。每​个​回合​获得​1​次​奖励​移动。
+简体中文: 你的移动行动变成【暗影步】。每个回合获得1次奖励移动。
 
 
 ----
@@ -297,14 +297,14 @@ English: Weak Spot
 
 English: Your basic attack ignores shield and inflicts Weakness 1.
 
-简体中文: 你​的​普通​攻击​无视护盾，​同时​施​加1层【虚​弱】。
+简体中文: 你的普通攻击无视护盾，同时施加1层【虚弱】。
 
 
 `PASSIVE_WEAKSPOT2_DESC`
 
 English: All of your damaging abilities ignore shield and inflict Weakness 2. +25% crit chance.
 
-简体中文: 你​造成​伤害​的​能力​都​无视​护盾，​同时​施​加2层【虚​弱】。​暴击​几率​+25%​。
+简体中文: 你造成伤害的能力都无视护盾，同时施加2层【虚弱】。暴击几率+25%。
 
 
 ----
@@ -319,14 +319,14 @@ English: Penetrate
 
 English: Your basic attack passes through units and ignores shield. +1 Range.
 
-简体中文: 你​的​普通​攻击​会​穿过​单位​并​无​视​护盾。​范围​+​1。
+简体中文: 你的普通攻击会穿过单位并无视护盾。范围+1。
 
 
 `PASSIVE_PENETRATE2_DESC`
 
 English: Your basic attack passes through units and ignores shield. +10 Range.
 
-简体中文: 你​的​普通​攻击​会​穿过​单位​并​无​视​护盾。​范围​+​10。
+简体中文: 你的普通攻击会穿过单位并无视护盾。范围+10。
 
 
 ----
@@ -341,14 +341,14 @@ English: After Image
 
 English: When you move, spawn a shadow where you moved from. The shadow mimics your basic action but fades away at the end of your turn.
 
-简体中文: 你​移动​时，​会​在​离开​的​地方​生成​1​个​影子。​影子​会​模仿​你​的​基础​行动，​但​会​在​你​的​回合​结束​时​消散。
+简体中文: 你移动时，会在离开的地方生成1个影子。影子会模仿你的基础行动，但会在你的回合结束时消散。
 
 
 `PASSIVE_AFTERIMAGE2_DESC`
 
 English: When you move, spawn a shadow where you moved from. The shadow mimics your basic action.
 
-简体中文: 你​移动​时，​会​在​离开​的​地方​生成​1​个​影子。​影子​会​模仿​你​的​基础​行动。
+简体中文: 你移动时，会在离开的地方生成1个影子。影子会模仿你的基础行动。
 
 
 ----
@@ -363,14 +363,14 @@ English: Shiv
 
 English: Your basic attack has +2 damage, +25% critical chance, and inflicts Bleed 1 when attacking a unit in melee range.
 
-简体中文: 你​对​近身​范围​的​单位​发动​普通​攻击​时，​伤害​+​2、​暴击​几率​+25%​，​同时​施​加1层【出​血】。
+简体中文: 你对近身范围的单位发动普通攻击时，伤害+2、暴击几率+25%，同时施加1层【出血】。
 
 
 `PASSIVE_SHIV2_DESC`
 
 English: Your basic attack has +2 damage, +50% critical chance, and inflicts Bleed 2 when attacking a unit in melee range.
 
-简体中文: 你​对​近身​范围​的​单位​发动​普通​攻击​时，​伤害​+​2、​暴击​几率​+50%​，​同时​施​加2层【出​血】。
+简体中文: 你对近身范围的单位发动普通攻击时，伤害+2、暴击几率+50%，同时施加2层【出血】。
 
 
 ----
@@ -385,14 +385,14 @@ English: Critical
 
 English: Your critical hits deal +100% more damage. Gain +1 [img:lck] whenever you make a critical hit.
 
-简体中文: 你​的​暴击​伤害​+100%​。​你​只要​暴击，​就​[img:lck]+​1。
+简体中文: 你的暴击伤害+100%。你只要暴击，就[img:lck]+1。
 
 
 `PASSIVE_CRITICAL2_DESC`
 
 English: Your critical hits deal +100% more damage and inflict Bleed and Weakness 1.  Gain +1 [img:lck] whenever you make a critical hit.
 
-简体中文: 你​的​暴击​伤害​+100%​，​同时​会​造成​1层​【出​血】​和​1层​【虚​弱】。​你​只要​暴击，​就​[img:lck]+​1。
+简体中文: 你的暴击伤害+100%，同时会造成1层【出血】和1层【虚弱】。你只要暴击，就[img:lck]+1。
 
 
 ----
@@ -400,21 +400,21 @@ English: Your critical hits deal +100% more damage and inflict Bleed and Weaknes
 
 English: Loot Hoarder
 
-简体中文: 战利品​贮藏者
+简体中文: 战利品贮藏者
 
 
 `PASSIVE_LOOTHOARDER_DESC`
 
 English: Automatically collect all pickups at the end of the battle if you're not downed.
 
-简体中文: 战斗​结束​时，​如果​你​没有​倒地，​那么​自动​捡起​所有​可以​捡起​的​物品。
+简体中文: 战斗结束时，如果你没有倒地，那么自动捡起所有可以捡起的物品。
 
 
 `PASSIVE_LOOTHOARDER2_DESC`
 
 English: Automatically destroy all enemy bodies and collect all pickups at the end of the battle if you're not downed.
 
-简体中文: 战斗​结束​时，​如果​你​没有​倒地，​那么​自动​摧毁​敌方​所有​尸体，​同时​捡起​所有​可以​捡起​的​物品。
+简体中文: 战斗结束时，如果你没有倒地，那么自动摧毁敌方所有尸体，同时捡起所有可以捡起的物品。
 
 
 ----
@@ -429,14 +429,14 @@ English: Cripple
 
 English: Your critical hits inflict Immobilize and Weakness 2.
 
-简体中文: 你​的​暴击​会​施​加【​移动​受限】​和​2层​【虚​弱】。
+简体中文: 你的暴击会施加【移动受限】和2层【虚弱】。
 
 
 `PASSIVE_CRIPPLE2_DESC`
 
 English: Your critical hits inflict Stun and Weakness 2.
 
-简体中文: 你​的​暴击​会​施​加【眩晕】​和​2层​【虚​弱】。
+简体中文: 你的暴击会施加【眩晕】和2层【虚弱】。
 
 
 ----
@@ -451,14 +451,14 @@ English: Agile
 
 English: +2 Movement Range. If you move fewer tiles than your full movement range, you can move a 2nd time for the rest of your movement range.
 
-简体中文: 移动​范围​+​2。​如果​你​移动​的​格数​少于​自己​的​移动​范围​上限，​那么​你​可以​再​移动​1次，​用​完​剩​余​的​移动​范围。
+简体中文: 移动范围+2。如果你移动的格数少于自己的移动范围上限，那么你可以再移动1次，用完剩余的移动范围。
 
 
 `PASSIVE_AGILE2_DESC`
 
 English: +4 Movement Range. If you move fewer tiles than your full movement range, you can move a 2nd, 3rd and 4th time for the rest of your movement range.
 
-简体中文: 移动​范围​+​4。​如果​你​移动​的​格数​少于​自己​的​移动​范围​上限，​那么​你​可以​再​移动​3次，​用​完​剩​余​的​移动​范围。
+简体中文: 移动范围+4。如果你移动的格数少于自己的移动范围上限，那么你可以再移动3次，用完剩余的移动范围。
 
 
 ----
@@ -466,21 +466,21 @@ English: +4 Movement Range. If you move fewer tiles than your full movement rang
 
 English: Shank
 
-简体中文: 身​后​刀
+简体中文: 身后刀
 
 
 `PASSIVE_SHANK_DESC`
 
 English: When behind and adjacent to an enemy, your basic attack is a melee attack that hits twice.
 
-简体中文: 你​在​敌人​身后​而且​跟​对​方​相邻​时，​你​的​普通​攻击​变成​近​身​攻击，​可以​连​打​2次。
+简体中文: 你在敌人身后而且跟对方相邻时，你的普通攻击变成近身攻击，可以连打2次。
 
 
 `PASSIVE_SHANK2_DESC`
 
 English: When behind and adjacent to an enemy, your basic attack is a melee attack that hits thrice!
 
-简体中文: 你​在​敌人​身后​而且​跟​对​方​相邻​时，​你​的​普通​攻击​变成​近​身​攻击，​可以​连​打​3次。
+简体中文: 你在敌人身后而且跟对方相邻时，你的普通攻击变成近身攻击，可以连打3次。
 
 
 ----
@@ -495,14 +495,14 @@ English: Flip a Coin
 
 English: When you gain a coin, you have a 50% chance to spawn a coin on a random tile and a 50% chance to gain +2 [img:spd] and +2 [img:lck].
 
-简体中文: 你​获得​钱​时，​有​50%​的​几率​随机​在​1个​方格生​成​1​块​钱，​有​50%​的​几率​[img:spd]+​2、​[img:lck]+​2。
+简体中文: 你获得钱时，有50%的几率随机在1个方格生成1块钱，有50%的几率[img:spd]+2、[img:lck]+2。
 
 
 `PASSIVE_FLIPACOIN2_DESC`
 
 English: When you gain a coin, you have a 50% chance to spawn 2 coins on random tiles and a 50% chance to gain +2 [img:spd], +2 [img:lck] and +2 [img:dex].
 
-简体中文: 你​获得​钱​时，​有​50%​的​几率​随机​在​2个​方格​分别生成​1​块​钱，​有​50%​的​几率​[img:spd]+​2、​[img:lck]+​2、​[img:dex]+​2。
+简体中文: 你获得钱时，有50%的几率随机在2个方格分别生成1块钱，有50%的几率[img:spd]+2、[img:lck]+2、[img:dex]+2。
 
 
 ----
@@ -517,14 +517,14 @@ English: Shake Down
 
 English: Your critical hits spawn a coin and a random pickup.
 
-简体中文: 你​的​暴击​会​生成​1​块钱​和​随机​1​件​可以​捡起​的​物品。
+简体中文: 你的暴击会生成1块钱和随机1件可以捡起的物品。
 
 
 `PASSIVE_SHAKEDOWN2_DESC`
 
 English: +25% critical hit chance. Your critical hits spawn a coin and two random pickups.
 
-简体中文: 暴击​几率​+25%​。​你​的​暴击​会​生成​1​块钱​和​随机​2件​可以​捡起​的​物品。
+简体中文: 暴击几率+25%。你的暴击会生成1块钱和随机2件可以捡起的物品。
 
 
 ----
@@ -532,21 +532,21 @@ English: +25% critical hit chance. Your critical hits spawn a coin and two rando
 
 English: Sweetspot
 
-简体中文: 最​佳​位​置
+简体中文: 最佳位置
 
 
 `PASSIVE_SWEETSPOT_DESC`
 
 English: +1 Range. Your basic attack deals more damage the farther away you are from the target.
 
-简体中文: 范围​+​1。​你​离目标越远，​普通​攻击​的​伤害​越高。
+简体中文: 范围+1。你离目标越远，普通攻击的伤害越高。
 
 
 `PASSIVE_SWEETSPOT2_DESC`
 
 English: +6 Range. Your basic attack deals more damage the farther away you are from the target.
 
-简体中文: 范围​+​6。​你​离目标越远，​普通​攻击​的​伤害​越高。
+简体中文: 范围+6。你离目标越远，普通攻击的伤害越高。
 
 
 ----
@@ -554,18 +554,18 @@ English: +6 Range. Your basic attack deals more damage the farther away you are 
 
 English: Pinpoint
 
-简体中文: 精准​定​位
+简体中文: 精准定位
 
 
 `PASSIVE_PINPOINT_DESC`
 
 English: Your critical hits inflict Marked.
 
-简体中文: 你​的​暴击​会​施​加【​标记】。
+简体中文: 你的暴击会施加【标记】。
 
 
 `PASSIVE_PINPOINT2_DESC`
 
 English: Your critical hits inflict Marked.Your critical hits deal 100% more damage.
 
-简体中文: 你​的​暴击​会​施​加【​标记】。你​暴击​的​伤害​+100%​。
+简体中文: 你的暴击会施加【标记】。你暴击的伤害+100%。

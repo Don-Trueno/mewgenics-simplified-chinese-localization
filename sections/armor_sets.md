@@ -4,14 +4,14 @@
 
 English: Advanced Alloy Hat
 
-简体中文: 高级​合金头​盔
+简体中文: 高级合金头盔
 
 
 `ARMOR_ADVANCEDHAT_DESC`
 
 English: +2 Brace, +2 Thorns.Brittle.
 
-简体中文: 【招架】​+​2，​【尖​刺】​+​2。易碎。
+简体中文: 【招架】+2，【尖刺】+2。易碎。
 
 
 ----
@@ -19,14 +19,14 @@ English: +2 Brace, +2 Thorns.Brittle.
 
 English: Advanced Alloy Mask
 
-简体中文: 高级​合金面​罩
+简体中文: 高级合金面罩
 
 
 `ARMOR_ADVANCEDMASK_DESC`
 
 English: +2 Brace, +2 Thorns.Brittle.
 
-简体中文: 【招架】​+​2，​【尖​刺】​+​2。易碎。
+简体中文: 【招架】+2，【尖刺】+2。易碎。
 
 
 ----
@@ -34,14 +34,14 @@ English: +2 Brace, +2 Thorns.Brittle.
 
 English: Advanced Alloy Armor
 
-简体中文: 高级​合金盔甲
+简体中文: 高级合金盔甲
 
 
 `ARMOR_ADVANCEDARMOR_DESC`
 
 English: +2 Brace, +2 Thorns.Brittle.
 
-简体中文: 【招架】​+​2，​【尖​刺】​+​2。易碎。
+简体中文: 【招架】+2，【尖刺】+2。易碎。
 
 
 ----
@@ -49,14 +49,14 @@ English: +2 Brace, +2 Thorns.Brittle.
 
 English: Advanced Alloy Set Bonus!
 
-简体中文: 高级​合金​套装加成！
+简体中文: 高级合金套装加成！
 
 
 `SETBONUS_ADVALLOY_DESC`
 
 English: Advanced Alloy Set Pieces are no longer Brittle.
 
-简体中文: 高级​合金​套​装物品​不​再​易碎。
+简体中文: 高级合金套装物品不再易碎。
 
 
 ----
@@ -64,14 +64,14 @@ English: Advanced Alloy Set Pieces are no longer Brittle.
 
 English: Alloy Hat
 
-简体中文: 合​金头​盔
+简体中文: 合金头盔
 
 
 `ARMOR_ALLOYHAT_DESC`
 
 English: +1 Brace, +2 Thorns.Brittle.
 
-简体中文: 【招架】​+​1，​【尖​刺】​+​2。易碎。
+简体中文: 【招架】+1，【尖刺】+2。易碎。
 
 
 ----
@@ -79,14 +79,14 @@ English: +1 Brace, +2 Thorns.Brittle.
 
 English: Alloy Mask
 
-简体中文: 合​金面​罩
+简体中文: 合金面罩
 
 
 `ARMOR_ALLOYMASK_DESC`
 
 English: +1 Brace, +2 Thorns.Brittle.
 
-简体中文: 【招架】​+​1，​【尖​刺】​+​2。易碎。
+简体中文: 【招架】+1，【尖刺】+2。易碎。
 
 
 ----
@@ -101,7 +101,7 @@ English: Alloy Armor
 
 English: +1 Brace, +2 Thorns.Brittle.
 
-简体中文: 【招架】​+​1，​【尖​刺】​+​2。易碎。
+简体中文: 【招架】+1，【尖刺】+2。易碎。
 
 
 ----
@@ -109,14 +109,14 @@ English: +1 Brace, +2 Thorns.Brittle.
 
 English: Alloy Set Bonus!
 
-简体中文: 合金​套装加成！
+简体中文: 合金套装加成！
 
 
 `SETBONUS_ALLOY_DESC`
 
 English: Alloy Set Pieces are no longer Brittle.
 
-简体中文: 合金​套​装物品​不​再​易碎。
+简体中文: 合金套装物品不再易碎。
 
 
 ----
@@ -124,7 +124,7 @@ English: Alloy Set Pieces are no longer Brittle.
 
 English: Ancestor's Skull
 
-简体中文: 祖先​的​头骨
+简体中文: 祖先的头骨
 
 
 `ARMOR_ANCESTORSSKULL_DESC`
@@ -139,7 +139,7 @@ English: - {str_aux_passive_name} -{str_aux_passive_desc}
 
 English: Ancestor's Jaw
 
-简体中文: 祖先​的​下颚
+简体中文: 祖先的下颚
 
 
 `ARMOR_ANCESTORSJAW_DESC`
@@ -154,7 +154,7 @@ English: - {str_aux_passive_name} -{str_aux_passive_desc}
 
 English: Ancestor's Bones
 
-简体中文: 祖先​尸骨
+简体中文: 祖先尸骨
 
 
 `ARMOR_ANCESTORSBONES_DESC`
@@ -169,14 +169,14 @@ English: - {str_aux_passive_name} -{str_aux_passive_desc}
 
 English: Ancestor Set Bonus!
 
-简体中文: 祖先​套装​加成！
+简体中文: 祖先套装加成！
 
 
 `SETBONUS_ANCESTOR_DESC`
 
 English: Spawn a spectral copy of yourself when you die.The copy dies at the end of its turn.
 
-简体中文: 你​死亡时​会​给​自己​生​成​1​个​幽魂复​制体。这个​复制体会​在​它​的​回合​结束​时​死亡。
+简体中文: 你死亡时会给自己生成1个幽魂复制体。这个复制体会在它的回合结束时死亡。
 
 
 ----
@@ -184,14 +184,14 @@ English: Spawn a spectral copy of yourself when you die.The copy dies at the end
 
 English: Scary Baby
 
-简体中文: 吓人​宝宝
+简体中文: 吓人宝宝
 
 
 `ARMOR_SCARYBABY_DESC`
 
 English: Inflict Fear 2 on a random enemy at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​随机​1​个​敌人​获得​2层​【害​怕】。
+简体中文: 每场战斗开始时，随机1个敌人获得2层【害怕】。
 
 
 ----
@@ -199,14 +199,14 @@ English: Inflict Fear 2 on a random enemy at the start of each battle.
 
 English: Charming Baby
 
-简体中文: 彩虹​宝宝
+简体中文: 彩虹宝宝
 
 
 `ARMOR_CHARMINGBABY_DESC`
 
 English: Inflict Charmed 2 on a random enemy at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​随机​1​个​敌人​获得​2层【洗​脑】。
+简体中文: 每场战斗开始时，随机1个敌人获得2层【洗脑】。
 
 
 ----
@@ -221,7 +221,7 @@ English: Freezing Baby
 
 English: Inflict Freeze 2 on a random enemy at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​随机​1​个​敌人​获得​2层【冻​住】。
+简体中文: 每场战斗开始时，随机1个敌人获得2层【冻住】。
 
 
 ----
@@ -229,14 +229,14 @@ English: Inflict Freeze 2 on a random enemy at the start of each battle.
 
 English: Baby Set Bonus!
 
-简体中文: 宝宝​套装​加成！
+简体中文: 宝宝套装加成！
 
 
 `SETBONUS_BABY_DESC`
 
 English: Start battle with a baby version of yourself.
 
-简体中文: 每场​战斗​开始​时，​自带​1​个​宝宝​版本​的​自己。
+简体中文: 每场战斗开始时，自带1个宝宝版本的自己。
 
 
 ----
@@ -244,14 +244,14 @@ English: Start battle with a baby version of yourself.
 
 English: Barbed Hat
 
-简体中文: 倒刺​帽子
+简体中文: 倒刺帽子
 
 
 `ARMOR_BARBEDHAT_DESC`
 
 English: +1 Damage, +1 Thorns, -1 max HP.
 
-简体中文: 伤害​+​1，​【尖​刺】​+​1，​生命​上限​-​1。
+简体中文: 伤害+1，【尖刺】+1，生命上限-1。
 
 
 ----
@@ -259,14 +259,14 @@ English: +1 Damage, +1 Thorns, -1 max HP.
 
 English: Barbed Mask
 
-简体中文: 倒​刺面​罩
+简体中文: 倒刺面罩
 
 
 `ARMOR_BARBEDMASK_DESC`
 
 English: +1 Damage, +1 Thorns, -1 max HP.
 
-简体中文: 伤害​+​1，​【尖​刺】​+​1，​生命​上限​-​1。
+简体中文: 伤害+1，【尖刺】+1，生命上限-1。
 
 
 ----
@@ -274,14 +274,14 @@ English: +1 Damage, +1 Thorns, -1 max HP.
 
 English: Barbed Necklace
 
-简体中文: 倒刺​项​链
+简体中文: 倒刺项链
 
 
 `ARMOR_BARBEDARMOR_DESC`
 
 English: +1 Damage, +1 Thorns, -1 max HP.
 
-简体中文: 伤害​+​1，​【尖​刺】​+​1，​生命​上限​-​1。
+简体中文: 伤害+1，【尖刺】+1，生命上限-1。
 
 
 ----
@@ -289,14 +289,14 @@ English: +1 Damage, +1 Thorns, -1 max HP.
 
 English: Barbed Set Bonus!
 
-简体中文: 倒刺​套装​加成！
+简体中文: 倒刺套装加成！
 
 
 `SETBONUS_BARBED_DESC`
 
 English: +3 Thorns.
 
-简体中文: 【尖刺】​+​3。
+简体中文: 【尖刺】+3。
 
 
 ----
@@ -304,14 +304,14 @@ English: +3 Thorns.
 
 English: Big Rock Hat
 
-简体中文: 大​石头​帽子
+简体中文: 大石头帽子
 
 
 `ARMOR_BIGROCKHAT_DESC`
 
 English: Brace 2.
 
-简体中文: 2层【招​架】。
+简体中文: 2层【招架】。
 
 
 ----
@@ -319,14 +319,14 @@ English: Brace 2.
 
 English: Big Rock Mask
 
-简体中文: 大石头面​具
+简体中文: 大石头面具
 
 
 `ARMOR_BIGROCKMASK_DESC`
 
 English: Brace 2.
 
-简体中文: 2层【招​架】。
+简体中文: 2层【招架】。
 
 
 ----
@@ -334,14 +334,14 @@ English: Brace 2.
 
 English: Big Rock Necklace
 
-简体中文: 大​石头​项​链
+简体中文: 大石头项链
 
 
 `ARMOR_BIGROCKNECKLACE_DESC`
 
 English: Brace 2.
 
-简体中文: 2层【招​架】。
+简体中文: 2层【招架】。
 
 
 ----
@@ -349,14 +349,14 @@ English: Brace 2.
 
 English: Big Rock Set Bonus!
 
-简体中文: 大​石头​套装​加成！
+简体中文: 大石头套装加成！
 
 
 `SETBONUS_BIGROCK_DESC`
 
 English: Spawn 2 Charmed Geolads at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​生成​2​个​【洗​脑】​的​大力​石。
+简体中文: 每场战斗开始时，生成2个【洗脑】的大力石。
 
 
 ----
@@ -364,7 +364,7 @@ English: Spawn 2 Charmed Geolads at the start of each battle.
 
 English: Bionic Skull Plating
 
-简体中文: 仿​生头​部​板​块
+简体中文: 仿生头部板块
 
 
 `ARMOR_BIONICHAT_DESC`
@@ -379,7 +379,7 @@ English: Fragile.
 
 English: Bionic Face Plating
 
-简体中文: 仿​生面​部​板​块
+简体中文: 仿生面部板块
 
 
 `ARMOR_BIONICMASK_DESC`
@@ -394,7 +394,7 @@ English: Fragile.
 
 English: Bionic Neck Plating
 
-简体中文: 仿生颈部​板​块
+简体中文: 仿生颈部板块
 
 
 `ARMOR_BIONICARMOR_DESC`
@@ -409,14 +409,14 @@ English: Fragile.
 
 English: Bionic Set Bonus!
 
-简体中文: 仿生​套装​加成！
+简体中文: 仿生套装加成！
 
 
 `SETBONUS_BIONIC_DESC`
 
 English: Your movement action becomes an infinite range Teleport.Bionic Set Pieces are no longer Fragile.
 
-简体中文: 你​的​移动​行动​变成​无限​距离​传送。仿生​套​装物品​不​再​易损。
+简体中文: 你的移动行动变成无限距离传送。仿生套装物品不再易损。
 
 
 ----
@@ -424,14 +424,14 @@ English: Your movement action becomes an infinite range Teleport.Bionic Set Piec
 
 English: Skull Cap
 
-简体中文: 骷髅​帽子
+简体中文: 骷髅帽子
 
 
 `ARMOR_BONESHAT_DESC`
 
 English: Breaks when [img:shield] is depleted.When it breaks, gain +1 [img:int] and +3 Health Regen for the rest of the battle.
 
-简体中文: [img:shield]​耗尽时​会​损坏。损坏​时，​本场​战​斗​期间​[img:int]+​1、​生命​自然​恢复​+​3。
+简体中文: [img:shield]耗尽时会损坏。损坏时，本场战斗期间[img:int]+1、生命自然恢复+3。
 
 
 ----
@@ -446,7 +446,7 @@ English: Jawbone
 
 English: Breaks when [img:shield] is depleted.When it breaks, gain +1 [img:str] and +3 Health Regen for the rest of the battle.
 
-简体中文: [img:shield]​耗尽时​会​损坏。损坏​时，​本场​战​斗​期间​[img:str]+​1、​生命​自然​恢复​+​3。
+简体中文: [img:shield]耗尽时会损坏。损坏时，本场战斗期间[img:str]+1、生命自然恢复+3。
 
 
 ----
@@ -454,14 +454,14 @@ English: Breaks when [img:shield] is depleted.When it breaks, gain +1 [img:str] 
 
 English: Bone Necklace
 
-简体中文: 骨头​项​链
+简体中文: 骨头项链
 
 
 `ARMOR_BONESARMOR_DESC`
 
 English: Breaks when [img:shield] is depleted.When it breaks, gain +1 [img:dex] and +3 Health Regen for the rest of the battle.
 
-简体中文: [img:shield]​耗尽时​会​损坏。损坏​时，​本场​战​斗​期间​[img:dex]+​1、​生命​自然​恢复​+​3。
+简体中文: [img:shield]耗尽时会损坏。损坏时，本场战斗期间[img:dex]+1、生命自然恢复+3。
 
 
 ----
@@ -469,14 +469,14 @@ English: Breaks when [img:shield] is depleted.When it breaks, gain +1 [img:dex] 
 
 English: Bone Set Bonus!
 
-简体中文: 骨头​套装​加成！
+简体中文: 骨头套装加成！
 
 
 `SETBONUS_BONE_DESC`
 
 English: Find a random common bone item at the end of each battle.
 
-简体中文: 每场​战斗​结束​时，​随机​获得​1件​普通骨头​物品。
+简体中文: 每场战斗结束时，随机获得1件普通骨头物品。
 
 
 ----
@@ -484,14 +484,14 @@ English: Find a random common bone item at the end of each battle.
 
 English: Brick Hat
 
-简体中文: 砖头​帽子
+简体中文: 砖头帽子
 
 
 `ARMOR_BRICKHAT_DESC`
 
 English: Inflict Bruise 1 on units that contact you.
 
-简体中文: 单位​接触​你​时会​获得​1层​【瘀​伤】。
+简体中文: 单位接触你时会获得1层【瘀伤】。
 
 
 ----
@@ -499,14 +499,14 @@ English: Inflict Bruise 1 on units that contact you.
 
 English: Brick Mask
 
-简体中文: 砖头面​罩
+简体中文: 砖头面罩
 
 
 `ARMOR_BRICKMASK_DESC`
 
 English: Inflict Bruise 1 on units that contact you.
 
-简体中文: 单位​接触​你​时会​获得​1层​【瘀​伤】。
+简体中文: 单位接触你时会获得1层【瘀伤】。
 
 
 ----
@@ -514,14 +514,14 @@ English: Inflict Bruise 1 on units that contact you.
 
 English: Brick Necklace
 
-简体中文: 砖头​项​链
+简体中文: 砖头项链
 
 
 `ARMOR_BRICKNECKLACE_DESC`
 
 English: Inflict Bruise 1 on units that contact you.
 
-简体中文: 单位​接触​你​时会​获得​1层​【瘀​伤】。
+简体中文: 单位接触你时会获得1层【瘀伤】。
 
 
 ----
@@ -529,14 +529,14 @@ English: Inflict Bruise 1 on units that contact you.
 
 English: Brick Set Bonus!
 
-简体中文: 砖头​套装​加成！
+简体中文: 砖头套装加成！
 
 
 `SETBONUS_BRICK_DESC`
 
 English: Knockback immunity.
 
-简体中文: 你​免​疫击退。
+简体中文: 你免疫击退。
 
 
 ----
@@ -544,14 +544,14 @@ English: Knockback immunity.
 
 English: Flesh Shroud
 
-简体中文: 肉​帽子
+简体中文: 肉帽子
 
 
 `ARMOR_FLESHSHROUD_DESC`
 
 English: Gain +1 [img:shield] each time you heal.When you kill a unit or destroy a corpse, it becomes meat.
 
-简体中文: 你​每​次​被​治疗​时，​[img:shield]+​1。你​击杀​单位​或​摧毁​尸体​时，​目标会​变成肉。
+简体中文: 你每次被治疗时，[img:shield]+1。你击杀单位或摧毁尸体时，目标会变成肉。
 
 
 ----
@@ -559,14 +559,14 @@ English: Gain +1 [img:shield] each time you heal.When you kill a unit or destroy
 
 English: Iron Jaw
 
-简体中文: 铁​下​巴
+简体中文: 铁下巴
 
 
 `ARMOR_IRONJAW_DESC`
 
 English: Counterattack melee attackers with a bite that deals 3 damage with Lifesteal.
 
-简体中文: 近​身​攻击​你​的​单位​会​被​你​反咬​一口，​这​次​反咬​造成​3点​伤害，​带【​吸血】。
+简体中文: 近身攻击你的单位会被你反咬一口，这次反咬造成3点伤害，带【吸血】。
 
 
 ----
@@ -574,14 +574,14 @@ English: Counterattack melee attackers with a bite that deals 3 damage with Life
 
 English: Hooked Necklace
 
-简体中文: 钩子​项​链
+简体中文: 钩子项链
 
 
 `ARMOR_HOOKEDNECKLACE_DESC`
 
 English: +2 Thorns. Cleave units that contact you.
 
-简体中文: 【尖刺】​+​2。​单位​接触​你​时会​被​狠剁。
+简体中文: 【尖刺】+2。单位接触你时会被狠剁。
 
 
 ----
@@ -589,14 +589,14 @@ English: +2 Thorns. Cleave units that contact you.
 
 English: Butcher Set Bonus!
 
-简体中文: 屠户​套装​加成！
+简体中文: 屠户套装加成！
 
 
 `SETBONUS_BUTCHER_DESC`
 
 English: Food and scrap pickups you spawn are bigger.
 
-简体中文: 你​产生​的​可以​捡起​的​食物​和​边角料​份量​变大。
+简体中文: 你产生的可以捡起的食物和边角料份量变大。
 
 
 ----
@@ -604,14 +604,14 @@ English: Food and scrap pickups you spawn are bigger.
 
 English: Cactus Mask
 
-简体中文: 仙人​掌面​具
+简体中文: 仙人掌面具
 
 
 `ARMOR_CACTUSMASK_DESC`
 
 English: +3 Thorns, Brittle.Gain +2 [img:con] permanently and heal 10 HP when this breaks.
 
-简体中文: 【尖刺】​+​3，​易碎。这个​物品​损坏​时，​[img:con]​永久​+​2，​同时​恢复​10点​生命。
+简体中文: 【尖刺】+3，易碎。这个物品损坏时，[img:con]永久+2，同时恢复10点生命。
 
 
 ----
@@ -619,14 +619,14 @@ English: +3 Thorns, Brittle.Gain +2 [img:con] permanently and heal 10 HP when th
 
 English: Cactus Hat
 
-简体中文: 仙人​掌帽子
+简体中文: 仙人掌帽子
 
 
 `ARMOR_CACTUSHAT_DESC`
 
 English: +3 Thorns, Brittle.Gain +2 [img:con] permanently and heal 10 HP when this breaks.
 
-简体中文: 【尖刺】​+​3，​易碎。这个​物品​损坏​时，​[img:con]​永久​+​2，​同时​恢复​10点​生命。
+简体中文: 【尖刺】+3，易碎。这个物品损坏时，[img:con]永久+2，同时恢复10点生命。
 
 
 ----
@@ -634,14 +634,14 @@ English: +3 Thorns, Brittle.Gain +2 [img:con] permanently and heal 10 HP when th
 
 English: Cactus Necklace
 
-简体中文: 仙人​掌​项​链
+简体中文: 仙人掌项链
 
 
 `ARMOR_CACTUSNECKLACE_DESC`
 
 English: +3 Thorns, Brittle.Gain +2 [img:con] permanently and heal 10 HP when this breaks.
 
-简体中文: 【尖刺】​+​3，​易碎。这个​物品​损坏​时，​[img:con]​永久​+​2，​同时​恢复​10点​生命。
+简体中文: 【尖刺】+3，易碎。这个物品损坏时，[img:con]永久+2，同时恢复10点生命。
 
 
 ----
@@ -649,14 +649,14 @@ English: +3 Thorns, Brittle.Gain +2 [img:con] permanently and heal 10 HP when th
 
 English: Cactus Set Bonus!
 
-简体中文: 仙人​掌​套装​加成！
+简体中文: 仙人掌套装加成！
 
 
 `SETBONUS_CACTUS_DESC`
 
 English: +2 Thorns.Whenever any Cactus armor breaks, increase all your stats by 1, permanently.
 
-简体中文: 【尖刺】​+​2。每​当​仙​人​掌防​具​损坏​时，​你​所有​属性​就​永久​+​1。
+简体中文: 【尖刺】+2。每当仙人掌防具损坏时，你所有属性就永久+1。
 
 
 ----
@@ -664,14 +664,14 @@ English: +2 Thorns.Whenever any Cactus armor breaks, increase all your stats by 
 
 English: Carapace Hat
 
-简体中文: 甲壳​帽子
+简体中文: 甲壳帽子
 
 
 `ARMOR_CARAPACEHAT_DESC`
 
 English: Cleanse 1 stack of a random negative status effect when you end your turn.
 
-简体中文: 你​的​回合​结束​时，​随机​清除​1层​减益。
+简体中文: 你的回合结束时，随机清除1层减益。
 
 
 ----
@@ -679,14 +679,14 @@ English: Cleanse 1 stack of a random negative status effect when you end your tu
 
 English: Carapace Mask
 
-简体中文: 甲​壳面​具
+简体中文: 甲壳面具
 
 
 `ARMOR_CARAPACEMASK_DESC`
 
 English: Cleanse 1 stack of a random negative status effect when you end your turn.
 
-简体中文: 你​的​回合​结束​时，​随机​清除​1层​减益。
+简体中文: 你的回合结束时，随机清除1层减益。
 
 
 ----
@@ -694,14 +694,14 @@ English: Cleanse 1 stack of a random negative status effect when you end your tu
 
 English: Carapace Necklace
 
-简体中文: 甲壳​项​链
+简体中文: 甲壳项链
 
 
 `ARMOR_CARAPACENECKLACE_DESC`
 
 English: Cleanse 1 stack of a random negative status effect when you end your turn.
 
-简体中文: 你​的​回合​结束​时，​随机​清除​1层​减益。
+简体中文: 你的回合结束时，随机清除1层减益。
 
 
 ----
@@ -709,14 +709,14 @@ English: Cleanse 1 stack of a random negative status effect when you end your tu
 
 English: Carapace Set Bonus!
 
-简体中文: 甲壳​套装​加成！
+简体中文: 甲壳套装加成！
 
 
 `SETBONUS_CARAPACE_DESC`
 
 English: Gain 3 random stat ups at the end of your turn.
 
-简体中文: 你​的​回合​结束​时，​属性​随机​提升​3次。
+简体中文: 你的回合结束时，属性随机提升3次。
 
 
 ----
@@ -724,14 +724,14 @@ English: Gain 3 random stat ups at the end of your turn.
 
 English: Cardboard Hat
 
-简体中文: 纸​板​帽子
+简体中文: 纸板帽子
 
 
 `ARMOR_CARDBOARDHAT_DESC`
 
 English: Fragile, Flammable, Brittle when wet.
 
-简体中文: 易损，​易燃，​潮湿​时​易碎。
+简体中文: 易损，易燃，潮湿时易碎。
 
 
 ----
@@ -739,14 +739,14 @@ English: Fragile, Flammable, Brittle when wet.
 
 English: Cardboard Mask
 
-简体中文: 纸​板面​具
+简体中文: 纸板面具
 
 
 `ARMOR_CARDBOARDMASK_DESC`
 
 English: Fragile, Flammable, Brittle when wet.
 
-简体中文: 易损，​易燃，​潮湿​时​易碎。
+简体中文: 易损，易燃，潮湿时易碎。
 
 
 ----
@@ -754,14 +754,14 @@ English: Fragile, Flammable, Brittle when wet.
 
 English: Cardboard Necklace
 
-简体中文: 纸​板​项​链
+简体中文: 纸板项链
 
 
 `ARMOR_CARDBOARDARMOR_DESC`
 
 English: Fragile, Flammable, Brittle when wet.
 
-简体中文: 易损，​易燃，​潮湿​时​易碎。
+简体中文: 易损，易燃，潮湿时易碎。
 
 
 ----
@@ -769,14 +769,14 @@ English: Fragile, Flammable, Brittle when wet.
 
 English: Cardboard Set Bonus!
 
-简体中文: 纸​板​套装​加成！
+简体中文: 纸板套装加成！
 
 
 `SETBONUS_CARDBOARD_DESC`
 
 English: Cardboard Set Pieces are no longer Fragile.
 
-简体中文: 纸​板​套​装物品​不​再​易损。
+简体中文: 纸板套装物品不再易损。
 
 
 ----
@@ -784,14 +784,14 @@ English: Cardboard Set Pieces are no longer Fragile.
 
 English: Cathide Hat
 
-简体中文: 猫皮​帽子
+简体中文: 猫皮帽子
 
 
 `ARMOR_CATHIDEHAT_DESC`
 
 English: +1 Health Regen.5% chance to spawn a Flea Familiar at the end of your turn.
 
-简体中文: 生命​自然​恢复​+​1。你​的​回合​结束​时，​有​5%​的​几率​生​成​1​个​跳蚤​跟班。
+简体中文: 生命自然恢复+1。你的回合结束时，有5%的几率生成1个跳蚤跟班。
 
 
 ----
@@ -799,14 +799,14 @@ English: +1 Health Regen.5% chance to spawn a Flea Familiar at the end of your t
 
 English: Cathide Mask
 
-简体中文: 猫​皮面​具
+简体中文: 猫皮面具
 
 
 `ARMOR_CATHIDEMASK_DESC`
 
 English: +1 Health Regen.5% chance to spawn a Flea Familiar at the end of your turn.
 
-简体中文: 生命​自然​恢复​+​1。你​的​回合​结束​时，​有​5%​的​几率​生​成​1​个​跳蚤​跟班。
+简体中文: 生命自然恢复+1。你的回合结束时，有5%的几率生成1个跳蚤跟班。
 
 
 ----
@@ -814,14 +814,14 @@ English: +1 Health Regen.5% chance to spawn a Flea Familiar at the end of your t
 
 English: Cathide Armor
 
-简体中文: 猫​皮防​具
+简体中文: 猫皮防具
 
 
 `ARMOR_CATHIDEARMOR_DESC`
 
 English: +1 Health Regen.5% chance to spawn a Flea Familiar at the end of your turn.
 
-简体中文: 生命​自然​恢复​+​1。你​的​回合​结束​时，​有​5%​的​几率​生​成​1​个​跳蚤​跟班。
+简体中文: 生命自然恢复+1。你的回合结束时，有5%的几率生成1个跳蚤跟班。
 
 
 ----
@@ -829,14 +829,14 @@ English: +1 Health Regen.5% chance to spawn a Flea Familiar at the end of your t
 
 English: Cathide Set Bonus!
 
-简体中文: 猫皮​套装​加成！
+简体中文: 猫皮套装加成！
 
 
 `SETBONUS_CATHIDE_DESC`
 
 English: 5% chance to spawn a Flea each turn.Familiars have +1 Damage and +1 movement range.
 
-简体中文: 每​个​回合​有​5%​的​几率​生​成​1​个​跳蚤。跟班​的​伤害​+​1、​移动​范围​+​1。
+简体中文: 每个回合有5%的几率生成1个跳蚤。跟班的伤害+1、移动范围+1。
 
 
 ----
@@ -844,14 +844,14 @@ English: 5% chance to spawn a Flea each turn.Familiars have +1 Damage and +1 mov
 
 English: Caveman Wig
 
-简体中文: 穴居人​假​发
+简体中文: 穴居人假发
 
 
 `ARMOR_CAVEMANWIG_DESC`
 
 English: Spawn 1-3 Charmed Lice at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​生成​1-3​个​【洗​脑】​的​虱子。
+简体中文: 每场战斗开始时，生成1-3个【洗脑】的虱子。
 
 
 ----
@@ -859,14 +859,14 @@ English: Spawn 1-3 Charmed Lice at the start of each battle.
 
 English: Caveman Eyebrows
 
-简体中文: 穴居人​眉毛
+简体中文: 穴居人眉毛
 
 
 `ARMOR_CAVEMANEYEBROWS_DESC`
 
 English: Your weapons deal double damage.
 
-简体中文: 你​武器​的​伤害​翻​倍。
+简体中文: 你武器的伤害翻倍。
 
 
 ----
@@ -874,14 +874,14 @@ English: Your weapons deal double damage.
 
 English: Caveman Necklace
 
-简体中文: 穴居人​项​链
+简体中文: 穴居人项链
 
 
 `ARMOR_CAVEMANNECKLACE_DESC`
 
 English: +33% crit damage.
 
-简体中文: 暴击​伤害​+33%​。
+简体中文: 暴击伤害+33%。
 
 
 ----
@@ -889,14 +889,14 @@ English: +33% crit damage.
 
 English: Caveman Set Bonus!
 
-简体中文: 穴居人​套装​加成！
+简体中文: 穴居人套装加成！
 
 
 `SETBONUS_CAVEMAN_DESC`
 
 English: If your [img:int] is 1 or less, gain Brace 5.
 
-简体中文: 如果​你​的​[img:int]​不​大于​1，​那么​【招​架】​+​5。
+简体中文: 如果你的[img:int]不大于1，那么【招架】+5。
 
 
 ----
@@ -904,14 +904,14 @@ English: If your [img:int] is 1 or less, gain Brace 5.
 
 English: Ocular Chip
 
-简体中文: 眼部​芯片
+简体中文: 眼部芯片
 
 
 `ARMOR_OCULARCHIP_DESC`
 
 English: Your spells cost -1 mana.
 
-简体中文: 你​法术​的​魔能​耗费​-​1。
+简体中文: 你法术的魔能耗费-1。
 
 
 ----
@@ -919,14 +919,14 @@ English: Your spells cost -1 mana.
 
 English: Cerebral Chip
 
-简体中文: 大脑​芯片
+简体中文: 大脑芯片
 
 
 `ARMOR_CEREBRALCHIP_DESC`
 
 English: Your spells cost -1 mana.
 
-简体中文: 你​法术​的​魔能​耗费​-​1。
+简体中文: 你法术的魔能耗费-1。
 
 
 ----
@@ -934,14 +934,14 @@ English: Your spells cost -1 mana.
 
 English: Spinal Chip
 
-简体中文: 脊髓​芯片
+简体中文: 脊髓芯片
 
 
 `ARMOR_SPINALCHIP_DESC`
 
 English: Your spells cost -1 mana.
 
-简体中文: 你​法术​的​魔能​耗费​-​1。
+简体中文: 你法术的魔能耗费-1。
 
 
 ----
@@ -949,14 +949,14 @@ English: Your spells cost -1 mana.
 
 English: Chip Set Bonus!
 
-简体中文: 芯片​套装​加成！
+简体中文: 芯片套装加成！
 
 
 `SETBONUS_CHIP_DESC`
 
 English: When you end your turn, if you cast exactly 5 spells, double cast your next spell.
 
-简体中文: 你​的​回合​结束​时，​如果​这个​回合施放​了​刚好​5​个​法术，​那么​下​1​个​法术​会​施放​两​次。
+简体中文: 你的回合结束时，如果这个回合施放了刚好5个法术，那么下1个法术会施放两次。
 
 
 ----
@@ -964,14 +964,14 @@ English: When you end your turn, if you cast exactly 5 spells, double cast your 
 
 English: Cleric's Mitre
 
-简体中文: 牧师​的​主教​冠
+简体中文: 牧师的主教冠
 
 
 `ARMOR_CLERICHAT_DESC`
 
 English: Your heals heal for 2 extra.
 
-简体中文: 你​发起​的​治疗​效果​+​2。
+简体中文: 你发起的治疗效果+2。
 
 
 ----
@@ -979,14 +979,14 @@ English: Your heals heal for 2 extra.
 
 English: Cleric's Relic
 
-简体中文: 牧师​的​圣遗物
+简体中文: 牧师的圣遗物
 
 
 `ARMOR_CLERICRELIC_DESC`
 
 English: +1 Brace.+15% chance to inflict Fear on units that contact or attack you.
 
-简体中文: 【招架】​+​1。单位​接触​或​攻击​你​时​有​15%​的​几率​获得​【害​怕】。
+简体中文: 【招架】+1。单位接触或攻击你时有15%的几率获得【害怕】。
 
 
 ----
@@ -994,14 +994,14 @@ English: +1 Brace.+15% chance to inflict Fear on units that contact or attack yo
 
 English: Cleric's Tears
 
-简体中文: 牧师​的​眼泪
+简体中文: 牧师的眼泪
 
 
 `ARMOR_CLERICTEARS_DESC`
 
 English: Gain +1 [img:divineshield] each time an ally is downed.
 
-简体中文: 每​当​一​个​友方​倒地，​[img:divineshield]+​1。
+简体中文: 每当一个友方倒地，[img:divineshield]+1。
 
 
 ----
@@ -1009,14 +1009,14 @@ English: Gain +1 [img:divineshield] each time an ally is downed.
 
 English: Cleric Set Bonus!
 
-简体中文: 牧师​套装​加成！
+简体中文: 牧师套装加成！
 
 
 `SETBONUS_CLERIC_DESC`
 
 English: If an attack would down you, instead lower your HP to 1. While at 1 HP, this has no effect.
 
-简体中文: 如果​一​次​攻击​会​击​倒​你，​那么​改为​把​你​的​生命​降​到​1。​你​的​生命​是​1​时，​这个​效果​不​生效。
+简体中文: 如果一次攻击会击倒你，那么改为把你的生命降到1。你的生命是1时，这个效果不生效。
 
 
 ----
@@ -1024,7 +1024,7 @@ English: If an attack would down you, instead lower your HP to 1. While at 1 HP,
 
 English: Normal Ears
 
-简体中文: 正常​的​耳朵
+简体中文: 正常的耳朵
 
 
 ----
@@ -1032,7 +1032,7 @@ English: Normal Ears
 
 English: Ordinary Whiskers
 
-简体中文: 常见​的​胡须
+简体中文: 常见的胡须
 
 
 ----
@@ -1040,7 +1040,7 @@ English: Ordinary Whiskers
 
 English: Mundane Collar
 
-简体中文: 普通​的​项圈
+简体中文: 普通的项圈
 
 
 ----
@@ -1048,14 +1048,14 @@ English: Mundane Collar
 
 English: Collarless Set Bonus!
 
-简体中文: 无色​套装加成！
+简体中文: 无色套装加成！
 
 
 `SETBONUS_COLLARLESS_DESC`
 
 English: Collarless spells cost -1 mana to cast.
 
-简体中文: 无色​法术​的​魔能​耗费​-​1。
+简体中文: 无色法术的魔能耗费-1。
 
 
 ----
@@ -1063,7 +1063,7 @@ English: Collarless spells cost -1 mana to cast.
 
 English: Cool Glasses
 
-简体中文: 酷炫​墨镜
+简体中文: 酷炫墨镜
 
 
 `ARMOR_COOLMASK_DESC`
@@ -1093,7 +1093,7 @@ English: Fragile
 
 English: Cool Hat
 
-简体中文: 酷炫​帽子
+简体中文: 酷炫帽子
 
 
 `ARMOR_COOLHAT_DESC`
@@ -1108,14 +1108,14 @@ English: Fragile
 
 English: Cool Set Bonus!
 
-简体中文: 酷炫​套装​加成！
+简体中文: 酷炫套装加成！
 
 
 `SETBONUS_COOL_DESC`
 
 English: Cool Set Pieces are no longer Fragile.
 
-简体中文: 酷炫​套​装物品​不​再​易损。
+简体中文: 酷炫套装物品不再易损。
 
 
 ----
@@ -1123,14 +1123,14 @@ English: Cool Set Pieces are no longer Fragile.
 
 English: Copycat Hat
 
-简体中文: 学​人​猫帽子
+简体中文: 学人猫帽子
 
 
 `ARMOR_COPYCATHAT_DESC`
 
 English: Copies your trinket's passive effects.
 
-简体中文: 复制​你​小​玩意儿​的​被动​效果。
+简体中文: 复制你小玩意儿的被动效果。
 
 
 ----
@@ -1138,14 +1138,14 @@ English: Copies your trinket's passive effects.
 
 English: Copycat Mask
 
-简体中文: 学人​猫面​具
+简体中文: 学人猫面具
 
 
 `ARMOR_COPYCATMASK_DESC`
 
 English: Copies your trinket's passive effects.
 
-简体中文: 复制​你​小​玩意儿​的​被动​效果。
+简体中文: 复制你小玩意儿的被动效果。
 
 
 ----
@@ -1153,14 +1153,14 @@ English: Copies your trinket's passive effects.
 
 English: Copycat Scarf
 
-简体中文: 学人​猫围巾
+简体中文: 学人猫围巾
 
 
 `ARMOR_COPYCATSCARF_DESC`
 
 English: Copies your trinket's passive effects.
 
-简体中文: 复制​你​小​玩意儿​的​被动​效果。
+简体中文: 复制你小玩意儿的被动效果。
 
 
 ----
@@ -1168,14 +1168,14 @@ English: Copies your trinket's passive effects.
 
 English: Copycat Set Bonus!
 
-简体中文: 学​人​猫​套装​加成！
+简体中文: 学人猫套装加成！
 
 
 `SETBONUS_COPYCAT_DESC`
 
 English: Copies your trinket's passive effects.
 
-简体中文: 复制​你​小​玩意儿​的​被动​效果。
+简体中文: 复制你小玩意儿的被动效果。
 
 
 ----
@@ -1183,14 +1183,14 @@ English: Copies your trinket's passive effects.
 
 English: Frontal Lobe Implant
 
-简体中文: 额​叶​植​入​物
+简体中文: 额叶植入物
 
 
 `ARMOR_CYBORGHAT_DESC`
 
 English: 10% chance to teleport to a neighboring tile when targeted by an enemy.
 
-简体中文: 你​成为​敌人​的​目标​时，​有​10%​的​几率​传送​到​附近​的​1个​方格。
+简体中文: 你成为敌人的目标时，有10%的几率传送到附近的1个方格。
 
 
 ----
@@ -1198,14 +1198,14 @@ English: 10% chance to teleport to a neighboring tile when targeted by an enemy.
 
 English: Optic Nerve Implant
 
-简体中文: 视神​经植​入物
+简体中文: 视神经植入物
 
 
 `ARMOR_CYBORGMASK_DESC`
 
 English: +1 range, +1 reach.
 
-简体中文: 范围​+​1，​近身​距​离​+​1。
+简体中文: 范围+1，近身距离+1。
 
 
 ----
@@ -1213,14 +1213,14 @@ English: +1 range, +1 reach.
 
 English: Cerebellum Implant
 
-简体中文: 小脑​植入​物
+简体中文: 小脑植入物
 
 
 `ARMOR_CYBORGARMOR_DESC`
 
 English: +10% Crit Chance.
 
-简体中文: 暴击​几率​+10%
+简体中文: 暴击几率+10%
 
 
 ----
@@ -1228,14 +1228,14 @@ English: +10% Crit Chance.
 
 English: Cyborg Set Bonus!
 
-简体中文: 赛​博格​套装​加成！
+简体中文: 赛博格套装加成！
 
 
 `SETBONUS_CYBORG_DESC`
 
 English: Take an AI controlled bonus turn at the end of the first round.
 
-简体中文: 第一​轮​结束​时，​获得​1​个​奖励​回合，​这​一​回合由​AI​控制。
+简体中文: 第一轮结束时，获得1个奖励回合，这一回合由AI控制。
 
 
 ----
@@ -1243,14 +1243,14 @@ English: Take an AI controlled bonus turn at the end of the first round.
 
 English: Debris Armor
 
-简体中文: 残​骸防​具
+简体中文: 残骸防具
 
 
 `ARMOR_DEBRISARMOR_DESC`
 
 English: +2 range, +1 Kinetic Spikes.
 
-简体中文: 范围​+​2，​【动​能​尖刺​】​+​1。
+简体中文: 范围+2，【动能尖刺】+1。
 
 
 ----
@@ -1258,14 +1258,14 @@ English: +2 range, +1 Kinetic Spikes.
 
 English: Debris Hat
 
-简体中文: 残骸​帽子
+简体中文: 残骸帽子
 
 
 `ARMOR_DEBRISHAT_DESC`
 
 English: +2 range, +1 Kinetic Spikes.
 
-简体中文: 范围​+​2，​【动​能​尖刺​】​+​1。
+简体中文: 范围+2，【动能尖刺】+1。
 
 
 ----
@@ -1273,14 +1273,14 @@ English: +2 range, +1 Kinetic Spikes.
 
 English: Debris Mask
 
-简体中文: 残​骸面​具
+简体中文: 残骸面具
 
 
 `ARMOR_DEBRISMASK_DESC`
 
 English: +2 range, +1 Kinetic Spikes.
 
-简体中文: 范围​+​2，​【动​能​尖刺​】​+​1。
+简体中文: 范围+2，【动能尖刺】+1。
 
 
 ----
@@ -1288,14 +1288,14 @@ English: +2 range, +1 Kinetic Spikes.
 
 English: Debris Set Bonus!
 
-简体中文: 残骸​套装​加成！
+简体中文: 残骸套装加成！
 
 
 `SETBONUS_DEBRIS_DESC`
 
 English: Your basic attack deals electric damage and has a +10% chance to Stun.
 
-简体中文: 你​的​普通​攻击​会​造成​电系​伤害，​同时​造成​【眩​晕】​的​几率​+10%​。
+简体中文: 你的普通攻击会造成电系伤害，同时造成【眩晕】的几率+10%。
 
 
 ----
@@ -1303,14 +1303,14 @@ English: Your basic attack deals electric damage and has a +10% chance to Stun.
 
 English: Demonic Hat
 
-简体中文: 恶魔​帽子
+简体中文: 恶魔帽子
 
 
 `ARMOR_DEMONICHAT_DESC`
 
 English: +3 Thorns. Trample.You can no longer heal.
 
-简体中文: 【尖刺】​+​3。​横冲​直撞。你​再​也​不​能​获得​治疗。
+简体中文: 【尖刺】+3。横冲直撞。你再也不能获得治疗。
 
 
 ----
@@ -1318,14 +1318,14 @@ English: +3 Thorns. Trample.You can no longer heal.
 
 English: Demonic Mask
 
-简体中文: 恶​魔面​具
+简体中文: 恶魔面具
 
 
 `ARMOR_DEMONICMASK_DESC`
 
 English: +3 Bleed Thorns.Trample. Bleed 3.
 
-简体中文: 【出血尖刺】​+​3。横​冲​直撞。​3层​【出​血】。
+简体中文: 【出血尖刺】+3。横冲直撞。3层【出血】。
 
 
 ----
@@ -1333,14 +1333,14 @@ English: +3 Bleed Thorns.Trample. Bleed 3.
 
 English: Demonic Necklace
 
-简体中文: 恶魔​项​链
+简体中文: 恶魔项链
 
 
 `ARMOR_DEMONICNECKLACE_DESC`
 
 English: Bruise 1. When you take damage, gain +2 Damage.
 
-简体中文: 1层​【瘀​伤】。​你​受到​伤害​时，​自身​的​伤害​加成​+​2。
+简体中文: 1层【瘀伤】。你受到伤害时，自身的伤害加成+2。
 
 
 ----
@@ -1348,14 +1348,14 @@ English: Bruise 1. When you take damage, gain +2 Damage.
 
 English: Demonic Set Bonus!
 
-简体中文: 恶魔​套装​加成！
+简体中文: 恶魔套装加成！
 
 
 `SETBONUS_DEMONIC_DESC`
 
 English: When you get a kill, gain +6 Shield.
 
-简体中文: 你​击杀​单位​时，​护盾​+​6。
+简体中文: 你击杀单位时，护盾+6。
 
 
 ----
@@ -1363,14 +1363,14 @@ English: When you get a kill, gain +6 Shield.
 
 English: Dino Hat
 
-简体中文: 恐龙​帽子
+简体中文: 恐龙帽子
 
 
 `ARMOR_DINOHAT_DESC`
 
 English: Allies gain +1 [img:str] at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​友方​[img:str]+​1。
+简体中文: 每场战斗开始时，友方[img:str]+1。
 
 
 ----
@@ -1378,14 +1378,14 @@ English: Allies gain +1 [img:str] at the start of each battle.
 
 English: Dino Mask
 
-简体中文: 恐龙面​罩
+简体中文: 恐龙面罩
 
 
 `ARMOR_DINOMASK_DESC`
 
 English: Allies gain +1 [img:con] at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​友方​[img:con]+​1。
+简体中文: 每场战斗开始时，友方[img:con]+1。
 
 
 ----
@@ -1393,14 +1393,14 @@ English: Allies gain +1 [img:con] at the start of each battle.
 
 English: Dino Necklace
 
-简体中文: 恐龙​项​链
+简体中文: 恐龙项链
 
 
 `ARMOR_DINONECKLACE_DESC`
 
 English: Allies gain +1 [img:spd] at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​友方​[img:spd]+​1。
+简体中文: 每场战斗开始时，友方[img:spd]+1。
 
 
 ----
@@ -1408,14 +1408,14 @@ English: Allies gain +1 [img:spd] at the start of each battle.
 
 English: Dino Set Bonus!
 
-简体中文: 恐龙​套装​加成！
+简体中文: 恐龙套装加成！
 
 
 `SETBONUS_DINO_DESC`
 
 English: Allies gain +5 [img:shield] at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​友方​[img:shield]+​5。
+简体中文: 每场战斗开始时，友方[img:shield]+5。
 
 
 ----
@@ -1423,14 +1423,14 @@ English: Allies gain +5 [img:shield] at the start of each battle.
 
 English: Dirt Clod Hat
 
-简体中文: 土块​帽子
+简体中文: 土块帽子
 
 
 `ARMOR_DIRTHAT_DESC`
 
 English: +2 Mana Regen, +2 Health Regen.Fragile and Brittle while wet.
 
-简体中文: 魔能​自然​恢复​+​2，​生命​自然​恢复​+​2。潮湿时​会​易​损易碎。
+简体中文: 魔能自然恢复+2，生命自然恢复+2。潮湿时会易损易碎。
 
 
 ----
@@ -1438,14 +1438,14 @@ English: +2 Mana Regen, +2 Health Regen.Fragile and Brittle while wet.
 
 English: Dirt Clod Mask
 
-简体中文: 土​块面​具
+简体中文: 土块面具
 
 
 `ARMOR_DIRTMASK_DESC`
 
 English: +2 Mana Regen, +2 Health Regen.Fragile and Brittle while wet.
 
-简体中文: 魔能​自然​恢复​+​2，​生命​自然​恢复​+​2。潮湿时​会​易​损易碎。
+简体中文: 魔能自然恢复+2，生命自然恢复+2。潮湿时会易损易碎。
 
 
 ----
@@ -1453,14 +1453,14 @@ English: +2 Mana Regen, +2 Health Regen.Fragile and Brittle while wet.
 
 English: Dirt Clod Necklace
 
-简体中文: 土块​项​链
+简体中文: 土块项链
 
 
 `ARMOR_DIRTARMOR_DESC`
 
 English: +2 Mana Regen, +2 Health Regen.Fragile and Brittle while wet.
 
-简体中文: 魔能​自然​恢复​+​2，​生命​自然​恢复​+​2。潮湿时​会​易​损易碎。
+简体中文: 魔能自然恢复+2，生命自然恢复+2。潮湿时会易损易碎。
 
 
 ----
@@ -1468,14 +1468,14 @@ English: +2 Mana Regen, +2 Health Regen.Fragile and Brittle while wet.
 
 English: Dirt Clod Set Bonus!
 
-简体中文: 土块​套装​加成！
+简体中文: 土块套装加成！
 
 
 `SETBONUS_DIRTCLOD_DESC`
 
 English: Grow flowers under yourself at the end of each turn.
 
-简体中文: 每​个​回合​结束​时，​你​脚下​会​长​出花。
+简体中文: 每个回合结束时，你脚下会长出花。
 
 
 ----
@@ -1483,14 +1483,14 @@ English: Grow flowers under yourself at the end of each turn.
 
 English: Mushroom Hat
 
-简体中文: 蘑菇​帽子
+简体中文: 蘑菇帽子
 
 
 `ARMOR_MUSHROOMHAT_DESC`
 
 English: Inflict Confusion 2 on units that contact or attack you.Familiars you spawn inflict Confusion.
 
-简体中文: 单位​接触​或​攻击​你​时会​获得​2层【混​乱】。你​生成​的​跟班​会​施​加【混​乱】。
+简体中文: 单位接触或攻击你时会获得2层【混乱】。你生成的跟班会施加【混乱】。
 
 
 ----
@@ -1498,14 +1498,14 @@ English: Inflict Confusion 2 on units that contact or attack you.Familiars you s
 
 English: Greenman Mask
 
-简体中文: 绿叶​人面
+简体中文: 绿叶人面
 
 
 `ARMOR_GREENMANMASK_DESC`
 
 English: +3 Brace while standing in tall grass.+3 Mana Regen while standing in water.
 
-简体中文: 你​站​在​草丛​里​时，​【招​架】​+​3。你​站​在​水里​时，​魔能​自然​恢复​+​3。
+简体中文: 你站在草丛里时，【招架】+3。你站在水里时，魔能自然恢复+3。
 
 
 ----
@@ -1513,14 +1513,14 @@ English: +3 Brace while standing in tall grass.+3 Mana Regen while standing in w
 
 English: Ring of Mushrooms
 
-简体中文: 蘑菇​项​链
+简体中文: 蘑菇项链
 
 
 `ARMOR_RINGOFMUSHROOMS_DESC`
 
 English: All of your area abilities gain +1 area.
 
-简体中文: 你​所有​区域​能力​的​区域​+​1。
+简体中文: 你所有区域能力的区域+1。
 
 
 ----
@@ -1528,14 +1528,14 @@ English: All of your area abilities gain +1 area.
 
 English: Druid Set Bonus!
 
-简体中文: 德鲁​伊套装​加成！
+简体中文: 德鲁伊套装加成！
 
 
 `SETBONUS_DRUID_DESC`
 
 English: Your Familiars gain +4 HP and +1 Damage.
 
-简体中文: 你​跟班​的​生命​+​4、​伤害​+​1。
+简体中文: 你跟班的生命+4、伤害+1。
 
 
 ----
@@ -1543,14 +1543,14 @@ English: Your Familiars gain +4 HP and +1 Damage.
 
 English: Dry Bone Necklace
 
-简体中文: 干​骨头​项​链
+简体中文: 干骨头项链
 
 
 `ARMOR_DRYBONENECKLACE_DESC`
 
 English: +1 Thorns.Inflict Bruise 1 on units that contact you.
 
-简体中文: 【尖刺】​+​1。单位​接触​你​时会​获得​1层​【瘀​伤】。
+简体中文: 【尖刺】+1。单位接触你时会获得1层【瘀伤】。
 
 
 ----
@@ -1558,14 +1558,14 @@ English: +1 Thorns.Inflict Bruise 1 on units that contact you.
 
 English: Dry Bone Helm
 
-简体中文: 干​骨头头​盔
+简体中文: 干骨头头盔
 
 
 `ARMOR_DRYBONEHAT_DESC`
 
 English: +1 Thorns.Inflict Bruise 1 on units that contact you.
 
-简体中文: 【尖刺】​+​1。单位​接触​你​时会​获得​1层​【瘀​伤】。
+简体中文: 【尖刺】+1。单位接触你时会获得1层【瘀伤】。
 
 
 ----
@@ -1573,14 +1573,14 @@ English: +1 Thorns.Inflict Bruise 1 on units that contact you.
 
 English: Dry Bone Mask
 
-简体中文: 干骨头面​具
+简体中文: 干骨头面具
 
 
 `ARMOR_DRYBONEMASK_DESC`
 
 English: +1 Thorns.Inflict Bruise 1 on units that contact you.
 
-简体中文: 【尖刺】​+​1。单位​接触​你​时会​获得​1层​【瘀​伤】。
+简体中文: 【尖刺】+1。单位接触你时会获得1层【瘀伤】。
 
 
 ----
@@ -1588,14 +1588,14 @@ English: +1 Thorns.Inflict Bruise 1 on units that contact you.
 
 English: Dry Bone Set Bonus!
 
-简体中文: 干​骨头​套装​加成！
+简体中文: 干骨头套装加成！
 
 
 `SETBONUS_DRYBONE_DESC`
 
 English: Find a bone club at the end of each battle.
 
-简体中文: 每场​战斗​结束​时，​获得​一​根​骨棒。
+简体中文: 每场战斗结束时，获得一根骨棒。
 
 
 ----
@@ -1610,7 +1610,7 @@ English: Elite Alloy Hat
 
 English: +2 Brace, +3 Thorns, All Stats Up 1.Brittle.
 
-简体中文: 【招架】​+​2，​【尖​刺】​+​3，​所有​属性​+​1。易碎。
+简体中文: 【招架】+2，【尖刺】+3，所有属性+1。易碎。
 
 
 ----
@@ -1618,14 +1618,14 @@ English: +2 Brace, +3 Thorns, All Stats Up 1.Brittle.
 
 English: Elite Alloy Mask
 
-简体中文: 精英合​金面​具
+简体中文: 精英合金面具
 
 
 `ARMOR_ELITEMASK_DESC`
 
 English: +2 Brace, +3 Thorns, All Stats Up 1.Brittle.
 
-简体中文: 【招架】​+​2，​【尖​刺】​+​3，​所有​属性​+​1。易碎。
+简体中文: 【招架】+2，【尖刺】+3，所有属性+1。易碎。
 
 
 ----
@@ -1640,7 +1640,7 @@ English: Elite Alloy Armor
 
 English: +2 Brace, +3 Thorns, All Stats Up 1.Brittle.
 
-简体中文: 【招架】​+​2，​【尖​刺】​+​3，​所有​属性​+​1。易碎。
+简体中文: 【招架】+2，【尖刺】+3，所有属性+1。易碎。
 
 
 ----
@@ -1655,7 +1655,7 @@ English: Elite Alloy Set Bonus!
 
 English: Elite Alloy Set Pieces are no longer Brittle.
 
-简体中文: 精英合金套​装物品​不​再​易碎。
+简体中文: 精英合金套装物品不再易碎。
 
 
 ----
@@ -1663,7 +1663,7 @@ English: Elite Alloy Set Pieces are no longer Brittle.
 
 English: Experimental Treatment
 
-简体中文: 实验性​疗法
+简体中文: 实验性疗法
 
 
 ----
@@ -1671,7 +1671,7 @@ English: Experimental Treatment
 
 English: Experimental Treatment
 
-简体中文: 实验性​疗法
+简体中文: 实验性疗法
 
 
 ----
@@ -1679,7 +1679,7 @@ English: Experimental Treatment
 
 English: Experimental Treatment
 
-简体中文: 实验性​疗法
+简体中文: 实验性疗法
 
 
 ----
@@ -1687,14 +1687,14 @@ English: Experimental Treatment
 
 English: Experimental Set Bonus!
 
-简体中文: 实验​套装​加成！
+简体中文: 实验套装加成！
 
 
 `SETBONUS_EXPERIMENTAL_DESC`
 
 English: Find a pill at the end of each battle.Whenever you eat a pill, gain a random stat and lose another random stat, permanently.
 
-简体中文: 每场​战斗​结束​时，​获得​一​粒药。你​每​次​吃药​时，​随机​1​项​属性​永久​提升，​同时​随机​1​项​属性​永久​降低。
+简体中文: 每场战斗结束时，获得一粒药。你每次吃药时，随机1项属性永久提升，同时随机1项属性永久降低。
 
 
 ----
@@ -1702,14 +1702,14 @@ English: Find a pill at the end of each battle.Whenever you eat a pill, gain a r
 
 English: Fatty Hat
 
-简体中文: 肥肥​帽子
+简体中文: 肥肥帽子
 
 
 `ARMOR_FATTYHAT_DESC`
 
 English: Brace 1. Your basic attack has +1 Knockback.
 
-简体中文: 1层【招​架】。​你​普通​攻击​的​击退​+​1。
+简体中文: 1层【招架】。你普通攻击的击退+1。
 
 
 ----
@@ -1717,14 +1717,14 @@ English: Brace 1. Your basic attack has +1 Knockback.
 
 English: Fatty Mask
 
-简体中文: 肥​肥面​具
+简体中文: 肥肥面具
 
 
 `ARMOR_FATTYMASK_DESC`
 
 English: Brace 1. Your basic attack has +1 Knockback.
 
-简体中文: 1层【招​架】。​你​普通​攻击​的​击退​+​1。
+简体中文: 1层【招架】。你普通攻击的击退+1。
 
 
 ----
@@ -1732,14 +1732,14 @@ English: Brace 1. Your basic attack has +1 Knockback.
 
 English: Fatty Necklace
 
-简体中文: 肥肥​项​链
+简体中文: 肥肥项链
 
 
 `ARMOR_FATTYNECKLACE_DESC`
 
 English: Brace 1. Your basic attack has +1 Knockback.
 
-简体中文: 1层【招​架】。​你​普通​攻击​的​击退​+​1。
+简体中文: 1层【招架】。你普通攻击的击退+1。
 
 
 ----
@@ -1747,7 +1747,7 @@ English: Brace 1. Your basic attack has +1 Knockback.
 
 English: Fatty Set Bonus!
 
-简体中文: 肥肥​套装​加成！
+简体中文: 肥肥套装加成！
 
 
 ----
@@ -1755,14 +1755,14 @@ English: Fatty Set Bonus!
 
 English: Feathered Veil
 
-简体中文: 羽毛​蒙面
+简体中文: 羽毛蒙面
 
 
 `ARMOR_FEATHEREDVEIL_DESC`
 
 English: Counterattack melee attackers.
 
-简体中文: 受到​近身​攻击​时会​反击。
+简体中文: 受到近身攻击时会反击。
 
 
 ----
@@ -1770,7 +1770,7 @@ English: Counterattack melee attackers.
 
 English: Feathered Cap
 
-简体中文: 羽毛​帽子
+简体中文: 羽毛帽子
 
 
 ----
@@ -1778,14 +1778,14 @@ English: Feathered Cap
 
 English: Feathered Necklace
 
-简体中文: 羽毛​项​链
+简体中文: 羽毛项链
 
 
 `ARMOR_FEATHEREDNECKLACE_DESC`
 
 English: +15% Dodge Chance.
 
-简体中文: 闪​避​几率​+15%​。
+简体中文: 闪避几率+15%。
 
 
 ----
@@ -1793,7 +1793,7 @@ English: +15% Dodge Chance.
 
 English: Feathered Set Bonus!
 
-简体中文: 羽毛​套装​加成！
+简体中文: 羽毛套装加成！
 
 
 `SETBONUS_FEATHERED_DESC`
@@ -1808,7 +1808,7 @@ English: Flying.
 
 English: Fecal Hood
 
-简体中文: 粪便​帽子
+简体中文: 粪便帽子
 
 
 `ARMOR_FECALHOOD_DESC`
@@ -1823,7 +1823,7 @@ English: Poisonous 1.
 
 English: Fecal Mask
 
-简体中文: 粪便​蒙面
+简体中文: 粪便蒙面
 
 
 `ARMOR_FECALMASK_DESC`
@@ -1838,7 +1838,7 @@ English: Poisonous 1.
 
 English: Fecal Necklace
 
-简体中文: 粪便​项​链
+简体中文: 粪便项链
 
 
 `ARMOR_FECALNECKLACE_DESC`
@@ -1853,14 +1853,14 @@ English: Poisonous 1.
 
 English: Fecal Set Bonus!
 
-简体中文: 粪便​套装​加成！
+简体中文: 粪便套装加成！
 
 
 `SETBONUS_FECAL_DESC`
 
 English: Poisonous 1.Your basic attack inflicts Poison.
 
-简体中文: 1层【带毒】。你​的​普通​攻击​会​施​加【​中​毒】。
+简体中文: 1层【带毒】。你的普通攻击会施加【中毒】。
 
 
 ----
@@ -1868,14 +1868,14 @@ English: Poisonous 1.Your basic attack inflicts Poison.
 
 English: Fighter's Helm
 
-简体中文: 战士头​盔
+简体中文: 战士头盔
 
 
 `ARMOR_FIGHTERHELM_DESC`
 
 English: +15% chance to refresh your basic attack, movement, weapon and trinket actions when you get a kill.
 
-简体中文: 你​击杀​单位​时，​你​的​普通​攻击、​移动​行动、​武器​行动​和​小玩意儿​行动​有​15%​的​几率​刷新。
+简体中文: 你击杀单位时，你的普通攻击、移动行动、武器行动和小玩意儿行动有15%的几率刷新。
 
 
 ----
@@ -1883,14 +1883,14 @@ English: +15% chance to refresh your basic attack, movement, weapon and trinket 
 
 English: Fighter's Scar
 
-简体中文: 战士​伤疤
+简体中文: 战士伤疤
 
 
 `ARMOR_FIGHTERSCAR_DESC`
 
 English: +15% chance to refresh your basic attack, movement, weapon and trinket actions when you get a kill.
 
-简体中文: 你​击杀​单位​时，​你​的​普通​攻击、​移动​行动、​武器​行动​和​小玩意儿​行动​有​15%​的​几率​刷新。
+简体中文: 你击杀单位时，你的普通攻击、移动行动、武器行动和小玩意儿行动有15%的几率刷新。
 
 
 ----
@@ -1898,14 +1898,14 @@ English: +15% chance to refresh your basic attack, movement, weapon and trinket 
 
 English: Fighter's Shoulder Pad
 
-简体中文: 战士​护肩
+简体中文: 战士护肩
 
 
 `ARMOR_FIGHTERSHOULDERPAD_DESC`
 
 English: +15% chance to refresh your basic attack, movement, weapon and trinket actions when you get a kill.
 
-简体中文: 你​击杀​单位​时，​你​的​普通​攻击、​移动​行动、​武器​行动​和​小玩意儿​行动​有​15%​的​几率​刷新。
+简体中文: 你击杀单位时，你的普通攻击、移动行动、武器行动和小玩意儿行动有15%的几率刷新。
 
 
 ----
@@ -1913,14 +1913,14 @@ English: +15% chance to refresh your basic attack, movement, weapon and trinket 
 
 English: Fighter Set Bonus!
 
-简体中文: 战士​套装加成！
+简体中文: 战士套装加成！
 
 
 `SETBONUS_FIGHTER_DESC`
 
 English: +15% chance to refresh your basic attack, movement, weapon and trinket actions when you get a kill.
 
-简体中文: 你​击杀​单位​时，​你​的​普通​攻击、​移动​行动、​武器​行动​和​小玩意儿​行动​有​15%​的​几率​刷新。
+简体中文: 你击杀单位时，你的普通攻击、移动行动、武器行动和小玩意儿行动有15%的几率刷新。
 
 
 ----
@@ -1928,14 +1928,14 @@ English: +15% chance to refresh your basic attack, movement, weapon and trinket 
 
 English: Flower Mask
 
-简体中文: 花​蒙面
+简体中文: 花蒙面
 
 
 `ARMOR_FLOWERMASK_DESC`
 
 English: Your basic attack has a +5% chance to inflict Entangled.Plants flowers on each tile you move through.[s:.7](Stacking this effect plants flowers in a wider area.)[/s]
 
-简体中文: 你​普通​攻击施​加【缠​住】​的​几率​+5%​。你​经过​的​每​个​方格​都​会​长​出​花来。[s:.7]​（叠加​这个​效果​会​令​更​大1片​区​域​长​出花来）​[/s]
+简体中文: 你普通攻击施加【缠住】的几率+5%。你经过的每个方格都会长出花来。[s:.7]（叠加这个效果会令更大1片区域长出花来）[/s]
 
 
 ----
@@ -1943,14 +1943,14 @@ English: Your basic attack has a +5% chance to inflict Entangled.Plants flowers 
 
 English: Flower Hat
 
-简体中文: 花​帽子
+简体中文: 花帽子
 
 
 `ARMOR_FLOWERHAT_DESC`
 
 English: Your basic attack has a +5% chance to inflict Entangled.Plants flowers on each tile you move through.[s:.7](Stacking this effect plants flowers in a wider area.)[/s]
 
-简体中文: 你​普通​攻击施​加【缠​住】​的​几率​+5%​。你​经过​的​每​个​方格​都​会​长​出​花来。[s:.7]​（叠加​这个​效果​会​令​更​大1片​区​域​长​出花来）​[/s]
+简体中文: 你普通攻击施加【缠住】的几率+5%。你经过的每个方格都会长出花来。[s:.7]（叠加这个效果会令更大1片区域长出花来）[/s]
 
 
 ----
@@ -1958,14 +1958,14 @@ English: Your basic attack has a +5% chance to inflict Entangled.Plants flowers 
 
 English: Flower Necklace
 
-简体中文: 花​项​链
+简体中文: 花项链
 
 
 `ARMOR_FLOWERNECKLACE_DESC`
 
 English: Your basic attack has a +5% chance to inflict Entangled.Plants flowers on each tile you move through.[s:.7](Stacking this effect plants flowers in a wider area.)[/s]
 
-简体中文: 你​普通​攻击施​加【缠​住】​的​几率​+5%​。你​经过​的​每​个​方格​都​会​长​出​花来。[s:.7]​（叠加​这个​效果​会​令​更​大1片​区​域​长​出花来）​[/s]
+简体中文: 你普通攻击施加【缠住】的几率+5%。你经过的每个方格都会长出花来。[s:.7]（叠加这个效果会令更大1片区域长出花来）[/s]
 
 
 ----
@@ -1973,14 +1973,14 @@ English: Your basic attack has a +5% chance to inflict Entangled.Plants flowers 
 
 English: Flower Set Bonus!
 
-简体中文: 花​套装​加成！
+简体中文: 花套装加成！
 
 
 `SETBONUS_FLOWER_DESC`
 
 English: Enemies have a 10% chance to become Entangled when walking through flower tiles.
 
-简体中文: 敌人​走​过长花​的​方格​时，​有​10%​的​几率​被​【缠​住】。
+简体中文: 敌人走过长花的方格时，有10%的几率被【缠住】。
 
 
 ----
@@ -1988,14 +1988,14 @@ English: Enemies have a 10% chance to become Entangled when walking through flow
 
 English: Fly Hat
 
-简体中文: 苍蝇​帽子
+简体中文: 苍蝇帽子
 
 
 `ARMOR_FLYHAT_DESC`
 
 English: +10% Dodge Chance.
 
-简体中文: 闪​避​几率​+10%​。
+简体中文: 闪避几率+10%。
 
 
 ----
@@ -2003,14 +2003,14 @@ English: +10% Dodge Chance.
 
 English: Fly Mask
 
-简体中文: 苍​蝇面​具
+简体中文: 苍蝇面具
 
 
 `ARMOR_FLYMASK_DESC`
 
 English: +10% Dodge Chance.
 
-简体中文: 闪​避​几率​+10%​。
+简体中文: 闪避几率+10%。
 
 
 ----
@@ -2025,7 +2025,7 @@ English: Fly Carapace
 
 English: +10% Dodge Chance.
 
-简体中文: 闪​避​几率​+10%​。
+简体中文: 闪避几率+10%。
 
 
 ----
@@ -2033,14 +2033,14 @@ English: +10% Dodge Chance.
 
 English: Fly Set Bonus!
 
-简体中文: 苍蝇​套装​加成！
+简体中文: 苍蝇套装加成！
 
 
 `SETBONUS_FLY_DESC`
 
 English: Flying. You do not take extra damage from backstabs.50% Chance to spawn a Fly each turn.
 
-简体中文: 飞行。​你​遭到​背刺​时​不​会​受​到​额​外​的​伤害。每​个​回合​有​50%​的​几率​生​成​1​个​苍蝇。
+简体中文: 飞行。你遭到背刺时不会受到额外的伤害。每个回合有50%的几率生成1个苍蝇。
 
 
 ----
@@ -2048,14 +2048,14 @@ English: Flying. You do not take extra damage from backstabs.50% Chance to spawn
 
 English: Frozen Hat
 
-简体中文: 冰冻​帽子
+简体中文: 冰冻帽子
 
 
 `ARMOR_FROZENHAT_DESC`
 
 English: Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.
 
-简体中文: 你​的​普通​攻击​会​施​加【迟​缓】，​而且​【冻住】​目标​的​几率​+10%​。​单位​接触​你​时会​获得​【迟​缓】，​而且​有​10%​的​几率​被​【冻​住】。
+简体中文: 你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时会获得【迟缓】，而且有10%的几率被【冻住】。
 
 
 ----
@@ -2063,14 +2063,14 @@ English: Your basic attack inflicts Slow and has a +10% chance to Freeze units. 
 
 English: Frozen Mask
 
-简体中文: 冰​冻面​具
+简体中文: 冰冻面具
 
 
 `ARMOR_FROZENMASK_DESC`
 
 English: Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.
 
-简体中文: 你​的​普通​攻击​会​施​加【迟​缓】，​而且​【冻住】​目标​的​几率​+10%​。​单位​接触​你​时会​获得​【迟​缓】，​而且​有​10%​的​几率​被​【冻​住】。
+简体中文: 你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时会获得【迟缓】，而且有10%的几率被【冻住】。
 
 
 ----
@@ -2078,14 +2078,14 @@ English: Your basic attack inflicts Slow and has a +10% chance to Freeze units. 
 
 English: Frozen Necklace
 
-简体中文: 冰冻​项​链
+简体中文: 冰冻项链
 
 
 `ARMOR_FROZENNECKLACE_DESC`
 
 English: Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.
 
-简体中文: 你​的​普通​攻击​会​施​加【迟​缓】，​而且​【冻住】​目标​的​几率​+10%​。​单位​接触​你​时会​获得​【迟​缓】，​而且​有​10%​的​几率​被​【冻​住】。
+简体中文: 你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时会获得【迟缓】，而且有10%的几率被【冻住】。
 
 
 ----
@@ -2093,14 +2093,14 @@ English: Your basic attack inflicts Slow and has a +10% chance to Freeze units. 
 
 English: Frozen Set Bonus!
 
-简体中文: 冰冻​套装​加成！
+简体中文: 冰冻套装加成！
 
 
 `SETBONUS_FROZEN_DESC`
 
 English: You can damage Frozen units.
 
-简体中文: 你​可以​对​【冻​住】​的​单位​造成​伤害。
+简体中文: 你可以对【冻住】的单位造成伤害。
 
 
 ----
@@ -2108,14 +2108,14 @@ English: You can damage Frozen units.
 
 English: Gemstone Crown
 
-简体中文: 宝​石头​冠
+简体中文: 宝石头冠
 
 
 `ARMOR_GEMSTONEHAT_DESC`
 
 English: +1 Kinetic Spikes.
 
-简体中文: 【动​能​尖刺​】​+​1。
+简体中文: 【动能尖刺】+1。
 
 
 ----
@@ -2123,14 +2123,14 @@ English: +1 Kinetic Spikes.
 
 English: Gemstone Mask
 
-简体中文: 宝​石面​具
+简体中文: 宝石面具
 
 
 `ARMOR_GEMSTONEMASK_DESC`
 
 English: +1 Kinetic Spikes.
 
-简体中文: 【动​能​尖刺​】​+​1。
+简体中文: 【动能尖刺】+1。
 
 
 ----
@@ -2138,14 +2138,14 @@ English: +1 Kinetic Spikes.
 
 English: Gemstone Necklace
 
-简体中文: 宝石​项​链
+简体中文: 宝石项链
 
 
 `ARMOR_GEMSTONEARMOR_DESC`
 
 English: +1 Kinetic Spikes.
 
-简体中文: 【动​能​尖刺​】​+​1。
+简体中文: 【动能尖刺】+1。
 
 
 ----
@@ -2153,14 +2153,14 @@ English: +1 Kinetic Spikes.
 
 English: Gemstone Set Bonus!
 
-简体中文: 宝石​套装加成！
+简体中文: 宝石套装加成！
 
 
 `SETBONUS_GEMSTONE_DESC`
 
 English: Gain +3 [img:shield] at the end of each turn.
 
-简体中文: 每​个​回合​结束​时，​[img:shield]+​3。
+简体中文: 每个回合结束时，[img:shield]+3。
 
 
 ----
@@ -2168,14 +2168,14 @@ English: Gain +3 [img:shield] at the end of each turn.
 
 English: Leather Hood
 
-简体中文: 皮头​套
+简体中文: 皮头套
 
 
 `ARMOR_GIMPHAT_DESC`
 
 English: Gain +2 Charge when you take damage.
 
-简体中文: 你​受到​伤害​时，​【蓄​能​】​+​2。
+简体中文: 你受到伤害时，【蓄能】+2。
 
 
 ----
@@ -2183,14 +2183,14 @@ English: Gain +2 Charge when you take damage.
 
 English: Ball Gag
 
-简体中文: 口​球
+简体中文: 口球
 
 
 `ARMOR_GIMPMASK_DESC`
 
 English: Gain +2 Charge when you take damage.
 
-简体中文: 你​受到​伤害​时，​【蓄​能​】​+​2。
+简体中文: 你受到伤害时，【蓄能】+2。
 
 
 ----
@@ -2198,14 +2198,14 @@ English: Gain +2 Charge when you take damage.
 
 English: Leather Collar
 
-简体中文: 皮​项​圈
+简体中文: 皮项圈
 
 
 `ARMOR_GIMPCOLLAR_DESC`
 
 English: Gain +2 Charge when you take damage.
 
-简体中文: 你​受到​伤害​时，​【蓄​能​】​+​2。
+简体中文: 你受到伤害时，【蓄能】+2。
 
 
 ----
@@ -2213,14 +2213,14 @@ English: Gain +2 Charge when you take damage.
 
 English: Gimp Set Bonus!
 
-简体中文: 束缚​套装​加成！
+简体中文: 束缚套装加成！
 
 
 `SETBONUS_GIMP_DESC`
 
 English: Gain +1 Random Stat Up whenever you take damage.
 
-简体中文: 你​每​次​受到​伤害​时，​就​随机​1​项​属性​+​1。
+简体中文: 你每次受到伤害时，就随机1项属性+1。
 
 
 ----
@@ -2228,7 +2228,7 @@ English: Gain +1 Random Stat Up whenever you take damage.
 
 English: The Mind
 
-简体中文: 思​想
+简体中文: 思想
 
 
 ----
@@ -2252,7 +2252,7 @@ English: The Soul
 
 English: Godhead Set Bonus!
 
-简体中文: 神性​套装​加成！
+简体中文: 神性套装加成！
 
 
 `SETBONUS_GODHEAD_DESC`
@@ -2267,14 +2267,14 @@ English: Eternal Life
 
 English: Face Grub
 
-简体中文: 脸​虫
+简体中文: 脸虫
 
 
 `ARMOR_FACEGRUB_DESC`
 
 English: When your [img:shield] is depleted, this transforms into a Maggot familiar.
 
-简体中文: 你​的​[img:shield]​耗尽​时，​它​会​变成​1​个​蛆​跟班。
+简体中文: 你的[img:shield]耗尽时，它会变成1个蛆跟班。
 
 
 ----
@@ -2282,14 +2282,14 @@ English: When your [img:shield] is depleted, this transforms into a Maggot famil
 
 English: Head Grub
 
-简体中文: 头​虫
+简体中文: 头虫
 
 
 `ARMOR_HEADGRUB_DESC`
 
 English: When your [img:shield] is depleted, this transforms into a Maggot familiar.
 
-简体中文: 你​的​[img:shield]​耗尽​时，​它​会​变成​1​个​蛆​跟班。
+简体中文: 你的[img:shield]耗尽时，它会变成1个蛆跟班。
 
 
 ----
@@ -2297,14 +2297,14 @@ English: When your [img:shield] is depleted, this transforms into a Maggot famil
 
 English: Neck Grub
 
-简体中文: 脖子​虫
+简体中文: 脖子虫
 
 
 `ARMOR_NECKGRUB_DESC`
 
 English: When your [img:shield] is depleted, this transforms into a Maggot familiar.
 
-简体中文: 你​的​[img:shield]​耗尽​时，​它​会​变成​1​个​蛆​跟班。
+简体中文: 你的[img:shield]耗尽时，它会变成1个蛆跟班。
 
 
 ----
@@ -2312,14 +2312,14 @@ English: When your [img:shield] is depleted, this transforms into a Maggot famil
 
 English: Grub Set Bonus!
 
-简体中文: 幼​虫​套装​加成！
+简体中文: 幼虫套装加成！
 
 
 `SETBONUS_GRUB_DESC`
 
 English: Grubs spawned by items gain +5 HP.
 
-简体中文: 物品生成​的​幼​虫​生命​+​5。
+简体中文: 物品生成的幼虫生命+5。
 
 
 ----
@@ -2334,7 +2334,7 @@ English: Heart
 
 English: +1 Health Regen.
 
-简体中文: 生命​自然​恢复​+​1。
+简体中文: 生命自然恢复+1。
 
 
 ----
@@ -2349,7 +2349,7 @@ English: Liver
 
 English: +1 Health Regen.
 
-简体中文: 生命​自然​恢复​+​1。
+简体中文: 生命自然恢复+1。
 
 
 ----
@@ -2364,7 +2364,7 @@ English: Intestines
 
 English: +1 Health Regen.
 
-简体中文: 生命​自然​恢复​+​1。
+简体中文: 生命自然恢复+1。
 
 
 ----
@@ -2372,14 +2372,14 @@ English: +1 Health Regen.
 
 English: Guts Set Bonus!
 
-简体中文: 内脏​套装​加成！
+简体中文: 内脏套装加成！
 
 
 `SETBONUS_GUTS_DESC`
 
 English: +1 Health Regen.
 
-简体中文: 生命​自然​恢复​+​1。
+简体中文: 生命自然恢复+1。
 
 
 ----
@@ -2387,14 +2387,14 @@ English: +1 Health Regen.
 
 English: Hippie Set Bonus!
 
-简体中文: 嬉​皮士​套装加成！
+简体中文: 嬉皮士套装加成！
 
 
 `SETBONUS_HIPPIE_DESC`
 
 English: Spawn 5 Catnip pickups at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​生成​5​个​可以​捡起​的​猫薄荷。
+简体中文: 每场战斗开始时，生成5个可以捡起的猫薄荷。
 
 
 ----
@@ -2402,14 +2402,14 @@ English: Spawn 5 Catnip pickups at the start of each battle.
 
 English: Human Face
 
-简体中文: 人​脸
+简体中文: 人脸
 
 
 `ARMOR_HUMANFLESHMASK_DESC`
 
 English: Your basic attack has a +25% chance to inflict Fear.Spawn a food pickup at the start of each battle.
 
-简体中文: 你​的​普通​攻击施​加【害​怕】​的​几率​+25%​。每场​战斗​开始​时，​生成​1​个​可以​捡起​的​食物。
+简体中文: 你的普通攻击施加【害怕】的几率+25%。每场战斗开始时，生成1个可以捡起的食物。
 
 
 ----
@@ -2417,14 +2417,14 @@ English: Your basic attack has a +25% chance to inflict Fear.Spawn a food pickup
 
 English: Human Scalp
 
-简体中文: 人头​皮
+简体中文: 人头皮
 
 
 `ARMOR_HUMANFLESHHAT_DESC`
 
 English: Your crit hits inflict Fear.Spawn a food pickup at the start of each battle.
 
-简体中文: 你​的​暴击​会​施​加【害​怕】。每场​战斗​开始​时，​生成​1​个​可以​捡起​的​食物。
+简体中文: 你的暴击会施加【害怕】。每场战斗开始时，生成1个可以捡起的食物。
 
 
 ----
@@ -2432,14 +2432,14 @@ English: Your crit hits inflict Fear.Spawn a food pickup at the start of each ba
 
 English: Human Hide
 
-简体中文: 人​皮
+简体中文: 人皮
 
 
 `ARMOR_HUMANFLESHARMOR_DESC`
 
 English: Units that contact or attack you have a +25% chance to be Feared.Spawn a food pickup at the start of each battle.
 
-简体中文: 单位​接触​或​攻击​你​时，​【害​怕】​的​几率​+25%​。每场​战斗​开始​时，​生成​1​个​可以​捡起​的​食物。
+简体中文: 单位接触或攻击你时，【害怕】的几率+25%。每场战斗开始时，生成1个可以捡起的食物。
 
 
 ----
@@ -2447,14 +2447,14 @@ English: Units that contact or attack you have a +25% chance to be Feared.Spawn 
 
 English: Human Flesh Set Bonus!
 
-简体中文: 人​身套装加成！
+简体中文: 人身套装加成！
 
 
 `SETBONUS_HUMANFLESH_DESC`
 
 English: +50% Crit Chance on humanoid enemies.When downed, inflict Fear 2 on all enemies.
 
-简体中文: 对​人​形敌人​的​暴击​几率​+50%​。你​倒地​时，​对​所有​敌人​施​加2层【害​怕】。
+简体中文: 对人形敌人的暴击几率+50%。你倒地时，对所有敌人施加2层【害怕】。
 
 
 ----
@@ -2462,14 +2462,14 @@ English: +50% Crit Chance on humanoid enemies.When downed, inflict Fear 2 on all
 
 English: Hunter's Cap
 
-简体中文: 猎手​帽子
+简体中文: 猎手帽子
 
 
 `ARMOR_HUNTERCAP_DESC`
 
 English: Your familiars gain All Stats Up.
 
-简体中文: 你​的​跟班​所有​属性​提升。
+简体中文: 你的跟班所有属性提升。
 
 
 ----
@@ -2484,7 +2484,7 @@ English: Hunter's Quiver
 
 English: Start each battle with 2 bonus attacks.
 
-简体中文: 每场​战斗​开始​时，​自带2​次​奖励​攻击。
+简体中文: 每场战斗开始时，自带2次奖励攻击。
 
 
 ----
@@ -2492,14 +2492,14 @@ English: Start each battle with 2 bonus attacks.
 
 English: Hunter's Monocle
 
-简体中文: 猎手​单片​镜
+简体中文: 猎手单片镜
 
 
 `ARMOR_HUNTERMONOCLE_DESC`
 
 English: +2 range.
 
-简体中文: 范围​+​2。
+简体中文: 范围+2。
 
 
 ----
@@ -2507,14 +2507,14 @@ English: +2 range.
 
 English: Hunter Set Bonus!
 
-简体中文: 猎手​套装​加成！
+简体中文: 猎手套装加成！
 
 
 `SETBONUS_HUNTER_DESC`
 
 English: +50% Crit Chance while standing in tall grass.
 
-简体中文: 你​站​在​草丛​里​时，​暴击​几率​+50%​。
+简体中文: 你站在草丛里时，暴击几率+50%。
 
 
 ----
@@ -2522,14 +2522,14 @@ English: +50% Crit Chance while standing in tall grass.
 
 English: Hybrid Hat
 
-简体中文: 混​种​帽子
+简体中文: 混种帽子
 
 
 `ARMOR_HYBRIDHAT_DESC`
 
 English: Start with a bonus move and Bleed 1.
 
-简体中文: 每场​战斗​开始​时，​自带1​次​奖励​移动​和​1层​【出​血】。
+简体中文: 每场战斗开始时，自带1次奖励移动和1层【出血】。
 
 
 ----
@@ -2537,14 +2537,14 @@ English: Start with a bonus move and Bleed 1.
 
 English: Hybrid Mask
 
-简体中文: 混​种​面具
+简体中文: 混种面具
 
 
 `ARMOR_HYBRIDMASK_DESC`
 
 English: Start with a bonus attack and Poison 1.
 
-简体中文: 每场​战斗​开始​时，​自带1​次​奖励​攻击​和​1层【​中​毒】。
+简体中文: 每场战斗开始时，自带1次奖励攻击和1层【中毒】。
 
 
 ----
@@ -2552,14 +2552,14 @@ English: Start with a bonus attack and Poison 1.
 
 English: Hybrid Necklace
 
-简体中文: 混​种​项链
+简体中文: 混种项链
 
 
 `ARMOR_HYBRIDNECKLACE_DESC`
 
 English: Start with +5 Charge and Bruise 1.
 
-简体中文: 每场​战斗​开始​时，​自带1​层​【瘀​伤】，​同时​【蓄​能​】​+​5。
+简体中文: 每场战斗开始时，自带1层【瘀伤】，同时【蓄能】+5。
 
 
 ----
@@ -2567,14 +2567,14 @@ English: Start with +5 Charge and Bruise 1.
 
 English: Hybrid Set Bonus!
 
-简体中文: 混​种​套装​加成！
+简体中文: 混种套装加成！
 
 
 `SETBONUS_HYBRID_DESC`
 
 English: Bruise 1. Poison 1. Bleed 1.The first spell you cast each turn is cast twice.
 
-简体中文: 1层​【瘀​伤】、​1层​【​中​毒】、​1层​【出​血】。你​每​个​回合​第一​次​施放​的​法术​会​施放​两​次。
+简体中文: 1层【瘀伤】、1层【中毒】、1层【出血】。你每个回合第一次施放的法术会施放两次。
 
 
 ----
@@ -2582,14 +2582,14 @@ English: Bruise 1. Poison 1. Bleed 1.The first spell you cast each turn is cast 
 
 English: Jank Alloy Mask
 
-简体中文: 劣质合​金面​具
+简体中文: 劣质合金面具
 
 
 `ARMOR_JANKMASK_DESC`
 
 English: +1 Brace.Brittle.
 
-简体中文: 【招架】​+​1。易碎。
+简体中文: 【招架】+1。易碎。
 
 
 ----
@@ -2604,7 +2604,7 @@ English: Jank Alloy Armor
 
 English: +1 Brace.Brittle.
 
-简体中文: 【招架】​+​1。易碎。
+简体中文: 【招架】+1。易碎。
 
 
 ----
@@ -2612,14 +2612,14 @@ English: +1 Brace.Brittle.
 
 English: Jank Alloy Hat
 
-简体中文: 劣质合金​帽子
+简体中文: 劣质合金帽子
 
 
 `ARMOR_JANKHAT_DESC`
 
 English: +1 Brace.Brittle.
 
-简体中文: 【招架】​+​1。易碎。
+简体中文: 【招架】+1。易碎。
 
 
 ----
@@ -2627,14 +2627,14 @@ English: +1 Brace.Brittle.
 
 English: Jank Alloy Set Bonus!
 
-简体中文: 劣质合金​套装加成！
+简体中文: 劣质合金套装加成！
 
 
 `SETBONUS_JANKALLOY_DESC`
 
 English: Jank Alloy Set Pieces are no longer Brittle.
 
-简体中文: 劣质合金​套​装物品​不​再​易碎。
+简体中文: 劣质合金套装物品不再易碎。
 
 
 ----
@@ -2649,7 +2649,7 @@ English: Clown Makeup
 
 English: Triple the effects of your Head armor.
 
-简体中文: 你​头部​防护​的​效果​变成​3​倍。
+简体中文: 你头部防护的效果变成3倍。
 
 
 ----
@@ -2664,7 +2664,7 @@ English: Cap and Bells
 
 English: Triple the effects of your Trinket.
 
-简体中文: 你​小​玩意儿​的​效果​变成​3​倍。
+简体中文: 你小玩意儿的效果变成3倍。
 
 
 ----
@@ -2672,14 +2672,14 @@ English: Triple the effects of your Trinket.
 
 English: Ruffle
 
-简体中文: 拉夫​领
+简体中文: 拉夫领
 
 
 `ARMOR_RUFFLE_DESC`
 
 English: Triple the effects of your Face armor.
 
-简体中文: 你​脸部​防护​的​效果​变成​3​倍。
+简体中文: 你脸部防护的效果变成3倍。
 
 
 ----
@@ -2687,14 +2687,14 @@ English: Triple the effects of your Face armor.
 
 English: Jester Set Bonus!
 
-简体中文: 小​丑​套装​加成！
+简体中文: 小丑套装加成！
 
 
 `SETBONUS_JESTER_DESC`
 
 English: +3 Rerolls when leveling up.
 
-简体中文: 你​升级​时，​重掷​次​数​+​3。
+简体中文: 你升级时，重掷次数+3。
 
 
 ----
@@ -2702,7 +2702,7 @@ English: +3 Rerolls when leveling up.
 
 English: Lead Mask
 
-简体中文: 铅面​具
+简体中文: 铅面具
 
 
 ----
@@ -2710,7 +2710,7 @@ English: Lead Mask
 
 English: Lead Helmet
 
-简体中文: 铅头​盔
+简体中文: 铅头盔
 
 
 ----
@@ -2718,7 +2718,7 @@ English: Lead Helmet
 
 English: Lead Shoulder Pads
 
-简体中文: 铅护​肩
+简体中文: 铅护肩
 
 
 ----
@@ -2726,14 +2726,14 @@ English: Lead Shoulder Pads
 
 English: Lead Set Bonus!
 
-简体中文: 铅​套装​加成！
+简体中文: 铅套装加成！
 
 
 `SETBONUS_LEAD_DESC`
 
 English: Trample 9.
 
-简体中文: 9层横​冲​直撞。
+简体中文: 9层横冲直撞。
 
 
 ----
@@ -2741,14 +2741,14 @@ English: Trample 9.
 
 English: Leafy Hat
 
-简体中文: 叶子​帽子
+简体中文: 叶子帽子
 
 
 `ARMOR_LEAFYHAT_DESC`
 
 English: While standing in tall grass, you have +3 Mana Regen and +1 Health Regen.
 
-简体中文: 你​站​在​草丛​里​时，​魔能​自然​恢复​+​3，​生命​自然​恢复​+​1。
+简体中文: 你站在草丛里时，魔能自然恢复+3，生命自然恢复+1。
 
 
 ----
@@ -2756,14 +2756,14 @@ English: While standing in tall grass, you have +3 Mana Regen and +1 Health Rege
 
 English: Leafy Mask
 
-简体中文: 叶子面​具
+简体中文: 叶子面具
 
 
 `ARMOR_LEAFYMASK_DESC`
 
 English: While standing in tall grass, you have +40% Dodge Chance.
 
-简体中文: 你​站​在​草丛​里​时，​闪避​几率​+40%​。
+简体中文: 你站在草丛里时，闪避几率+40%。
 
 
 ----
@@ -2771,14 +2771,14 @@ English: While standing in tall grass, you have +40% Dodge Chance.
 
 English: Leafy Necklace
 
-简体中文: 叶子​项​链
+简体中文: 叶子项链
 
 
 `ARMOR_LEAFYNECKLACE_DESC`
 
 English: While standing in tall grass, you have +3 Health Regen and +1 Mana Regen.
 
-简体中文: 你​站​在​草丛​里​时，​生命​自然​恢复​+​3，​魔能​自然​恢复​+​1。
+简体中文: 你站在草丛里时，生命自然恢复+3，魔能自然恢复+1。
 
 
 ----
@@ -2786,14 +2786,14 @@ English: While standing in tall grass, you have +3 Health Regen and +1 Mana Rege
 
 English: Leafy Set Bonus!
 
-简体中文: 叶子​套装​加成！
+简体中文: 叶子套装加成！
 
 
 `SETBONUS_LEAFY_DESC`
 
 English: If you end your turn with unused movement actions, heal 3 HP and gain +3 Charge.
 
-简体中文: 你​的​回合​结束​时，​如果​还​有​移动​行动​没有​用，​那么​恢复​3点​生命，​同时​【蓄​能​】​+​3。
+简体中文: 你的回合结束时，如果还有移动行动没有用，那么恢复3点生命，同时【蓄能】+3。
 
 
 ----
@@ -2801,14 +2801,14 @@ English: If you end your turn with unused movement actions, heal 3 HP and gain +
 
 English: Leather Cap
 
-简体中文: 皮​帽子
+简体中文: 皮帽子
 
 
 `ARMOR_LEATHERHAT_DESC`
 
 English: +1 Brace.
 
-简体中文: 【招架】​+​1。
+简体中文: 【招架】+1。
 
 
 ----
@@ -2816,14 +2816,14 @@ English: +1 Brace.
 
 English: Leather Mask
 
-简体中文: 皮绑​带
+简体中文: 皮绑带
 
 
 `ARMOR_LEATHERMASK_DESC`
 
 English: +1 Brace.
 
-简体中文: 【招架】​+​1。
+简体中文: 【招架】+1。
 
 
 ----
@@ -2831,14 +2831,14 @@ English: +1 Brace.
 
 English: Leather Choker
 
-简体中文: 皮颈​圈
+简体中文: 皮颈圈
 
 
 `ARMOR_LEATHERARMOR_DESC`
 
 English: +1 Brace.
 
-简体中文: 【招架】​+​1。
+简体中文: 【招架】+1。
 
 
 ----
@@ -2846,7 +2846,7 @@ English: +1 Brace.
 
 English: Leather Set Bonus!
 
-简体中文: 皮革​套装​加成！
+简体中文: 皮革套装加成！
 
 
 ----
@@ -2854,14 +2854,14 @@ English: Leather Set Bonus!
 
 English: Leech Set Bonus!
 
-简体中文: 水蛭​套装​加成！
+简体中文: 水蛭套装加成！
 
 
 `SETBONUS_LEECH_DESC`
 
 English: Start battle with 4 beefy Leech familiars.
 
-简体中文: 每场​战斗​开始​时，​自带​4​个​健壮​的​水蛭​跟班。
+简体中文: 每场战斗开始时，自带4个健壮的水蛭跟班。
 
 
 ----
@@ -2869,7 +2869,7 @@ English: Start battle with 4 beefy Leech familiars.
 
 English: Lucky Hat
 
-简体中文: 幸​运帽
+简体中文: 幸运帽
 
 
 `ARMOR_LUCKYHAT_DESC`
@@ -2884,7 +2884,7 @@ English: Fragile.
 
 English: Lucky Clover
 
-简体中文: 幸运三​叶草
+简体中文: 幸运三叶草
 
 
 `ARMOR_LUCKYMASK_DESC`
@@ -2899,7 +2899,7 @@ English: Fragile.
 
 English: Lucky Horseshoe
 
-简体中文: 幸​运马​蹄铁
+简体中文: 幸运马蹄铁
 
 
 `ARMOR_LUCKYARMOR_DESC`
@@ -2914,14 +2914,14 @@ English: Fragile.
 
 English: Lucky Set Bonus!
 
-简体中文: 幸​运套​装加成！
+简体中文: 幸运套装加成！
 
 
 `SETBONUS_LUCKY_DESC`
 
 English: Spawn 5-10 extra coins on each map.Lucky Set Pieces are no longer Fragile.
 
-简体中文: 每​张​地图​会额​外生​成5​-10​块钱。幸​运​套装​的​物品​不​再​易损。
+简体中文: 每张地图会额外生成5-10块钱。幸运套装的物品不再易损。
 
 
 ----
@@ -2929,14 +2929,14 @@ English: Spawn 5-10 extra coins on each map.Lucky Set Pieces are no longer Fragi
 
 English: Mage's Hat
 
-简体中文: 法师​帽
+简体中文: 法师帽
 
 
 `ARMOR_MAGEHAT_DESC`
 
 English: Gain +1 Charge each time you cast a spell.
 
-简体中文: 你​每​次​施放​法术​时，​【蓄​能​】​+​1。
+简体中文: 你每次施放法术时，【蓄能】+1。
 
 
 ----
@@ -2944,14 +2944,14 @@ English: Gain +1 Charge each time you cast a spell.
 
 English: Mage's Robe
 
-简体中文: 法​师长​袍
+简体中文: 法师长袍
 
 
 `ARMOR_MAGEROBE_DESC`
 
 English: Gain +1 Charge when you deal damage with your basic attack.
 
-简体中文: 你​用​普通​攻击​造成​伤害​时，​【蓄​能​】​+​1。
+简体中文: 你用普通攻击造成伤害时，【蓄能】+1。
 
 
 ----
@@ -2966,7 +2966,7 @@ English: Mage's Scarf
 
 English: Gain +1 Charge each time an enemy dies.
 
-简体中文: 每​次​有​敌人​死亡​时，​【蓄​能​】​+​1。
+简体中文: 每次有敌人死亡时，【蓄能】+1。
 
 
 ----
@@ -2974,14 +2974,14 @@ English: Gain +1 Charge each time an enemy dies.
 
 English: Mage Set Bonus!
 
-简体中文: 法师​套装​加成！
+简体中文: 法师套装加成！
 
 
 `SETBONUS_MAGE_DESC`
 
 English: +5 starting mana.
 
-简体中文: 开场​魔能​+​5。
+简体中文: 开场魔能+5。
 
 
 ----
@@ -2989,14 +2989,14 @@ English: +5 starting mana.
 
 English: Man's Glasses
 
-简体中文: 男式​眼镜
+简体中文: 男式眼镜
 
 
 `ARMOR_MANGLASSES_DESC`
 
 English: Physical attacks can't miss.Spawn 1-2 extra pickups at the start of each battle.
 
-简体中文: 物理​攻击​不​会​落空。每场​战斗​开始​时，​额​外生​成​1-2​个​可以​捡起​的​物品。
+简体中文: 物理攻击不会落空。每场战斗开始时，额外生成1-2个可以捡起的物品。
 
 
 ----
@@ -3004,7 +3004,7 @@ English: Physical attacks can't miss.Spawn 1-2 extra pickups at the start of eac
 
 English: Man's Hairpiece
 
-简体中文: 男式​假​发
+简体中文: 男式假发
 
 
 ----
@@ -3012,7 +3012,7 @@ English: Man's Hairpiece
 
 English: Man's Tie
 
-简体中文: 男式​领带
+简体中文: 男式领带
 
 
 ----
@@ -3020,14 +3020,14 @@ English: Man's Tie
 
 English: Man Set Bonus!
 
-简体中文: 男式​套装​加成！
+简体中文: 男式套装加成！
 
 
 `SETBONUS_MAN_DESC`
 
 English: Gain 1-9 coins at the end of each battle.
 
-简体中文: 每场​战斗​结束​时，​获得​1-9​块钱。
+简体中文: 每场战斗结束时，获得1-9块钱。
 
 
 ----
@@ -3042,7 +3042,7 @@ English: Red Cap
 
 English: +1 Damage.Gain +1 Damage when you kill an enemy.
 
-简体中文: 伤害​+​1。你​击​杀敌人​时，​伤害​+​1。
+简体中文: 伤害+1。你击杀敌人时，伤害+1。
 
 
 ----
@@ -3050,14 +3050,14 @@ English: +1 Damage.Gain +1 Damage when you kill an enemy.
 
 English: Crimson Mask
 
-简体中文: 深​红面​具
+简体中文: 深红面具
 
 
 `ARMOR_CRIMSONMASK_DESC`
 
 English: +1 Damage.Gain +1 Damage when you kill an enemy.
 
-简体中文: 伤害​+​1。你​击​杀敌人​时，​伤害​+​1。
+简体中文: 伤害+1。你击杀敌人时，伤害+1。
 
 
 ----
@@ -3065,14 +3065,14 @@ English: +1 Damage.Gain +1 Damage when you kill an enemy.
 
 English: Pound of Flesh
 
-简体中文: 一​磅​肉
+简体中文: 一磅肉
 
 
 `ARMOR_POUNDOFFLESH_DESC`
 
 English: +1 Damage.Gain +1 Damage when you kill an enemy.
 
-简体中文: 伤害​+​1。你​击​杀敌人​时，​伤害​+​1。
+简体中文: 伤害+1。你击杀敌人时，伤害+1。
 
 
 ----
@@ -3080,14 +3080,14 @@ English: +1 Damage.Gain +1 Damage when you kill an enemy.
 
 English: Meat Set Bonus!
 
-简体中文: 肉​套装​加成！
+简体中文: 肉套装加成！
 
 
 `SETBONUS_MEAT_DESC`
 
 English: +1 Damage.Gain +1 Damage when you get a kill.After three kills, gains +2 [img:con], +4 Health Regen and Madness for the rest of the battle.
 
-简体中文: 伤害​+​1。你​击杀​单位​时，​伤害​加成​+​1。击​杀​3​个​单位​之后，​本场​战​斗​期间​[img:con]+​2、​生命​自然​恢复​+​4，​同时​获得​【癫​狂】。
+简体中文: 伤害+1。你击杀单位时，伤害加成+1。击杀3个单位之后，本场战斗期间[img:con]+2、生命自然恢复+4，同时获得【癫狂】。
 
 
 ----
@@ -3095,14 +3095,14 @@ English: +1 Damage.Gain +1 Damage when you get a kill.After three kills, gains +
 
 English: Medical Hat
 
-简体中文: 医用​帽子
+简体中文: 医用帽子
 
 
 `ARMOR_MEDICALHAT_DESC`
 
 English: All of your stats are increased by 1 for each disorder you have.
 
-简体中文: 你​有​几​个​毛病，​所有​属性​就​分别​加几。
+简体中文: 你有几个毛病，所有属性就分别加几。
 
 
 ----
@@ -3110,14 +3110,14 @@ English: All of your stats are increased by 1 for each disorder you have.
 
 English: Medical Mask
 
-简体中文: 医​用​面罩
+简体中文: 医用面罩
 
 
 `ARMOR_MEDICALMASK_DESC`
 
 English: All of your stats are increased by 1 for each disorder you have.
 
-简体中文: 你​有​几​个​毛病，​所有​属性​就​分别​加几。
+简体中文: 你有几个毛病，所有属性就分别加几。
 
 
 ----
@@ -3125,14 +3125,14 @@ English: All of your stats are increased by 1 for each disorder you have.
 
 English: Medical Necklace
 
-简体中文: 医用​项链
+简体中文: 医用项链
 
 
 `ARMOR_MEDICALNECKLACE_DESC`
 
 English: All of your stats are increased by 1 for each disorder you have.
 
-简体中文: 你​有​几​个​毛病，​所有​属性​就​分别​加几。
+简体中文: 你有几个毛病，所有属性就分别加几。
 
 
 ----
@@ -3140,14 +3140,14 @@ English: All of your stats are increased by 1 for each disorder you have.
 
 English: Medical Set Bonus!
 
-简体中文: 医疗​套装​加成！
+简体中文: 医疗套装加成！
 
 
 `SETBONUS_MEDICAL_DESC`
 
 English: You have +1 Health Regen for each disorder you have.
 
-简体中文: 你​有​几​个​毛病，​生命​自然​恢复​就​加几。
+简体中文: 你有几个毛病，生命自然恢复就加几。
 
 
 ----
@@ -3162,7 +3162,7 @@ English: Miner Hat
 
 English: Physical attacks can't miss.
 
-简体中文: 物理​攻击​不​会​落空。
+简体中文: 物理攻击不会落空。
 
 
 ----
@@ -3170,14 +3170,14 @@ English: Physical attacks can't miss.
 
 English: Miner Mask
 
-简体中文: 矿​工面​罩
+简体中文: 矿工面罩
 
 
 `ARMOR_MINERMASK_DESC`
 
 English: Poison Immunity.
 
-简体中文: 你​免​疫【​中​毒】。
+简体中文: 你免疫【中毒】。
 
 
 ----
@@ -3185,14 +3185,14 @@ English: Poison Immunity.
 
 English: Miner Pack
 
-简体中文: 矿工背​包
+简体中文: 矿工背包
 
 
 `ARMOR_MINERARMOR_DESC`
 
 English: Your basic attack has +1 Knockback.+1 Knockback damage.
 
-简体中文: 你​普通​攻击​的​击退​+​1。击​退伤害​+​1。
+简体中文: 你普通攻击的击退+1。击退伤害+1。
 
 
 ----
@@ -3200,14 +3200,14 @@ English: Your basic attack has +1 Knockback.+1 Knockback damage.
 
 English: Miner Set Bonus!
 
-简体中文: 矿​工​套装​加成！
+简体中文: 矿工套装加成！
 
 
 `SETBONUS_MINER_DESC`
 
 English: 2 more pickups spawn in each battle.
 
-简体中文: 每场​战斗​多​生成​2​个​可以​捡起​的​物品。
+简体中文: 每场战斗多生成2个可以捡起的物品。
 
 
 ----
@@ -3215,14 +3215,14 @@ English: 2 more pickups spawn in each battle.
 
 English: Molten Hat
 
-简体中文: 熔融​帽子
+简体中文: 熔融帽子
 
 
 `ARMOR_MOLTENHAT_DESC`
 
 English: Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.
 
-简体中文: 每场​战斗​开始​时，​自带2层【灼​烧】。​你​的​普通​攻击​会​施​加1层【灼​烧】。​单位​接触​你​时会​获得​1层【灼​烧】。
+简体中文: 每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时会获得1层【灼烧】。
 
 
 ----
@@ -3230,14 +3230,14 @@ English: Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on
 
 English: Molten Mask
 
-简体中文: 熔​融面罩
+简体中文: 熔融面罩
 
 
 `ARMOR_MOLTENMASK_DESC`
 
 English: Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.
 
-简体中文: 每场​战斗​开始​时，​自带2层【灼​烧】。​你​的​普通​攻击​会​施​加1层【灼​烧】。​单位​接触​你​时会​获得​1层【灼​烧】。
+简体中文: 每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时会获得1层【灼烧】。
 
 
 ----
@@ -3245,14 +3245,14 @@ English: Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on
 
 English: Molten Necklace
 
-简体中文: 熔融​项​链
+简体中文: 熔融项链
 
 
 `ARMOR_MOLTENNECKLACE_DESC`
 
 English: Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.
 
-简体中文: 每场​战斗​开始​时，​自带2层【灼​烧】。​你​的​普通​攻击​会​施​加1层【灼​烧】。​单位​接触​你​时会​获得​1层【灼​烧】。
+简体中文: 每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时会获得1层【灼烧】。
 
 
 ----
@@ -3260,14 +3260,14 @@ English: Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on
 
 English: Molten Set Bonus!
 
-简体中文: 熔融​套装​加成！
+简体中文: 熔融套装加成！
 
 
 `SETBONUS_MOLTEN_DESC`
 
 English: Fire immunity.
 
-简体中文: 免​疫火烧。
+简体中文: 免疫火烧。
 
 
 ----
@@ -3275,14 +3275,14 @@ English: Fire immunity.
 
 English: Head Brand
 
-简体中文: 头​部​烙​印
+简体中文: 头部烙印
 
 
 `ARMOR_HEADBRAND_DESC`
 
 English: Your movement action is Jump.If you land on a unit, deal 1 damage to it and bounce to an adjacent tile.[s:.7](This counts as an empty armor slot.)[/s]
 
-简体中文: 你​的​移动​行动​变成​“​跳跃​”​。如果​你​落​在​单位​身上，​对​其​造成​1点​伤害，​然后​弹到​前​后​左右​相邻​的​方格。[s:.7]​（这个​栏​位​算作空​的）​[/s]
+简体中文: 你的移动行动变成“跳跃”。如果你落在单位身上，对其造成1点伤害，然后弹到前后左右相邻的方格。[s:.7]（这个栏位算作空的）[/s]
 
 
 ----
@@ -3290,14 +3290,14 @@ English: Your movement action is Jump.If you land on a unit, deal 1 damage to it
 
 English: Face Brand
 
-简体中文: 面部​烙​印
+简体中文: 面部烙印
 
 
 `ARMOR_FACEBRAND_DESC`
 
 English: Each time you use your basic attack, gain +1 [img:shield].[s:.7](This counts as an empty armor slot.)[/s]
 
-简体中文: 你​每​次​使用​普通​攻击​时，​[img:shield]+​1。[s:.7]​（这个​栏​位​算作空​的）​[/s]
+简体中文: 你每次使用普通攻击时，[img:shield]+1。[s:.7]（这个栏位算作空的）[/s]
 
 
 ----
@@ -3305,14 +3305,14 @@ English: Each time you use your basic attack, gain +1 [img:shield].[s:.7](This c
 
 English: Prayer Beads
 
-简体中文: 念​珠
+简体中文: 念珠
 
 
 `ARMOR_PRAYERBEADS_DESC`
 
 English: Each time you take damage, gain +3 Brace until your next turn.[s:.7](This counts as an empty armor slot.)[/s]
 
-简体中文: 每​当​你​受到​伤害​时，​你​下​个​回合​之前，​你​的​招架​+​3。[s:.7]​（这个​栏​位​算作空​的）​[/s]
+简体中文: 每当你受到伤害时，你下个回合之前，你的招架+3。[s:.7]（这个栏位算作空的）[/s]
 
 
 ----
@@ -3320,14 +3320,14 @@ English: Each time you take damage, gain +3 Brace until your next turn.[s:.7](Th
 
 English: Monk Set Bonus!
 
-简体中文: 武僧​套装​加成！
+简体中文: 武僧套装加成！
 
 
 `SETBONUS_MONK_DESC`
 
 English: Gain +2 [img:shield] at the end of each turn.
 
-简体中文: 每​个​回合​结束​时，​[img:shield]+​2。
+简体中文: 每个回合结束时，[img:shield]+2。
 
 
 ----
@@ -3335,14 +3335,14 @@ English: Gain +2 [img:shield] at the end of each turn.
 
 English: Mother's Hat
 
-简体中文: 母亲​的​帽子
+简体中文: 母亲的帽子
 
 
 `ARMOR_MOTHERSHAT_DESC`
 
 English: Spawn a Charmed Tiny Tumor at the start of each battle and whenever you're downed.
 
-简体中文: 每场​战斗​开始​时，​还​有​你​倒地​时，​都​会​生成​1​个​【洗​脑】​的​小​小​肿瘤。
+简体中文: 每场战斗开始时，还有你倒地时，都会生成1个【洗脑】的小小肿瘤。
 
 
 ----
@@ -3350,14 +3350,14 @@ English: Spawn a Charmed Tiny Tumor at the start of each battle and whenever you
 
 English: Mother's Mask
 
-简体中文: 母亲​的​面具
+简体中文: 母亲的面具
 
 
 `ARMOR_MOTHERSMASK_DESC`
 
 English: Spawn a Charmed Tiny Tumor at the start of each battle and whenever you're downed.
 
-简体中文: 每场​战斗​开始​时，​还​有​你​倒地​时，​都​会​生成​1​个​【洗​脑】​的​小​小​肿瘤。
+简体中文: 每场战斗开始时，还有你倒地时，都会生成1个【洗脑】的小小肿瘤。
 
 
 ----
@@ -3365,14 +3365,14 @@ English: Spawn a Charmed Tiny Tumor at the start of each battle and whenever you
 
 English: Mother's Necklace
 
-简体中文: 母亲​的​项链
+简体中文: 母亲的项链
 
 
 `ARMOR_MOTHERSNECKLACE_DESC`
 
 English: Spawn a Charmed Tiny Tumor at the start of each battle and whenever you're downed.
 
-简体中文: 每场​战斗​开始​时，​还​有​你​倒地​时，​都​会​生成​1​个​【洗​脑】​的​小​小​肿瘤。
+简体中文: 每场战斗开始时，还有你倒地时，都会生成1个【洗脑】的小小肿瘤。
 
 
 ----
@@ -3380,14 +3380,14 @@ English: Spawn a Charmed Tiny Tumor at the start of each battle and whenever you
 
 English: Mother Set Bonus!
 
-简体中文: 母亲​套装​加成！
+简体中文: 母亲套装加成！
 
 
 `SETBONUS_MOTHER_DESC`
 
 English: Familiars you spawn gain +2 Damage and +2 HP.
 
-简体中文: 你​生成​的​跟班​伤害​+​2、​生命​+​2。
+简体中文: 你生成的跟班伤害+2、生命+2。
 
 
 ----
@@ -3395,14 +3395,14 @@ English: Familiars you spawn gain +2 Damage and +2 HP.
 
 English: Face Wrap
 
-简体中文: 面部​绷​带
+简体中文: 面部绷带
 
 
 `ARMOR_FACEWRAP_DESC`
 
 English: +1 Health Regen.When downed, revive with 15% HP at the end of the round.
 
-简体中文: 生命​自然​恢复​+​1。你​倒地​之后，​在​一​轮​结束​时​以​15%​的​生命​复活。
+简体中文: 生命自然恢复+1。你倒地之后，在一轮结束时以15%的生命复活。
 
 
 ----
@@ -3410,14 +3410,14 @@ English: +1 Health Regen.When downed, revive with 15% HP at the end of the round
 
 English: Head Wrap
 
-简体中文: 头​部​绷​带
+简体中文: 头部绷带
 
 
 `ARMOR_HEADWRAP_DESC`
 
 English: +1 Health Regen.When downed, revive with 15% HP at the end of the round.
 
-简体中文: 生命​自然​恢复​+​1。你​倒地​之后，​在​一​轮​结束​时​以​15%​的​生命​复活。
+简体中文: 生命自然恢复+1。你倒地之后，在一轮结束时以15%的生命复活。
 
 
 ----
@@ -3425,14 +3425,14 @@ English: +1 Health Regen.When downed, revive with 15% HP at the end of the round
 
 English: Neck Wrap
 
-简体中文: 颈部​绷​带
+简体中文: 颈部绷带
 
 
 `ARMOR_NECKWRAP_DESC`
 
 English: +1 Health Regen.When downed, revive with 15% HP at the end of the round.
 
-简体中文: 生命​自然​恢复​+​1。你​倒地​之后，​在​一​轮​结束​时​以​15%​的​生命​复活。
+简体中文: 生命自然恢复+1。你倒地之后，在一轮结束时以15%的生命复活。
 
 
 ----
@@ -3440,14 +3440,14 @@ English: +1 Health Regen.When downed, revive with 15% HP at the end of the round
 
 English: Mummy Set Bonus!
 
-简体中文: 木乃​伊套装​加成！
+简体中文: 木乃伊套装加成！
 
 
 `SETBONUS_MUMMY_DESC`
 
 English: When downed, inflict Rot 1 and Weakness 1 on all enemies.When downed, revive with +30% HP at the end of the round.
 
-简体中文: 你​倒地​时，​对​所有​敌人​施​加1层【腐​烂】​和​1层​【虚​弱】。你​倒地​之后，​在​一​轮​结束​时​以​30%​的​生命​复活。
+简体中文: 你倒地时，对所有敌人施加1层【腐烂】和1层【虚弱】。你倒地之后，在一轮结束时以30%的生命复活。
 
 
 ----
@@ -3455,14 +3455,14 @@ English: When downed, inflict Rot 1 and Weakness 1 on all enemies.When downed, r
 
 English: Spider Hat
 
-简体中文: 蜘蛛​帽子
+简体中文: 蜘蛛帽子
 
 
 `ARMOR_SPIDERHAT_DESC`
 
 English: When you destroy a corpse, spawn 2 Spiderlings.
 
-简体中文: 你​摧毁​尸体​时，​生成​2​个​小蜘蛛。
+简体中文: 你摧毁尸体时，生成2个小蜘蛛。
 
 
 ----
@@ -3470,14 +3470,14 @@ English: When you destroy a corpse, spawn 2 Spiderlings.
 
 English: Death Mask
 
-简体中文: 死​亡面​具
+简体中文: 死亡面具
 
 
 `ARMOR_DEATHMASK_DESC`
 
 English: Get downed at the start of each battle, then revive at the end of the first round with full HP and +2 [img:shield].
 
-简体中文: 你​会​每场​战斗​开始​时​倒地，​然后​在​第一​轮​结束​时​以​满生命​复活，​同时​[img:shield]+​2。
+简体中文: 你会每场战斗开始时倒地，然后在第一轮结束时以满生命复活，同时[img:shield]+2。
 
 
 ----
@@ -3485,14 +3485,14 @@ English: Get downed at the start of each battle, then revive at the end of the f
 
 English: Leech Necklace
 
-简体中文: 水蛭​项​链
+简体中文: 水蛭项链
 
 
 `ARMOR_LEECHNECKLACE_DESC`
 
 English: Your spells inflict Leech 1 against enemies.
 
-简体中文: 你​的​法术​命​中​敌人​会​施​加1层【水​蛭】。
+简体中文: 你的法术命中敌人会施加1层【水蛭】。
 
 
 ----
@@ -3500,14 +3500,14 @@ English: Your spells inflict Leech 1 against enemies.
 
 English: Necromancer Set Bonus!
 
-简体中文: 死​灵法师​套装​加成！
+简体中文: 死灵法师套装加成！
 
 
 `SETBONUS_NECROMANCER_DESC`
 
 English: When downed, spawn a shadow copy of yourself that fades away after one turn.
 
-简体中文: 你​倒地​时，​给​自己​生​成​1​个​影子​复​制体，​会​在​1回合​后​消失。
+简体中文: 你倒地时，给自己生成1个影子复制体，会在1回合后消失。
 
 
 ----
@@ -3522,7 +3522,7 @@ English: Obi
 
 English: Start battle with +2 bonus moves.
 
-简体中文: 战斗​开始​时，​奖励​移动​次​数​+​2。
+简体中文: 战斗开始时，奖励移动次数+2。
 
 
 ----
@@ -3537,7 +3537,7 @@ English: Fukumen
 
 English: Counter the first 2 attacks you receive each battle.
 
-简体中文: 你​每场​战斗​第1、​2次​受到​攻击会​反击。
+简体中文: 你每场战斗第1、2次受到攻击会反击。
 
 
 ----
@@ -3545,14 +3545,14 @@ English: Counter the first 2 attacks you receive each battle.
 
 English: Zukin
 
-简体中文: 头​巾
+简体中文: 头巾
 
 
 `ARMOR_ZUKIN_DESC`
 
 English: Start battle with +2 Backflip.
 
-简体中文: 战斗​开始​时，​后​空翻​次​数​+​2。
+简体中文: 战斗开始时，后空翻次数+2。
 
 
 ----
@@ -3560,14 +3560,14 @@ English: Start battle with +2 Backflip.
 
 English: Ninja Set Bonus!
 
-简体中文: 忍者​套装加成！
+简体中文: 忍者套装加成！
 
 
 `SETBONUS_NINJA_DESC`
 
 English: Start battle with a bonus attack.
 
-简体中文: 战斗​开始​时，​自带1​次​奖励​攻击。
+简体中文: 战斗开始时，自带1次奖励攻击。
 
 
 ----
@@ -3575,14 +3575,14 @@ English: Start battle with a bonus attack.
 
 English: Nurse Hat
 
-简体中文: 护士​帽
+简体中文: 护士帽
 
 
 `ARMOR_NURSEHAT_DESC`
 
 English: +1 Health Regen. Your heals heal for 1 extra.
 
-简体中文: 生命​自然​恢复​+​1。​你​的​治疗​效果​+​1。
+简体中文: 生命自然恢复+1。你的治疗效果+1。
 
 
 ----
@@ -3590,14 +3590,14 @@ English: +1 Health Regen. Your heals heal for 1 extra.
 
 English: Nurse Mask
 
-简体中文: 护士口​罩
+简体中文: 护士口罩
 
 
 `ARMOR_NURSEMASK_DESC`
 
 English: +1 Health Regen. Your heals heal for 1 extra.
 
-简体中文: 生命​自然​恢复​+​1。​你​的​治疗​效果​+​1。
+简体中文: 生命自然恢复+1。你的治疗效果+1。
 
 
 ----
@@ -3605,14 +3605,14 @@ English: +1 Health Regen. Your heals heal for 1 extra.
 
 English: Nurse Necklace
 
-简体中文: 护士​项​链
+简体中文: 护士项链
 
 
 `ARMOR_NURSENECKLACE_DESC`
 
 English: +1 Health Regen. Your heals heal for 1 extra.
 
-简体中文: 生命​自然​恢复​+​1。​你​的​治疗​效果​+​1。
+简体中文: 生命自然恢复+1。你的治疗效果+1。
 
 
 ----
@@ -3620,14 +3620,14 @@ English: +1 Health Regen. Your heals heal for 1 extra.
 
 English: Nurse Set Bonus!
 
-简体中文: 护士​套装加成！
+简体中文: 护士套装加成！
 
 
 `SETBONUS_NURSE_DESC`
 
 English: Your basic attack becomes holy and can heal allies.
 
-简体中文: 你​的​普通​攻击​变成​神​圣系，​可以​治疗​友方。
+简体中文: 你的普通攻击变成神圣系，可以治疗友方。
 
 
 ----
@@ -3635,14 +3635,14 @@ English: Your basic attack becomes holy and can heal allies.
 
 English: Obelisk Jewel
 
-简体中文: 方​碑宝石
+简体中文: 方碑宝石
 
 
 `ARMOR_OBELISKMASK_DESC`
 
 English: Gain +2 [img:int] and +2 [img:cha] when you kill a unit.Stats obtained this way are lost when you take damage.
 
-简体中文: 你​击杀​单位​时，​[img:int]+​2、​[img:cha]+​2。你​受到​伤害​时，​会​失​去​以​这​种​方式​获得​的​属性。
+简体中文: 你击杀单位时，[img:int]+2、[img:cha]+2。你受到伤害时，会失去以这种方式获得的属性。
 
 
 ----
@@ -3650,14 +3650,14 @@ English: Gain +2 [img:int] and +2 [img:cha] when you kill a unit.Stats obtained 
 
 English: Obelisk Helmet
 
-简体中文: 方​碑头​盔
+简体中文: 方碑头盔
 
 
 `ARMOR_OBELISKHAT_DESC`
 
 English: Gain +2 [img:dex] and +2 [img:lck] when you kill a unit.Stats obtained this way are lost when you take damage.
 
-简体中文: 你​击杀​单位​时，​[img:dex]+​2、​[img:lck]+​2。你​受到​伤害​时，​会​失​去​以​这​种​方式​获得​的​属性。
+简体中文: 你击杀单位时，[img:dex]+2、[img:lck]+2。你受到伤害时，会失去以这种方式获得的属性。
 
 
 ----
@@ -3665,14 +3665,14 @@ English: Gain +2 [img:dex] and +2 [img:lck] when you kill a unit.Stats obtained 
 
 English: Obelisk Pauldrons
 
-简体中文: 方​碑护​肩
+简体中文: 方碑护肩
 
 
 `ARMOR_OBELISKARMOR_DESC`
 
 English: Gain +2 [img:str], +2 [img:spd] and +2 [img:con] when you kill a unit.Stats obtained this way are lost when you take damage.
 
-简体中文: 你​击杀​单位​时，​[img:str]+​2、​[img:spd]+​2、​[img:con]+​2。你​受到​伤害​时，​会​失​去​以​这​种​方式​获得​的​属性。
+简体中文: 你击杀单位时，[img:str]+2、[img:spd]+2、[img:con]+2。你受到伤害时，会失去以这种方式获得的属性。
 
 
 ----
@@ -3680,14 +3680,14 @@ English: Gain +2 [img:str], +2 [img:spd] and +2 [img:con] when you kill a unit.S
 
 English: Obelisk Set Bonus!
 
-简体中文: 方​碑​套装​加成！
+简体中文: 方碑套装加成！
 
 
 `SETBONUS_OBELISK_DESC`
 
 English: If you end your turn with unused movement actions, gain +1 [img:divineshield].
 
-简体中文: 你​的​回合​结束​时，​如果​移动​行动​还​有​次​数，​那么​[img:divineshield]+​1。
+简体中文: 你的回合结束时，如果移动行动还有次数，那么[img:divineshield]+1。
 
 
 ----
@@ -3695,14 +3695,14 @@ English: If you end your turn with unused movement actions, gain +1 [img:divines
 
 English: Paper Hat
 
-简体中文: 纸​帽子
+简体中文: 纸帽子
 
 
 `ARMOR_PAPERHAT_DESC`
 
 English: +1 Bleed Thorns.Your basic attack inflicts Bleed.Fragile, Brittle, Flammable, melts in water.
 
-简体中文: 【出血尖刺】​+​1。你​的​普通​攻击​会​施加【​出​血】。易损、​易碎、​易燃，​遇水融化。
+简体中文: 【出血尖刺】+1。你的普通攻击会施加【出血】。易损、易碎、易燃，遇水融化。
 
 
 ----
@@ -3710,14 +3710,14 @@ English: +1 Bleed Thorns.Your basic attack inflicts Bleed.Fragile, Brittle, Flam
 
 English: Paper Mask
 
-简体中文: 纸面​具
+简体中文: 纸面具
 
 
 `ARMOR_PAPERMASK_DESC`
 
 English: +1 Bleed Thorns.Your basic attack inflicts Bleed.Fragile, Brittle, Flammable, melts in water.
 
-简体中文: 【出血尖刺】​+​1。你​的​普通​攻击​会​施加【​出​血】。易损、​易碎、​易燃，​遇水融化。
+简体中文: 【出血尖刺】+1。你的普通攻击会施加【出血】。易损、易碎、易燃，遇水融化。
 
 
 ----
@@ -3725,14 +3725,14 @@ English: +1 Bleed Thorns.Your basic attack inflicts Bleed.Fragile, Brittle, Flam
 
 English: Paper Shoulder Pads
 
-简体中文: 纸护​肩
+简体中文: 纸护肩
 
 
 `ARMOR_PAPERARMOR_DESC`
 
 English: +1 Bleed Thorns.Your basic attack inflicts Bleed.Fragile, Brittle, Flammable, melts in water.
 
-简体中文: 【出血尖刺】​+​1。你​的​普通​攻击​会​施加【​出​血】。易损、​易碎、​易燃，​遇水融化。
+简体中文: 【出血尖刺】+1。你的普通攻击会施加【出血】。易损、易碎、易燃，遇水融化。
 
 
 ----
@@ -3740,14 +3740,14 @@ English: +1 Bleed Thorns.Your basic attack inflicts Bleed.Fragile, Brittle, Flam
 
 English: Paper Set Bonus!
 
-简体中文: 纸​套装​加成！
+简体中文: 纸套装加成！
 
 
 `SETBONUS_PAPER_DESC`
 
 English: +1 Bleed Thorns. Paper Set Pieces are no longer Fragile nor Brittle.
 
-简体中文: 【出血尖刺】​+​1。​纸套​装物品​不​再​易损、​易碎。
+简体中文: 【出血尖刺】+1。纸套装物品不再易损、易碎。
 
 
 ----
@@ -3755,14 +3755,14 @@ English: +1 Bleed Thorns. Paper Set Pieces are no longer Fragile nor Brittle.
 
 English: Parasite Set Bonus!
 
-简体中文: 寄生​套装​加成！
+简体中文: 寄生套装加成！
 
 
 `SETBONUS_PARASITE_DESC`
 
 English: At the end of each battle, lose a random stat permanently and gain a random mutation.
 
-简体中文: 每场​战斗​结束​时，​随机​1​项​属性​永久​损失，​同时​随机​获得​1​项​突变。
+简体中文: 每场战斗结束时，随机1项属性永久损失，同时随机获得1项突变。
 
 
 ----
@@ -3770,14 +3770,14 @@ English: At the end of each battle, lose a random stat permanently and gain a ra
 
 English: Phoenix Hat
 
-简体中文: 不​死​鸟​帽子
+简体中文: 不死鸟帽子
 
 
 `ARMOR_PHOENIXHAT_DESC`
 
 English: +10% Dodge Chance. Each time you end movement, gain +1 [img:spd] and Charge 2.
 
-简体中文: 闪​避​几率​+10%​。​你​每​次​结束​移动​时，​[img:spd]+​1，​同时​【蓄​能​】​+​2。
+简体中文: 闪避几率+10%。你每次结束移动时，[img:spd]+1，同时【蓄能】+2。
 
 
 ----
@@ -3785,14 +3785,14 @@ English: +10% Dodge Chance. Each time you end movement, gain +1 [img:spd] and Ch
 
 English: Phoenix Mask
 
-简体中文: 不​死​鸟面​具
+简体中文: 不死鸟面具
 
 
 `ARMOR_PHOENIXMASK_DESC`
 
 English: +10% Dodge Chance. Each time you end movement, gain +1 [img:spd] and Charge 2.
 
-简体中文: 闪​避​几率​+10%​。​你​每​次​结束​移动​时，​[img:spd]+​1，​同时​【蓄​能​】​+​2。
+简体中文: 闪避几率+10%。你每次结束移动时，[img:spd]+1，同时【蓄能】+2。
 
 
 ----
@@ -3800,14 +3800,14 @@ English: +10% Dodge Chance. Each time you end movement, gain +1 [img:spd] and Ch
 
 English: Phoenix Necklace
 
-简体中文: 不​死​鸟​项​链
+简体中文: 不死鸟项链
 
 
 `ARMOR_PHOENIXNECKLACE_DESC`
 
 English: +10% Dodge Chance. Each time you end movement, gain +1 [img:spd] and Charge 2.
 
-简体中文: 闪​避​几率​+10%​。​你​每​次​结束​移动​时，​[img:spd]+​1，​同时​【蓄​能​】​+​2。
+简体中文: 闪避几率+10%。你每次结束移动时，[img:spd]+1，同时【蓄能】+2。
 
 
 ----
@@ -3815,14 +3815,14 @@ English: +10% Dodge Chance. Each time you end movement, gain +1 [img:spd] and Ch
 
 English: Phoenix Set Bonus!
 
-简体中文: 不​死​鸟​套装​加成！
+简体中文: 不死鸟套装加成！
 
 
 `SETBONUS_PHOENIX_DESC`
 
 English: Flying. You can move an extra time each turn.
 
-简体中文: 飞行。​你​每​个​回合​获得​1​次​奖励​移动。
+简体中文: 飞行。你每个回合获得1次奖励移动。
 
 
 ----
@@ -3830,14 +3830,14 @@ English: Flying. You can move an extra time each turn.
 
 English: Mini Moon
 
-简体中文: 迷​你​月​球
+简体中文: 迷你月球
 
 
 `ARMOR_MINIMOON_DESC`
 
 English: Your basic attack has a +25% chance to shoot an asteroid at what it hits.+10% chance to Block.
 
-简体中文: 你​普通​攻击​朝命​中​目标射出​小​行星​的​几率​+25%​。格​挡​几率​+10%​。
+简体中文: 你普通攻击朝命中目标射出小行星的几率+25%。格挡几率+10%。
 
 
 ----
@@ -3845,14 +3845,14 @@ English: Your basic attack has a +25% chance to shoot an asteroid at what it hit
 
 English: Tiny Planet
 
-简体中文: 小​小星球
+简体中文: 小小星球
 
 
 `ARMOR_TINYPLANET_DESC`
 
 English: Your basic attack pulls units towards you.Inflict Bruise on units who contact you.
 
-简体中文: 你​的​普通​攻击会​把​单位​拉到​身边。单位​接触​你​时会​获得​【瘀​伤】。
+简体中文: 你的普通攻击会把单位拉到身边。单位接触你时会获得【瘀伤】。
 
 
 ----
@@ -3860,14 +3860,14 @@ English: Your basic attack pulls units towards you.Inflict Bruise on units who c
 
 English: Asteroid Belt
 
-简体中文: 小行​星带
+简体中文: 小行星带
 
 
 `ARMOR_ASTEROIDBELT_DESC`
 
 English: +2 Brace.+10% chance to block damage.
 
-简体中文: 【招架】​+​2。格​挡​几率​+10%​。
+简体中文: 【招架】+2。格挡几率+10%。
 
 
 ----
@@ -3875,14 +3875,14 @@ English: +2 Brace.+10% chance to block damage.
 
 English: Planet Set Bonus!
 
-简体中文: 行​星​套装​加成！
+简体中文: 行星套装加成！
 
 
 `SETBONUS_PLANET_DESC`
 
 English: Flying. Inflict Bruise 1 on units you make contact with.Pull every unit within 2 tiles toward you at the end of each round.
 
-简体中文: 飞行。​你​接触​单位​时​会​施​加1层​【瘀​伤】。每​轮​结束​时，​把​2格​之内​的​所有​单位​都​拉到​你​身边。
+简体中文: 飞行。你接触单位时会施加1层【瘀伤】。每轮结束时，把2格之内的所有单位都拉到你身边。
 
 
 ----
@@ -3890,14 +3890,14 @@ English: Flying. Inflict Bruise 1 on units you make contact with.Pull every unit
 
 English: Prowler's Cap
 
-简体中文: 潜行​帽子
+简体中文: 潜行帽子
 
 
 `ARMOR_PROWLERSCAP_DESC`
 
 English: Backstabs have +25% Crit Chance.
 
-简体中文: 背刺​的​暴击​几率​+25%​。
+简体中文: 背刺的暴击几率+25%。
 
 
 ----
@@ -3905,14 +3905,14 @@ English: Backstabs have +25% Crit Chance.
 
 English: Prowler's Mask
 
-简体中文: 潜行​眼罩
+简体中文: 潜行眼罩
 
 
 `ARMOR_PROWLERSMASK_DESC`
 
 English: Backstabs inflict Bleed 1.
 
-简体中文: 背刺​会​施​加1层【出​血】。
+简体中文: 背刺会施加1层【出血】。
 
 
 ----
@@ -3920,14 +3920,14 @@ English: Backstabs inflict Bleed 1.
 
 English: Prowler's Vial
 
-简体中文: 潜行​药瓶
+简体中文: 潜行药瓶
 
 
 `ARMOR_PROWLERSVIAL_DESC`
 
 English: Backstabs heal you by 2 HP.
 
-简体中文: 背刺​目标会​令​你​恢复​2点​生命。
+简体中文: 背刺目标会令你恢复2点生命。
 
 
 ----
@@ -3935,14 +3935,14 @@ English: Backstabs heal you by 2 HP.
 
 English: Prowler Set Bonus!
 
-简体中文: 潜行​套装​加成！
+简体中文: 潜行套装加成！
 
 
 `SETBONUS_PROWLER_DESC`
 
 English: Backstabs are always critical.
 
-简体中文: 背刺​一定​暴击。
+简体中文: 背刺一定暴击。
 
 
 ----
@@ -3950,14 +3950,14 @@ English: Backstabs are always critical.
 
 English: Tinfoil Hat
 
-简体中文: 锡纸​帽子
+简体中文: 锡纸帽子
 
 
 `ARMOR_TINFOILHAT_DESC`
 
 English: You are immune to Charm, Madness, Fear and Confusion.
 
-简体中文: 你​免​疫【洗​脑】、​【癫​狂】、​【害​怕】​和​【混​乱】。
+简体中文: 你免疫【洗脑】、【癫狂】、【害怕】和【混乱】。
 
 
 ----
@@ -3965,14 +3965,14 @@ English: You are immune to Charm, Madness, Fear and Confusion.
 
 English: Mystic Eye
 
-简体中文: 神秘之​眼
+简体中文: 神秘之眼
 
 
 `ARMOR_MYSTICEYE_DESC`
 
 English: +25% chance to reflect projectiles. Your tile-targeted spells have +2 range.
 
-简体中文: 有​25%​的​几率​【​反弹】​投​射物。​如果​你​的​法术​是​以​方格​为​目标，​那么​范围​+​2。
+简体中文: 有25%的几率【反弹】投射物。如果你的法术是以方格为目标，那么范围+2。
 
 
 ----
@@ -3987,7 +3987,7 @@ English: Diviner's Cloth
 
 English: Adjacent allies have +25% Dodge Chance.Give +1 Charge to all adjacent allies at the end of your turn.
 
-简体中文: 前​后​左右​相邻​的​友方​闪​避​几率​+25%​。你​的​回合​结束​时，​令​前​后​左右​相邻​的​所有​友方​【蓄​能​】​+​1。
+简体中文: 前后左右相邻的友方闪避几率+25%。你的回合结束时，令前后左右相邻的所有友方【蓄能】+1。
 
 
 ----
@@ -3995,14 +3995,14 @@ English: Adjacent allies have +25% Dodge Chance.Give +1 Charge to all adjacent a
 
 English: Psychic Set Bonus!
 
-简体中文: 灵​能士​套装加成！
+简体中文: 灵能士套装加成！
 
 
 `SETBONUS_PSYCHIC_DESC`
 
 English: When you gain excess mana, reduce the cost of all your spells by that amount until you cast them.
 
-简体中文: 你​获得​的​魔能​超出​上限​时，​超出​了​多少，​你​所有​法术​在​施放​之前​的​魔能​耗费​就​会​减少​多少。
+简体中文: 你获得的魔能超出上限时，超出了多少，你所有法术在施放之前的魔能耗费就会减少多少。
 
 
 ----
@@ -4010,14 +4010,14 @@ English: When you gain excess mana, reduce the cost of all your spells by that a
 
 English: Radioactive Hat
 
-简体中文: 放射性​帽子
+简体中文: 放射性帽子
 
 
 `ARMOR_RADIOACTIVEHAT_DESC`
 
 English: Adjacent units get All Stats Down.
 
-简体中文: 前​后​左右​相邻​的​单位​所有​属性​下降。
+简体中文: 前后左右相邻的单位所有属性下降。
 
 
 ----
@@ -4025,14 +4025,14 @@ English: Adjacent units get All Stats Down.
 
 English: Radioactive Mask
 
-简体中文: 放射性面​具
+简体中文: 放射性面具
 
 
 `ARMOR_RADIOACTIVEMASK_DESC`
 
 English: Adjacent units get All Stats Down.
 
-简体中文: 前​后​左右​相邻​的​单位​所有​属性​下降。
+简体中文: 前后左右相邻的单位所有属性下降。
 
 
 ----
@@ -4040,14 +4040,14 @@ English: Adjacent units get All Stats Down.
 
 English: Radioactive Necklace
 
-简体中文: 放射性​项​链
+简体中文: 放射性项链
 
 
 `ARMOR_RADIOACTIVENECKLACE_DESC`
 
 English: Adjacent units get All Stats Down.
 
-简体中文: 前​后​左右​相邻​的​单位​所有​属性​下降。
+简体中文: 前后左右相邻的单位所有属性下降。
 
 
 ----
@@ -4055,14 +4055,14 @@ English: Adjacent units get All Stats Down.
 
 English: Radioactive Set Bonus!
 
-简体中文: 放射性​套装​加成！
+简体中文: 放射性套装加成！
 
 
 `SETBONUS_RADIOACTIVE_DESC`
 
 English: Gain a random mutation at the end of each battle.Explode when downed. This explosion doesn't damage you.
 
-简体中文: 每场​战斗​结束​时，​随机​获得​1​项​突变。你​倒地​时​会​爆炸，​这​次​爆炸​不​会​伤害​你。
+简体中文: 每场战斗结束时，随机获得1项突变。你倒地时会爆炸，这次爆炸不会伤害你。
 
 
 ----
@@ -4070,14 +4070,14 @@ English: Gain a random mutation at the end of each battle.Explode when downed. T
 
 English: Rag Hood
 
-简体中文: 破​布帽子
+简体中文: 破布帽子
 
 
 `ARMOR_RAGHAT_DESC`
 
 English: +15% Dodge Chance.
 
-简体中文: 闪​避​几率​+15%​。
+简体中文: 闪避几率+15%。
 
 
 ----
@@ -4085,14 +4085,14 @@ English: +15% Dodge Chance.
 
 English: Rag Mask
 
-简体中文: 破​布口​罩
+简体中文: 破布口罩
 
 
 `ARMOR_RAGMASK_DESC`
 
 English: +15% Dodge Chance.
 
-简体中文: 闪​避​几率​+15%​。
+简体中文: 闪避几率+15%。
 
 
 ----
@@ -4100,14 +4100,14 @@ English: +15% Dodge Chance.
 
 English: Rags
 
-简体中文: 破​布
+简体中文: 破布
 
 
 `ARMOR_RAGARMOR_DESC`
 
 English: +15% Dodge Chance.
 
-简体中文: 闪​避​几率​+15%​。
+简体中文: 闪避几率+15%。
 
 
 ----
@@ -4115,7 +4115,7 @@ English: +15% Dodge Chance.
 
 English: Rags Set Bonus!
 
-简体中文: 破​布套装加成！
+简体中文: 破布套装加成！
 
 
 ----
@@ -4123,14 +4123,14 @@ English: Rags Set Bonus!
 
 English: Rat Hat
 
-简体中文: 老鼠​帽子
+简体中文: 老鼠帽子
 
 
 `ARMOR_RATHAT_DESC`
 
 English: Start battle with a Charmed Pinky.
 
-简体中文: 每场​战斗​开始​时，​带1​个​【洗​脑】​的​老鼠​崽子。
+简体中文: 每场战斗开始时，带1个【洗脑】的老鼠崽子。
 
 
 ----
@@ -4138,14 +4138,14 @@ English: Start battle with a Charmed Pinky.
 
 English: Rat Mask
 
-简体中文: 老​鼠面​具
+简体中文: 老鼠面具
 
 
 `ARMOR_RATMASK_DESC`
 
 English: Start battle with a Charmed Pinky.
 
-简体中文: 每场​战斗​开始​时，​带1​个​【洗​脑】​的​老鼠​崽子。
+简体中文: 每场战斗开始时，带1个【洗脑】的老鼠崽子。
 
 
 ----
@@ -4153,14 +4153,14 @@ English: Start battle with a Charmed Pinky.
 
 English: Rat Necklace
 
-简体中文: 老鼠​项​链
+简体中文: 老鼠项链
 
 
 `ARMOR_RATNECKLACE_DESC`
 
 English: Start battle with a Charmed Pinky.
 
-简体中文: 每场​战斗​开始​时，​带1​个​【洗​脑】​的​老鼠​崽子。
+简体中文: 每场战斗开始时，带1个【洗脑】的老鼠崽子。
 
 
 ----
@@ -4168,14 +4168,14 @@ English: Start battle with a Charmed Pinky.
 
 English: Rat Set Bonus!
 
-简体中文: 老鼠​套装​加成！
+简体中文: 老鼠套装加成！
 
 
 `SETBONUS_RAT_DESC`
 
 English: Start battle with 2 Charmed Rats.
 
-简体中文: 每场​战斗​开始​时，​带2​个​【洗​脑】​的​老鼠。
+简体中文: 每场战斗开始时，带2个【洗脑】的老鼠。
 
 
 ----
@@ -4183,14 +4183,14 @@ English: Start battle with 2 Charmed Rats.
 
 English: Recycled Hat
 
-简体中文: 回收​帽子
+简体中文: 回收帽子
 
 
 `ARMOR_RECYCLEDHAT_DESC`
 
 English: Brittle. Find a common item when this breaks.
 
-简体中文: 易碎。​这个​东西​坏掉​时，​获得​1件​普通​物品。
+简体中文: 易碎。这个东西坏掉时，获得1件普通物品。
 
 
 ----
@@ -4198,14 +4198,14 @@ English: Brittle. Find a common item when this breaks.
 
 English: Recycled Mask
 
-简体中文: 回​收面​具
+简体中文: 回收面具
 
 
 `ARMOR_RECYCLEDMASK_DESC`
 
 English: Brittle. Find a common item when this breaks.
 
-简体中文: 易碎。​这个​东西​坏掉​时，​获得​1件​普通​物品。
+简体中文: 易碎。这个东西坏掉时，获得1件普通物品。
 
 
 ----
@@ -4213,14 +4213,14 @@ English: Brittle. Find a common item when this breaks.
 
 English: Recycled Necklace
 
-简体中文: 回收​项​链
+简体中文: 回收项链
 
 
 `ARMOR_RECYCLEDARMOR_DESC`
 
 English: Brittle. Find a common item when this breaks.
 
-简体中文: 易碎。​这个​东西​坏掉​时，​获得​1件​普通​物品。
+简体中文: 易碎。这个东西坏掉时，获得1件普通物品。
 
 
 ----
@@ -4228,14 +4228,14 @@ English: Brittle. Find a common item when this breaks.
 
 English: Recycled Set Bonus!
 
-简体中文: 回收​套​装​加成！
+简体中文: 回收套装加成！
 
 
 `SETBONUS_RECYCLED_DESC`
 
 English: Also find a rare item when a recycled set piece breaks.
 
-简体中文: 回收​套​装物品​坏掉​时，​还​会​获得​1件​稀​罕​物品。
+简体中文: 回收套装物品坏掉时，还会获得1件稀罕物品。
 
 
 ----
@@ -4243,14 +4243,14 @@ English: Also find a rare item when a recycled set piece breaks.
 
 English: Rock Hat
 
-简体中文: 石头​帽子
+简体中文: 石头帽子
 
 
 `ARMOR_ROCKHAT_DESC`
 
 English: Brittle. Your basic attack has +1 Knockback. Gain coins when this breaks.
 
-简体中文: 易碎。​你​普通​攻击​的​击退​+​1。​这个​东西​损坏​时，​获得​钱。
+简体中文: 易碎。你普通攻击的击退+1。这个东西损坏时，获得钱。
 
 
 ----
@@ -4258,14 +4258,14 @@ English: Brittle. Your basic attack has +1 Knockback. Gain coins when this break
 
 English: Rock Mask
 
-简体中文: 石头面​具
+简体中文: 石头面具
 
 
 `ARMOR_ROCKMASK_DESC`
 
 English: Brittle. Your basic attack has +1 Knockback. Gain coins when this breaks.
 
-简体中文: 易碎。​你​普通​攻击​的​击退​+​1。​这个​东西​损坏​时，​获得​钱。
+简体中文: 易碎。你普通攻击的击退+1。这个东西损坏时，获得钱。
 
 
 ----
@@ -4273,14 +4273,14 @@ English: Brittle. Your basic attack has +1 Knockback. Gain coins when this break
 
 English: Rock Necklace
 
-简体中文: 石头​项​链
+简体中文: 石头项链
 
 
 `ARMOR_ROCKARMOR_DESC`
 
 English: Brittle. Your basic attack has +1 Knockback. Gain coins when this breaks.
 
-简体中文: 易碎。​你​普通​攻击​的​击退​+​1。​这个​东西​损坏​时，​获得​钱。
+简体中文: 易碎。你普通攻击的击退+1。这个东西损坏时，获得钱。
 
 
 ----
@@ -4288,14 +4288,14 @@ English: Brittle. Your basic attack has +1 Knockback. Gain coins when this break
 
 English: Rock Set Bonus!
 
-简体中文: 石头​套装​加成！
+简体中文: 石头套装加成！
 
 
 `SETBONUS_ROCK_DESC`
 
 English: +1 Brace. Spawn a pet rock familiar whenever you lose [img:shield].
 
-简体中文: 【招架】​+​1。​你​每​次​失去​[img:shield]​时，​生成​1​个​宠物​石头​跟班。
+简体中文: 【招架】+1。你每次失去[img:shield]时，生成1个宠物石头跟班。
 
 
 ----
@@ -4303,14 +4303,14 @@ English: +1 Brace. Spawn a pet rock familiar whenever you lose [img:shield].
 
 English: Rocky Mask
 
-简体中文: 岩​石面​具
+简体中文: 岩石面具
 
 
 `ARMOR_ROCKYMASK_DESC`
 
 English: Breaks when [img:shield] is depleted.When this breaks, gain Bruise 3.
 
-简体中文: [img:shield]​耗尽​时，​这个​东西​会​损坏。损坏​时，​获得​3层​【瘀​伤】。
+简体中文: [img:shield]耗尽时，这个东西会损坏。损坏时，获得3层【瘀伤】。
 
 
 ----
@@ -4318,14 +4318,14 @@ English: Breaks when [img:shield] is depleted.When this breaks, gain Bruise 3.
 
 English: Rocky Hat
 
-简体中文: 岩石​帽子
+简体中文: 岩石帽子
 
 
 `ARMOR_ROCKYHAT_DESC`
 
 English: Breaks when [img:shield] is depleted.When this breaks, gain Bruise 3.
 
-简体中文: [img:shield]​耗尽​时，​这个​东西​会​损坏。损坏​时，​获得​3层​【瘀​伤】。
+简体中文: [img:shield]耗尽时，这个东西会损坏。损坏时，获得3层【瘀伤】。
 
 
 ----
@@ -4333,14 +4333,14 @@ English: Breaks when [img:shield] is depleted.When this breaks, gain Bruise 3.
 
 English: Rocky Necklace
 
-简体中文: 岩石​项​链
+简体中文: 岩石项链
 
 
 `ARMOR_ROCKYNECKLACE_DESC`
 
 English: Breaks when [img:shield] is depleted.When this breaks, gain Bruise 3.
 
-简体中文: [img:shield]​耗尽​时，​这个​东西​会​损坏。损坏​时，​获得​3层​【瘀​伤】。
+简体中文: [img:shield]耗尽时，这个东西会损坏。损坏时，获得3层【瘀伤】。
 
 
 ----
@@ -4348,14 +4348,14 @@ English: Breaks when [img:shield] is depleted.When this breaks, gain Bruise 3.
 
 English: Rocky Set Bonus!
 
-简体中文: 岩石​套装加成！
+简体中文: 岩石套装加成！
 
 
 `SETBONUS_ROCKY_DESC`
 
 English: Spawn a pet rock familiar whenever you lose [img:shield].Broken Rocky equipment pieces have a 75% chance of being recovered at the end of the battle.
 
-简体中文: 你​每​次​失去​[img:shield]​时，​就​生​成​1​个​宠物​石头​跟班。战斗​结束​时，​损坏​的​岩石​套​装物品​有​75%​的​几率​找回。
+简体中文: 你每次失去[img:shield]时，就生成1个宠物石头跟班。战斗结束时，损坏的岩石套装物品有75%的几率找回。
 
 
 ----
@@ -4363,14 +4363,14 @@ English: Spawn a pet rock familiar whenever you lose [img:shield].Broken Rocky e
 
 English: Rotten Meat Hat
 
-简体中文: 烂肉​帽子
+简体中文: 烂肉帽子
 
 
 `ARMOR_ROTTENHAT_DESC`
 
 English: Spawn a Charmed Maggot or Fly when you end your turn.
 
-简体中文: 你​的​回合​结束​时，​生成​1​个​【洗​脑】​的​蛆或​苍蝇。
+简体中文: 你的回合结束时，生成1个【洗脑】的蛆或苍蝇。
 
 
 ----
@@ -4378,14 +4378,14 @@ English: Spawn a Charmed Maggot or Fly when you end your turn.
 
 English: Rotten Meat Mask
 
-简体中文: 烂​肉面​具
+简体中文: 烂肉面具
 
 
 `ARMOR_ROTTENMASK_DESC`
 
 English: Spawn a Charmed Maggot or Fly when you end your turn.
 
-简体中文: 你​的​回合​结束​时，​生成​1​个​【洗​脑】​的​蛆或​苍蝇。
+简体中文: 你的回合结束时，生成1个【洗脑】的蛆或苍蝇。
 
 
 ----
@@ -4393,14 +4393,14 @@ English: Spawn a Charmed Maggot or Fly when you end your turn.
 
 English: Rotten Meat Armor
 
-简体中文: 烂​肉护​甲
+简体中文: 烂肉护甲
 
 
 `ARMOR_ROTTENARMOR_DESC`
 
 English: Spawn a Charmed Maggot or Fly when you end your turn.
 
-简体中文: 你​的​回合​结束​时，​生成​1​个​【洗​脑】​的​蛆或​苍蝇。
+简体中文: 你的回合结束时，生成1个【洗脑】的蛆或苍蝇。
 
 
 ----
@@ -4408,14 +4408,14 @@ English: Spawn a Charmed Maggot or Fly when you end your turn.
 
 English: Rotten Set Bonus!
 
-简体中文: 烂肉​套装​加成！
+简体中文: 烂肉套装加成！
 
 
 `SETBONUS_ROTTEN_DESC`
 
 English: All Bugs and Maggots you spawn are upgraded to champions.
 
-简体中文: 你​生成​的​所有​昆​虫​和​蛆​都​是​勇士​级​别。
+简体中文: 你生成的所有昆虫和蛆都是勇士级别。
 
 
 ----
@@ -4423,14 +4423,14 @@ English: All Bugs and Maggots you spawn are upgraded to champions.
 
 English: Rubber Hat
 
-简体中文: 橡胶​帽子
+简体中文: 橡胶帽子
 
 
 `ARMOR_RUBBERHAT_DESC`
 
 English: Units that contact you are knocked back 2 tiles.
 
-简体中文: 单位​接触​你​时会​被​击退​2格。
+简体中文: 单位接触你时会被击退2格。
 
 
 ----
@@ -4438,14 +4438,14 @@ English: Units that contact you are knocked back 2 tiles.
 
 English: Rubber Mask
 
-简体中文: 橡​胶面​具
+简体中文: 橡胶面具
 
 
 `ARMOR_RUBBERMASK_DESC`
 
 English: Units that contact you are knocked back 2 tiles.
 
-简体中文: 单位​接触​你​时会​被​击退​2格。
+简体中文: 单位接触你时会被击退2格。
 
 
 ----
@@ -4460,7 +4460,7 @@ English: Tire
 
 English: Units that contact you are knocked back 2 tiles.
 
-简体中文: 单位​接触​你​时会​被​击退​2格。
+简体中文: 单位接触你时会被击退2格。
 
 
 ----
@@ -4468,14 +4468,14 @@ English: Units that contact you are knocked back 2 tiles.
 
 English: Rubber Set Bonus!
 
-简体中文: 橡胶​套装​加成！
+简体中文: 橡胶套装加成！
 
 
 `SETBONUS_RUBBER_DESC`
 
 English: +3 Knockback damage.
 
-简体中文: 击​退伤害​+​3。
+简体中文: 击退伤害+3。
 
 
 ----
@@ -4483,14 +4483,14 @@ English: +3 Knockback damage.
 
 English: Rune of Jera
 
-简体中文: 收​获符文
+简体中文: 收获符文
 
 
 `ARMOR_RUNEOFJERA_DESC`
 
 English: Your trinket effects are doubled.
 
-简体中文: 你​小​玩意儿​的​效果​翻​倍。
+简体中文: 你小玩意儿的效果翻倍。
 
 
 ----
@@ -4505,7 +4505,7 @@ English: Rune of Hagalaz
 
 English: Your Weapons hit twice.
 
-简体中文: 你​的​武器​会​命​中​两​次。
+简体中文: 你的武器会命中两次。
 
 
 ----
@@ -4513,14 +4513,14 @@ English: Your Weapons hit twice.
 
 English: Rune of Perthro
 
-简体中文: 签筒​符文
+简体中文: 签筒符文
 
 
 `ARMOR_RUNEOFPERTHRO_DESC`
 
 English: This item counts for all item sets.
 
-简体中文: 这​件​东西​算​作​属于​所有​套装。
+简体中文: 这件东西算作属于所有套装。
 
 
 ----
@@ -4528,7 +4528,7 @@ English: This item counts for all item sets.
 
 English: Rune Set Bonus!
 
-简体中文: 符文​套​装​加成！
+简体中文: 符文套装加成！
 
 
 ----
@@ -4536,7 +4536,7 @@ English: Rune Set Bonus!
 
 English: Scrap Metal Hat
 
-简体中文: 边角​金属​帽子
+简体中文: 边角金属帽子
 
 
 ----
@@ -4544,7 +4544,7 @@ English: Scrap Metal Hat
 
 English: Scrap Metal Mask
 
-简体中文: 边角​金​属面​具
+简体中文: 边角金属面具
 
 
 ----
@@ -4552,7 +4552,7 @@ English: Scrap Metal Mask
 
 English: Scrap Metal Armor
 
-简体中文: 边角​金属​盔甲
+简体中文: 边角金属盔甲
 
 
 ----
@@ -4560,14 +4560,14 @@ English: Scrap Metal Armor
 
 English: Scrap Set Bonus!
 
-简体中文: 边​角料​套装​加成！
+简体中文: 边角料套装加成！
 
 
 `SETBONUS_SCRAP_DESC`
 
 English: +1 Thorns.
 
-简体中文: 【尖刺】​+​1。
+简体中文: 【尖刺】+1。
 
 
 ----
@@ -4575,14 +4575,14 @@ English: +1 Thorns.
 
 English: Slimy Hat
 
-简体中文: 黏​糊糊​的​帽子
+简体中文: 黏糊糊的帽子
 
 
 `ARMOR_SLIMYHAT_DESC`
 
 English: +15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.
 
-简体中文: 接住​投​射物​的​几率​+15%​。​单位​接触​你​时会​获得​1层【​移动​受限】。
+简体中文: 接住投射物的几率+15%。单位接触你时会获得1层【移动受限】。
 
 
 ----
@@ -4590,14 +4590,14 @@ English: +15% chance to catch projectiles. Inflict Immobile 1 on units that cont
 
 English: Slimy Mask
 
-简体中文: 黏​糊糊​的​面具
+简体中文: 黏糊糊的面具
 
 
 `ARMOR_SLIMYMASK_DESC`
 
 English: +15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.
 
-简体中文: 接住​投​射物​的​几率​+15%​。​单位​接触​你​时会​获得​1层【​移动​受限】。
+简体中文: 接住投射物的几率+15%。单位接触你时会获得1层【移动受限】。
 
 
 ----
@@ -4605,14 +4605,14 @@ English: +15% chance to catch projectiles. Inflict Immobile 1 on units that cont
 
 English: Slimy Necklace
 
-简体中文: 黏​糊糊​的​项链
+简体中文: 黏糊糊的项链
 
 
 `ARMOR_SLIMYNECKLACE_DESC`
 
 English: +15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.
 
-简体中文: 接住​投​射物​的​几率​+15%​。​单位​接触​你​时会​获得​1层【​移动​受限】。
+简体中文: 接住投射物的几率+15%。单位接触你时会获得1层【移动受限】。
 
 
 ----
@@ -4620,7 +4620,7 @@ English: +15% chance to catch projectiles. Inflict Immobile 1 on units that cont
 
 English: Slimy Set Bonus!
 
-简体中文: 黏糊糊​套装​加成！
+简体中文: 黏糊糊套装加成！
 
 
 `SETBONUS_SLIMY_DESC`
@@ -4635,7 +4635,7 @@ English: Poisonous 2.
 
 English: Sludge Hat
 
-简体中文: 淤泥​帽子
+简体中文: 淤泥帽子
 
 
 ----
@@ -4643,7 +4643,7 @@ English: Sludge Hat
 
 English: Sludge Mask
 
-简体中文: 淤泥​蒙面
+简体中文: 淤泥蒙面
 
 
 ----
@@ -4651,7 +4651,7 @@ English: Sludge Mask
 
 English: Sludge Necklace
 
-简体中文: 淤泥​项​链
+简体中文: 淤泥项链
 
 
 ----
@@ -4659,14 +4659,14 @@ English: Sludge Necklace
 
 English: Sludge Set Bonus!
 
-简体中文: 淤泥​套装​加成！
+简体中文: 淤泥套装加成！
 
 
 `SETBONUS_SLUDGE_DESC`
 
 English: Gain +2 [img:shield] at the end of each turn.
 
-简体中文: 每​个​回合​结束​时，​[img:shield]+​2。
+简体中文: 每个回合结束时，[img:shield]+2。
 
 
 ----
@@ -4674,14 +4674,14 @@ English: Gain +2 [img:shield] at the end of each turn.
 
 English: Space Helmet
 
-简体中文: 太​空头​盔
+简体中文: 太空头盔
 
 
 `ARMOR_SPACEHELMET_DESC`
 
 English: +1 Brace.30% chance to block negative status effects.
 
-简体中文: 【招架】​+​1。有​30%​的​几率​格挡​减益。
+简体中文: 【招架】+1。有30%的几率格挡减益。
 
 
 ----
@@ -4689,14 +4689,14 @@ English: +1 Brace.30% chance to block negative status effects.
 
 English: Space Antenna
 
-简体中文: 太​空​天线
+简体中文: 太空天线
 
 
 `ARMOR_SPACEANTENNA_DESC`
 
 English: Gain 0-4 mana at start of each turn.
 
-简体中文: 每​个​回合​开始​时，​魔能​提升​0-​4点。
+简体中文: 每个回合开始时，魔能提升0-4点。
 
 
 ----
@@ -4704,14 +4704,14 @@ English: Gain 0-4 mana at start of each turn.
 
 English: Space Boosters
 
-简体中文: 太空​推进器
+简体中文: 太空推进器
 
 
 `ARMOR_SPACEBOOSTERS_DESC`
 
 English: Your movement action is Jump.
 
-简体中文: 你​的​移动​行动​变成​跳跃。
+简体中文: 你的移动行动变成跳跃。
 
 
 ----
@@ -4719,14 +4719,14 @@ English: Your movement action is Jump.
 
 English: Space Set Bonus!
 
-简体中文: 太​空套装​加成！
+简体中文: 太空套装加成！
 
 
 `SETBONUS_SPACE_DESC`
 
 English: Your movement action is Jump. Units you land on take damage.
 
-简体中文: 你​的​移动​行动​变成​跳跃。​你​落到​单位​身上​时，​会​对​其​造成​伤害。
+简体中文: 你的移动行动变成跳跃。你落到单位身上时，会对其造成伤害。
 
 
 ----
@@ -4734,14 +4734,14 @@ English: Your movement action is Jump. Units you land on take damage.
 
 English: Steven Set Bonus!
 
-简体中文: 史蒂文​套​装​加成！
+简体中文: 史蒂文套装加成！
 
 
 `SETBONUS_STEVEN_DESC`
 
 English: Your name is now Steven! Hello Steven!
 
-简体中文: 你​现在​叫史​蒂文！​你​好，​史蒂文！
+简体中文: 你现在叫史蒂文！你好，史蒂文！
 
 
 ----
@@ -4749,14 +4749,14 @@ English: Your name is now Steven! Hello Steven!
 
 English: Stunning Haircut
 
-简体中文: 惊艳​发型
+简体中文: 惊艳发型
 
 
 `ARMOR_STUNNINGHAIRCUT_DESC`
 
 English: Your face and neck item effects are doubled.
 
-简体中文: 你​脸部​和​颈部​物品​的​效果​翻​倍。
+简体中文: 你脸部和颈部物品的效果翻倍。
 
 
 ----
@@ -4764,14 +4764,14 @@ English: Your face and neck item effects are doubled.
 
 English: Stunning Chain
 
-简体中文: 惊艳​项​链
+简体中文: 惊艳项链
 
 
 `ARMOR_STUNNINGCHAIN_DESC`
 
 English: Your head and face item effects are doubled.
 
-简体中文: 你​头部​和​脸部​物品​的​效果​翻​倍。
+简体中文: 你头部和脸部物品的效果翻倍。
 
 
 ----
@@ -4779,14 +4779,14 @@ English: Your head and face item effects are doubled.
 
 English: Stunning Beard
 
-简体中文: 惊艳​胡须
+简体中文: 惊艳胡须
 
 
 `ARMOR_STUNNINGBEARD_DESC`
 
 English: Your head and neck item effects are doubled.
 
-简体中文: 你​头部​和​颈部​物品​的​效果​翻​倍。
+简体中文: 你头部和颈部物品的效果翻倍。
 
 
 ----
@@ -4794,14 +4794,14 @@ English: Your head and neck item effects are doubled.
 
 English: Stunning Set Bonus!
 
-简体中文: 惊艳​套装​加成！
+简体中文: 惊艳套装加成！
 
 
 `SETBONUS_STUNNING_DESC`
 
 English: Your weapon and trinket's passive and active effects are tripled.
 
-简体中文: 你​武器​和​小玩意儿​的​被动​效果​和​主动​效果​变成​3​倍。
+简体中文: 你武器和小玩意儿的被动效果和主动效果变成3倍。
 
 
 ----
@@ -4809,14 +4809,14 @@ English: Your weapon and trinket's passive and active effects are tripled.
 
 English: Superhero Mask
 
-简体中文: 超级​英雄​眼罩
+简体中文: 超级英雄眼罩
 
 
 `ARMOR_SUPERHEROMASK_DESC`
 
 English: +1 Damage. Your basic attack knocks units into the air, lobbing them back 3 tiles.
 
-简体中文: 伤害​+​1。​你​的​普通​攻击会​把​单位​击飞，​令​它​落到​后方​3格​之外​的​位置。
+简体中文: 伤害+1。你的普通攻击会把单位击飞，令它落到后方3格之外的位置。
 
 
 ----
@@ -4824,14 +4824,14 @@ English: +1 Damage. Your basic attack knocks units into the air, lobbing them ba
 
 English: Superhero Hat
 
-简体中文: 超级​英雄​帽子
+简体中文: 超级英雄帽子
 
 
 `ARMOR_SUPERHEROHAT_DESC`
 
 English: +2 Health Regen.
 
-简体中文: 生命​自然​恢复​+​2。
+简体中文: 生命自然恢复+2。
 
 
 ----
@@ -4839,7 +4839,7 @@ English: +2 Health Regen.
 
 English: Superhero Cape
 
-简体中文: 超级​英雄​披风
+简体中文: 超级英雄披风
 
 
 `ARMOR_SUPERHEROCAPE_DESC`
@@ -4854,14 +4854,14 @@ English: Flying.
 
 English: Superhero Set Bonus!
 
-简体中文: 超级​英雄​套装​加成！
+简体中文: 超级英雄套装加成！
 
 
 `SETBONUS_SUPERHERO_DESC`
 
 English: The first spell you cast each turn inflicts Webbed.
 
-简体中文: 你​每​个​回合​第一​次​施放​法术​会​施​加【​网住】。
+简体中文: 你每个回合第一次施放法术会施加【网住】。
 
 
 ----
@@ -4869,14 +4869,14 @@ English: The first spell you cast each turn inflicts Webbed.
 
 English: Survivalist Set Bonus!
 
-简体中文: 求生套​装​加成！
+简体中文: 求生套装加成！
 
 
 `SETBONUS_SURVIVALIST_DESC`
 
 English: Find a consumable item at the end of each battle.When you use up a consumable or trinket, equip a new consumable from your inventory if you have any.
 
-简体中文: 每场​战斗​结束​时，​获得​1​个​消​耗品。你​用光​一​个​消耗品​或​小玩意儿​时，​如果​背​包里​还​有​消​耗品，​就​自动​再​装备​一​个。
+简体中文: 每场战斗结束时，获得1个消耗品。你用光一个消耗品或小玩意儿时，如果背包里还有消耗品，就自动再装备一个。
 
 
 ----
@@ -4884,14 +4884,14 @@ English: Find a consumable item at the end of each battle.When you use up a cons
 
 English: Tank's Helmet
 
-简体中文: 坦​克头​盔
+简体中文: 坦克头盔
 
 
 `ARMOR_TANKHELMET_DESC`
 
 English: +1 Knockback damage.
 
-简体中文: 击​退伤害​+​1。
+简体中文: 击退伤害+1。
 
 
 ----
@@ -4906,7 +4906,7 @@ English: Tank's Tattoo
 
 English: All Knockback inflicted by you is increased by 2.
 
-简体中文: 你​施加​的​所有​击​退​+​2。
+简体中文: 你施加的所有击退+2。
 
 
 ----
@@ -4914,14 +4914,14 @@ English: All Knockback inflicted by you is increased by 2.
 
 English: Tank's Pads
 
-简体中文: 坦​克护​颈
+简体中文: 坦克护颈
 
 
 `ARMOR_TANKPADS_DESC`
 
 English: Your knockback damage has a +10% chance to inflict Stun.
 
-简体中文: 你​的​击退​伤害​造成​【眩​晕】​的​几率​+10%​。
+简体中文: 你的击退伤害造成【眩晕】的几率+10%。
 
 
 ----
@@ -4929,14 +4929,14 @@ English: Your knockback damage has a +10% chance to inflict Stun.
 
 English: Tank Set Bonus!
 
-简体中文: 坦克​套装​加成！
+简体中文: 坦克套装加成！
 
 
 `SETBONUS_TANK_DESC`
 
 English: +1 Knockback damage.
 
-简体中文: 击​退伤害​+​1。
+简体中文: 击退伤害+1。
 
 
 ----
@@ -4944,14 +4944,14 @@ English: +1 Knockback damage.
 
 English: Face Tentacle
 
-简体中文: 面部​触​手
+简体中文: 面部触手
 
 
 `ARMOR_TENTACLEMASK_DESC`
 
 English: Your basic attack has a +33% chance to inflict Entangle.
 
-简体中文: 你​的​普通​攻击施​加【缠​住】​的​几率​+33%​。
+简体中文: 你的普通攻击施加【缠住】的几率+33%。
 
 
 ----
@@ -4959,14 +4959,14 @@ English: Your basic attack has a +33% chance to inflict Entangle.
 
 English: Head Tentacle
 
-简体中文: 头​部​触​手
+简体中文: 头部触手
 
 
 `ARMOR_TENTACLEHAT_DESC`
 
 English: Your basic attack pulls you towards units or objects it hits.
 
-简体中文: 你​的​普通​攻击会​把​你​拉向​命中​的​单位​或​物体。
+简体中文: 你的普通攻击会把你拉向命中的单位或物体。
 
 
 ----
@@ -4974,14 +4974,14 @@ English: Your basic attack pulls you towards units or objects it hits.
 
 English: Back Tentacles
 
-简体中文: 臀部​触手
+简体中文: 臀部触手
 
 
 `ARMOR_TENTACLENECK_DESC`
 
 English: Counterattack ranged attackers with a tentacle slap.
 
-简体中文: 受到​远程​攻击​时，​会​用​触手​反击。
+简体中文: 受到远程攻击时，会用触手反击。
 
 
 ----
@@ -4989,14 +4989,14 @@ English: Counterattack ranged attackers with a tentacle slap.
 
 English: Tentacle Set Bonus!
 
-简体中文: 触手​套装​加成！
+简体中文: 触手套装加成！
 
 
 `SETBONUS_TENTACLE_DESC`
 
 English: Cleanse all your debuffs at the end of each turn.
 
-简体中文: 每​个​回合​结束​时，​清除​自己​的​所有​减益。
+简体中文: 每个回合结束时，清除自己的所有减益。
 
 
 ----
@@ -5011,7 +5011,7 @@ English: Thief's Hood
 
 English: +5% Dodge Chance and +5% Crit Chance.Your basic attack inflicts Bleed.
 
-简体中文: 闪​避​几率​+5%​，​暴击​几率​+5%​。你​的​普通​攻击​会​施加【​出​血】。
+简体中文: 闪避几率+5%，暴击几率+5%。你的普通攻击会施加【出血】。
 
 
 ----
@@ -5026,7 +5026,7 @@ English: Thief's Tattoo
 
 English: +5% Dodge Chance and +5% Crit Chance.Your basic attack inflicts Poison.
 
-简体中文: 闪​避​几率​+5%​，​暴击​几率​+5%​。你​的​普通​攻击​会​施​加【​中​毒】。
+简体中文: 闪避几率+5%，暴击几率+5%。你的普通攻击会施加【中毒】。
 
 
 ----
@@ -5041,7 +5041,7 @@ English: Thief's Cloak
 
 English: +10% Dodge Chance and +10% Crit Chance.
 
-简体中文: 闪​避​几率​+10%​，​暴击​几率​+10%​。
+简体中文: 闪避几率+10%，暴击几率+10%。
 
 
 ----
@@ -5049,14 +5049,14 @@ English: +10% Dodge Chance and +10% Crit Chance.
 
 English: Thief Set Bonus!
 
-简体中文: 盗贼​套装​加成！
+简体中文: 盗贼套装加成！
 
 
 `SETBONUS_THIEF_DESC`
 
 English: +5% Dodge Chance and +5% Crit Chance.
 
-简体中文: 闪​避​几率​+5%​，​暴击​几率​+5%​。
+简体中文: 闪避几率+5%，暴击几率+5%。
 
 
 ----
@@ -5064,14 +5064,14 @@ English: +5% Dodge Chance and +5% Crit Chance.
 
 English: Thrumming Circlet
 
-简体中文: 嗡​嗡响​的​头​环
+简体中文: 嗡嗡响的头环
 
 
 `ARMOR_THRUMMINGCIRCLET_DESC`
 
 English: If you end your turn without using your basic attack, gain +1 Damage and +1 Thorns.
 
-简体中文: 如果​你​一​个​回合​没有​用​过​普通​攻击，​那么​在​回合​结束​时​伤害​+​1、​【尖​刺】​+​1。
+简体中文: 如果你一个回合没有用过普通攻击，那么在回合结束时伤害+1、【尖刺】+1。
 
 
 ----
@@ -5079,14 +5079,14 @@ English: If you end your turn without using your basic attack, gain +1 Damage an
 
 English: Thrumming Charm
 
-简体中文: 嗡​嗡响​的​护符
+简体中文: 嗡嗡响的护符
 
 
 `ARMOR_THRUMMINGCHARM_DESC`
 
 English: If you end your turn without casting any spells, gain +1 Magic Damage and +1 Charge.
 
-简体中文: 如果​你​一​个​回合​没有​用​过​法术，​那么​在​回合​结束​时​魔法​伤害​+​1、​【蓄​能​】​+​1。
+简体中文: 如果你一个回合没有用过法术，那么在回合结束时魔法伤害+1、【蓄能】+1。
 
 
 ----
@@ -5094,14 +5094,14 @@ English: If you end your turn without casting any spells, gain +1 Magic Damage a
 
 English: Thrumming Spectacles
 
-简体中文: 嗡​嗡响​的​眼镜
+简体中文: 嗡嗡响的眼镜
 
 
 `ARMOR_THRUMMINGSPECTACLES_DESC`
 
 English: If you end your turn without using your movement action, gain +1 Health Regen and +1 [img:shield].
 
-简体中文: 如果​你​一​个​回合​没有​用​过​移动​行动，​那么​在​回合​结束​时​生命​自然​恢复​+​1、​[img:shield]+​1。
+简体中文: 如果你一个回合没有用过移动行动，那么在回合结束时生命自然恢复+1、[img:shield]+1。
 
 
 ----
@@ -5109,14 +5109,14 @@ English: If you end your turn without using your movement action, gain +1 Health
 
 English: Thrumming Set Bonus!
 
-简体中文: 嗡​嗡响​套装​加成！
+简体中文: 嗡嗡响套装加成！
 
 
 `SETBONUS_THRUMMING_DESC`
 
 English: If you end your turn without using your basic attack, movement action, or casting a spell, gain All Stats Up.
 
-简体中文: 如果​你​一​个​回合​没有​用​过​普通​攻击、​移动​行动、​也​没​施放​法术，​那么​所有​属性​提升。
+简体中文: 如果你一个回合没有用过普通攻击、移动行动、也没施放法术，那么所有属性提升。
 
 
 ----
@@ -5124,14 +5124,14 @@ English: If you end your turn without using your basic attack, movement action, 
 
 English: Scrapper's Hat
 
-简体中文: 破烂​王帽子
+简体中文: 破烂王帽子
 
 
 `ARMOR_SCRAPPERSHAT_DESC`
 
 English: When you break an item, spawn 3 random pickups.
 
-简体中文: 你​有​物品​损坏​时，​随机生​成​3​个​可以​捡起​的​物品。
+简体中文: 你有物品损坏时，随机生成3个可以捡起的物品。
 
 
 ----
@@ -5139,14 +5139,14 @@ English: When you break an item, spawn 3 random pickups.
 
 English: Scrapper's Mask
 
-简体中文: 破烂​王面具
+简体中文: 破烂王面具
 
 
 `ARMOR_SCRAPPERSMASK_DESC`
 
 English: When you break an item, gain +3 [img:shield].
 
-简体中文: 你​有​物品​损坏​时，​[img:shield]+​3。
+简体中文: 你有物品损坏时，[img:shield]+3。
 
 
 ----
@@ -5154,14 +5154,14 @@ English: When you break an item, gain +3 [img:shield].
 
 English: Scrapper's Backpack
 
-简体中文: 破烂​王背​包
+简体中文: 破烂王背包
 
 
 `ARMOR_SCRAPPERSBACKPACK_DESC`
 
 English: When you break an item, recover it at the end of the battle with 1 durability.[s:.7](Excludes temporary items)[/s]
 
-简体中文: 你​有​物品​损坏​之后，​会​在​战斗​结束​时​把​它​找回，​但是​变成​1点​耐久。[s:.7]​（临时​物品除外）​[/s]
+简体中文: 你有物品损坏之后，会在战斗结束时把它找回，但是变成1点耐久。[s:.7]（临时物品除外）[/s]
 
 
 ----
@@ -5169,14 +5169,14 @@ English: When you break an item, recover it at the end of the battle with 1 dura
 
 English: Tinkerer Set Bonus!
 
-简体中文: 工匠​套装​加成！
+简体中文: 工匠套装加成！
 
 
 `SETBONUS_TINKERER_DESC`
 
 English: Spawn 4 Scrap pickups at the start of each battle.
 
-简体中文: 每场​战斗​开始​时，​生成​4​个​可以​捡起​的​边角料。
+简体中文: 每场战斗开始时，生成4个可以捡起的边角料。
 
 
 ----
@@ -5184,14 +5184,14 @@ English: Spawn 4 Scrap pickups at the start of each battle.
 
 English: Protection Transmitter
 
-简体中文: 防护​发射器
+简体中文: 防护发射器
 
 
 `ARMOR_PROTECTIONTRANSMITTER_DESC`
 
 English: Bruise 2.All allies gain Brace 1.
 
-简体中文: 2层​【瘀​伤】。所有​友方​获得​1点【招​架】。
+简体中文: 2层【瘀伤】。所有友方获得1点【招架】。
 
 
 ----
@@ -5199,14 +5199,14 @@ English: Bruise 2.All allies gain Brace 1.
 
 English: Damage Transmitter
 
-简体中文: 伤害​发射器
+简体中文: 伤害发射器
 
 
 `ARMOR_DAMAGETRANSMITTER_DESC`
 
 English: -2 Damage.All allies gain +1 Damage.
 
-简体中文: 伤害​-​2。所有​友方​伤害​+​1。
+简体中文: 伤害-2。所有友方伤害+1。
 
 
 ----
@@ -5214,14 +5214,14 @@ English: -2 Damage.All allies gain +1 Damage.
 
 English: Energy Transmitter
 
-简体中文: 能量​发射器
+简体中文: 能量发射器
 
 
 `ARMOR_ENERGYTRANSMITTER_DESC`
 
 English: All allies gain +2 [img:spd].
 
-简体中文: 所有​友方​[img:spd]+​2。
+简体中文: 所有友方[img:spd]+2。
 
 
 ----
@@ -5229,14 +5229,14 @@ English: All allies gain +2 [img:spd].
 
 English: Transmitter Set Bonus!
 
-简体中文: 发射器​套装​加成！
+简体中文: 发射器套装加成！
 
 
 `SETBONUS_TRANSMITTER_DESC`
 
 English: All allies gain +1 [img:int] and +1 [img:lck].
 
-简体中文: 所有​友方​[img:int]+​1、​[img:lck]+​1。
+简体中文: 所有友方[img:int]+1、[img:lck]+1。
 
 
 ----
@@ -5244,14 +5244,14 @@ English: All allies gain +1 [img:int] and +1 [img:lck].
 
 English: Twine Hat
 
-简体中文: 合​股线​帽子
+简体中文: 合股线帽子
 
 
 `ARMOR_TWINEHAT_DESC`
 
 English: +50% chance to Grapple units that contact you.Flammable.
 
-简体中文: 单位​接触​你​时，​【​被​擒】​的​几率​+50%​。易燃。
+简体中文: 单位接触你时，【被擒】的几率+50%。易燃。
 
 
 ----
@@ -5259,14 +5259,14 @@ English: +50% chance to Grapple units that contact you.Flammable.
 
 English: Twine Mask
 
-简体中文: 合​股​线面​具
+简体中文: 合股线面具
 
 
 `ARMOR_TWINEMASK_DESC`
 
 English: +50% chance to Grapple units that contact you.Flammable.
 
-简体中文: 单位​接触​你​时，​【​被​擒】​的​几率​+50%​。易燃。
+简体中文: 单位接触你时，【被擒】的几率+50%。易燃。
 
 
 ----
@@ -5274,14 +5274,14 @@ English: +50% chance to Grapple units that contact you.Flammable.
 
 English: Twine Armor
 
-简体中文: 合​股线防​具
+简体中文: 合股线防具
 
 
 `ARMOR_TWINEARMOR_DESC`
 
 English: +50% chance to Grapple units that contact you.Flammable.
 
-简体中文: 单位​接触​你​时，​【​被​擒】​的​几率​+50%​。易燃。
+简体中文: 单位接触你时，【被擒】的几率+50%。易燃。
 
 
 ----
@@ -5289,14 +5289,14 @@ English: +50% chance to Grapple units that contact you.Flammable.
 
 English: Twine Set Bonus!
 
-简体中文: 合​股线​套装​加成！
+简体中文: 合股线套装加成！
 
 
 `SETBONUS_TWINE_DESC`
 
 English: +10% Dodge Chance.Bruise units that contact you.
 
-简体中文: 闪​避​几率​+10%​。单位​接触​你​时会​获得​【瘀​伤】。
+简体中文: 闪避几率+10%。单位接触你时会获得【瘀伤】。
 
 
 ----
@@ -5304,7 +5304,7 @@ English: +10% Dodge Chance.Bruise units that contact you.
 
 English: Used Hat
 
-简体中文: 二​手​帽子
+简体中文: 二手帽子
 
 
 ----
@@ -5312,7 +5312,7 @@ English: Used Hat
 
 English: Used Glasses
 
-简体中文: 二​手眼镜
+简体中文: 二手眼镜
 
 
 ----
@@ -5320,7 +5320,7 @@ English: Used Glasses
 
 English: Used Shirt
 
-简体中文: 二​手衬衫
+简体中文: 二手衬衫
 
 
 ----
@@ -5328,7 +5328,7 @@ English: Used Shirt
 
 English: Used Set Bonus!
 
-简体中文: 二​手​套装​加成！
+简体中文: 二手套装加成！
 
 
 ----
@@ -5336,14 +5336,14 @@ English: Used Set Bonus!
 
 English: Veiny Hat
 
-简体中文: 青筋​帽子
+简体中文: 青筋帽子
 
 
 `ARMOR_VEINYHAT_DESC`
 
 English: When you damage a Bleeding unit, gain +1 [img:spd].
 
-简体中文: 你​对​【出​血】​的​单位​造成​伤害​时，​[img:spd]+​1。
+简体中文: 你对【出血】的单位造成伤害时，[img:spd]+1。
 
 
 ----
@@ -5351,14 +5351,14 @@ English: When you damage a Bleeding unit, gain +1 [img:spd].
 
 English: Veiny Mask
 
-简体中文: 青​筋面​具
+简体中文: 青筋面具
 
 
 `ARMOR_VEINYMASK_DESC`
 
 English: When you damage a Bleeding unit, gain +1 [img:str].
 
-简体中文: 你​对​【出​血】​的​单位​造成​伤害​时，​[img:str]+​1。
+简体中文: 你对【出血】的单位造成伤害时，[img:str]+1。
 
 
 ----
@@ -5366,14 +5366,14 @@ English: When you damage a Bleeding unit, gain +1 [img:str].
 
 English: Veiny Necklace
 
-简体中文: 青筋​项​链
+简体中文: 青筋项链
 
 
 `ARMOR_VEINYARMOR_DESC`
 
 English: When you damage a Bleeding unit, heal 3 HP.
 
-简体中文: 你​对​【出​血】​的​单位​造成​伤害​时，​恢复​3点​生命。
+简体中文: 你对【出血】的单位造成伤害时，恢复3点生命。
 
 
 ----
@@ -5381,14 +5381,14 @@ English: When you damage a Bleeding unit, heal 3 HP.
 
 English: Veiny Set Bonus!
 
-简体中文: 青筋​套装​加成！
+简体中文: 青筋套装加成！
 
 
 `SETBONUS_VEINY_DESC`
 
 English: Your basic attack inflicts Bleed. Whenever you inflict Bleed, trigger Bleed damage immediately.
 
-简体中文: 你​的​普通​攻击​会​施加【​出​血】。​每​次​施加【​出血】​时，​立刻​触​发​一​次​【出​血】​伤害。
+简体中文: 你的普通攻击会施加【出血】。每次施加【出血】时，立刻触发一次【出血】伤害。
 
 
 ----
@@ -5396,14 +5396,14 @@ English: Your basic attack inflicts Bleed. Whenever you inflict Bleed, trigger B
 
 English: Witch's Hat
 
-简体中文: 女​巫帽
+简体中文: 女巫帽
 
 
 `ARMOR_WITCHESHAT_DESC`
 
 English: +1 Magic Damage.
 
-简体中文: 魔法​伤害​+​1。
+简体中文: 魔法伤害+1。
 
 
 ----
@@ -5411,14 +5411,14 @@ English: +1 Magic Damage.
 
 English: Witch's Nose
 
-简体中文: 女​巫​鼻子
+简体中文: 女巫鼻子
 
 
 `ARMOR_WITCHESNOSE_DESC`
 
 English: +1 Magic Damage.
 
-简体中文: 魔法​伤害​+​1。
+简体中文: 魔法伤害+1。
 
 
 ----
@@ -5426,14 +5426,14 @@ English: +1 Magic Damage.
 
 English: Witch's Cape
 
-简体中文: 女​巫披风
+简体中文: 女巫披风
 
 
 `ARMOR_WITCHESCAPE_DESC`
 
 English: +1 Magic Damage.
 
-简体中文: 魔法​伤害​+​1。
+简体中文: 魔法伤害+1。
 
 
 ----
@@ -5441,14 +5441,14 @@ English: +1 Magic Damage.
 
 English: Witch Set Bonus!
 
-简体中文: 女​巫​套装​加成！
+简体中文: 女巫套装加成！
 
 
 `SETBONUS_WITCH_DESC`
 
 English: Your movement action becomes a Jump with infinite range.Your tile-targeted spells have infinite range.
 
-简体中文: 你​的​移动​行动​变成​范围​无限​的​“​跳跃​”​。如果​你​的​法术​以​方格​为​目标，​那么​法术​的​范围​无限。
+简体中文: 你的移动行动变成范围无限的“跳跃”。如果你的法术以方格为目标，那么法术的范围无限。
 
 
 ----
@@ -5456,14 +5456,14 @@ English: Your movement action becomes a Jump with infinite range.Your tile-targe
 
 English: Wood Hat
 
-简体中文: 木头​帽子
+简体中文: 木头帽子
 
 
 `ARMOR_WOODHAT_DESC`
 
 English: +1 Thorns.Fragile, Flammable.
 
-简体中文: 【尖刺】​+​1。易损、​易燃。
+简体中文: 【尖刺】+1。易损、易燃。
 
 
 ----
@@ -5471,14 +5471,14 @@ English: +1 Thorns.Fragile, Flammable.
 
 English: Wood Mask
 
-简体中文: 木头面​具
+简体中文: 木头面具
 
 
 `ARMOR_WOODMASK_DESC`
 
 English: +1 Thorns.Fragile, Flammable.
 
-简体中文: 【尖刺】​+​1。易损、​易燃。
+简体中文: 【尖刺】+1。易损、易燃。
 
 
 ----
@@ -5486,14 +5486,14 @@ English: +1 Thorns.Fragile, Flammable.
 
 English: Wood Shoulder Pads
 
-简体中文: 木头​护​肩
+简体中文: 木头护肩
 
 
 `ARMOR_WOODARMOR_DESC`
 
 English: +1 Thorns.Fragile, Flammable.
 
-简体中文: 【尖刺】​+​1。易损、​易燃。
+简体中文: 【尖刺】+1。易损、易燃。
 
 
 ----
@@ -5501,14 +5501,14 @@ English: +1 Thorns.Fragile, Flammable.
 
 English: Wood Set Bonus!
 
-简体中文: 木头​套装​加成！
+简体中文: 木头套装加成！
 
 
 `SETBONUS_WOOD_DESC`
 
 English: +1 Brace. Wood Set Pieces are no longer Fragile.
 
-简体中文: 【招架】​+​1。​木头​套装​物品​不​再​易损。
+简体中文: 【招架】+1。木头套装物品不再易损。
 
 
 ----
@@ -5516,14 +5516,14 @@ English: +1 Brace. Wood Set Pieces are no longer Fragile.
 
 English: Sabertooth Hat
 
-简体中文: 剑齿虎​帽子
+简体中文: 剑齿虎帽子
 
 
 `ARMOR_SABERTOOTHEDHAT_DESC`
 
 English: +2 Thorns. Ice immunity.
 
-简体中文: 【尖刺】​+​2。​你​免​疫冰系​伤害。
+简体中文: 【尖刺】+2。你免疫冰系伤害。
 
 
 ----
@@ -5531,14 +5531,14 @@ English: +2 Thorns. Ice immunity.
 
 English: Wooly Beard
 
-简体中文: 长​毛​胡须
+简体中文: 长毛胡须
 
 
 `ARMOR_CAVEMANBEARD_DESC`
 
 English: Brace 2. Ice immunity.
 
-简体中文: 2层【招​架】。​你​免​疫冰系​伤害。
+简体中文: 2层【招架】。你免疫冰系伤害。
 
 
 ----
@@ -5553,7 +5553,7 @@ English: Sabertooth Pelt
 
 English: +2 Health Regen. Ice immunity.
 
-简体中文: 生命​自然​恢复​+​2。​你​免​疫冰系​伤害。
+简体中文: 生命自然恢复+2。你免疫冰系伤害。
 
 
 ----
@@ -5561,11 +5561,11 @@ English: +2 Health Regen. Ice immunity.
 
 English: Wooly Set Bonus!
 
-简体中文: 长​毛套装​加成！
+简体中文: 长毛套装加成！
 
 
 `SETBONUS_WOOLLY_DESC`
 
 English: Start with a Charmed Mammoth Baby.
 
-简体中文: 每场​战斗​开始​时，​自带​1​个​【洗​脑】​的​小猛犸。
+简体中文: 每场战斗开始时，自带1个【洗脑】的小猛犸。

@@ -4,14 +4,14 @@
 
 English: Angry Worm
 
-简体中文: 愤怒​的​肉​虫
+简体中文: 愤怒的肉虫
 
 
 `ARMOR_ANGRYWORM_DESC`
 
 English: Your basic attack hits an extra time for 1 damage.
 
-简体中文: 你​的​普通​攻击​会额​外命​中​1次，​造成​1点​伤害。
+简体中文: 你的普通攻击会额外命中1次，造成1点伤害。
 
 
 ----
@@ -19,14 +19,14 @@ English: Your basic attack hits an extra time for 1 damage.
 
 English: Bean Parasite
 
-简体中文: 寄生​豆子
+简体中文: 寄生豆子
 
 
 `ARMOR_BEANPARASITE_DESC`
 
 English: Confusion 99.
 
-简体中文: 99层【混​乱】。
+简体中文: 99层【混乱】。
 
 
 ----
@@ -41,7 +41,7 @@ English: Beepis
 
 English: Your passives are duplicated during battle.Your spells cost +2 mana and can only be used once per turn.
 
-简体中文: 战​斗​期间，​你​的​被动会​成​对​出现。你​法术​的​魔能​耗费​+​2，​而且​每​个​回合​只​能​用​一次。
+简体中文: 战斗期间，你的被动会成对出现。你法术的魔能耗费+2，而且每个回合只能用一次。
 
 
 ----
@@ -49,14 +49,14 @@ English: Your passives are duplicated during battle.Your spells cost +2 mana and
 
 English: Best Bud
 
-简体中文: 生死​之​交
+简体中文: 生死之交
 
 
 `ARMOR_BESTBUD_DESC`
 
 English: 10% chance to break when you take damage.When this breaks, gain a permanent Leech familiar.
 
-简体中文: 你​受到​伤害​时，​这个​东西​有​10%​的​几率​损坏。损坏​时，​获得​1​个​永久​的​水蛭​跟班。
+简体中文: 你受到伤害时，这个东西有10%的几率损坏。损坏时，获得1个永久的水蛭跟班。
 
 
 ----
@@ -64,14 +64,14 @@ English: 10% chance to break when you take damage.When this breaks, gain a perma
 
 English: Cooties
 
-简体中文: 脏​虫​虫
+简体中文: 脏虫虫
 
 
 `ARMOR_COOTIES_DESC`
 
 English: Your basic attack inflicts Weakness, Rot and Infested.
 
-简体中文: 你​的​普通​攻击​会​施​加【虚弱】、​【腐​烂】​和​【滋​生】。
+简体中文: 你的普通攻击会施加【虚弱】、【腐烂】和【滋生】。
 
 
 ----
@@ -79,14 +79,14 @@ English: Your basic attack inflicts Weakness, Rot and Infested.
 
 English: Cordyceps
 
-简体中文: 虫​草
+简体中文: 虫草
 
 
 `ARMOR_CORDYCEPS_DESC`
 
 English: 30% chance to gain +2 [img:spd] and become AI controlled at the start of your turn.
 
-简体中文: 你​的​回合​开始​时，​有​30%​的​几率​[img:spd]+​2，​同时​变成​AI​控制。
+简体中文: 你的回合开始时，有30%的几率[img:spd]+2，同时变成AI控制。
 
 
 ----
@@ -101,7 +101,7 @@ English: Cunch
 
 English: You can use your basic attack and movement action an extra time each turn.Your passives are disabled during battle.
 
-简体中文: 你​每​个​回合​可以​额​外​使用​1​次​普通​攻击​和​移动​行动。战​斗​期间，​你​的​被动​不​会​生效。
+简体中文: 你每个回合可以额外使用1次普通攻击和移动行动。战斗期间，你的被动不会生效。
 
 
 ----
@@ -109,7 +109,7 @@ English: You can use your basic attack and movement action an extra time each tu
 
 English: Cymothoa Exigua
 
-简体中文: 缩头​鱼虱
+简体中文: 缩头鱼虱
 
 
 ----
@@ -117,14 +117,14 @@ English: Cymothoa Exigua
 
 English: Eye Worm
 
-简体中文: 眼线​虫
+简体中文: 眼线虫
 
 
 `ARMOR_EYEWORM_DESC`
 
 English: +10% Miss Chance. 75% chance to equip a piece of Grub armor at the start of each battle.This will destroy any armor it replaces.
 
-简体中文: 落​空几率​+10%​。​每场​战斗​开始​时，​有​75%​的​几率​装备​幼​虫​套装​的​1件​防具。它​顶掉​的​防具会​因此​摧毁。
+简体中文: 落空几率+10%。每场战斗开始时，有75%的几率装备幼虫套装的1件防具。它顶掉的防具会因此摧毁。
 
 
 ----
@@ -132,14 +132,14 @@ English: +10% Miss Chance. 75% chance to equip a piece of Grub armor at the star
 
 English: Feebis
 
-简体中文: 菲​比斯
+简体中文: 菲比斯
 
 
 `ARMOR_FEEBIS_DESC`
 
 English: Your spells cost -2 mana and the first one you cast each turn is double cast.Your basic attack is Poke and your movement range is 1.
 
-简体中文: 你​法术​的​魔能​耗费​-​2，​而且​你​每​个​回合​第一​次​施放​的​法术​会​施放​两​次。你​的​普通​攻击​变成​“​我​戳​”​，​移动​范围​变​成1。
+简体中文: 你法术的魔能耗费-2，而且你每个回合第一次施放的法术会施放两次。你的普通攻击变成“我戳”，移动范围变成1。
 
 
 ----
@@ -147,14 +147,14 @@ English: Your spells cost -2 mana and the first one you cast each turn is double
 
 English: Heal Worm
 
-简体中文: 治疗​肉​虫
+简体中文: 治疗肉虫
 
 
 `ARMOR_HEALWORM_DESC`
 
 English: +2 Health Regen.
 
-简体中文: 生命​自然​恢复​+​2。
+简体中文: 生命自然恢复+2。
 
 
 ----
@@ -162,14 +162,14 @@ English: +2 Health Regen.
 
 English: Hookworm
 
-简体中文: 钩​虫
+简体中文: 钩虫
 
 
 `ARMOR_HOOKWORM_DESC`
 
 English: Spawn a Charmed Leech when you take damage.
 
-简体中文: 你​受到​伤害​时，​生成​1​个​【洗​脑】​的​水蛭。
+简体中文: 你受到伤害时，生成1个【洗脑】的水蛭。
 
 
 ----
@@ -184,7 +184,7 @@ English: Lice
 
 English: Bruise 1. Spawn a charmed Louse when you take damage.
 
-简体中文: 1层​【瘀​伤】。​你​受到​伤害​时，​生成​1​个​【洗​脑】​的​虱子。
+简体中文: 1层【瘀伤】。你受到伤害时，生成1个【洗脑】的虱子。
 
 
 ----
@@ -199,7 +199,7 @@ English: Malaria
 
 English: At the end of each battle, all your [img:con] is permanently reduced by 1.Spawn 2 Charmed Fly Swarms when you're downed.If your [img:con] is 0 or less, start each battle downed.
 
-简体中文: 每场​战斗​结束​时，​你​的​[img:con]​永久​-​1。你​倒地​时，​生成​2群​【洗​脑】​的​苍蝇。如果​你​的​[img:con]​不​高于0，​那么​你​每场​战斗​开始​时​都​会​倒地。
+简体中文: 每场战斗结束时，你的[img:con]永久-1。你倒地时，生成2群【洗脑】的苍蝇。如果你的[img:con]不高于0，那么你每场战斗开始时都会倒地。
 
 
 ----
@@ -207,14 +207,14 @@ English: At the end of each battle, all your [img:con] is permanently reduced by
 
 English: Naegleria Fowleri
 
-简体中文: 福氏​耐格​里​阿米巴
+简体中文: 福氏耐格里阿米巴
 
 
 `ARMOR_NAEGLERIAFOWLERI_DESC`
 
 English: Brace {aux}.Gain -1 [img:int] at the end of each battle, permanently.This gains +2 [img:shield] and +1 Brace at the end of each battle. If your [img:int] is 0 or less, you are uncontrollable.
 
-简体中文: {aux}​层【招​架】。每场​战斗​结束​时，​永久​[img:int]-​1。每场​战斗​结束​时，​这个​东西​[img:shield]+​2、​【招​架】​+​1。如果​你​的​[img:int]​不​高于0，​那么​你​不​受​控制。
+简体中文: {aux}层【招架】。每场战斗结束时，永久[img:int]-1。每场战斗结束时，这个东西[img:shield]+2、【招架】+1。如果你的[img:int]不高于0，那么你不受控制。
 
 
 ----
@@ -237,7 +237,7 @@ English: Scabies
 
 English: Bruise 2. Spawn a charmed Flea when you take damage.
 
-简体中文: 2层​【瘀​伤】。​你​受到​伤害​时，​生成​1​个​【洗​脑】​的​跳蚤。
+简体中文: 2层【瘀伤】。你受到伤害时，生成1个【洗脑】的跳蚤。
 
 
 ----
@@ -245,14 +245,14 @@ English: Bruise 2. Spawn a charmed Flea when you take damage.
 
 English: Soul Sucker
 
-简体中文: 噬魂​虫
+简体中文: 噬魂虫
 
 
 `ARMOR_SOULSUCKER_DESC`
 
 English: Restore 2 mana when you kill an enemy.
 
-简体中文: 你​击​杀敌人​时，​恢复​2点​魔能。
+简体中文: 你击杀敌人时，恢复2点魔能。
 
 
 ----
@@ -260,14 +260,14 @@ English: Restore 2 mana when you kill an enemy.
 
 English: The Tick
 
-简体中文: 蜱​虫
+简体中文: 蜱虫
 
 
 `ARMOR_THETICK_DESC`
 
 English: Inflict All Stats Down on bosses and minibosses at the start of each battle.Heal +12 HP at the end of each battle.
 
-简体中文: 每场​战斗​开始​时，​令头目​和​小头​目所有​属性​下降。每场​战斗​结束​时，​恢复​1​2点​生命。
+简体中文: 每场战斗开始时，令头目和小头目所有属性下降。每场战斗结束时，恢复12点生命。
 
 
 ----
@@ -275,14 +275,14 @@ English: Inflict All Stats Down on bosses and minibosses at the start of each ba
 
 English: Euhaplorchis Californiensis
 
-简体中文: 加州​吸虫
+简体中文: 加州吸虫
 
 
 `ITEM_EUHAPLORCHISCALIFORNIENSIS_DESC`
 
 English: Start with Confusion 3.
 
-简体中文: 每场​战斗​开始​时，​自带3​层【混​乱】。
+简体中文: 每场战斗开始时，自带3层【混乱】。
 
 
 ----
@@ -290,14 +290,14 @@ English: Start with Confusion 3.
 
 English: Parous Worm
 
-简体中文: 送​虫​肉​虫
+简体中文: 送虫肉虫
 
 
 `ITEM_PAROUSWORM_DESC`
 
 English: 66% chance to find a random parasite at the end of each battle.
 
-简体中文: 每场​战斗​结束​时，​有​66%​的​几率​随机​获得​1​个​寄生​虫。
+简体中文: 每场战斗结束时，有66%的几率随机获得1个寄生虫。
 
 
 ----
@@ -305,14 +305,14 @@ English: 66% chance to find a random parasite at the end of each battle.
 
 English: Roundworm
 
-简体中文: 蛔​虫
+简体中文: 蛔虫
 
 
 `ITEM_ROUNDWORM_DESC`
 
 English: Units that contact you get knocked back 5 tiles.
 
-简体中文: 单位​接触​你​时会​被​击退​5格。
+简体中文: 单位接触你时会被击退5格。
 
 
 ----
@@ -320,14 +320,14 @@ English: Units that contact you get knocked back 5 tiles.
 
 English: Amoeba
 
-简体中文: 变形​虫
+简体中文: 变形虫
 
 
 `PARASITE_AMOEBAHEAD_DESC`
 
 English: +1 Brace. +10% Miss Chance.
 
-简体中文: 【招架】​+​1。​落空几率​+10%​。
+简体中文: 【招架】+1。落空几率+10%。
 
 
 ----
@@ -335,14 +335,14 @@ English: +1 Brace. +10% Miss Chance.
 
 English: Amoeba
 
-简体中文: 变形​虫
+简体中文: 变形虫
 
 
 `PARASITE_AMOEBANECK_DESC`
 
 English: +1 Brace. +10% Miss Chance.
 
-简体中文: 【招架】​+​1。​落空几率​+10%​。
+简体中文: 【招架】+1。落空几率+10%。
 
 
 ----
@@ -350,14 +350,14 @@ English: +1 Brace. +10% Miss Chance.
 
 English: Amoeba
 
-简体中文: 变形​虫
+简体中文: 变形虫
 
 
 `PARASITE_AMOEBAFACE_DESC`
 
 English: +1 Brace. +10% Miss Chance.
 
-简体中文: 【招架】​+​1。​落空几率​+10%​。
+简体中文: 【招架】+1。落空几率+10%。
 
 
 ----
@@ -365,14 +365,14 @@ English: +1 Brace. +10% Miss Chance.
 
 English: Amoeba Set Bonus!
 
-简体中文: 变形​虫​套装​加成！
+简体中文: 变形虫套装加成！
 
 
 `SETBONUS_AMOEBA_DESC`
 
 English: Permanent Madness.
 
-简体中文: 永久​【癫​狂】。
+简体中文: 永久【癫狂】。
 
 
 ----
@@ -380,14 +380,14 @@ English: Permanent Madness.
 
 English: Botfly Larva
 
-简体中文: 狂蝇​幼​虫
+简体中文: 狂蝇幼虫
 
 
 `PARASITE_BOTFLYLARVA_DESC`
 
 English: Spawns 2 Pooter familiars when you're downed.
 
-简体中文: 你​倒地​时，​生成​2​个​狙击​蝇​跟班。
+简体中文: 你倒地时，生成2个狙击蝇跟班。
 
 
 ----
@@ -402,7 +402,7 @@ English: Brain Maggot
 
 English: Revive with 50% HP 2 rounds after you are downed.
 
-简体中文: 你​倒地​2轮​之后，​以​50%​的​生命​复活。
+简体中文: 你倒地2轮之后，以50%的生命复活。
 
 
 ----
@@ -410,14 +410,14 @@ English: Revive with 50% HP 2 rounds after you are downed.
 
 English: Heartworm
 
-简体中文: 心丝​虫
+简体中文: 心丝虫
 
 
 `PARASITE_HEARTWORM_DESC`
 
 English: When downed, your body is destroyed.
 
-简体中文: 你​倒地​时，​你​的​尸体​会​被​摧毁。
+简体中文: 你倒地时，你的尸体会被摧毁。
 
 
 ----
@@ -425,14 +425,14 @@ English: When downed, your body is destroyed.
 
 English: Pinworm
 
-简体中文: 蛲​虫
+简体中文: 蛲虫
 
 
 `PARASITE_PINWORM_DESC`
 
 English: Spawns a Maggot familiar when you take damage.
 
-简体中文: 你​受到​伤害​时，​生成​1​个​蛆​跟班。
+简体中文: 你受到伤害时，生成1个蛆跟班。
 
 
 ----
@@ -440,14 +440,14 @@ English: Spawns a Maggot familiar when you take damage.
 
 English: Ringworm
 
-简体中文: 癣​虫
+简体中文: 癣虫
 
 
 `PARASITE_RINGWORM_DESC`
 
 English: Your basic attack inflicts Weakness 3.
 
-简体中文: 你​的​普通​攻击​会​施​加3层【虚​弱】。
+简体中文: 你的普通攻击会施加3层【虚弱】。
 
 
 ----
@@ -462,7 +462,7 @@ English: Spider Egg
 
 English: Your basic attack inflicts Infested.
 
-简体中文: 你​的​普通​攻击​会​施​加【滋生】。
+简体中文: 你的普通攻击会施加【滋生】。
 
 
 ----
@@ -470,14 +470,14 @@ English: Your basic attack inflicts Infested.
 
 English: Spider Webber
 
-简体中文: 织​网蛛
+简体中文: 织网蛛
 
 
 `PARASITE_SPIDERWEBBER_DESC`
 
 English: Use: A ranged attack that inflicts Webbed.
 
-简体中文: 使用：​远程​攻击，​施加【​网住】。
+简体中文: 使用：远程攻击，施加【网住】。
 
 
 ----
@@ -485,11 +485,11 @@ English: Use: A ranged attack that inflicts Webbed.
 
 English: Tapeworm
 
-简体中文: 绦​虫
+简体中文: 绦虫
 
 
 `PARASITE_TAPEWORM_DESC`
 
 English: Your basic attack inflicts Poison 1.
 
-简体中文: 你​的​普通​攻击​会​施​加1​层【​中​毒】。
+简体中文: 你的普通攻击会施加1层【中毒】。

@@ -4,14 +4,14 @@
 
 English: "Get in the Cage" is now in the radio playlist!
 
-简体中文: 《​Get in the Cage​》​（《进笼子》）​现​已​加进电台​歌单！
+简体中文: 《Get in the Cage》（《进笼子》）现已加进电台歌单！
 
 
 `SONG_UNLOCK_CREDITS_2`
 
 English: "Future Meets the Past" is now in the radio playlist!
 
-简体中文: 《​Future Meets the Past​》​（《未来​遇见​过去》）​现​已​加进电台​歌单！
+简体中文: 《Future Meets the Past》（《未来遇见过去》）现已加进电台歌单！
 
 
 ----
@@ -19,7 +19,7 @@ English: "Future Meets the Past" is now in the radio playlist!
 
 English: Unknown
 
-简体中文: 未​知
+简体中文: 未知
 
 
 ----
@@ -27,7 +27,7 @@ English: Unknown
 
 English: Any Button
 
-简体中文: 随便​一​个​按键
+简体中文: 随便一个按键
 
 
 ----
@@ -35,7 +35,7 @@ English: Any Button
 
 English: Left Click
 
-简体中文: 鼠​标左​键
+简体中文: 鼠标左键
 
 
 ----
@@ -43,7 +43,7 @@ English: Left Click
 
 English: Right Click
 
-简体中文: 鼠​标右​键
+简体中文: 鼠标右键
 
 
 ----
@@ -51,7 +51,7 @@ English: Right Click
 
 English: Middle Click
 
-简体中文: 鼠标​中​键
+简体中文: 鼠标中键
 
 
 ----
@@ -59,7 +59,7 @@ English: Middle Click
 
 English: Mouse 4
 
-简体中文: 鼠​标4号​键
+简体中文: 鼠标4号键
 
 
 ----
@@ -67,7 +67,7 @@ English: Mouse 4
 
 English: Mouse 5
 
-简体中文: 鼠​标5号​键
+简体中文: 鼠标5号键
 
 
 ----
@@ -75,7 +75,7 @@ English: Mouse 5
 
 English: Mouse
 
-简体中文: 鼠​标
+简体中文: 鼠标
 
 
 ----
@@ -83,7 +83,7 @@ English: Mouse
 
 English: Mouse
 
-简体中文: 鼠​标
+简体中文: 鼠标
 
 
 ----
@@ -91,7 +91,7 @@ English: Mouse
 
 English: Mouse Wheel
 
-简体中文: 鼠​标滑​轮
+简体中文: 鼠标滑轮
 
 
 ----
@@ -99,7 +99,7 @@ English: Mouse Wheel
 
 English: Mouse Wheel
 
-简体中文: 鼠​标滑​轮
+简体中文: 鼠标滑轮
 
 
 ----
@@ -107,7 +107,7 @@ English: Mouse Wheel
 
 English: Melee attacker with Knockback.Reflects projectiles. Units that contact it get knocked back.Trample.
 
-简体中文: 近​身​攻击​单位，​能够​击退。可以​反弹​投​射物。​不论​是​谁，​接触​到​它​都​会​被​击退。【横​冲直​撞】。
+简体中文: 近身攻击单位，能够击退。可以反弹投射物。不论是谁，接触到它都会被击退。【横冲直撞】。
 
 
 ----
@@ -171,7 +171,7 @@ English: Porcupine
 
 English: Isaac
 
-简体中文: 以​撒
+简体中文: 以撒
 
 
 ----
@@ -179,7 +179,7 @@ English: Isaac
 
 English: Edmund
 
-简体中文: E​胖
+简体中文: E胖
 
 
 ----
@@ -195,7 +195,7 @@ English: Tyler
 
 English: Fiji Mermaid
 
-简体中文: 斐济​美人​鱼
+简体中文: 斐济美人鱼
 
 
 ----
@@ -251,7 +251,7 @@ English: Mothman
 
 English: Slenderman
 
-简体中文: 瘦长​鬼影
+简体中文: 瘦长鬼影
 
 
 ----
@@ -259,7 +259,7 @@ English: Slenderman
 
 English: Paused
 
-简体中文: 游戏暂​停
+简体中文: 游戏暂停
 
 
 ----
@@ -267,7 +267,7 @@ English: Paused
 
 English: Resume
 
-简体中文: 继续​游戏
+简体中文: 继续游戏
 
 
 ----
@@ -275,7 +275,7 @@ English: Resume
 
 English: Settings
 
-简体中文: 游戏​设置
+简体中文: 游戏设置
 
 
 ----
@@ -283,7 +283,7 @@ English: Settings
 
 English: Save and Quit to Menu
 
-简体中文: 保存然后​退​到​主菜​单
+简体中文: 保存然后退到主菜单
 
 
 ----
@@ -291,7 +291,7 @@ English: Save and Quit to Menu
 
 English: Save and Quit to Desktop
 
-简体中文: 保存然后​退到​桌面
+简体中文: 保存然后退到桌面
 
 
 ----
@@ -299,7 +299,7 @@ English: Save and Quit to Desktop
 
 English: Abandon Adventure
 
-简体中文: 放弃​冒险
+简体中文: 放弃冒险
 
 
 ----
@@ -315,7 +315,7 @@ English: Concede Fight
 
 English: Skip Tutorial
 
-简体中文: 跳​过​教程
+简体中文: 跳过教程
 
 
 ----
@@ -323,7 +323,7 @@ English: Skip Tutorial
 
 English: Back
 
-简体中文: 返​回
+简体中文: 返回
 
 
 ----
@@ -331,7 +331,7 @@ English: Back
 
 English: Game Settings
 
-简体中文: 游戏​设置
+简体中文: 游戏设置
 
 
 ----
@@ -339,7 +339,7 @@ English: Game Settings
 
 English: Video Settings
 
-简体中文: 图​像​设置
+简体中文: 图像设置
 
 
 ----
@@ -347,7 +347,7 @@ English: Video Settings
 
 English: Audio Settings
 
-简体中文: 声​音​设置
+简体中文: 声音设置
 
 
 ----
@@ -355,7 +355,7 @@ English: Audio Settings
 
 English: Controls
 
-简体中文: 操作​键​位
+简体中文: 操作键位
 
 
 ----
@@ -363,7 +363,7 @@ English: Controls
 
 English: Settings
 
-简体中文: 游戏​设置
+简体中文: 游戏设置
 
 
 ----
@@ -387,7 +387,7 @@ English: Language
 
 English: Humping Animations
 
-简体中文: 啪啪​啪动​画
+简体中文: 啪啪啪动画
 
 
 ----
@@ -403,7 +403,7 @@ English: Normal
 
 English: Safe
 
-简体中文: 和​谐
+简体中文: 和谐
 
 
 ----
@@ -419,7 +419,7 @@ English: Random
 
 English: Autoselect Basic Actions
 
-简体中文: 自动​选择​基础​行动
+简体中文: 自动选择基础行动
 
 
 ----
@@ -427,7 +427,7 @@ English: Autoselect Basic Actions
 
 English: Targeting Empty Tiles Requires Double Click
 
-简体中文: 选​中​空白方格​需要​双击
+简体中文: 选中空白方格需要双击
 
 
 ----
@@ -435,7 +435,7 @@ English: Targeting Empty Tiles Requires Double Click
 
 English: Targeting Empty Tiles Requires Double Press
 
-简体中文: 选​中​空白方格​需要​连​按
+简体中文: 选中空白方格需要连按
 
 
 ----
@@ -443,7 +443,7 @@ English: Targeting Empty Tiles Requires Double Press
 
 English: Max Statuses Shown Before Collapse
 
-简体中文: 状态图标​最​多​显示​几​个
+简体中文: 状态图标最多显示几个
 
 
 ----
@@ -451,7 +451,7 @@ English: Max Statuses Shown Before Collapse
 
 English: Hover Only
 
-简体中文: 只​有​光标悬​停时​显示
+简体中文: 只有光标悬停时显示
 
 
 ----
@@ -459,7 +459,7 @@ English: Hover Only
 
 English: Collapse Multiple Elite Buffs
 
-简体中文: 精英​增益​不​会​多​个​显示
+简体中文: 精英增益不会多个显示
 
 
 ----
@@ -467,7 +467,7 @@ English: Collapse Multiple Elite Buffs
 
 English: Combat Speed
 
-简体中文: 战斗​速度
+简体中文: 战斗速度
 
 
 ----
@@ -475,7 +475,7 @@ English: Combat Speed
 
 English: Tooltip Size
 
-简体中文: 悬浮​提示​窗口​大​小
+简体中文: 悬浮提示窗口大小
 
 
 ----
@@ -483,7 +483,7 @@ English: Tooltip Size
 
 English: Status Bar Size
 
-简体中文: 状态​条​大​小
+简体中文: 状态条大小
 
 
 ----
@@ -491,7 +491,7 @@ English: Status Bar Size
 
 English: Save File Backup Period
 
-简体中文: 存档备份​时间​间​隔
+简体中文: 存档备份时间间隔
 
 
 ----
@@ -499,35 +499,35 @@ English: Save File Backup Period
 
 English: 15 min
 
-简体中文: 15​分钟
+简体中文: 15分钟
 
 
 `SETTINGS_SAVEFILEBACKUP_OPT_30`
 
 English: 30 min
 
-简体中文: 30​分钟
+简体中文: 30分钟
 
 
 `SETTINGS_SAVEFILEBACKUP_OPT_60`
 
 English: 1 hr
 
-简体中文: 1​小时
+简体中文: 1小时
 
 
 `SETTINGS_SAVEFILEBACKUP_OPT_120`
 
 English: 2 hr
 
-简体中文: 2​小时
+简体中文: 2小时
 
 
 `SETTINGS_SAVEFILEBACKUP_OPT_0`
 
 English: Never
 
-简体中文: 不​用​备份
+简体中文: 不用备份
 
 
 ----
@@ -535,7 +535,7 @@ English: Never
 
 English: Video Settings
 
-简体中文: 图​像​设置
+简体中文: 图像设置
 
 
 ----
@@ -543,7 +543,7 @@ English: Video Settings
 
 English: Fullscreen
 
-简体中文: 全​屏
+简体中文: 全屏
 
 
 ----
@@ -551,7 +551,7 @@ English: Fullscreen
 
 English: Antialias (MSAA)
 
-简体中文: 边缘柔化​（​MSAA​）
+简体中文: 边缘柔化（MSAA）
 
 
 ----
@@ -567,7 +567,7 @@ English: Off
 
 English: VSync
 
-简体中文: 垂​直​同​步
+简体中文: 垂直同步
 
 
 ----
@@ -575,7 +575,7 @@ English: VSync
 
 English: Render Scale
 
-简体中文: 渲染​比例
+简体中文: 渲染比例
 
 
 ----
@@ -615,7 +615,7 @@ English: None
 
 English: Noise & Grain
 
-简体中文: 噪点​和​颗粒
+简体中文: 噪点和颗粒
 
 
 ----
@@ -631,7 +631,7 @@ English: Normal
 
 English: No Hair
 
-简体中文: 不​要​有​毛
+简体中文: 不要有毛
 
 
 ----
@@ -639,7 +639,7 @@ English: No Hair
 
 English: No Dust
 
-简体中文: 不​要​有​尘土
+简体中文: 不要有尘土
 
 
 ----
@@ -663,7 +663,7 @@ English: Cursor Mode
 
 English: In Game
 
-简体中文: 游​戏光​标
+简体中文: 游戏光标
 
 
 ----
@@ -671,7 +671,7 @@ English: In Game
 
 English: Device
 
-简体中文: 原生光​标
+简体中文: 原生光标
 
 
 ----
@@ -679,7 +679,7 @@ English: Device
 
 English: Audio Settings
 
-简体中文: 声​音​设置
+简体中文: 声音设置
 
 
 ----
@@ -687,7 +687,7 @@ English: Audio Settings
 
 English: Master Volume
 
-简体中文: 整体​音量
+简体中文: 整体音量
 
 
 ----
@@ -695,7 +695,7 @@ English: Master Volume
 
 English: Music Volume
 
-简体中文: 音乐​音量
+简体中文: 音乐音量
 
 
 ----
@@ -703,7 +703,7 @@ English: Music Volume
 
 English: SFX Volume
 
-简体中文: 音效​音量
+简体中文: 音效音量
 
 
 ----
@@ -711,7 +711,7 @@ English: SFX Volume
 
 English: Meow Volume
 
-简体中文: 猫叫​音量
+简体中文: 猫叫音量
 
 
 ----
@@ -719,7 +719,7 @@ English: Meow Volume
 
 English: Meow Volume (House)
 
-简体中文: 猫叫​音量​（家里）
+简体中文: 猫叫音量（家里）
 
 
 ----
@@ -727,7 +727,7 @@ English: Meow Volume (House)
 
 English: Keyboard Controls
 
-简体中文: 键盘​操作​键​位
+简体中文: 键盘操作键位
 
 
 ----
@@ -735,7 +735,7 @@ English: Keyboard Controls
 
 English: Gamepad Controls
 
-简体中文: 手柄​操作​键​位
+简体中文: 手柄操作键位
 
 
 ----
@@ -743,7 +743,7 @@ English: Gamepad Controls
 
 English: General
 
-简体中文: 常​规
+简体中文: 常规
 
 
 ----
@@ -751,7 +751,7 @@ English: General
 
 English: Combat Hotkeys
 
-简体中文: 战斗​快捷键
+简体中文: 战斗快捷键
 
 
 ----
@@ -767,7 +767,7 @@ English: Actions
 
 English: Reset Defaults
 
-简体中文: 恢复默​认​设置
+简体中文: 恢复默认设置
 
 
 ----
@@ -775,7 +775,7 @@ English: Reset Defaults
 
 English: Select
 
-简体中文: 选​中
+简体中文: 选中
 
 
 ----
@@ -783,7 +783,7 @@ English: Select
 
 English: Examine
 
-简体中文: 查​看
+简体中文: 查看
 
 
 ----
@@ -791,7 +791,7 @@ English: Examine
 
 English: Tactical View
 
-简体中文: 战术​视图
+简体中文: 战术视图
 
 
 ----
@@ -799,7 +799,7 @@ English: Tactical View
 
 English: Cancel
 
-简体中文: 取​消
+简体中文: 取消
 
 
 ----
@@ -807,7 +807,7 @@ English: Cancel
 
 English: Pause
 
-简体中文: 暂​停游​戏
+简体中文: 暂停游戏
 
 
 ----
@@ -815,7 +815,7 @@ English: Pause
 
 English: Zoom In
 
-简体中文: 推近​视角
+简体中文: 推近视角
 
 
 ----
@@ -823,7 +823,7 @@ English: Zoom In
 
 English: Zoom Out
 
-简体中文: 拉​远​视角
+简体中文: 拉远视角
 
 
 ----
@@ -831,7 +831,7 @@ English: Zoom Out
 
 English: Flip Furniture
 
-简体中文: 翻​转家​具
+简体中文: 翻转家具
 
 
 ----
@@ -839,7 +839,7 @@ English: Flip Furniture
 
 English: Skip Cutscene
 
-简体中文: 跳​过​过场​动​画
+简体中文: 跳过过场动画
 
 
 ----
@@ -863,7 +863,7 @@ English: Weapon
 
 English: Trinket
 
-简体中文: 小​玩意儿
+简体中文: 小玩意儿
 
 
 ----
@@ -871,7 +871,7 @@ English: Trinket
 
 English: Basic Attack
 
-简体中文: 普通​攻击
+简体中文: 普通攻击
 
 
 ----
@@ -879,7 +879,7 @@ English: Basic Attack
 
 English: Spell 1
 
-简体中文: 法术​1
+简体中文: 法术1
 
 
 ----
@@ -887,7 +887,7 @@ English: Spell 1
 
 English: Spell 2
 
-简体中文: 法术​2
+简体中文: 法术2
 
 
 ----
@@ -895,7 +895,7 @@ English: Spell 2
 
 English: Spell 3
 
-简体中文: 法术​3
+简体中文: 法术3
 
 
 ----
@@ -903,7 +903,7 @@ English: Spell 3
 
 English: Spell 4
 
-简体中文: 法术​4
+简体中文: 法术4
 
 
 ----
@@ -911,7 +911,7 @@ English: Spell 4
 
 English: Spell 5
 
-简体中文: 法术​5
+简体中文: 法术5
 
 
 ----
@@ -919,7 +919,7 @@ English: Spell 5
 
 English: End Turn
 
-简体中文: 结束​回合
+简体中文: 结束回合
 
 
 ----
@@ -927,7 +927,7 @@ English: End Turn
 
 English: Cursor
 
-简体中文: 光​标
+简体中文: 光标
 
 
 ----
@@ -935,7 +935,7 @@ English: Cursor
 
 English: Nav Left
 
-简体中文: 菜​单光​标左​移
+简体中文: 菜单光标左移
 
 
 ----
@@ -943,7 +943,7 @@ English: Nav Left
 
 English: Nav Right
 
-简体中文: 菜​单光​标右​移
+简体中文: 菜单光标右移
 
 
 ----
@@ -951,7 +951,7 @@ English: Nav Right
 
 English: Nav Up
 
-简体中文: 菜​单光标上​移
+简体中文: 菜单光标上移
 
 
 ----
@@ -959,7 +959,7 @@ English: Nav Up
 
 English: Nav Down
 
-简体中文: 菜​单光​标下​移
+简体中文: 菜单光标下移
 
 
 ----
@@ -967,7 +967,7 @@ English: Nav Down
 
 English: Nav Forward
 
-简体中文: 菜​单光​标前​移
+简体中文: 菜单光标前移
 
 
 ----
@@ -975,7 +975,7 @@ English: Nav Forward
 
 English: Nav Backward
 
-简体中文: 菜​单光标后​移
+简体中文: 菜单光标后移
 
 
 ----
@@ -983,7 +983,7 @@ English: Nav Backward
 
 English: Inventory
 
-简体中文: 背​包
+简体中文: 背包
 
 
 ----
@@ -991,7 +991,7 @@ English: Inventory
 
 English: Pipe Shortcut
 
-简体中文: 管道​快捷键
+简体中文: 管道快捷键
 
 
 ----
@@ -999,7 +999,7 @@ English: Pipe Shortcut
 
 English: Box Shortcut
 
-简体中文: 箱子​快捷键
+简体中文: 箱子快捷键
 
 
 ----
@@ -1015,7 +1015,7 @@ English: Camera
 
 English: Play
 
-简体中文: 开始​游戏
+简体中文: 开始游戏
 
 
 ----
@@ -1023,7 +1023,7 @@ English: Play
 
 English: Settings
 
-简体中文: 游戏​设置
+简体中文: 游戏设置
 
 
 ----
@@ -1031,7 +1031,7 @@ English: Settings
 
 English: Quit
 
-简体中文: 退出游​戏
+简体中文: 退出游戏
 
 
 ----
@@ -1039,7 +1039,7 @@ English: Quit
 
 English: Credits
 
-简体中文: 致​谢​名单
+简体中文: 致谢名单
 
 
 ----
@@ -1047,7 +1047,7 @@ English: Credits
 
 English: Community Discord
 
-简体中文: 社群​Discord
+简体中文: 社群Discord
 
 
 ----
@@ -1063,7 +1063,7 @@ English: Meow
 
 English: Terminate
 
-简体中文: 终​结
+简体中文: 终结
 
 
 ----
@@ -1071,7 +1071,7 @@ English: Terminate
 
 English: Are you sure you want to erasesave file {savefilenumber}?
 
-简体中文: 确定​要​删除{savefilenumber}​号​存档​吗？
+简体中文: 确定要删除{savefilenumber}号存档吗？
 
 
 ----
@@ -1079,7 +1079,7 @@ English: Are you sure you want to erasesave file {savefilenumber}?
 
 English: {percent}% Complete
 
-简体中文: 完成​{percent}%
+简体中文: 完成{percent}%
 
 
 ----
@@ -1087,7 +1087,7 @@ English: {percent}% Complete
 
 English: Are you sure you want to abandon this adventure? You will lose the cats, items, food, money, and furniture you found.
 
-简体中文: 确定​要​放弃​这​次​冒险​吗？​放弃​的话，​猫​和​这​次​获得​的​物品、​食物、​钱​和​家具​就​都​没​了。
+简体中文: 确定要放弃这次冒险吗？放弃的话，猫和这次获得的物品、食物、钱和家具就都没了。
 
 
 ----
@@ -1095,7 +1095,7 @@ English: Are you sure you want to abandon this adventure? You will lose the cats
 
 English: Are you sure you want to concede this fight? You will lose the cats participating in the fight.
 
-简体中文: 确定​要​投降​吗？​投降​的话，​参加​这​次​战斗​的​猫就​都​没​了。
+简体中文: 确定要投降吗？投降的话，参加这次战斗的猫就都没了。
 
 
 ----
@@ -1103,7 +1103,7 @@ English: Are you sure you want to concede this fight? You will lose the cats par
 
 English: Are you sure you want to skip the tutorial?
 
-简体中文: 确定​要​跳​过​教程​吗？
+简体中文: 确定要跳过教程吗？
 
 
 ----
@@ -1111,7 +1111,7 @@ English: Are you sure you want to skip the tutorial?
 
 English: Are you sure you want to quit mid-fight? You will have to redo the fight
 
-简体中文: 确定​要​在​战斗​期间​退出​吗？​中途​退出​的话，​这​一​场​下次​要​重新​打。
+简体中文: 确定要在战斗期间退出吗？中途退出的话，这一场下次要重新打。
 
 
 ----
@@ -1119,7 +1119,7 @@ English: Are you sure you want to quit mid-fight? You will have to redo the figh
 
 English: Are you sure you want to quit mid-fight? You will have to redo the fight
 
-简体中文: 确定​要​在​战斗​期间​退出​吗？​中途​退出​的话，​这​一​场​下次​要​重新​打。
+简体中文: 确定要在战斗期间退出吗？中途退出的话，这一场下次要重新打。
 
 
 ----
@@ -1127,7 +1127,7 @@ English: Are you sure you want to quit mid-fight? You will have to redo the figh
 
 English: Are you sure you want to quit mid-event? You will have to redo the event
 
-简体中文: 确定​要​在​事件​期间​退出​吗？​中途​退出​的话，​这个​事件​下​次​要​重新​开始。
+简体中文: 确定要在事件期间退出吗？中途退出的话，这个事件下次要重新开始。
 
 
 ----
@@ -1135,14 +1135,14 @@ English: Are you sure you want to quit mid-event? You will have to redo the even
 
 English: , and Steven will give you a warning when you return.
 
-简体中文: 。​而且​你​回来​的​时候，​史蒂文会​给​你​一​次​警告。
+简体中文: 。而且你回来的时候，史蒂文会给你一次警告。
 
 
 `POPUP_TRY_SAVESCUM_WARNING_2`
 
 English: , and Steven will give you a [c:red]punishment[/c] when you return.
 
-简体中文: 。​而且​你​回来​的​时候，​史蒂文会​[c:red]​惩罚​[/c]​你​一次。
+简体中文: 。而且你回来的时候，史蒂文会[c:red]惩罚[/c]你一次。
 
 
 ----
@@ -1150,7 +1150,7 @@ English: , and Steven will give you a [c:red]punishment[/c] when you return.
 
 English: (You have save scummed 1 time already on this adventure)
 
-简体中文: （这​次​冒险​你​已经​回档​（​SL​）​一​次​了）
+简体中文: （这次冒险你已经回档（SL）一次了）
 
 
 ----
@@ -1158,7 +1158,7 @@ English: (You have save scummed 1 time already on this adventure)
 
 English: (You have save scummed {count} times already on this adventure)
 
-简体中文: （这​次​冒险​你​已经​回档​（​SL​）​{count}​次​了）
+简体中文: （这次冒险你已经回档（SL）{count}次了）
 
 
 ----
@@ -1173,7 +1173,7 @@ English: Explosive Shot
 
 English: Lob a puke projectile that does splash damage to neighboring units.
 
-简体中文: 抛射，​吐出​一​团​东西，​对​前​后​左右​相邻​的​单位​造成​溅射​伤害。
+简体中文: 抛射，吐出一团东西，对前后左右相邻的单位造成溅射伤害。
 
 
 ----
@@ -1181,14 +1181,14 @@ English: Lob a puke projectile that does splash damage to neighboring units.
 
 English: Double Hit
 
-简体中文: 连​打
+简体中文: 连打
 
 
 `EABILITY_DOUBLEHIT_DESC`
 
 English: A melee attack that hits twice.
 
-简体中文: 近​身​攻击，​击​打​两​次。
+简体中文: 近身攻击，击打两次。
 
 
 ----
@@ -1196,14 +1196,14 @@ English: A melee attack that hits twice.
 
 English: Uppercut
 
-简体中文: 上​勾拳
+简体中文: 上勾拳
 
 
 `EABILITY_FLESHLAD_UPPERCUT_DESC`
 
 English: Punch a unit, knocking it back 3 tiles and inflicting Bruise.[s:.7](Castable once per turn.)[/s]
 
-简体中文: 拳​打1​个​单位，​把​对​方击退​3格，​同时​造成​瘀伤。[s:.7]​（每​个​回合​可以​施放​1次）​[/s]
+简体中文: 拳打1个单位，把对方击退3格，同时造成瘀伤。[s:.7]（每个回合可以施放1次）[/s]
 
 
 ----
@@ -1211,7 +1211,7 @@ English: Punch a unit, knocking it back 3 tiles and inflicting Bruise.[s:.7](Cas
 
 English: Invulnerable. Attack it to knock it forward in a straight line. It deals 5 damage to units it hits.
 
-简体中文: 无敌。​攻击​它​可以​让​它​向​前​直线​移动，​撞到​什么​单位，​就​会​造成​5点​伤害。
+简体中文: 无敌。攻击它可以让它向前直线移动，撞到什么单位，就会造成5点伤害。
 
 
 ----
@@ -1227,7 +1227,7 @@ English: Invulnerable.
 
 English: Gains an extra attack per turn each time it takes damage.Gains Speed at the end of its turn.
 
-简体中文: 每​受​到​一​次​伤害，​一​回​合内​的​攻击​次​数​就​会​+​1。它​的​回合​结束​时，​速度​+​1。
+简体中文: 每受到一次伤害，一回合内的攻击次数就会+1。它的回合结束时，速度+1。
 
 
 ----
@@ -1242,7 +1242,7 @@ English: the box
 
 English: Use: Find and equip a random item into one of your empty item slots.
 
-简体中文: 使用：​随机​找到​1件​物品，​然后​装备​到​你​空​的​物品​栏位。
+简体中文: 使用：随机找到1件物品，然后装备到你空的物品栏位。
 
 
 ----
@@ -1250,14 +1250,14 @@ English: Use: Find and equip a random item into one of your empty item slots.
 
 English: Unstable DNA
 
-简体中文: 不​稳定​的​DNA
+简体中文: 不稳定的DNA
 
 
 `ITEM_UNSTABLEDNA_DESC`
 
 English: Use: Gain 6 random stat ups and 3 random stat downs, then gain 3 Mutations at the end of combat.
 
-简体中文: 使用：​属性​随机​提升​6次，​随机​降​低​3次，​然后​在​战斗​结束​时​获得​3​项​突变。
+简体中文: 使用：属性随机提升6次，随机降低3次，然后在战斗结束时获得3项突变。
 
 
 ----
@@ -1265,14 +1265,14 @@ English: Use: Gain 6 random stat ups and 3 random stat downs, then gain 3 Mutati
 
 English: Red Pill
 
-简体中文: 红色​药丸
+简体中文: 红色药丸
 
 
 `ITEM_REDPILL_DESC`
 
 English: Use: 50% chance to get Chungus (+4 [img:con]), otherwise take 8 damage.
 
-简体中文: 使用：​有​50%​的​几率​获得​大春哥​（​[img:con]+​4），​不然​就​受到​8点​伤害。
+简体中文: 使用：有50%的几率获得大春哥（[img:con]+4），不然就受到8点伤害。
 
 
 ----
@@ -1288,7 +1288,7 @@ English: Chungus
 
 English: {Catname} lies sacrificed on top of the altar. The altar is pleased. The remaining cats feel strengthened, and one of them begrudgingly pulls on {catname}'s corpse, salvaging it for useful parts.
 
-简体中文: {Catname}​躺​在​祭坛​上，​成​了​祭品。​祭坛心​中​愉悦。其他​猫咪​感觉​自己​变​强​了，​有​一​个​满​不​情愿​地​扒拉​着​{catname}​的​尸体，​想​看看​还​有​没​有​哪个​部​位​可以​发挥​用处。
+简体中文: {Catname}躺在祭坛上，成了祭品。祭坛心中愉悦。其他猫咪感觉自己变强了，有一个满不情愿地扒拉着{catname}的尸体，想看看还有没有哪个部位可以发挥用处。
 
 
 ----
@@ -1296,7 +1296,7 @@ English: {Catname} lies sacrificed on top of the altar. The altar is pleased. Th
 
 English: {Catname} lies sacrificed on top of the altar. The altar is pleased.The remaining cats feel great though!
 
-简体中文: {Catname}​躺​在​祭坛​上，​成​了​祭品。​祭坛心​中​愉悦。不过，​其他​猫咪​都​感觉​自己​变强​了！
+简体中文: {Catname}躺在祭坛上，成了祭品。祭坛心中愉悦。不过，其他猫咪都感觉自己变强了！
 
 
 ----
@@ -1304,7 +1304,7 @@ English: {Catname} lies sacrificed on top of the altar. The altar is pleased.The
 
 English: One obelisk is raised, but the one on the moon remains buried.
 
-简体中文: 一​座​方​碑升​了​起来，​不过​月​球​上​的​那​一​座​依然​埋​在​地下。
+简体中文: 一座方碑升了起来，不过月球上的那一座依然埋在地下。
 
 
 ----
@@ -1312,7 +1312,7 @@ English: One obelisk is raised, but the one on the moon remains buried.
 
 English: One obelisk is raised, but the one in the core remains buried.
 
-简体中文: 一​座​方​碑升​了​起来，​不过​地​核​里​的​那​一​座​依然​埋​在​地下。
+简体中文: 一座方碑升了起来，不过地核里的那一座依然埋在地下。
 
 
 ----
@@ -1320,7 +1320,7 @@ English: One obelisk is raised, but the one in the core remains buried.
 
 English: Both obelisks have connected, but still await activation.
 
-简体中文: 两​座​方碑​彼此​相连，​只是​还​在​等待​激活。
+简体中文: 两座方碑彼此相连，只是还在等待激活。
 
 
 ----
@@ -1328,7 +1328,7 @@ English: Both obelisks have connected, but still await activation.
 
 English: Dr. Beanies's Lab
 
-简体中文: 比尼斯​博士​的​实验室
+简体中文: 比尼斯博士的实验室
 
 
 ----
@@ -1336,7 +1336,7 @@ English: Dr. Beanies's Lab
 
 English: Butch's Hideout
 
-简体中文: 布奇​的​藏身​之​地
+简体中文: 布奇的藏身之地
 
 
 ----
@@ -1344,7 +1344,7 @@ English: Butch's Hideout
 
 English: Tink's Trailer
 
-简体中文: 汀可​的​房车
+简体中文: 汀可的房车
 
 
 ----
@@ -1352,7 +1352,7 @@ English: Tink's Trailer
 
 English: Frank's Sewer
 
-简体中文: 弗兰克​的​下水道
+简体中文: 弗兰克的下水道
 
 
 ----
@@ -1360,7 +1360,7 @@ English: Frank's Sewer
 
 English: Jack's Shack
 
-简体中文: 杰克​的​小屋
+简体中文: 杰克的小屋
 
 
 ----
@@ -1376,7 +1376,7 @@ English: P Mart
 
 English: {organname}'s Box
 
-简体中文: {organname}​的​箱子
+简体中文: {organname}的箱子
 
 
 ----
@@ -1408,7 +1408,7 @@ English: Trash
 
 English: Dr. Beanies
 
-简体中文: 比尼斯​博士
+简体中文: 比尼斯博士
 
 
 ----
@@ -1424,7 +1424,7 @@ English: Butch
 
 English: Tink
 
-简体中文: 汀​可
+简体中文: 汀可
 
 
 ----
@@ -1448,7 +1448,7 @@ English: Baby Jack
 
 English: Tracy
 
-简体中文: 特蕾​茜
+简体中文: 特蕾茜
 
 
 ----
@@ -1472,7 +1472,7 @@ English: Steven
 
 English: Another Tip!
 
-简体中文: 再​给条​提示！
+简体中文: 再给条提示！
 
 
 ----
@@ -1480,7 +1480,7 @@ English: Another Tip!
 
 English: Trample
 
-简体中文: 横​冲直​撞
+简体中文: 横冲直撞
 
 
 ----
@@ -1488,7 +1488,7 @@ English: Trample
 
 English: You can move through other units, damaging and displacing them.
 
-简体中文: 你​可以​穿过​其他​单位，​造成​伤害，​同时​把​它们​撞开。
+简体中文: 你可以穿过其他单位，造成伤害，同时把它们撞开。
 
 
 ----
@@ -1496,7 +1496,7 @@ English: You can move through other units, damaging and displacing them.
 
 English: Quest Failed!
 
-简体中文: 任务​失败！
+简体中文: 任务失败！
 
 
 ----
@@ -1504,7 +1504,7 @@ English: Quest Failed!
 
 English: thanks for playingMEWGENICS!
 
-简体中文: 感谢​支持《喵喵​的​结合》！
+简体中文: 感谢支持《喵喵的结合》！
 
 
 ----
@@ -1520,7 +1520,7 @@ English: a game by
 
 English: art + design
 
-简体中文: 美术​+​设计
+简体中文: 美术+设计
 
 
 ----
@@ -1528,7 +1528,7 @@ English: art + design
 
 English: programming + design
 
-简体中文: 编程​+​设计
+简体中文: 编程+设计
 
 
 ----
@@ -1536,7 +1536,7 @@ English: programming + design
 
 English: Featuring Music by...RIDICULON!
 
-简体中文: 音乐作曲Ridiculon​！
+简体中文: 音乐作曲Ridiculon！
 
 
 ----
@@ -1568,7 +1568,7 @@ English: and
 
 English: animation by
 
-简体中文: 动​画
+简体中文: 动画
 
 
 ----
@@ -1576,7 +1576,7 @@ English: animation by
 
 English: additional animation by
 
-简体中文: 动画​协助
+简体中文: 动画协助
 
 
 ----
@@ -1584,7 +1584,7 @@ English: additional animation by
 
 English: Kaylan Peattie and Tina Tomar
 
-简体中文: Kaylan Peattie​跟​Tina Tomar
+简体中文: Kaylan Peattie跟Tina Tomar
 
 
 ----
@@ -1600,7 +1600,7 @@ English: art by
 
 English: additional art by
 
-简体中文: 美术​协助
+简体中文: 美术协助
 
 
 ----
@@ -1608,7 +1608,7 @@ English: additional art by
 
 English: additional programming by
 
-简体中文: 编程​协助
+简体中文: 编程协助
 
 
 ----
@@ -1616,7 +1616,7 @@ English: additional programming by
 
 English: Also Featuring...
 
-简体中文: 还​有​……
+简体中文: 还有……
 
 
 ----
@@ -1624,7 +1624,7 @@ English: Also Featuring...
 
 English: Dr. Thomas A. Beanies
 
-简体中文: 托马斯​·​爱​·​比尼斯​博士
+简体中文: 托马斯·爱·比尼斯博士
 
 
 ----
@@ -1632,7 +1632,7 @@ English: Dr. Thomas A. Beanies
 
 English: Stacy #{stacy_number}
 
-简体中文: {stacy_number}​号​史黛西
+简体中文: {stacy_number}号史黛西
 
 
 ----
@@ -1648,7 +1648,7 @@ English: Butch
 
 English: Ferguson Rodney Tinkles
 
-简体中文: 佛格​森​·​罗德尼​·​汀​可斯
+简体中文: 佛格森·罗德尼·汀可斯
 
 
 ----
@@ -1664,7 +1664,7 @@ English: Frank
 
 English: Jackie Dustin Nickel
 
-简体中文: 杰克​·​达斯汀​·​涅克尔
+简体中文: 杰克·达斯汀·涅克尔
 
 
 ----
@@ -1672,7 +1672,7 @@ English: Jackie Dustin Nickel
 
 English: Tracy Newkirk
 
-简体中文: 特蕾​茜​·​纽柯克
+简体中文: 特蕾茜·纽柯克
 
 
 ----
@@ -1696,7 +1696,7 @@ English: Steven
 
 English: And Featuring...
 
-简体中文: 还​有
+简体中文: 还有
 
 
 ----
@@ -1704,7 +1704,7 @@ English: And Featuring...
 
 English: You asMagdalene O. Moriah
 
-简体中文: 你，​饰演抹​大拉​·O·​摩利亚
+简体中文: 你，饰演抹大拉·O·摩利亚
 
 
 ----
@@ -1728,7 +1728,7 @@ English: testers
 
 English: special musical guests
 
-简体中文: 特别​音乐嘉宾
+简体中文: 特别音乐嘉宾
 
 
 ----
@@ -1736,7 +1736,7 @@ English: special musical guests
 
 English: Localization by Warlocs
 
-简体中文: Warlocs​本​地化
+简体中文: Warlocs本地化
 
 
 ----
@@ -1784,7 +1784,7 @@ English: Português (Brasil):Rômulo Wehling
 
 English: Marketing Support by Guillotine
 
-简体中文: 营销​支持：​Guillotine
+简体中文: 营销支持：Guillotine
 
 
 ----
@@ -1792,7 +1792,7 @@ English: Marketing Support by Guillotine
 
 English: level editor made by - joshua robertson
 
-简体中文: 关卡编辑​工具​作者：​joshua robertson
+简体中文: 关卡编辑工具作者：joshua robertson
 
 
 ----
@@ -1800,7 +1800,7 @@ English: level editor made by - joshua robertson
 
 English: additional tools made by
 
-简体中文: 其他​工具作者
+简体中文: 其他工具作者
 
 
 ----
@@ -1808,7 +1808,7 @@ English: additional tools made by
 
 English: Open Source Code Used
 
-简体中文: 所​用​开源​代码
+简体中文: 所用开源代码
 
 
 ----
@@ -1816,7 +1816,7 @@ English: Open Source Code Used
 
 English: special thanks
 
-简体中文: 特别​鸣谢
+简体中文: 特别鸣谢
 
 
 ----
@@ -1824,7 +1824,7 @@ English: special thanks
 
 English: THANKSFOR PLAYING!
 
-简体中文: 非常​感谢你​的​支持！
+简体中文: 非常感谢你的支持！
 
 
 ----
