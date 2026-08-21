@@ -547,7 +547,7 @@ English: Its melee attack inflicts Burn.Its scream will inflict Fear.
 
 English: Spewer
 
-简体中文: 喷喷
+简体中文: 呕吐宝宝
 
 
 `ENEMY_SPEWER_DESC`

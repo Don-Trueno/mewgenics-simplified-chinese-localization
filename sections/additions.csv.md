@@ -1376,7 +1376,7 @@ English: P Mart
 
 English: {organname}'s Box
 
-简体中文: {organname}的箱子
+简体中文: [f:EdmundM]{organname}[/f]的箱子
 
 
 ----
@@ -1456,7 +1456,7 @@ English: Tracy
 
 English: {organname}
 
-简体中文: {organname}
+简体中文: [f:NPCFont_OrganGrinder]{organname}[/f]
 
 
 ----

@@ -79,7 +79,7 @@ English: Use: Spawn grass, flowers, or brambles on an adjacent tile.
 
 English: Ball of Bandages
 
-简体中文: 一团绷带
+简体中文: 绷带球
 
 
 `ITEM_BALLOFBANDAGES_DESC`

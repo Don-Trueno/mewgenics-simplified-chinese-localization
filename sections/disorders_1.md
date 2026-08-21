@@ -1123,7 +1123,7 @@ English: Heal 5 HP when you damage poop.At the start of your turn, if you're nea
 
 English: Necrophage
 
-简体中文: 食尸
+简体中文: 食尸癖
 
 
 `DISORDER_NECROPHAGE_DESC`
@@ -1446,7 +1446,7 @@ English: Your basic attack becomes a lobbed shot with splash damage but deals 2 
 
 English: Spontaneous Combustion
 
-简体中文: 自燃
+简体中文: 生体自燃
 
 
 `DISORDER_SPONTANEOUSCOMBUSTION_DESC`

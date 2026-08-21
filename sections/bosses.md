@@ -73,7 +73,7 @@ English: Gemini Cats
 
 English: Ornstein
 
-简体中文: 奥恩斯坦
+简体中文: 翁斯坦
 
 
 ----

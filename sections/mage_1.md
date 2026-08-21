@@ -400,7 +400,7 @@ English: +2 Magic Damage. Tile-targeted spells gain +10 Range.
 
 English: Light Up the Stage
 
-简体中文: 点亮舞台
+简体中文: 照亮舞台
 
 
 `PASSIVE_LIGHTUPTHESTAGE_DESC`

@@ -1373,7 +1373,7 @@ English: Telekinesis
 
 English: Mind Control
 
-简体中文: 心灵控制
+简体中文: 心灵操控
 
 
 ----

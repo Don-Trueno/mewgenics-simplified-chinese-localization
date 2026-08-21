@@ -371,7 +371,7 @@ English: You start the battle as the Alpha.Whenever you or an ally downs another
 
 English: Rat Style
 
-简体中文: 鼠流
+简体中文: 老鼠功
 
 
 `PASSIVE_RATSTYLE_DESC`

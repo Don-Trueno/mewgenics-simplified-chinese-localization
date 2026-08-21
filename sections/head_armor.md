@@ -184,7 +184,7 @@ English: Your basic attack becomes holy and can heal allies.
 
 English: Confusing Hat
 
-简体中文: 凌乱的帽子
+简体中文: 混乱帽子
 
 
 `ARMOR_CONFUSINGHAT_DESC`

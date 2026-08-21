@@ -1084,7 +1084,7 @@ English: Create a water tile, then all allies on water element tiles heal 2 HP a
 
 English: Control Air
 
-简体中文: 控风
+简体中文: 操控风相
 
 
 `ABILITY_CONTROLAIR_DESC`

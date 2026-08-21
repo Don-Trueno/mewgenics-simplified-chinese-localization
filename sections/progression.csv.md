@@ -332,7 +332,7 @@ English: Fighters can now learn "Pawbreaker"!
 
 English: Hunters can now learn "Ball of Spiders"!
 
-简体中文: 猎手可以学“一团蜘蛛”了！
+简体中文: 猎手可以学“天降蛛群”了！
 
 
 ----
@@ -892,7 +892,7 @@ English: "Scrambled" is now in the radio playlist!
 
 English: "Brush Your Teeth" is now in the radio playlist!
 
-简体中文: 《歯を磨いて》（《快去刷牙》）加进电台歌单啦！
+简体中文: [f:EdmundmJP]《歯を磨いて》[/f] （《快去刷牙》）加进电台歌单啦！
 
 
 ----

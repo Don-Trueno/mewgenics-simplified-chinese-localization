@@ -51,7 +51,7 @@ English: Black Bird
 
 English: Dove
 
-简体中文: 鸽子
+简体中文: 和平鸽
 
 
 ----
@@ -83,7 +83,7 @@ English: Whoever kills this gets All Stats Up!
 
 English: Pigeon
 
-简体中文: 粉鸟
+简体中文: 鸽子
 
 
 ----

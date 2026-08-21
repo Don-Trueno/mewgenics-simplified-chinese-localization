@@ -115,28 +115,28 @@ English: [m:spacedout][a:wave]. . .[/a]
 
 English: [m:shocked]"{organname}?" [m:happy]Wow, I like that name. [m:veryhappy]Actually I think that's my name too!
 
-简体中文: [m:shocked]“{organname}?”[m:happy]嚯，这个名字不错。[m:veryhappy]我可能也是叫这个！
+简体中文: [m:shocked]“[f:NPCFont_OrganGrinder]{organname}[/f]?”[m:happy]嚯，这个名字不错。[m:veryhappy]我可能也是叫这个！
 
 
 `NPC_ORGANGRINDER_ORGAN_INTRO_11`
 
 English: Yeah yeah I'm definitely "{organname}"...Wait! I'm having a memory!
 
-简体中文: 对对，我就是叫“{organname}”……等一等！我想起来了！
+简体中文: 对对，我就是叫“[f:NPCFont_OrganGrinder]{organname}[/f]”……等一等！我想起来了！
 
 
 `NPC_ORGANGRINDER_ORGAN_INTRO_12`
 
 English: [m:angry]"{organname}!"Stop pulling off your finger nails![m:happy]Yeah, yeah that's me...
 
-简体中文: [m:angry]“{organname}！”别拽指甲了！[m:happy]对，对，我是叫这个名字……
+简体中文: [m:angry]“[f:NPCFont_OrganGrinder]{organname}[/f]！”别拽指甲了！[m:happy]对，对，我是叫这个名字……
 
 
 `NPC_ORGANGRINDER_ORGAN_INTRO_13`
 
 English: [m:veryhappy]I'm "{organname}!"
 
-简体中文: [m:veryhappy]我是“{organname}”！
+简体中文: [m:veryhappy]我是“[f:NPCFont_OrganGrinder]{organname}[/f]”！
 
 
 `NPC_ORGANGRINDER_ORGAN_INTRO_14`
@@ -200,14 +200,14 @@ English: [m:grossedout]Ugh, I'm starting to not really feel like myself anymore.
 
 English: [m:sad]I don't really feel like a "{organname}" anymore at all these days...
 
-简体中文: [m:sad]感觉现在一点都不像“{organname}”了……
+简体中文: [m:sad]感觉现在一点都不像“[f:NPCFont_OrganGrinder]{organname}[/f]”了……
 
 
 `NPC_ORGANGRINDER_ORGAN_RENAME_3`
 
 English: [m:questioning]Yeah I don't think "{organname}" was actually ever my name!!
 
-简体中文: [m:questioning]嗯，我可能根本就不叫“{organname}”！！
+简体中文: [m:questioning]嗯，我可能根本就不叫“[f:NPCFont_OrganGrinder]{organname}[/f]”！！
 
 
 `NPC_ORGANGRINDER_ORGAN_RENAME_4`
@@ -221,21 +221,21 @@ English: [m:spacedout][a:wave]. . .[/a]
 
 English: [m:shocked]"{organname}"!
 
-简体中文: [m:shocked]“{organname}”！
+简体中文: [m:shocked]“[f:NPCFont_OrganGrinder]{organname}[/f]”！
 
 
 `NPC_ORGANGRINDER_ORGAN_RENAME_6`
 
 English: [m:veryhappy]Yeah! "{organname}" was definitely my name!
 
-简体中文: [m:veryhappy]对！我是叫“{organname}”！
+简体中文: [m:veryhappy]对！我是叫“[f:NPCFont_OrganGrinder]{organname}[/f]”！
 
 
 `NPC_ORGANGRINDER_ORGAN_RENAME_7`
 
 English: [m:happy]Yeah "{organname}" feels much better!
 
-简体中文: [m:happy]嗯，“{organname}”现在感觉好多了！
+简体中文: [m:happy]嗯，“[f:NPCFont_OrganGrinder]{organname}[/f]”现在感觉好多了！
 
 
 `NPC_ORGANGRINDER_ORGAN_RENAME_8`
@@ -378,7 +378,7 @@ English: [m:angry]But now my urges have become stronger!My needs must be satiate
 
 English: [m:happy]Leave the flesh for ol' {organname}, I'll make it worth your while!
 
-简体中文: [m:happy]把肉留给{organname}吧，不会让你白忙活的！
+简体中文: [m:happy]把肉留给[f:NPCFont_OrganGrinder]{organname}[/f]吧，不会让你白忙活的！
 
 
 ----
@@ -386,14 +386,14 @@ English: [m:happy]Leave the flesh for ol' {organname}, I'll make it worth your w
 
 English: [m:happy]More meat puppets for {organname}!? Heck yeah!
 
-简体中文: [m:happy]又有肉偶给{organname}了！？诶嘿！
+简体中文: [m:happy]又有肉偶给[f:NPCFont_OrganGrinder]{organname}[/f]了！？诶嘿！
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE1_2`
 
 English: [m:default]As long as {organname} is staying damp with ichor, I can be grabbing up all your trash for you!
 
-简体中文: [m:default]只要{organname}身上潮乎乎地沾着脓液，我就能帮你把垃圾全捡回来！
+简体中文: [m:default]只要[f:NPCFont_OrganGrinder]{organname}[/f]身上潮乎乎地沾着脓液，我就能帮你把垃圾全捡回来！
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE1_3`
@@ -443,14 +443,14 @@ English: [m:angry]I hunger!
 
 English: [m:inlove]Wow, you are killing all these cats just for me!? You must be having feelings for ol' {organname}.
 
-简体中文: [m:inlove]嚯，你害死这些猫都是为了我！？你肯定是对{organname}动感情了。
+简体中文: [m:inlove]嚯，你害死这些猫都是为了我！？你肯定是对[f:NPCFont_OrganGrinder]{organname}[/f]动感情了。
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE2_2`
 
 English: [m:paranoid]... {organname} has never been in love before... but I've been practicing...
 
-简体中文: [m:paranoid]……{organname}还没爱过谁……不过一直在练习……
+简体中文: [m:paranoid]……[f:NPCFont_OrganGrinder]{organname}[/f]还没爱过谁……不过一直在练习……
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE2_3`
@@ -557,7 +557,7 @@ English: [m:default]Please kill more of your cats for me and I'll grab up more t
 
 English: [m:default]You know ol' {organname} was just standing here the other day and I swear I heard a kid crying...
 
-简体中文: [m:default]那什么，{organname}那天就站在这儿，当时绝对听到有个小孩在哭……
+简体中文: [m:default]那什么，[f:NPCFont_OrganGrinder]{organname}[/f]那天就站在这儿，当时绝对听到有个小孩在哭……
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE4_2`

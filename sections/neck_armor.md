@@ -291,7 +291,7 @@ English: At the end of each turn, gain +1 Preemptive Counterattack.
 
 English: Fanny Pack
 
-简体中文: 腰包
+简体中文: 挎包
 
 
 `ARMOR_FANNYPACK_DESC`
@@ -599,7 +599,7 @@ English: Pack of Blades
 
 English: Whenever you backstab, gain +1 Serrated Claws.
 
-简体中文: 每当你背刺时，【锯齿之爪】+1。
+简体中文: 每当你背刺时，【锯齿利爪】+1。
 
 
 ----

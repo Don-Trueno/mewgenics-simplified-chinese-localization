@@ -1519,140 +1519,140 @@ English: [m:winking]WHAT A DIVA!
 
 English: Oh...[s:.8]It's Rainin' again.[/s]
 
-简体中文: 哦……[s:.8]又下雨了。[/s]
+简体中文: [s:.8]哦……[/s][s:.6]又下雨了。[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_2`
 
 English: [m:paranoid]Rain is a spookie one. [s:.8]I think it rain cuz we did bad things...[/s]
 
-简体中文: [m:paranoid]雨天很瘆人。[s:.8]我觉得下雨是因为我们干坏事了……[/s]
+简体中文: [s:.8][m:paranoid]雨天很瘆人。[/s][s:.6]我觉得下雨是因为我们干坏事了……[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_3`
 
 English: [m:bored]The rain man sees what we be doing[s:.8]and he tells on us.[/s]
 
-简体中文: [m:bored]下雨的人能看见我们在干什么，[s:.8]然后就去告密。[/s]
+简体中文: [s:.8][m:bored]下雨的人能看见我们在干什么，[/s][s:.6]然后就去告密。[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_4`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
+简体中文: [m:sad][s:.5]*呼哧呼哧*[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_5`
 
 English: [m:happy]We are Frank and we live under your house!
 
-简体中文: [m:happy]我们是弗兰克，住在你家下面！
+简体中文: [s:.8][m:happy]我们是弗兰克，住在你家下面！[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_6`
 
 English: [m:default]I bet you hear us scratchin'...[s:.8]It gets itchy down here sometimes...[/s]
 
-简体中文: [m:default]你肯定听见我们挠痒痒了……[s:.8]下面有时候特别痒……[/s]
+简体中文: [s:.8][m:default]你肯定听见我们挠痒痒了……[/s][s:.6]下面有时候特别痒……[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_7`
 
 English: Sometimes we likebeing itchy, [m:happy][s:.8]cuz being itchy makes us work harder![/s]
 
-简体中文: 我们有时候喜欢痒痒，[m:happy][s:.8]因为越痒我们干活越卖力！[/s]
+简体中文: [s:.8]我们有时候喜欢痒痒，[/s][m:happy][s:.6]因为越痒我们干活越卖力！[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_8`
 
 English: Bet you didn't know Frank builded your house! [s:.8]No lying![/s]
 
-简体中文: 你肯定不知道这个房子是弗兰克盖！[s:.8]没骗你！[/s]
+简体中文: [s:.8]你肯定不知道这个房子是弗兰克盖！[/s][s:.6]没骗你！[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_9`
 
 English: We make them houses as fast as we make brown!
 
-简体中文: 我们盖房子跟拉㞎㞎一样快！
+简体中文: [s:.8]我们盖房子跟拉㞎㞎一样快！[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_10`
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [m:sad][s:.6]*咳嗽*[/s]
+简体中文: [m:sad][s:.5]*咳嗽*[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_11`
 
 English: [m:veryhappy]Hahaha![s:.8]We are just kidding on you![/s]
 
-简体中文: [m:veryhappy]哈哈哈！[s:.8]跟你开玩笑呢！[/s]
+简体中文: [s:.8][m:veryhappy]哈哈哈！[/s][s:.6]跟你开玩笑呢！[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_12`
 
 English: [m:happy]But really we love to build! So if you gonna wanna have more house made, just ask Frank.
 
-简体中文: [m:happy]但我们真的喜欢盖房子！你要是还想盖房子，就找弗兰克。
+简体中文: [s:.8][m:happy]但我们真的喜欢盖房子！你要是还想盖房子，就找弗兰克。[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_13`
 
 English: [m:default]Frank do needto be paid though,[s:.8]we don't work forkisses no more.[/s][s:.7]No... Frank wants friends.[/s]
 
-简体中文: [m:default]但弗兰克也得收钱，[s:.8]我们不能再为亲亲白干活。[/s][s:.7]不行……弗兰克想交朋友。[/s]
+简体中文: [s:.8][m:default]但弗兰克也得收钱，[/s][s:.6]我们不能再为亲亲白干活。[/s][s:.5]不行……弗兰克想交朋友。[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_14`
 
 English: [m:happy][a:shake][s:1.4]Cat friends![/s][/a]
 
-简体中文: [m:happy][a:shake][s:1.4]想要猫猫朋友！[/s][/a]
+简体中文: [s:.8][m:happy][a:shake][s:1.4]想要猫猫朋友！[/s][/a][/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_15`
 
 English: [m:default]See that [b]pipe[/b] over there?[s:.8]That [b]pipes[/b] goes all over this places![/s]
 
-简体中文: [m:default]看到那根[b]管道[/b]没有？[s:.8]那根[b]管子[/b]能通到这边所有地方！[/s]
+简体中文: [s:.8][m:default]看到那根[b]管道[/b]没有？[/s][s:.6]那根[b]管子[/b]能通到这边所有地方！[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_16`
 
 English: You wanna send a kitty out? Push him down that [b]pipe[/b] and bam![s:.8][m:happy]There he go![/s]
 
-简体中文: 想把小猫送出去？塞进那个[b]管道[/b]，啪！[s:.8][m:happy]它就送出去啦！[/s]
+简体中文: [s:.8]想把小猫送出去？塞进那个[b]管道[/b]，啪！[/s][s:.6][m:happy]它就送出去啦！[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_17`
 
 English: [m:sad][s:.6]*huff huff*[/s]
 
-简体中文: [m:sad][s:.6]*呼哧呼哧*[/s]
+简体中文: [m:sad][s:.5]*呼哧呼哧*[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_18`
 
 English: [m:default]We don't want just any kitty though,[s:.8]Frank want [o:black][c:white][img:retired]Retired[/c][/o] cats only.[/s]
 
-简体中文: [m:default]我们不是随便什么猫都要，[s:.8]弗兰克只要[o:black][c:white][img:retired]退休[/c][/o]的猫。[/s]
+简体中文: [s:.8][m:default]我们不是随便什么猫都要，[/s][s:.6]弗兰克只要[o:black][c:white][img:retired]退休[/c][/o]的猫。[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_19`
 
 English: Frank think we like retired cats[s:.8]cuz we are kind of retired too.[/s]
 
-简体中文: 弗兰克觉得我们喜欢退休的猫，[s:.8]是因为我们也算是退休了。[/s]
+简体中文: [s:.8]弗兰克觉得我们喜欢退休的猫，[/s][s:.6]是因为我们也算是退休了。[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_20`
 
 English: [m:happy]OK well,[s:.8]we go night night![/s]
 
-简体中文: [m:happy]好啦，[s:.8]我们去睡觉觉了！[/s]
+简体中文: [s:.8][m:happy]好啦，[/s][s:.6]我们去睡觉觉了！[/s]
 
 
 ----
@@ -1717,7 +1717,7 @@ English: [m:scared]I can see her huffing and puffing her way up the hill...
 
 English: You got like one day 'till she gets here!
 
-简体中文: 估计再过1天就上来啦！
+简体中文: 估计再过一天就上来啦！
 
 
 `NPC_POPUP_FIRST_HOUSE_BOSS_TOMORROW_4`
@@ -1738,7 +1738,7 @@ English: [m:happy]First, make sure you bring weapons and armor. Don't be fightin
 
 English: [m:bored][s:.7]Sadly...[/s]
 
-简体中文: [m:bored][s:.7]可惜了……[/s]
+简体中文: [m:bored][s:.7]可惜了……
 
 
 `NPC_POPUP_FIRST_HOUSE_BOSS_TOMORROW_7`
@@ -1803,49 +1803,49 @@ English: [m:confused]They are old and worthless,but at least have a fighting cha
 
 English: Hey Dude!I was lookin' in your windows and seen you got lotsa cool junk in there!
 
-简体中文: 诶！我刚才趴在你家窗台上，看到屋里有好多好多有意思的废品！
+简体中文: [s:.8]诶！我刚才趴在你家窗台上，看到屋里有好多好多有意思的废品！[/s]
 
 
 `NPC_POPUP_JACK_INTRODUCTION_2`
 
 English: Oh me?I'm Baby Jack!At least that's what the people around here call me...
 
-简体中文: 噢，你说我是谁？我是杰克宝宝！起码大家都这么叫我……
+简体中文: [s:.8]噢，你说我是谁？我是杰克宝宝！起码大家都这么叫我……[/s]
 
 
 `NPC_POPUP_JACK_INTRODUCTION_3`
 
 English: [m:happy]My Nona says its cuz of how talented I am.I'm a superhero you know?!
 
-简体中文: [m:happy]阿婆说是因为我有天赋。我是超级英雄，知不知道？！
+简体中文: [s:.8][m:happy]阿婆说是因为我有天赋。我是超级英雄，知不知道？！[/s]
 
 
 `NPC_POPUP_JACK_INTRODUCTION_4`
 
 English: [m:default]Nona also says good boys do nice things,so I got's a gift for ya!
 
-简体中文: [m:default]阿婆还说乖孩子要做好事，所以我给你带了件礼物！
+简体中文: [s:.8][m:default]阿婆还说乖孩子要做好事，所以我给你带了件礼物！[/s]
 
 
 `NPC_POPUP_JACK_INTRODUCTION_5`
 
 English: What I just gived you, that's what rich people call[b]"furniture"[/b].
 
-简体中文: 我刚给你的那个东西，有钱人叫[b]“家具”[/b]。
+简体中文: [s:.8]我刚给你的那个东西，有钱人叫[b]“家具”[/b]。[/s]
 
 
 `NPC_POPUP_JACK_INTRODUCTION_6`
 
 English: [m:happy]Furniture around these parts is filled with Jesus juice![s:.7][m:whispering]But we can talk about that later.[/s]
 
-简体中文: [m:happy]这边的家具里面都有耶稣果汁！[s:.7][m:whispering]不过这个以后再说。[/s]
+简体中文: [s:.8][m:happy]这边的家具里面都有耶稣果汁！[/s][s:.6][m:whispering]不过这个以后再说。[/s]
 
 
 `NPC_POPUP_JACK_INTRODUCTION_7`
 
 English: [m:default]See that tab up there?Click it, then you can fill your house will all kinda junk!
 
-简体中文: [m:default]看见上面那个标签页没？点一下，就能把各种乱七八糟的东西摆到家里啦！
+简体中文: [s:.8][m:default]看见上面那个标签页没？点一下，就能把各种乱七八糟的东西摆到家里啦！[/s]
 
 
 ----
@@ -1853,7 +1853,7 @@ English: [m:default]See that tab up there?Click it, then you can fill your house
 
 English: [m:default]See that tab up there?Select it, then you can fill your house will all kinda junk!
 
-简体中文: [m:default]看见上面那个标签页没？选中它，就能把各种乱七八糟的东西摆到家里啦！
+简体中文: [s:.8][m:default]看见上面那个标签页没？选中它，就能把各种乱七八糟的东西摆到家里啦！[/s]
 
 
 ----
@@ -1861,7 +1861,7 @@ English: [m:default]See that tab up there?Select it, then you can fill your hous
 
 English: If you need me, I'll be with Nona in my lil' shack![m:happy]See ya!
 
-简体中文: 要是想找我，就来我跟阿婆住的小屋！[m:happy]再见！
+简体中文: [s:.8]要是想找我，就来我跟阿婆住的小屋！[m:happy]再见！[/s]
 
 
 ----
@@ -1932,7 +1932,7 @@ English: [m:angry]MaybeI'll burn your house down...
 
 English: [m:veryangry][s:1.5]OR KILL YOUR PARENTS!!![/s]
 
-简体中文: [m:veryangry][s:1.5]或者杀了、你、爸、妈！！！[/s]
+简体中文: [m:veryangry][s:1.7]或者杀了你爸妈！！！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_11`
@@ -1960,7 +1960,7 @@ English: [m:paranoid]Then Bloody Mary comes out of the mirror and kills you!
 
 English: [m:default]it's like that,but worse, [m:angry]because this is[s:1.2]REAL real![/s]
 
-简体中文: [m:default]就类似那样，但更恐怖，[m:angry]因为会发生在[s:1.2]真的现实世界！[/s]
+简体中文: [m:default]就类似那样，但更恐怖，[m:angry]因为会发生在[s:1.5]真的现实世界！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_15`
@@ -1988,14 +1988,14 @@ English: [m:default]If you try and mess with the save during combat, each run yo
 
 English: [m:angry][s:1.2]ONE CHANCE![/s]
 
-简体中文: [m:angry][s:1.2]就、一、次！[/s]
+简体中文: [m:angry][s:1.5]就一次！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_19`
 
 English: [m:veryangry][s:1.5]ONE OOPSIE DO-OVER![/s]
 
-简体中文: [m:veryangry][s:1.5]什么“哎呀手滑了”之类的，可以重来一次！[/s]
+简体中文: [m:veryangry][s:1.7]什么“哎呀手滑了”之类的，可以重来一次！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_20`
@@ -2023,7 +2023,7 @@ English: [m:bored]. . .
 
 English: [m:questioning]If you wanna [s:1.2][b]save and exit[/b][/s] without seeing me, just do it from the map or whatever!
 
-简体中文: [m:questioning]想[s:1.2][b]存了档再退出[/b][/s]，又不想见到我？那就老老实实在地图上操作！
+简体中文: [m:questioning]想[s:1.5][b]存了档再退出[/b][/s]，又不想见到我？那就老老实实在地图上操作！
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_24`
@@ -2067,7 +2067,7 @@ English: Well it seems we meet again.  Yep it's me,Steven.
 
 English: [m:pondering]You may know me from such games as Time Fcuk,The End is Nigh or[s:1.2]The Binding of Isaac! [/s]
 
-简体中文: [m:pondering]你可能在《Time Fcuk》、《The End is Nigh》——就是《终结将至》——还有[s:1.2]《The Binding of Isaac》（《以撒的结合》）[/s]里见过我！
+简体中文: [m:pondering]你可能在《Time Fcuk》、《The End is Nigh》——就是《终结将至》——还有[s:1.5]《The Binding of Isaac》（《以撒的结合》）[/s]里见过我！
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_HOUSEBOSS_3`
@@ -2109,14 +2109,14 @@ English: [m:angry]MaybeI'll burn your house down...
 
 English: [m:veryangry][s:1.5]OR KILL YOUR PARENTS!!![/s]
 
-简体中文: [m:veryangry][s:1.5]或者杀了、你、爸、妈！！！[/s]
+简体中文: [m:veryangry][s:1.7]或者杀了你爸妈！！！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_HOUSEBOSS_9`
 
 English: [s:1.5]!  !  ![/s]
 
-简体中文: [s:1.5]！！！[/s]
+简体中文: [s:1.7]！！！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_HOUSEBOSS_10`
@@ -2144,7 +2144,7 @@ English: [m:paranoid]Then Bloody Mary comes out of the mirror and kills you!
 
 English: [m:default]It's like that,but worse, [m:angry]because this is[s:1.2]REAL real![/s]
 
-简体中文: [m:default]就类似那样，但更恐怖，[m:angry]因为会发生在[s:1.2]真的现实世界！[/s]
+简体中文: [m:default]就类似那样，但更恐怖，[m:angry]因为会发生在[s:1.5]真的现实世界！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_HOUSEBOSS_14`
@@ -2158,7 +2158,7 @@ English: . . .
 
 English: [m:veryangry][s:1.5]SO STOP SAVE SCUMMING![/s]
 
-简体中文: [m:veryangry][s:1.5]所以别再、刷、存档了！！[/s]
+简体中文: [m:veryangry][s:1.7]所以别再刷存档了！！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_HOUSEBOSS_16`
@@ -2257,7 +2257,7 @@ English: . . .
 
 English: [m:veryangry]Also[s:1.5]I'LL KILL YOU![/s]
 
-简体中文: [m:veryangry]而且[s:1.5]我也会要、了、你的、命！[/s]
+简体中文: [m:veryangry]而且[s:1.7]我也会要、了、你的、命！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_HOUSEBOSS_1_10`
@@ -2271,7 +2271,7 @@ English: [m:happy]See ya![/m]
 
 English: [m:veryangry][s:1.2]CHEATER! [a:shake]FCUKING[/a] CHEATER![/s]
 
-简体中文: [m:veryangry][s:1.2]赖、皮！[a:shake]淦、你妈的[/a]赖、皮、鬼！[/s]
+简体中文: [m:veryangry][s:1.5]赖、皮！[a:shake]淦、你妈的[/a]赖、皮、鬼！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_HOUSEBOSS_2_2`
@@ -2334,7 +2334,7 @@ English: [m:angry]Stop Save scumming, just play it out and learn from your mista
 
 English: [m:happy][s:1.2]Last warning![/s]
 
-简体中文: [m:happy][s:1.2]最后警告一次！[/s]
+简体中文: [m:happy][s:1.4]最后警告一次！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_HOUSEBOSS_3_1`
@@ -2560,7 +2560,7 @@ English: [m:veryhappy]If I see you again I'm coming through this screen to comme
 
 English: [m:angry]CAUGHT YOU AGAIN!
 
-简体中文: [m:angry]又、让、我、看见了！
+简体中文: [m:angry][s:1.3]又让我看见了！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_1ALT2_2`
@@ -2588,7 +2588,7 @@ English: Well I guess you can, but like...
 
 English: [m:veryangry]WELL, I DON'T LIKE IT!
 
-简体中文: [m:veryangry]但、我不、喜、欢！！
+简体中文: [m:veryangry][s:1.3]但我不喜欢！！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_1ALT2_6`
@@ -2616,7 +2616,7 @@ English: [m:default]No penalty this time, but next time...
 
 English: [m:veryangry]YOU DIE!
 
-简体中文: [m:veryangry]你就、死、定、了！
+简体中文: [m:veryangry][s:1.3]你就死定了！[/s]
 
 
 ----
@@ -2624,28 +2624,28 @@ English: [m:veryangry]YOU DIE!
 
 English: [m:angry]YOU SON OF A BITCH!
 
-简体中文: [m:angry]你个狗、东、西！
+简体中文: [m:angry][s:1.3]你个狗东西！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_1ALT3_2`
 
 English: [m:angry]YOU ARE DOING IT AGAIN!
 
-简体中文: [m:angry]你、还、这样？！
+简体中文: [m:angry][s:1.3]你还这样？！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_1ALT3_3`
 
 English: [m:veryangry]CHEATING! SAVE SCUMMING!
 
-简体中文: [m:veryangry]赖、皮！刷存档！
+简体中文: [m:veryangry][s:1.3]赖皮！刷存档！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_1ALT3_4`
 
 English: LOOK EVERYONE! THIS GUY LIKES TO CHEAT!
 
-简体中文: 都过来、看、啊！这哥们儿、这、么、喜欢赖皮！
+简体中文: [s:1.3]都过来看啊！这哥们儿这么喜欢赖皮！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_1ALT3_5`
@@ -2659,7 +2659,7 @@ English: [m:paranoid]Or girl? It's hard to see from this side...
 
 English: [m:angry]LOOK AT THIS THING! LOOK AT IT CHEAT!
 
-简体中文: [m:angry]都、过来、看啊！看、这家伙、赖、皮！
+简体中文: [m:angry][s:1.3]都过来看啊！看这家伙赖皮！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_1ALT3_7`
@@ -2716,7 +2716,7 @@ English: [m:bored]Please stop cheating, you are cheapening the experience.
 
 English: [m:veryhappy]AND STOP SKIPPING WHAT I'M SAYING! THIS IS IMPORTANT STUFF!
 
-简体中文: [m:veryhappy]还有！我、说话、不、要、跳、过！我、说的、都、是、重、要、信息！
+简体中文: [m:veryhappy][s:1.3]还有！我说话不要跳过！我说的都是重要信息！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT1_7`
@@ -2780,14 +2780,14 @@ English: [m:questioning]You feel good about this?
 
 English: [m:veryangry]WELL I DON'T! BECAUSE I HAVE SOUL!
 
-简体中文: [m:veryangry]我反正不、好、受！因、为、我有、心！
+简体中文: [m:veryangry][s:1.3]我反正不好受！因为我有心！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT2_8`
 
 English: YOU SOULLESS MONSTER!
 
-简体中文: 你个、没、心的怪、物！
+简体中文: [s:1.3]你个没心的怪物！[/s]
 
 
 ----
@@ -2795,7 +2795,7 @@ English: YOU SOULLESS MONSTER!
 
 English: [m:angry]LIAR! YOU SAID YOU WEREN'T GOING TO KEEP DOING THIS!
 
-简体中文: [m:angry]大、骗、子！明、明、说了不、这样了！
+简体中文: [m:angry][s:1.3]大骗子！明明说了不这样了！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT3_2`
@@ -2809,21 +2809,21 @@ English: How can we establishing a trusting relationship when you
 
 English: [m:veryangry]KEEP
 
-简体中文: [m:veryangry]还、让、我
+简体中文: [m:veryangry][s:1.3]还让我[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT3_4`
 
 English: CHEATING
 
-简体中文: 怎、么
+简体中文: [s:1.3]怎么[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT3_5`
 
 English: CONSTANTLY!?
 
-简体中文: 相、信、你？！
+简体中文: [s:1.3]相信你？！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT3_6`
@@ -2844,7 +2844,7 @@ English: They don't even know I'm talking about them!
 
 English: [m:whispering]Earth to {Catname} CAN YOU HEAR ME?!!?
 
-简体中文: [m:whispering]地球呼叫{Catname}，听、到、了吗？！？！
+简体中文: [m:whispering]地球呼叫{Catname}，[s:1.3]听到了吗？！？！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_2ALT3_9`
@@ -2858,7 +2858,7 @@ English: [m:angry]Nothing... You did that to them!
 
 English: [m:veryangry]STOP!
 
-简体中文: [m:veryangry]停手！
+简体中文: [m:veryangry][s:1.3]停手！[/s]
 
 
 ----
@@ -2908,7 +2908,7 @@ English: [m:angry]And sending them to your whole friends list!
 
 English: [m:veryangry]STOP IT! STOP IT NOW!
 
-简体中文: [m:veryangry]停、手啊！我让你停！
+简体中文: [m:veryangry][s:1.3]停、手啊！我让你停！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_3ALT1_8`
@@ -2951,14 +2951,14 @@ English: [m:angry]This is what you're into? Cats in adult diapers meowing at roc
 
 English: [m:veryangry]I'M REPORTING THIS!
 
-简体中文: [m:veryangry]我要、举、报你！
+简体中文: [m:veryangry][s:1.3]我要、举、报你！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_3ALT2_6`
 
 English: A SAVE SCUMMER LIKE YOU SHOULD BE PUT ON A WATCH LIST!
 
-简体中文: 你、这、样、的回、档赖、皮、鬼就该上监、视、名、单！
+简体中文: [s:1.3]你这样的回档赖皮鬼就该上监视名单！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_3ALT2_7`
@@ -2980,42 +2980,42 @@ English: [m:angry]You do this one more time and I'm taking over!
 
 English: [m:angry]LOOK AT WHAT YOU ARE DOING!
 
-简体中文: [m:angry]你、看看、你在干、什、么啊！
+简体中文: [m:angry][s:1.3]你看看你在干什么啊！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_3ALT3_2`
 
 English: EVERY ONE OF YOUR CATS HAS DEJA VU!
 
-简体中文: 你的猫全、都、有既视感了！
+简体中文: [s:1.3]你的猫都有既视感了！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_3ALT3_3`
 
 English: [m:veryangry]ALL OF THEM!
 
-简体中文: [m:veryangry]全、都、有了！
+简体中文: [m:veryangry][s:1.3]全都有了！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_3ALT3_4`
 
 English: YOU CAN'T WIN LIKE THIS!
 
-简体中文: 你这样根、本、赢、不、了！
+简体中文: [s:1.3]你这样根本赢不了！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_3ALT3_5`
 
 English: YOU'RE SICK YOU KNOW THAT!?
 
-简体中文: 你知道自、己是变、态吗？！
+简体中文: [s:1.3]你知道自己是变态吗？！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_3ALT3_6`
 
 English: MARK MY WORDS! YOU WILL REGRET THIS!
 
-简体中文: 我、告、诉、你！你会后、悔、的！
+简体中文: [s:1.3]我告诉你！你会后悔的！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_3ALT3_7`
@@ -3058,7 +3058,7 @@ English: [m:happy]Just you sit back and watch! I've been watching live streams o
 
 English: [m:veryhappy]HERE I GO!
 
-简体中文: [m:veryhappy]我、上、啦！
+简体中文: [m:veryhappy][s:1.3]我上啦！[/s]
 
 
 ----
@@ -3094,7 +3094,7 @@ English: [m:winking]Eh, whatever, I'll just wing it...
 
 English: [m:happy]CHECK THIS OUT!
 
-简体中文: [m:happy]看、好、了！
+简体中文: [m:happy][s:1.3]看好了！[/s]
 
 
 ----
@@ -3102,7 +3102,7 @@ English: [m:happy]CHECK THIS OUT!
 
 English: [m:happy]ANNNNNNND YOURE DONE!
 
-简体中文: [m:happy]到——此——为——止！
+简体中文: [m:happy][s:1.3]到——此——为——止！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_4ALT3_2`
@@ -3123,7 +3123,7 @@ English: You're being cut off!
 
 English: [m:veryhappy]IT'S STEVEN'S TURN!
 
-简体中文: [m:veryhappy]该史蒂文上了！
+简体中文: [m:veryhappy]该史蒂文上了！[/s]
 
 
 ----

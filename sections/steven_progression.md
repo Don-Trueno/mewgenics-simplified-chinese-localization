@@ -177,7 +177,7 @@ English: [m:happy]So now I'm here![m:questioning]And guess what I'm in charge of
 
 English: [m:veryhappy][s:1.6][a:shake]DIFFICULTY![/a][/s]
 
-简体中文: [m:veryhappy][s:1.6][a:shake]我、掌管、难、度！[/a][/s]
+简体中文: [m:veryhappy][s:1.6][a:shake]我掌管难度！[/a][/s]
 
 
 `NPC_STEVEN_STEVEN_INTRODUCTION_7`
@@ -284,7 +284,7 @@ English: Huh?...
 
 English: [m:shocked]NO ONE EXPECTS THE STEVEN ENDING!
 
-简体中文: [m:shocked]谁、都没、想、到有史、蒂、文、结局！
+简体中文: [m:shocked][s:1.3]谁都没想到有史蒂文结局！[/s]
 
 
 `NPC_STEVEN_STEVEN_POSTENDGAME_2`
@@ -375,7 +375,7 @@ English: [m:default]Like you for example!
 
 English: [m:veryhappy]THAT WAS A JOKE AT YOUR EXPENSE, BUDDY! I'M TALKING ABOUT YOUR BEAN HOLE!
 
-简体中文: [m:veryhappy]伙计，拿你开个玩笑！我是在说你的豆豆眼儿！
+简体中文: [m:veryhappy][s:1.3]伙计，拿你开个玩笑！我是在说你的豆豆眼儿！[/s]
 
 
 `NPC_STEVEN_STEVEN_POSTENDGAME_15`
@@ -440,7 +440,7 @@ English: Try this one out for size, it's called "Crazy Mode!"
 
 English: [m:shocked]AND IT'S GONNA GET YOU SO LOADED!
 
-简体中文: [m:shocked]能让你爽、到、飞起！
+简体中文: [m:shocked][s:1.3]能让你爽到飞起！[/s]
 
 
 `NPC_STEVEN_STEVEN_UNLOCK_ACT1_CRAZY_6`
@@ -555,7 +555,7 @@ English: [m:bored]You are ugly and no one likes you!
 
 English: [m:veryhappy]HAHAHAHA!
 
-简体中文: [m:veryhappy]哈哈哈哈！
+简体中文: [m:veryhappy][s:1.3]哈哈哈哈！[/s]
 
 
 `NPC_STEVEN_STEVEN_UNLOCK_ACT2_CRAZY_6`
@@ -613,7 +613,7 @@ English: Enjoy, pervert!
 
 English: [m:shocked]OMG, YOU UNLOCKED HARD MODE FOR ACT 3!
 
-简体中文: [m:shocked]我的上帝啊，你解锁了第三章的困难模式！
+简体中文: [m:shocked][s:1.3]我的上帝啊，你解锁了第三章的困难模式！[/s]
 
 
 `NPC_STEVEN_STEVEN_UNLOCK_ACT3_HARD_2`
@@ -676,7 +676,7 @@ English: [m:winking]Now imagine if your name was David!
 
 English: [m:happy]GL!
 
-简体中文: [m:happy]加油！
+简体中文: [m:happy][s:1.3]加油！[/s]
 
 
 ----
@@ -691,7 +691,7 @@ English: You unlocked Crazy Mode for Act 3.  Think you can handle it?!
 
 English: [m:veryangry]Oh yeah... HANDLE THIS!
 
-简体中文: [m:veryangry]噢耶……扛住！
+简体中文: [m:veryangry]噢耶……[s:1.3]扛住！[/s]
 
 
 `NPC_STEVEN_STEVEN_UNLOCK_ACT3_CRAZY_3`
@@ -741,7 +741,7 @@ English: [m:happy]OK, this is the last one. Act 3: Impossible!
 
 English: [m:veryhappy]Fun fact: YOU CAN'T WIN!
 
-简体中文: [m:veryhappy]冷知识：你赢不了的！
+简体中文: [m:veryhappy]冷知识：[s:1.3]你赢不了的！[/s]
 
 
 `NPC_STEVEN_STEVEN_UNLOCK_ACT3_IMPOSSIBLE_3`
@@ -769,7 +769,7 @@ English: [m:angry]Every time you open the game it will be there haunting you! Ta
 
 English: [m:veryangry]IT'S NEVER GONNA HAPPEN DUDE! It's like a Lost Delirium run without the Holy Mantle unlocked!
 
-简体中文: [m:veryangry]朋友，别想了！这个就跟没解锁神圣屏障就拿游魂打精神错乱一样！
+简体中文: [m:veryangry][s:1.3]朋友，别想了！[/s]这个就跟没解锁神圣屏障就拿游魂打精神错乱一样！
 
 
 `NPC_STEVEN_STEVEN_UNLOCK_ACT3_IMPOSSIBLE_7`

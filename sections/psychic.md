@@ -48,7 +48,7 @@ English: Cause enemies in a target area within your line of sight to each attack
 
 English: Mind Control
 
-简体中文: 心灵控制
+简体中文: 心灵操控
 
 
 `ABILITY_MINDCONTROL_DESC`
@@ -848,7 +848,7 @@ English: Inflict Freeze 1, Blind 2, and Confusion 2 on a unit within your line o
 
 English: Pass
 
-简体中文: 给
+简体中文: 过
 
 
 `ABILITY_PASS_DESC`

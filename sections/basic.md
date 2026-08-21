@@ -416,7 +416,7 @@ English: {he} jump
 
 English: Teleport
 
-简体中文: 传送
+简体中文: 传送术
 
 
 `ABILITY_TELEPORT_DESC`
@@ -521,7 +521,7 @@ English: {he} go
 
 English: Teleport
 
-简体中文: 传送
+简体中文: 传送术
 
 
 `ABILITY_MAXTELEPORT_DESC`

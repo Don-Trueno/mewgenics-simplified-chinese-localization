@@ -623,7 +623,7 @@ English: Tar Pill
 
 English: Heals and changes the form of Spewer when eaten.
 
-简体中文: 喷喷吃下之后，会恢复生命，还会改变形态。
+简体中文: 呕吐宝宝吃下之后，会恢复生命，还会改变形态。
 
 
 ----
@@ -638,7 +638,7 @@ English: Pill Tube
 
 English: Spawns pills for Spewer.
 
-简体中文: 会为喷喷吐出胶囊。
+简体中文: 会为呕吐宝宝吐出胶囊。
 
 
 ----

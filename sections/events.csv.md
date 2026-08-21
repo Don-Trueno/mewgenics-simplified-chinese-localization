@@ -9324,7 +9324,7 @@ English: {catname} slips their tail into the hole... They feel a surge of warmth
 
 English: {catname} slides {his} tail into the opening in the cardboard box. A tingly feeling washes over {him} as {his} tail changes shape!
 
-简体中文: {catname}把尾巴探进了纸箱的洞口。一阵酥酥麻麻的感觉涌遍了{he}全身，{his}尾巴变了个样子！
+简体中文: {catname}把尾巴伸进了纸箱的洞口。一阵酥酥麻麻的感觉涌遍了{he}全身，{his}尾巴变了个样子！
 
 
 ----

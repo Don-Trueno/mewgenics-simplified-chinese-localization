@@ -259,7 +259,7 @@ English: Use: Place a Bear Trap.
 
 English: Bent Spoon
 
-简体中文: 弯勺子
+简体中文: 弯曲的汤勺
 
 
 `ITEM_BENTSPOON_DESC`

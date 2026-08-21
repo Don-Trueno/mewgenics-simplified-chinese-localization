@@ -2380,7 +2380,7 @@ English: Heal another unit by 2 HP at infinite range.
 
 English: Forbidden Fart
 
-简体中文: 禁术·放屁
+简体中文: 禁忌臭屁
 
 
 `ABILITY_FORRBIDDENFART_DESC`

@@ -4,7 +4,7 @@
 
 English: Super Luck
 
-简体中文: 超级幸运
+简体中文: 超幸运
 
 
 ----

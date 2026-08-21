@@ -704,7 +704,7 @@ English: Scary
 
 English: Its melee attacks can inflict Fear or Doom!Undead.
 
-简体中文: 近身攻击有可能施加【害怕】或【毁灭】！亡灵。
+简体中文: 近身攻击有可能施加【害怕】或【必死无疑】！亡灵。
 
 
 ----
@@ -817,7 +817,7 @@ English: Comes back from the dead if its body isn't destroyed!Undead.
 
 English: Thump
 
-简体中文: 噗通
+简体中文: 哐当
 
 
 `ENEMY_THUMP_DESC`
@@ -1987,7 +1987,7 @@ English: Melee attacker. Gives its allies extra turns.Immune to Magic and Debuff
 
 English: Fötusjar
 
-简体中文: 弗图司格拉斯
+简体中文: 弗图斯雅
 
 
 `ENEMY_FETUSJAR_DESC`
@@ -2002,7 +2002,7 @@ English: Multi-hit melee attacker. Immune to Magic and Debuffs.
 
 English: Der Fötus
 
-简体中文: 德·弗图司
+简体中文: 德·弗图斯
 
 
 `ENEMY_FETUSNOJAR_DESC`
@@ -2462,7 +2462,7 @@ English: Angelic Kitten
 
 English: Attracts units. Dooms what kills it.Immune to Holy. Gains All Stats Up when struck with Holy Element.
 
-简体中文: 会吸引单位。击杀它的单位会获得【毁灭】。免疫神圣元素。被神圣元素命中时，所有属性提升。
+简体中文: 会吸引单位。击杀它的单位会获得【必死无疑】。免疫神圣元素。被神圣元素命中时，所有属性提升。
 
 
 ----

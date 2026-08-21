@@ -995,14 +995,14 @@ English: Forbidden Famine
 
 English: Inflict Weakness 5, Poison 2, and Madness 2 on all enemies.There are permanent consequences for casting this spell… but maybe not for you. [s:.7](Castable once per battle.)[/s]
 
-简体中文: 对所有敌人施加5层【虚弱】、2层【中毒】和2层【癫狂】。施放这个法术会造成长久的后果……但或许不会影响你。[s:.7]（每场战斗可以施放1次。）[/s]
+简体中文: 对所有敌人施加5层【虚弱】、2层【中毒】和2层【癫狂】。施放这个法术会造成永久的后果……但或许不会影响你。[s:.7]（每场战斗可以施放1次。）[/s]
 
 
 `ABILITY_FORBIDDENFAMINE2_DESC`
 
 English: Inflict Leech 2, Weakness 5, Poison 2, and Madness 2 on all enemies.There are permanent consequences for casting this spell… but maybe not for you. [s:.7](Castable once per battle.)[/s]
 
-简体中文: 对所有敌人施加2层【水蛭】、5层【虚弱】、2层【中毒】和2层【癫狂】。施放这个法术会造成长久的后果……但或许不会影响你。[s:.7]（每场战斗可以施放1次。）[/s]
+简体中文: 对所有敌人施加2层【水蛭】、5层【虚弱】、2层【中毒】和2层【癫狂】。施放这个法术会造成永久的后果……但或许不会影响你。[s:.7]（每场战斗可以施放1次。）[/s]
 
 
 ----

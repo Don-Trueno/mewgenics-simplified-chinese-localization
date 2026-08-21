@@ -246,7 +246,7 @@ English: Inflict Slow on units in an area.
 
 English: Enlarge
 
-简体中文: 变大
+简体中文: 变巨术
 
 
 `ABILITY_ENLARGE_DESC`
@@ -312,7 +312,7 @@ English: Teleport diagonally any distance.[s:.7](This spell costs less.)[/s]
 
 English: Teleport
 
-简体中文: 传送
+简体中文: 传送术
 
 
 `ABILITY_TELEPORTMAGE_DESC`
@@ -649,14 +649,14 @@ English: Forbidden Flame
 
 English: Damage and inflict Burn 7 on all enemies and light the map on fire. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 对所有敌人造成伤害、施加7层【灼烧】，同时点燃整张地图。施放这个法术会有长久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 对所有敌人造成伤害、施加7层【灼烧】，同时点燃整张地图。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_FORBIDDENFLAME2_DESC`
 
 English: Heavily damage and inflict Burn 10 on all enemies and light the map on fire. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 对所有敌人造成大量伤害、施加10层【灼烧】，同时点燃整张地图。施放这个法术会有长久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 对所有敌人造成大量伤害、施加10层【灼烧】，同时点燃整张地图。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 ----
@@ -671,14 +671,14 @@ English: Forbidden Flood
 
 English: Knock back and damage all enemies, then flood the entire map. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 击退并伤害所有敌人，然后淹没整张地图。施放这个法术会有长久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 击退并伤害所有敌人，然后淹没整张地图。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_FORBIDDENFLOOD2_DESC`
 
 English: Knock back and damage all enemies, heal all allies, then flood the entire map. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 击退并伤害所有敌人，治疗所有友方，然后淹没整张地图。施放这个法术会有长久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 击退并伤害所有敌人，治疗所有友方，然后淹没整张地图。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 ----
@@ -759,14 +759,14 @@ English: Forbidden Fulmination
 
 English: Strike all enemies with lightning, inflicting Stun. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 降下闪电，击中所有敌人，施加【眩晕】。施放这个法术会有长久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 降下闪电，击中所有敌人，施加【眩晕】。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_FORBIDDENFULMINATION2_DESC`
 
 English: Strike all enemies with lightning, inflicting Stun 2. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 降下闪电，击中所有敌人，施加2层【眩晕】。施放这个法术会有长久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 降下闪电，击中所有敌人，施加2层【眩晕】。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 ----
@@ -1023,14 +1023,14 @@ English: Forbidden Frost
 
 English: Apply Freeze 2 to each unit except for yourself and 1 other chosen unit.Deal 10 Damage to enemies and heal each ally 10 HP.There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 除自身和你选定的另外1个单位之外，对所有单位施加2层【冻住】。对敌人造成10点伤害，同时令每个友方恢复10点生命。施放这个法术会有长久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 除自身和你选定的另外1个单位之外，对所有单位施加2层【冻住】。对敌人造成10点伤害，同时令每个友方恢复10点生命。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_FORBIDDENFROST2_DESC`
 
 English: Apply Freeze 2 to each unit except for yourself and 1 other chosen unit.Deal 15 Damage to enemies and fully heal each ally.There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 除自身和你选定的另外1个单位之外，对所有单位施加2层【冻住】。对敌人造成15点伤害，同时令每个友方完全恢复生命。施放这个法术会有长久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 除自身和你选定的另外1个单位之外，对所有单位施加2层【冻住】。对敌人造成15点伤害，同时令每个友方完全恢复生命。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 ----

@@ -3276,7 +3276,7 @@ English: Catface Poster
 
 English: Silence of the Mice Poster
 
-简体中文: 《沉默的老鼠》海报
+简体中文: 《沉默的幼鼠》海报
 
 
 ----
@@ -3356,7 +3356,7 @@ English: Clyde
 
 English: Bunny Mask
 
-简体中文: 兔子面具
+简体中文: 兔子头套
 
 
 ----
@@ -3748,7 +3748,7 @@ English: Block
 
 English: Question Block
 
-简体中文: 问号方块
+简体中文: 问号砖块
 
 
 ----
@@ -3756,7 +3756,7 @@ English: Question Block
 
 English: Brick Block
 
-简体中文: 砖头方块
+简体中文: 砖块
 
 
 ----

@@ -1514,7 +1514,7 @@ English: [m:sad]And not nasty uggos like their mother...[a:shake]*shudders*[/a]
 
 English: [m:happy]Every good breeder puts a heavy focus on Stimulation[img:stimulation], so don't neglect it!
 
-简体中文: [m:happy]合格的配种人都会很关注刺激[img:stimulation]，所以千万不能忽略了这一项！
+简体中文: [m:happy]合格的配种人都会很重视刺激[img:stimulation]，所以千万不能忽略了这一项！
 
 
 ----

@@ -675,7 +675,7 @@ English: Decreases the damage (or heal) of its basic attack.
 
 English: Late Bloomer
 
-简体中文: 大器晚成
+简体中文: 大花晚开
 
 
 `KEYWORD_LATEBLOOMER_DESC`
@@ -1252,7 +1252,7 @@ English: Leeches
 
 English: {applier's} Leeches.
 
-简体中文: {applier's}的水蛭。
+简体中文: {applier}的水蛭。
 
 
 ----
@@ -1268,7 +1268,7 @@ English: Drains {stacks} health at the end of the round.
 
 English: Drains {stacks} health at the end of {applier's} turn and gives it to {applier}.
 
-简体中文: 在{applier's}的回合结束时，吸取{stacks}点生命，转给{applier}。
+简体中文: 在{applier}的回合结束时，吸取{stacks}点生命，转给{applier}。
 
 
 ----
@@ -1383,7 +1383,7 @@ English: Mana Leeches
 
 English: {applier's} Mana Leeches
 
-简体中文: {applier's}的魔能水蛭
+简体中文: {applier}的魔能水蛭
 
 
 ----
@@ -1399,7 +1399,7 @@ English: Drains {stacks} mana at the end of the round.
 
 English: Drains {stacks} mana at the end of {applier's} turn and gives it to {applier}.
 
-简体中文: 在{applier's}的回合结束时，吸取{stacks}点魔能，转给{applier}。
+简体中文: 在{applier}的回合结束时，吸取{stacks}点魔能，转给{applier}。
 
 
 ----
@@ -1643,7 +1643,7 @@ English: Every unit sees this as an enemy and will attack it with priority.
 
 English: Captured Familiar
 
-简体中文: 附录跟班
+简体中文: 俘虏跟班
 
 
 `KEYWORD_CAPTUREDFAMILIAR_DESC`
@@ -1866,7 +1866,7 @@ English: Range Up
 
 English: Range increased by {stacks}.
 
-简体中文: 范围阔大{stacks}。
+简体中文: 范围扩大{stacks}。
 
 
 ----
@@ -2520,7 +2520,7 @@ English: Initiative Down
 
 English: You take your turn later in the round.
 
-简体中文: 你这一轮的回合延后。
+简体中文: 你在这一轮的回合延后。
 
 
 ----

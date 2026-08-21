@@ -664,7 +664,7 @@ English: End your turn. On your next turn, your ranged abilities deal double dam
 
 English: Ball of Spiders
 
-简体中文: 一团蜘蛛
+简体中文: 天降蛛群
 
 
 `ABILITY_BALLOFSPIDERS_DESC`

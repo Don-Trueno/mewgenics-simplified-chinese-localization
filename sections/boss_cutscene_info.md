@@ -420,7 +420,7 @@ English: Come on baby, and do the twist!
 
 English: Zodiac
 
-简体中文: 黄道十二宫杀手
+简体中文: 黄道十二宫
 
 
 ----
@@ -442,7 +442,7 @@ English: Do you feel lucky?
 
 English: I want you to print this cipher on your tombstone!
 
-简体中文: 我要你把这串密码刻在你的墓碑上！
+简体中文: 我要你把这段密语刻在你的墓碑上！
 
 
 `BOSS_ZODIAC_QUOTE_4`
@@ -665,7 +665,7 @@ English: Meeeow!?
 
 English: Spewer
 
-简体中文: 喷喷
+简体中文: 呕吐宝宝
 
 
 ----

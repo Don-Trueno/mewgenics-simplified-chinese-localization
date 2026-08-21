@@ -386,7 +386,7 @@ English: Craft and equip a random temporary weapon for yourself or an ally in ra
 
 English: Shockwave
 
-简体中文: 冲击波
+简体中文: 电击波
 
 
 `ABILITY_SHOCKWAVE_DESC`

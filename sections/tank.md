@@ -114,7 +114,7 @@ English: A melee attack with Lifesteal that inflicts Bleed 2 and ignores shield.
 
 English: Batter Up
 
-简体中文: 打出去！
+简体中文: 击球手准备
 
 
 `ABILITY_BATTERUP_DESC`

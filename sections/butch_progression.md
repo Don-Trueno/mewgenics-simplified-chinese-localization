@@ -975,7 +975,7 @@ English: [m:questioning]Someone bothering you?[m:veryangry]Thief can stab them i
 
 English: [m:questioning]Need some extra cash?[m:happy]Well you know the Thief's got sticky fingers!
 
-简体中文: [m:questioning]缺钱花了？[m:happy]你也知道盗贼顺东西有多麻利！
+简体中文: [m:questioning]缺钱花了？[m:happy]你也知道盗贼手上经常不干净！
 
 
 `NPC_BUTCH_CLASS_UNLOCK_THIEF_5`

@@ -407,14 +407,14 @@ English: True Sight
 
 English: You and your allies can't miss enemies within your line of sight.
 
-简体中文: 你和友方攻击视线内的敌人不会落空。
+简体中文: 你和友方攻击你视线内的敌人不会落空。
 
 
 `PASSIVE_TRUESIGHT2_DESC`
 
 English: You and your allies can't miss enemies within your line of sight. Allied physical attacks gain +50% critical hit chance against those enemies.
 
-简体中文: 你和友方攻击视线内的敌人不会落空。友方的物理攻击对这些敌人暴击几率+50%
+简体中文: 你和友方攻击你视线内的敌人不会落空。友方的物理攻击对这些敌人暴击几率+50%
 
 
 ----
