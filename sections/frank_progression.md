@@ -478,7 +478,7 @@ English: Good job on sending the cat to us!He's slow, so when he runs we can sti
 
 English: [m:sad]Franks slow, but no one seems to get us...
 
-简体中文: [s:.8][m:sad]弗兰克动作慢，可好像没有谁追我们……[/s]
+简体中文: [s:.8][m:sad]弗兰克反应也慢，可好像没人跟得上我们……[/s]
 
 
 `NPC_FRANK_HOUSE_UPGRADE_ATTIC_4`
@@ -605,7 +605,7 @@ English: [m:mocking]"Freaky Frank, Freaky Frank! Has no mom and smells so rank!"
 
 English: [m:shocked] ABOUT US!!!
 
-简体中文: [s:.8][m:shocked]弗兰就是我们！！！[/s]
+简体中文: [s:.8][m:shocked]在说我们！！！[/s]
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_13`
@@ -1249,7 +1249,7 @@ English: [m:happy]But don't worry, we got so smart and builded a new Frank out o
 
 English: Good as new, right?Look at how we can make this one dance!
 
-简体中文: [s:.8]是不是跟新的一样？我们可以用这个身体跳舞！很灵活！[/s]
+简体中文: [s:.8]是不是跟新的一样？看我们可以用这个身体跳舞！[/s]
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_5`

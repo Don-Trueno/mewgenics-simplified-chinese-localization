@@ -34,7 +34,7 @@ English: Permanently gain +2 [img:shield] each time you end a battle with 1 or m
 
 English: Clam
 
-简体中文: 蛤蜊
+简体中文: 鲍鱼
 
 
 `ARMOR_CLAM_DESC`

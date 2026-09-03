@@ -84,7 +84,7 @@ English: Your basic attack inflicts Poison 1.
 
 English: Your basic attack inflicts Poison 1.Poison you inflict is doubled.
 
-简体中文: 你的普通攻击会施加1层【中毒】。你施加的【中毒】翻倍。
+简体中文: 你的普通攻击会施加1层【中毒】。你施加的【中毒】层数增加1倍。
 
 
 ----

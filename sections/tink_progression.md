@@ -49,7 +49,7 @@ English: [m:pondering]"There goes that so and so, aren't they a catch!?[m:happy]
 
 English: [m:questioning]And I'm like"Thanks girl, but did you hear about that newbie in town who's been hoarding all those cats!?"
 
-简体中文: [m:questioning]我说：“亲爱的太会说话了，你听说新来的那个没有？她家里攒了一大堆猫！”
+简体中文: [m:questioning]我说：“姐妹太会说话了，你听说新来的那个没有？那人家里攒了一大堆猫！”
 
 
 `NPC_TINK_TINK_BEGIN_ACCEPTING_CATS_5`
@@ -311,7 +311,7 @@ English: [m:default]No need to thank me,just keep sending me those kittens!
 
 English: [m:veryhappy]OMG GURL,did you see my new car outside?
 
-简体中文: [m:veryhappy]我的上帝啊，亲爱的，在外边看见我新车没有？
+简体中文: [m:veryhappy]我的上帝啊，姐们儿，外边看见我新车没有？
 
 
 `NPC_TINK_TINK_BASESTATS_2`
@@ -381,7 +381,7 @@ English: [m:questioning]I don't know how better to explain it...Just go look for
 
 English: [m:mocking]When you are built like this, you don't need to know "NUMBERS"!
 
-简体中文: [m:mocking]你什么时候能长成我这样，就不需要知道什么“数值”了！
+简体中文: [m:mocking]长成我这样，就不需要懂什么“数字”了！
 
 
 ----
@@ -530,7 +530,7 @@ English: [m:default]Whatever...How can I stay mad at the baby daddy of all my ki
 
 English: [m:questioning]So, have you ever wanted to know if someone is a huge moody biotch, just by looking at them?
 
-简体中文: [m:questioning]你有没有想过，有没有办法一眼就能看出对方是不是情绪炸弹？
+简体中文: [m:questioning]你有没有想过，有没有办法一眼就能看出对方是不是喜怒无常的碧池？
 
 
 `NPC_TINK_TINK_AGGRESSION_9`
@@ -792,7 +792,7 @@ English: [m:winking]Toodles!
 
 English: [m:pondering]Listen sister, don't tell the boys... But I'm all out of tea...
 
-简体中文: [m:pondering]那什么，亲爱的，千万别跟他们说啊……我没料可爆了……
+简体中文: [m:pondering]那什么，亲爱的，千万别跟那帮男的说啊……我已经没料可爆了……
 
 
 `NPC_TINK_TINK_MAX_INTRO_2`
@@ -806,7 +806,7 @@ English: [m:shocked]I'm literally drained of gossip! GAH!
 
 English: [m:scared]I'm a fraud!And everyone is going to find out!
 
-简体中文: [m:scared]我要成冒牌货了！所有人都会知道的！
+简体中文: [m:scared]我成冒牌货了！所有人都会知道的！
 
 
 `NPC_TINK_TINK_MAX_INTRO_4`
@@ -848,14 +848,14 @@ English: OK, what's it going to take for you to keep those lips zipped!?
 
 English: [m:angry]Extortion is it?[m:pondering]Well I can't say I don't respect the hustle, girl...
 
-简体中文: [m:angry]勒索是吧？[m:pondering]亲爱的，我还挺佩服你这个劲头……
+简体中文: [m:angry]勒索是吧？[m:pondering]姐们儿，不得不说，你这个手段我佩服……
 
 
 `NPC_TINK_TINK_MAX_INTRO_10`
 
 English: [m:default]A true boss bitch!OK, so how's 25 bucks sound?
 
-简体中文: [m:default]你可以啊！好，25块钱怎么样？
+简体中文: [m:default]真够狠啊！好，25块钱怎么样？
 
 
 `NPC_TINK_TINK_MAX_INTRO_11`
@@ -920,7 +920,7 @@ English: My wife is going to eventually notice the missing cash!
 
 English: [m:angry]You are a real sicko, you know that!?
 
-简体中文: [m:angry]你知不知道自己心理很扭曲？！
+简体中文: [m:angry]你知不知道自己心理扭曲？！
 
 
 `NPC_TINK_TINK_MAX2_4`
@@ -1235,7 +1235,7 @@ English: God, I'm so over you!
 
 English: [m:veryangry]STOP INTERRUPTING ME!
 
-简体中文: [m:veryangry]能不能不要再干扰我了！
+简体中文: [m:veryangry]不要再来烦我了！
 
 
 ----
@@ -1329,7 +1329,7 @@ English: [m:questioning]I think someone has a crush on me!
 
 English: Ok gurl, let me spill the tea...
 
-简体中文: 行啦姐妹，我给你爆个料……
+简体中文: 行，姐们儿，我给你爆个料……
 
 
 ----
@@ -1337,7 +1337,7 @@ English: Ok gurl, let me spill the tea...
 
 English: [m:happy]Well someone is in need of a makeover!Let's chat!
 
-简体中文: [m:happy]哎呀，有些人需要整一整型！来聊聊吧！
+简体中文: [m:happy]哎呀，有些人需要改造一下！来聊聊吧！
 
 
 ----
@@ -1361,7 +1361,7 @@ English: [m:veryhappy]I'm so happy to see you! I assume you want more gossip?
 
 English: Yep, still here! It's like I never leave this damn RV these days.
 
-简体中文: 诶，我还在这儿！我这段时间基本就没出过这个房车。
+简体中文: 诶，我还在这儿！我这段时间基本就没出过这个鬼房车。
 
 
 `NPC_TINK_UNPROMPTED_F_2`
@@ -1376,7 +1376,7 @@ English: Now listen honey...
 
 English: [m:shocked]Gah, you spooked me! Were you watching me do my makeup?
 
-简体中文: [m:shocked]靠！吓我一跳！你刚是在偷看我化妆吗？
+简体中文: [m:shocked]啊呀！吓我一跳！你刚是在偷看我化妆吗？
 
 
 `NPC_TINK_UNPROMPTED_G_2`
@@ -1739,7 +1739,7 @@ English: [m:paranoid]U G L Y !
 
 English: [m:scared]I was driving past Pinky Winkies today and swear to God, I saw that fat cat's head rolling through the street!
 
-简体中文: [m:scared]今天开车路过丁莱士，我对上帝发誓，绝对看到那个肥猫的脑袋在街上滚来滚去！
+简体中文: [m:scared]今天开车路过丁莱士，我对上帝发誓，绝对看到那个肥猫的脑袋了，在街上滚来滚去！
 
 
 `NPC_TINK_TINK_TINA2_2`
@@ -1802,7 +1802,7 @@ English: [m:sad]I tried to show him the pics and he just ignored me and kept hon
 
 English: [m:angry]What the hell is wrong with everyone these days!?
 
-简体中文: [m:angry]现在的人都特么是有什么毛病吗？！
+简体中文: [m:angry]现在的人一个个都是有什么毛病吗？！
 
 
 ----

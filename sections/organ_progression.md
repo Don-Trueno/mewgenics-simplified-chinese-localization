@@ -314,7 +314,7 @@ English: [m:veryangry]How will I satiate my needs!?
 
 English: [m:angry]Please stop making me angry...
 
-简体中文: [m:angry]请不要再惹我生气了……
+简体中文: [m:angry]麻烦不要再让我生气了……
 
 
 ----
@@ -386,7 +386,7 @@ English: [m:happy]Leave the flesh for ol' {organname}, I'll make it worth your w
 
 English: [m:happy]More meat puppets for {organname}!? Heck yeah!
 
-简体中文: [m:happy]又有肉偶给[f:NPCFont_OrganGrinder]{organname}[/f]了！？诶嘿！
+简体中文: [m:happy]又有肉偶给[f:NPCFont_OrganGrinder]{organname}[/f]了？！好啊！
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE1_2`
@@ -400,7 +400,7 @@ English: [m:default]As long as {organname} is staying damp with ichor, I can be 
 
 English: [m:questioning]I'm like the tin man from that movie The Wizard! But instead of oil i need plasma... to play video games!!
 
-简体中文: [m:questioning]我跟《绿野仙踪》的铁皮人一样！但他需要的是油，我需要液……晶屏幕打游戏！！
+简体中文: [m:questioning]我跟《奥兹巫师》的铁皮人一样！但他需要的是油，我需要液……晶屏幕打游戏！！
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE1_4`
@@ -428,7 +428,7 @@ English: [m:default]I gotta give 'em another crunch to stop their wiggling, then
 
 English: [m:questioning]You should kill more cats for me. I'm just saying to kill more cats so I can juice 'em and get stronger is all...
 
-简体中文: [m:questioning]你该继续帮我害猫，我的意思是你害死猫，我把汁水挤出来，才能变得更厉害……
+简体中文: [m:questioning]你该再帮我弄死几只猫，我的意思是你把猫弄死，我把汁水挤出来，才能变得更厉害……
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE1_8`
@@ -443,7 +443,7 @@ English: [m:angry]I hunger!
 
 English: [m:inlove]Wow, you are killing all these cats just for me!? You must be having feelings for ol' {organname}.
 
-简体中文: [m:inlove]嚯，你害死这些猫都是为了我！？你肯定是对[f:NPCFont_OrganGrinder]{organname}[/f]动感情了。
+简体中文: [m:inlove]嚯，你弄死这些猫都是为了我！？你肯定是对[f:NPCFont_OrganGrinder]{organname}[/f]动感情了。
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE2_2`
@@ -521,7 +521,7 @@ English: [m:shocked]No wait, that's my IBS... yeah the bugs are definitely bitin
 
 English: [m:paranoid]Sometimes I'm just punching at my belly so those damn bugs stop eating up all my cruor.
 
-简体中文: [m:paranoid]我有时候只能使劲儿捶肚子，才能防止该死的虫子把我的血糊糊吃光。
+简体中文: [m:paranoid]我有时候只能使劲儿捶肚子，才能防止该死的虫子把我的凝血块吃光。
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE3_4`
@@ -578,7 +578,7 @@ English: [m:sad]He's getting too dry and sticky... I like my piles fresh and wet
 
 English: [m:bored]And it's probably TMI,  but.. he just lays there...If i wanted to date a corpse, I'd date you!
 
-简体中文: [m:bored]再说的话，可能就有点信息过量了，可……他就只会躺尸，一动不动……我要是真想约尸体，肯定就约你了！
+简体中文: [m:bored]这个话不太该跟你说，他……就只会躺尸，一动不动……我要是真想约尸体，肯定就约你了！
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE4_5`
@@ -614,7 +614,7 @@ English: [m:winking]The more you murder, the more I remember!
 
 English: [m:shocked]ANOTHER MEMORY APPEARS!
 
-简体中文: [m:shocked]我又想起来一件事情！
+简体中文: [m:shocked]又出现一段记忆！
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE5_2`
@@ -735,14 +735,14 @@ English: [m:angry]What does it all mean!?
 
 English: [m:questioning]Hey guess what?  You know all those bumps and blisters covering my visible flesh?
 
-简体中文: [m:questioning]诶，我跟你说，看见我身上这些疙瘩、脓疱没有？
+简体中文: [m:questioning]诶，我跟你说，我露出来的这些肉，看见这些疙瘩、脓疱没有？
 
 
 `NPC_ORGANGRINDER_ORGAN_MAX_INTRO_2`
 
 English: [m:happy]Those are diseases!And guess what else?
 
-简体中文: [m:happy]这些可都是病！而且知道吗？
+简体中文: [m:happy]这可都是病！而且知道吗？
 
 
 `NPC_ORGANGRINDER_ORGAN_MAX_INTRO_3`
@@ -1099,7 +1099,7 @@ English: [m:paranoid] Single handedly created himself from pieces he stole from 
 
 English: [m:questioning]The lips of a cow, the tongue of a lion...
 
-简体中文: [m:questioning]牛的嘴、狮子的舌头……
+简体中文: [m:questioning]牛的嘴唇、狮子的舌头……
 
 
 `NPC_ORGANGRINDER_ORGAN_THROBBINGDOMAIN_INTRO_14`
@@ -1156,56 +1156,56 @@ English: [m:spacedout][a:wave]. . .[/a]
 
 English: [m:default]Oh wait yeah, I wanted to give you a tip on how to kill that giant corpse!
 
-简体中文: [m:default]哦对对，我是想教你怎么杀那个大个子死东西来着！
+简体中文: [m:default]哦对对，我是想教你怎么杀那个大个子死猫来着！
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_6`
 
 English: [m:whispering]As a fellow corpse, I can give you a quick list of our weaknesses...
 
-简体中文: [m:whispering]我作为死东西，可以把我们的弱点给你快快列一个清单出来……
+简体中文: [m:whispering]我也是死了的东西，可以把我们的弱点给你快快列一个清单出来……
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_7`
 
 English: [m:default]1. Guns.
 
-简体中文: [m:default]1. 枪。
+简体中文: [m:default][f:EdmundM]1.[/f] 枪。
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_8`
 
 English: [m:happy]2. Punches.
 
-简体中文: [m:happy]2. 拳头。
+简体中文: [m:happy][f:EdmundM]2.[/f] 拳头。
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_9`
 
 English: [m:pondering][s:.8]3. Lasers.[/s]
 
-简体中文: [m:pondering][s:.8]3. 激光。[/s]
+简体中文: [m:pondering][s:.8][f:EdmundM]3.[/f]  激光。[/s]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_10`
 
 English: [m:confused][s:.6]3. Hot fudge.[/s]
 
-简体中文: [m:confused][s:.6]3. 热咖喱酱。[/s]
+简体中文: [m:confused][s:.6][f:EdmundM]3.[/f] 热咖喱酱。[/s]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_11`
 
 English: [s:.5][a:wave]3. Long walks on the beach.[/s][/a]
 
-简体中文: [s:.5][a:wave]3. 海边漫步。[/s][/a]
+简体中文: [s:.5][a:wave][f:EdmundM]3.[/f] 海边漫步。[/s][/a]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_12`
 
 English: [m:bored][a:wave][s:.4]3. Blondes.[/s][/a]
 
-简体中文: [m:bored][a:wave][s:.4]3. 金发妞。[/s][/a]
+简体中文: [m:bored][a:wave][s:.4][f:EdmundM]3.[/f] 金发妞。[/s][/a]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_13`

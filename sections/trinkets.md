@@ -290,7 +290,7 @@ English: +2 Health Regen.
 
 English: Broken Mirror
 
-简体中文: 破镜子
+简体中文: 碎镜子
 
 
 ----
@@ -801,14 +801,14 @@ English: Breaks when [img:shield] is depleted.Becomes a random piece of furnitur
 
 English: Rare Furniture Box
 
-简体中文: 稀罕的家具箱子
+简体中文: 稀有的家具箱子
 
 
 `ITEM_FURNITUREBOX_RARE_DESC`
 
 English: Breaks when [img:shield] is depleted.Becomes a random piece of rare furniture when you return home.
 
-简体中文: [img:shield]耗尽时，这个会损坏。回到家里时，会随机变成1件稀罕的家具。
+简体中文: [img:shield]耗尽时，这个会损坏。回到家里时，会随机变成1件稀有的家具。
 
 
 ----
@@ -853,7 +853,7 @@ English: Glowing Coin
 
 English: Use: Flip a coin.Heads: Double your mana.Tails: Lose 50% of your mana.
 
-简体中文: 使用：抛硬币。正面：你的魔能翻倍。反面：失去50%的魔能。
+简体中文: 使用：抛硬币。正面：你的魔能增加1倍。反面：失去50%的魔能。
 
 
 ----
@@ -1270,7 +1270,7 @@ English: Lucky Coin
 
 English: Coins that spawn at the start of each battle are doubled.
 
-简体中文: 每场战斗开始时生成的钱数量翻倍。
+简体中文: 每场战斗开始时生成的钱数量增加1倍。
 
 
 ----
@@ -1511,7 +1511,7 @@ English: Your weapons have +50% Crit Chance.Your basic attack has +10% Crit Chan
 
 English: Neverstone
 
-简体中文: 不变之石
+简体中文: 不变石头
 
 
 `ITEM_NEVERSTONE_DESC`

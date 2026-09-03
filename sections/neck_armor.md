@@ -238,7 +238,7 @@ English: DNA Multiplier
 
 English: Double all status effects that get applied to you.
 
-简体中文: 给你施加的所有状态效果翻倍。
+简体中文: 给你施加的所有状态效果增强1倍。
 
 
 ----
@@ -861,7 +861,7 @@ English: Stomach
 
 English: Consumables you use have double the effect.
 
-简体中文: 你使用的消耗品效果翻倍。
+简体中文: 你使用的消耗品效果增强1倍。
 
 
 ----
@@ -997,7 +997,7 @@ English: Knockback immunity.
 
 English: Zodiacs Poncho
 
-简体中文: 黄道十二宫杀手的斗篷
+简体中文: 黄道十二宫的斗篷
 
 
 `ARMOR_ZODIACSPONCHO_DESC`

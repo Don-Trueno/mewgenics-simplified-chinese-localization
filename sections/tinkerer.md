@@ -158,7 +158,7 @@ English: Jump up to 5 tiles away.
 
 English: Flamethrower
 
-简体中文: 火焰喷射器
+简体中文: 喷射火焰
 
 
 `ABILITY_FLAMETHROWER_DESC`
@@ -187,7 +187,7 @@ English: Take an extra turn after this one. You are AI controlled on that turn.
 
 English: You or another unit takes an extra turn after this one. That unit is AI controlled on that turn.[s:.7](This spell costs less.)[/s]
 
-简体中文: 你或另外1个单位在这个回合之后获得1个额外回合。这个单位在那个回合由AI控制。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 你或另外1个单位在这个回合之后获得1个额外回合。这个单位在额外回合由AI控制。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1003,14 +1003,14 @@ English: Smash
 
 English: Smash your weapon onto an adjacent unit, destroying it and dealing double its damage.
 
-简体中文: 用武器猛砸前后左右相邻的1个单位，摧毁武器，本次武器伤害翻倍。
+简体中文: 用武器猛砸前后左右相邻的1个单位，摧毁武器，本次武器伤害增大1倍。
 
 
 `ABILITY_SMASHTINKERER2_DESC`
 
 English: Smash your weapon onto an adjacent unit, destroying it and dealing double its damage.[s:.7](This spell costs less.)[/s]
 
-简体中文: 用武器猛砸前后左右相邻的1个单位，摧毁武器，本次武器伤害翻倍。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 用武器猛砸前后左右相邻的1个单位，摧毁武器，本次武器伤害增大1倍。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----

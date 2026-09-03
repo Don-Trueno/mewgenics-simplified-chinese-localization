@@ -187,14 +187,14 @@ English: Chomp
 
 English: A melee attack with Life Steal. If used on an ally, gain +1[img:str]. If used on a pickup, gain double that pickup's effects.
 
-简体中文: 近身攻击，带【吸血】。如果目标是友方，那么你[img:str]+1，如果目标是可以捡起的物品，那么这件物品的效果翻倍。
+简体中文: 近身攻击，带【吸血】。如果目标是友方，那么你[img:str]+1，如果目标是可以捡起的物品，那么这件物品的效果增强1倍。
 
 
 `ABILITY_CHOMP2_DESC`
 
 English: A wide melee attack with Life Steal. If used on an ally, gain +1[img:str]. If used on a pickup, gain double that pickup's effects.
 
-简体中文: 范围更宽的近身攻击，带【吸血】。如果目标是友方，那么你[img:str]+1；如果目标是可以捡起的物品，那么这件物品的效果翻倍。
+简体中文: 范围更宽的近身攻击，带【吸血】。如果目标是友方，那么你[img:str]+1；如果目标是可以捡起的物品，那么这件物品的效果增强1倍。
 
 
 ----
@@ -238,7 +238,7 @@ English: Collect all pickups, then become drowsy.
 
 English: Collect all pickups, then become drowsy. Gain double the effects of these pickups.
 
-简体中文: 捡起所有可以捡起的物品，然后【昏昏欲睡】。这些物品的效果翻倍。
+简体中文: 捡起所有可以捡起的物品，然后【昏昏欲睡】。这些物品的效果增强1倍。
 
 
 ----

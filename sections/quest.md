@@ -319,7 +319,7 @@ English: Storage Locker
 
 English: Side Quest Item. Your team's active ability level ups offer rare items instead.
 
-简体中文: 支线任务物品。你队伍主动能力的升级选项会改为稀罕物品。
+简体中文: 支线任务物品。你队伍主动能力的升级选项会改为稀有物品。
 
 
 ----
@@ -409,7 +409,7 @@ English: Amplified Air Horn
 
 English: Use: Apply Madness to a unit within 5 tiles in your line of sight.[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：对视线内5格之内的1个单位施加【癫狂】。[s:.7]（每场战斗可以用1次）[/s]
+简体中文: 使用：对你视线内5格之内的1个单位施加【癫狂】。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -867,7 +867,7 @@ English: The Loner Mark 2
 
 English: Use: Deals 5 damage to anything in your line of sight.RELOAD: Any ally dies.
 
-简体中文: 使用：对视线内任一目标造成5点伤害。冷却结束：任一友方死亡。
+简体中文: 使用：对你视线内任一目标造成5点伤害。冷却结束：任一友方死亡。
 
 
 ----

@@ -140,7 +140,7 @@ English: The Jurassic
 
 English: Das Füture
 
-简体中文: Das Füture
+简体中文: 达斯·弗彻
 
 
 ----

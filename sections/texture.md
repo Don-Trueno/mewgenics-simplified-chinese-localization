@@ -46,7 +46,7 @@ English: Your basic attack has a 5% chance to inflict Fear. You have a 5% chance
 
 English: Gain double the effects of pickups you collect.
 
-简体中文: 捡起的物品效果翻倍。
+简体中文: 捡起的物品效果增强1倍。
 
 
 `MUTATION_TEXTURE_702_DESC`

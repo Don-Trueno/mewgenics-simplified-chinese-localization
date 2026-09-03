@@ -283,7 +283,7 @@ English: It has such sights to show you!
 
 English: Paraisaria
 
-简体中文: 近棒束孢
+简体中文: 类猫棒束孢
 
 
 `ENEMY_PARAISARIA_DESC`

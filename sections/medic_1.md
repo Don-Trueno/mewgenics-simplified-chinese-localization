@@ -106,7 +106,7 @@ English: Your healing abilities deal damage to enemies.Gain +2 range on tile-tar
 
 English: Your healing abilities deal damage to enemies.Holy element damage you deal is doubled.Gain +2 range on tile-targeted healing spells.
 
-简体中文: 你的治疗能力会对敌人造成伤害。你造成的神圣系伤害翻倍。你以方格为目标的治疗法术范围+2。
+简体中文: 你的治疗能力会对敌人造成伤害。你造成的神圣系伤害增大1倍。你以方格为目标的治疗法术范围+2。
 
 
 ----
@@ -209,14 +209,14 @@ English: Morale Boost
 
 English: Allies gain All Stats Up whenever you kill something.
 
-简体中文: 每当你击杀单位，友方所有属性就提升。
+简体中文: 每当你击杀单位，友方就所有属性提升。
 
 
 `PASSIVE_MORALEBOOST2_DESC`
 
 English: Allies gain All Stats Up whenever you kill something.When you kill something, refresh your basic attack.
 
-简体中文: 每当你击杀单位，友方所有属性就提升。你击杀单位时，你的普通攻击刷新。
+简体中文: 每当你击杀单位，友方就所有属性提升。你击杀单位时，你的普通攻击刷新。
 
 
 ----
@@ -363,7 +363,7 @@ English: Blessing of Holy Fire
 
 English: Holy-element spells deal double damage to enemies instead of healing and inflict Burn 2. This blessing is lost when you kill a unit.
 
-简体中文: 神圣系法术不再治疗，而是对敌人造成双倍伤害、施加2层【灼烧】。你击杀单位时会失去这个福佑。
+简体中文: 神圣系法术不会治疗敌人，而是对敌人造成双倍伤害、施加2层【灼烧】。你击杀单位时会失去这个福佑。
 
 
 `PASSIVE_BLESSINGOFHOLYFIRE2_DESC`
@@ -495,14 +495,14 @@ English: Enchanted Relic
 
 English: Your trinket's passive and active effects are doubled.
 
-简体中文: 你小玩意儿的被动效果和主动效果翻倍。
+简体中文: 你小玩意儿的被动效果和主动效果增强1倍。
 
 
 `PASSIVE_ENCHANTEDRELIC2_DESC`
 
 English: Your trinket's passive and active effects are tripled.
 
-简体中文: 你小玩意儿的被动效果和主动效果变成3倍。
+简体中文: 你小玩意儿的被动效果和主动效果增强2倍。
 
 
 ----

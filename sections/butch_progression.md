@@ -491,7 +491,7 @@ English: I was talking to my army of the night the other day and the topic of fa
 
 English: I just started bawling like a baby!What the hell is wrong with me!?
 
-简体中文: 我直接嗷嗷大哭，跟个小娃娃一样！我他妈是有什么毛病吗？！
+简体中文: 我直接嗷嗷大哭，跟个小娃娃一样！我特么是有什么毛病吗？！
 
 
 `NPC_BUTCH_UPGRADE_STORAGE_6_4`
@@ -875,7 +875,7 @@ English: [m:default]Man, you are really committed to this storage expansion stuf
 
 English: [m:questioning]I don't wanna sound judgy but like... Have you ever thought you might be mentally ill?
 
-简体中文: [m:questioning]我没有别的意思啊，但就是……你有没有想过自己会不会有什么收纳空间不足恐惧症？
+简体中文: [m:questioning]我没有别的意思啊，但就是……有没有想过自己是不是有什么精神病？
 
 
 `NPC_BUTCH_UPGRADE_STORAGE_MAX5_3`
@@ -889,7 +889,7 @@ English: [m:spacedout]...
 
 English: [m:winking]Same dude, same.
 
-简体中文: [m:winking]一样，朋友，我们是病友。
+简体中文: [m:winking]一样，朋友，我也有。
 
 
 `NPC_BUTCH_UPGRADE_STORAGE_MAX5_5`
@@ -1169,7 +1169,7 @@ English: [m:pondering]I dunno,I wasn't paying attention.
 
 English: [m:happy]OK, here we go!This one's pretty damn cool!
 
-简体中文: [m:happy]行嘞，看看这一个！这个真他妈牛逼！
+简体中文: [m:happy]行嘞，看看这一个！这个特别厉害！
 
 
 `NPC_BUTCH_CLASS_UNLOCK_BUTCHER_2`
@@ -1290,7 +1290,7 @@ English: [m:shocked]The Jester!?
 
 English: [m:spacedout]How fucking random!
 
-简体中文: [m:spacedout]怎么他妈什么职业都有！随机乱设计的吗？
+简体中文: [m:spacedout]怎么他妈什么职业都有！随机设计的吗？
 
 
 `NPC_BUTCH_CLASS_UNLOCK_JESTER_4`
@@ -1353,7 +1353,7 @@ English: You know I hand out free tips to losers, right?You seem in need of some
 
 English: [m:shocked]Oh, you scared me! I thought I was about to be mugged by a loser incapable of logical thought!
 
-简体中文: [m:shocked]我靠，你吓我一跳！还以为遇上了不懂逻辑、打游戏又菜的强盗！
+简体中文: [m:shocked]吓我一跳！还以为是哪个不会动脑子的废物要来抢我！
 
 
 `NPC_BUTCH_UNPROMPTED_G_2`
@@ -1705,7 +1705,7 @@ English: [m:default]You know you don't always NEED to have 4 cats in your party.
 
 English: Doin' a 3 cat run means those cats will level up 2-3 more times than usual!
 
-简体中文: 带3猫出去的话，猫咪能比平时多升2到3级！
+简体中文: 带3只猫出去的话，猫咪能比平时多升2到3级！
 
 
 `NPC_BUTCH_BUTCH_TIPS_LESSCATS_3`
@@ -1756,7 +1756,7 @@ English: [m:angry]Be sure to learn them and keep them in mind when drafting new 
 
 English: [m:happy]They are the key to some amazing combos! Keep your eyes peeled!
 
-简体中文: [m:happy]有些牛逼联动的核心就是被动能力！眼睛千万睁大看清楚！
+简体中文: [m:happy]有些厉害联动的核心就是被动能力！眼睛千万睁大看清楚！
 
 
 ----
@@ -1814,7 +1814,7 @@ English: Well, I'll look down upon you, but there is sometimes strategy to cutti
 
 English: [m:pondering]Maybe you got tons of coins saved up, or a few badass items you don't wanna risk losing.
 
-简体中文: [m:pondering]你可能一路上捞了不少钱，或者捡到了牛逼的装备，不想因为死了丢了。
+简体中文: [m:pondering]你可能一路上捞了不少钱，或者捡到了厉害的装备，不想因为死了丢了。
 
 
 `NPC_BUTCH_BUTCH_TIPS_HEADHOME_4`

@@ -150,7 +150,7 @@ English: Throw a random adjacent unit two tiles away, dealing damage to it.
 
 English: Throw a random adjacent unit two tiles away, dealing damage to it. This deals double damage if it's thrown onto another unit.
 
-简体中文: 随机把前后左右相邻的1个单位扔出2格远，对它造成伤害。如果它砸到其他单位，那么伤害翻倍。
+简体中文: 随机把前后左右相邻的1个单位扔出2格远，对它造成伤害。如果它砸到其他单位，那么伤害增加1倍。
 
 
 ----
@@ -444,7 +444,7 @@ English: Jump to any tile, then gain +2 [img:shield] for each enemy adjacent to 
 
 English: Way of the Owl
 
-简体中文: 鸮流
+简体中文: 猫头鹰流
 
 
 `ABILITY_WAYOFTHEOWL_DESC`
@@ -935,7 +935,7 @@ English: Fire a magic blast at a unit within 5 tiles. Requires line of sight.[s:
 
 English: Fire a magic blast at a unit anywhere within your line of sight.[s:.7](Castable once per battle. If all your armor slots are empty, castable once per turn.)[/s]
 
-简体中文: 对视线内任意位置的1个单位发射魔法冲击。[s:.7]（每场战斗可以施放1次。如果防具栏位全空，那么每个回合可以施放1次）[/s]
+简体中文: 对你视线内任意位置的1个单位发射魔法冲击。[s:.7]（每场战斗可以施放1次。如果防具栏位全空，那么每个回合可以施放1次）[/s]
 
 
 ----
@@ -1031,7 +1031,7 @@ English: Teleport next to a random enemy, then switch to melee stance and automa
 
 English: Nirvana
 
-简体中文: 涅槃
+简体中文: 寂灭
 
 
 `ABILITY_NIRVANA_DESC`

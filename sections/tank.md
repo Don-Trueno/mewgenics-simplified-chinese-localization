@@ -783,14 +783,14 @@ English: Gorgon Glare
 
 English: Inflict Petrify on all units in your line of sight.
 
-简体中文: 对视线内的所有单位施加【石化】。
+简体中文: 对你视线内的所有单位施加【石化】。
 
 
 `ABILITY_MEDUSA2_DESC`
 
 English: Inflict Petrify on all units in your line of sight.[s:.7](This spell costs less.)[/s]
 
-简体中文: 对视线内的所有单位施加【石化】。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 对你视线内的所有单位施加【石化】。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----

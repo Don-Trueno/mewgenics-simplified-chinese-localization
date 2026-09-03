@@ -424,7 +424,7 @@ English: Fragile. Gain Psychosis when this breaks.
 
 English: Head Cheese
 
-简体中文: 脑袋奶酪
+简体中文: 头顶奶酪
 
 
 `ARMOR_HEADCHEESE_DESC`

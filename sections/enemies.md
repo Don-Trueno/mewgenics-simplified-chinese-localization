@@ -472,7 +472,7 @@ English: Shoots 3 projectiles in a spread.Reflects projectiles and knocks back u
 
 English: Pile
 
-简体中文: 一坨
+简体中文: 坨坨
 
 
 `ENEMY_PILE_DESC`
@@ -2289,7 +2289,7 @@ English: Melee attacker. Becomes scary when damaged.
 
 English: Meat Slime
 
-简体中文: 黏黏肉
+简体中文: 肉史莱姆
 
 
 `ENEMY_MEATSLIME_DESC`

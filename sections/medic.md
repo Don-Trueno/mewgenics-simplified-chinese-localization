@@ -488,7 +488,7 @@ English: Heal allies and damage enemies in an area. This spell has half effect o
 
 English: Ethereal
 
-简体中文: 灵体
+简体中文: 虚灵
 
 
 `ABILITY_ETHEREAL_DESC`

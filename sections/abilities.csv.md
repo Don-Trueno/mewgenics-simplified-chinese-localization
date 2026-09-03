@@ -1214,21 +1214,21 @@ English: Spray a unit with water, cleansing its debuffs and making a puddle.[s:.
 
 English: Proliferate
 
-简体中文: 增殖
+简体中文: 倍增
 
 
 `ABILITY_PROLIFERATE_DESC`
 
 English: Double a unit's Poison, Bleed, and Burn.[s:.7](Castable once per battle.)[/s]
 
-简体中文: 令1个单位【中毒】、【出血】、【灼烧】的层数翻倍。[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 令1个单位【中毒】、【出血】、【灼烧】的层数增加1倍。[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_PROLIFERATE2_DESC`
 
 English: Double a unit's Poison, Bleed, and Burn.[s:.7](This spell costs 0 mana. Castable once per battle.)[/s]
 
-简体中文: 令1个单位【中毒】、【出血】、【灼烧】的层数翻倍。[s:.7]（这个法术耗费0魔能。每场战斗可以施放1次）[/s]
+简体中文: 令1个单位【中毒】、【出血】、【灼烧】的层数增加1倍。[s:.7]（这个法术耗费0魔能。每场战斗可以施放1次）[/s]
 
 
 ----
@@ -1324,7 +1324,7 @@ English: Swap a unit's highest and lowest stats.[s:.7](Ties are chosen at random
 
 English: Russian Shorthair Roulette
 
-简体中文: 俄短轮盘
+简体中文: 俄罗斯短尾轮盘
 
 
 `ABILITY_RUSSIANSHORTHAIRROULETTE_DESC`
@@ -1448,7 +1448,7 @@ English: Swap positions with an adjacent unit.[s:.7](Castable once per turn.)[/s
 
 English: Swap positions with any unit.[s:.7](Castable once per turn.)[/s]
 
-简体中文: 跟场上任一单位交换位置。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: 跟任一单位交换位置。[s:.7]（每个回合可以施放1次）[/s]
 
 
 ----

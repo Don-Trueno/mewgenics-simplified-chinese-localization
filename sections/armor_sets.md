@@ -866,7 +866,7 @@ English: Caveman Eyebrows
 
 English: Your weapons deal double damage.
 
-简体中文: 你武器的伤害翻倍。
+简体中文: 你武器的伤害增大1倍。
 
 
 ----
@@ -2649,7 +2649,7 @@ English: Clown Makeup
 
 English: Triple the effects of your Head armor.
 
-简体中文: 你头部防护的效果变成3倍。
+简体中文: 你头部防护的效果增强2倍。
 
 
 ----
@@ -2664,7 +2664,7 @@ English: Cap and Bells
 
 English: Triple the effects of your Trinket.
 
-简体中文: 你小玩意儿的效果变成3倍。
+简体中文: 你小玩意儿的效果增强2倍。
 
 
 ----
@@ -2679,7 +2679,7 @@ English: Ruffle
 
 English: Triple the effects of your Face armor.
 
-简体中文: 你脸部防护的效果变成3倍。
+简体中文: 你脸部防护的效果增强2倍。
 
 
 ----
@@ -3515,7 +3515,7 @@ English: When downed, spawn a shadow copy of yourself that fades away after one 
 
 English: Obi
 
-简体中文: 带
+简体中文: 束带
 
 
 `ARMOR_OBI_DESC`
@@ -4235,7 +4235,7 @@ English: Recycled Set Bonus!
 
 English: Also find a rare item when a recycled set piece breaks.
 
-简体中文: 回收套装物品坏掉时，还会获得1件稀罕物品。
+简体中文: 回收套装物品坏掉时，还会获得1件稀有物品。
 
 
 ----
@@ -4490,7 +4490,7 @@ English: Rune of Jera
 
 English: Your trinket effects are doubled.
 
-简体中文: 你小玩意儿的效果翻倍。
+简体中文: 你小玩意儿的效果增强1倍。
 
 
 ----
@@ -4756,7 +4756,7 @@ English: Stunning Haircut
 
 English: Your face and neck item effects are doubled.
 
-简体中文: 你脸部和颈部物品的效果翻倍。
+简体中文: 你脸部和颈部物品的效果增强1倍。
 
 
 ----
@@ -4771,7 +4771,7 @@ English: Stunning Chain
 
 English: Your head and face item effects are doubled.
 
-简体中文: 你头部和脸部物品的效果翻倍。
+简体中文: 你头部和脸部物品的效果增强1倍。
 
 
 ----
@@ -4786,7 +4786,7 @@ English: Stunning Beard
 
 English: Your head and neck item effects are doubled.
 
-简体中文: 你头部和颈部物品的效果翻倍。
+简体中文: 你头部和颈部物品的效果增强1倍。
 
 
 ----
@@ -4801,7 +4801,7 @@ English: Stunning Set Bonus!
 
 English: Your weapon and trinket's passive and active effects are tripled.
 
-简体中文: 你武器和小玩意儿的被动效果和主动效果变成3倍。
+简体中文: 你武器和小玩意儿的被动效果和主动效果增强2倍。
 
 
 ----
@@ -4974,7 +4974,7 @@ English: Your basic attack pulls you towards units or objects it hits.
 
 English: Back Tentacles
 
-简体中文: 臀部触手
+简体中文: 背部触手
 
 
 `ARMOR_TENTACLENECK_DESC`
@@ -5244,7 +5244,7 @@ English: All allies gain +1 [img:int] and +1 [img:lck].
 
 English: Twine Hat
 
-简体中文: 合股线帽子
+简体中文: 细绳帽子
 
 
 `ARMOR_TWINEHAT_DESC`
@@ -5259,7 +5259,7 @@ English: +50% chance to Grapple units that contact you.Flammable.
 
 English: Twine Mask
 
-简体中文: 合股线面具
+简体中文: 细绳面具
 
 
 `ARMOR_TWINEMASK_DESC`
@@ -5274,7 +5274,7 @@ English: +50% chance to Grapple units that contact you.Flammable.
 
 English: Twine Armor
 
-简体中文: 合股线防具
+简体中文: 细绳防具
 
 
 `ARMOR_TWINEARMOR_DESC`
@@ -5289,7 +5289,7 @@ English: +50% chance to Grapple units that contact you.Flammable.
 
 English: Twine Set Bonus!
 
-简体中文: 合股线套装加成！
+简体中文: 细绳套装加成！
 
 
 `SETBONUS_TWINE_DESC`

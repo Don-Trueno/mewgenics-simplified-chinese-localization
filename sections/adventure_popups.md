@@ -11,7 +11,7 @@ English: [m:bored]He kicked you out, huh? Yeah he does that...
 
 English: [m:default]Name's [b]Butch[/b],[s:.6]and even though I could give a frick if you live or die,[/s]I can't help but see a bit of myself in you...
 
-简体中文: [m:default]我叫[b]布奇[/b]，[s:.6]虽然你是死是活，我无吊所谓，[/s]但我总感觉你身上应该有点我的东西……
+简体中文: [m:default]我叫[b]布奇[/b]，[s:.6]虽然你是死是活，我根本无所谓，[/s]总感觉你身上有点儿我的味道……
 
 
 `NPC_POPUP_FIRST_FIGHT_INTRO_3`
@@ -492,7 +492,7 @@ English: You can still roll towards the Tom Tom so you can be in a better positi
 
 English: [m:sad]OK well, you just wasted your attack. That rat was already dead. You sure desecrated its body though.
 
-简体中文: [m:sad]行吧，你把攻击浪费了。那个老鼠刚才就已经死了，你倒是把它尸体狠狠干了一通。
+简体中文: [m:sad]行吧，你把攻击浪费了。那个老鼠刚才就已经死了，你倒是毁辱了它的遗体。
 
 
 `NPC_POPUP_RANGED_CAT_EARLY_ATTACK2_RAT_2`
@@ -816,7 +816,7 @@ English: At this point I trust that you can finish the rest of the fight on your
 
 English: [m:veryangry]No no no NO NO! Idiot! [m:angry]That was your teammate.
 
-简体中文: [m:veryangry]啊呀呀呀呀！你白痴吗？！[m:angry]那是你队友。
+简体中文: [m:veryangry]哎哎哎哎哎！你白痴吗？！[m:angry]那是你队友。
 
 
 `NPC_POPUP_DONE_SPITTING_FAIL_ALLY_2`
@@ -947,7 +947,7 @@ English: [m:default]Originally I was gonna let you choose yourself, but I feel t
 
 English: There's a pretty awesome combo here.
 
-简体中文: 这儿有个很牛逼的联动。
+简体中文: 这儿有个很牛的联动。
 
 
 `NPC_POPUP_LEVEL_UP_INTRO_6`
@@ -997,7 +997,7 @@ English: OK but remember, [b]every cat is different[/b].So always check out what
 
 English: A cat's passives can make or break a run, and combos win games!
 
-简体中文: 猫的被动有时候能决定你一局是起飞还是暴毙，有联动才能赢！
+简体中文: 猫的被动有时候能决定你一局是胜利还是战败，有联动才能赢！
 
 
 `NPC_POPUP_LEVEL_UP_SELECTED_SUNBURN_4`
@@ -1047,7 +1047,7 @@ English: [m:angry]But keep in mind, [b]Every cat is different[/b],Pay attention 
 
 English: And always look for combos! Seriously I can't stress this enough.
 
-简体中文: 另外，时刻想办法制造联动！真的，这个事情我再强调多少遍都不为过。
+简体中文: 另外，时刻想办法制造联动！真的，这个事情再说多少遍都不为过。
 
 
 `NPC_POPUP_LEVEL_UP_DIDNT_SELECT_SUNBURN_7`
@@ -1399,7 +1399,7 @@ English: [m:pointleft]Also look!A stray cat has come to your house looking for l
 
 English: [m:questioning]You should totes take {him} inside, right?
 
-简体中文: [m:questioning]你肯定应该会把{him}抱进去吧？
+简体中文: [m:questioning]肯定得把{him}抱进去吧？
 
 
 ----
@@ -1869,21 +1869,21 @@ English: If you need me, I'll be with Nona in my lil' shack![m:happy]See ya!
 
 English: [m:happy]Oh Hey! It's me, Steven!
 
-简体中文: [m:happy]哦，诶！是我史蒂文！
+简体中文: [b][m:happy]哦，诶！是我史蒂文！[/b]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_2`
 
 English: [m:pondering]You may know me from such games as Time Fcuk,The End is Nigh or[s:1.2]The Binding of Isaac! [/s]
 
-简体中文: [m:pondering]你可能在《Time Fcuk》、《The End is Nigh》——就是《终结将至》——还有[s:1.2]《The Binding of Isaac》（《以撒的结合》）[/s]里见过我！
+简体中文: [b][m:pondering]你可能在《Time Fcuk》、《The End is Nigh》——就是《终结将至》——还有[s:1.2]《The Binding of Isaac》（《以撒的结合》）[/s]里见过我！[/b]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_3`
 
 English: [m:default]But from here on out you're probably going to remember me as that Mr. Resetti guy.
 
-简体中文: [m:default]不过从现在开始，我可能要变成你的“电源叔叔”了。
+简体中文: [b][m:default]不过从现在开始，我可能要变成你的“电源叔叔”了。[/b]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_4`
@@ -2257,7 +2257,7 @@ English: . . .
 
 English: [m:veryangry]Also[s:1.5]I'LL KILL YOU![/s]
 
-简体中文: [m:veryangry]而且[s:1.7]我也会要、了、你的、命！[/s]
+简体中文: [m:veryangry]而且[s:1.7]我也会要了你的命！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_HOUSEBOSS_1_10`
@@ -2271,7 +2271,7 @@ English: [m:happy]See ya![/m]
 
 English: [m:veryangry][s:1.2]CHEATER! [a:shake]FCUKING[/a] CHEATER![/s]
 
-简体中文: [m:veryangry][s:1.5]赖、皮！[a:shake]淦、你妈的[/a]赖、皮、鬼！[/s]
+简体中文: [m:veryangry][s:1.5]赖、皮！[a:shake]淦你妈的[/a]赖皮鬼！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_HOUSEBOSS_2_2`

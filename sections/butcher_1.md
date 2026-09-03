@@ -354,7 +354,7 @@ English: Your hook can target tiles.Units pulled by your hook gain trample while
 
 English: Your hook can target tiles.Units pulled by your hook gain trample while being hooked, this trample damage is doubled.
 
-简体中文: 你的钩子能以方格为目标。单位被你钩住拖拽时，获得横冲直撞，这次横冲直撞的伤害翻倍。
+简体中文: 你的钩子能以方格为目标。单位被你钩住拖拽时，获得横冲直撞，这次横冲直撞的伤害增大1倍。
 
 
 ----
@@ -370,7 +370,7 @@ English: Your hook can target tiles.Units pulled by your hook gain trample while
 
 English: Your hook can target tiles.Units pulled by your hook gain trample while being hooked, this trample damage is doubled.[s:.7](Equips a temporary hook if you dont have one)[/s]
 
-简体中文: 你的钩子能以方格为目标。单位被你钩住拖拽时，获得横冲直撞，这次横冲直撞的伤害翻倍。[s:.7]（如果你没有钩子，就临时装备一个）[/s]
+简体中文: 你的钩子能以方格为目标。单位被你钩住拖拽时，获得横冲直撞，这次横冲直撞的伤害增大1倍。[s:.7]（如果你没有钩子，就临时装备一个）[/s]
 
 
 ----
@@ -438,7 +438,7 @@ English: All flies are Charmed and get +4 Damage.Whenever you inflict Rot, you i
 
 English: Schadenfreude
 
-简体中文: 沙登弗洛伊德
+简体中文: 幸灾乐祸
 
 
 `PASSIVE_SCHADENFREUDE_DESC`

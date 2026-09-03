@@ -463,7 +463,7 @@ English: Has a spin attack and a dash attack with Trample.Blind.
 
 English: Headless
 
-简体中文: 无头
+简体中文: 没头
 
 
 `ENEMY_HEADLESS_DESC`

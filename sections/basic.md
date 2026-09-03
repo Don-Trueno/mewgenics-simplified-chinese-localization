@@ -71,7 +71,7 @@ English: Short Shot
 
 English: Shoot a unit in your line of sight.
 
-简体中文: 向视线内的1个单位射箭。
+简体中文: 向你视线内的1个单位射箭。
 
 
 ----

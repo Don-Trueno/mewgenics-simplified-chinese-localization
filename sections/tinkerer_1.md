@@ -99,14 +99,14 @@ English: Armor Specialist
 
 English: Your equipment passive effects are doubled.
 
-简体中文: 你的装备被动效果翻倍。
+简体中文: 你的装备被动效果增强1倍。
 
 
 `PASSIVE_ARMORSPECIALIST2_DESC`
 
 English: Your equipment passive and active effects are doubled.
 
-简体中文: 你的装备主、被动效果翻倍。
+简体中文: 你的装备主、被动效果增强1倍。
 
 
 ----

@@ -700,7 +700,7 @@ English: You can use consumables on other units.
 
 English: You can use consumables on other units.Consumables you use have double the effect.
 
-简体中文: 你可以对其他单位使用消耗品。你使用的消耗品效果翻倍。
+简体中文: 你可以对其他单位使用消耗品。你使用的消耗品效果增强1倍。
 
 
 ----
@@ -715,7 +715,7 @@ English: Patience
 
 English: If you end your turn without taking any actions, gain an extra turn at the end of the round. You don't regenerate mana on your main turn if you pass it.
 
-简体中文: 如果你不行动直接结束回合，那么可以在一轮结束时获得1个额外回合。如果你跳过原始回合，那么那个回合魔能不会自然恢复。
+简体中文: 如果你不行动直接结束回合，那么可以在一轮结束时获得1个额外回合。如果你跳过原始回合，那么额外回合魔能不会自然恢复。
 
 
 `PASSIVE_PATIENCE2_DESC`
@@ -847,14 +847,14 @@ English: Overconfident
 
 English: While at full HP, reduce the cost of your spells by 2, but take double damage. This can't reduce mana costs to less than 1.
 
-简体中文: 满生命时，法术的耗费-2，但你所受伤害翻倍。魔能耗费最低降到1。
+简体中文: 满生命时，法术的耗费-2，但你所受伤害增大1倍。魔能耗费最低降到1。
 
 
 `PASSIVE_OVERCONFIDENT2_DESC`
 
 English: While at full HP, reduce the cost of your spells by 2, but take double damage.  This can't reduce mana costs to less than 1. When you cast a spell, heal 1 HP.
 
-简体中文: 满生命时，法术的耗费-2，但你受到的伤害翻倍。魔能耗费最低降到1。你施放法术时，恢复1点生命。
+简体中文: 满生命时，法术的耗费-2，但你受到的伤害增大1倍。魔能耗费最低降到1。你施放法术时，恢复1点生命。
 
 
 ----

@@ -200,7 +200,7 @@ English: [m:default]Ya know that thing where when you break all your bones?
 
 English: [m:pondering]Then they grow back all huge and strong like a daddy guy?
 
-简体中文: [s:.8][m:pondering]骨头会长回来，而且长得又粗又壮，像我爸那样。[/s]
+简体中文: [s:.8][m:pondering]骨头会长回来，而且长得又粗又壮，像我爸那样的大人一样。[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE1_7`
@@ -249,7 +249,7 @@ English: [m:default]The more I have, the more treasures I can put out for you!
 
 English: [m:questioning]Deal?
 
-简体中文: [m:questioning][s:.8]可以吗？[/s]
+简体中文: [m:questioning][s:.8]成交吗？[/s]
 
 
 ----
@@ -264,7 +264,7 @@ English: [m:angry]Aw dang it...UGH!
 
 English: [m:default]I know I look so strong with these monster muscles...
 
-简体中文: [s:.8][m:default]我知道自己现在一身肌肉，看起来超级猛……[/s]
+简体中文: [s:.8][m:default]我知道自己现在有怪物肌肉，看起来超级猛……[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE2_3`
@@ -349,7 +349,7 @@ English: If you hear my Nona yelling can you just plug your ears?
 
 English: [m:angry]She can be a big liar sometimes and it makes it really hard to save her...
 
-简体中文: [s:.8][m:angry]她有时候可爱撒谎了，就让我也不知道该怎么救她……[/s]
+简体中文: [s:.8][m:angry]她有时候爱撒大谎，让我也不知道该怎么救她……[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE3_6`
@@ -455,7 +455,7 @@ English: [m:default]Nona is old news, and I don't even know how to read the news
 
 English: [m:winking]This pipe mystery is just what this hero needs!
 
-简体中文: [s:.8][m:winking]这根管子的谜团才是我这个英雄需要破解的东西！[/s]
+简体中文: [s:.8][m:winking]我是大英雄，就需要这个管子谜团！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE4_11`
@@ -642,7 +642,7 @@ English: [m:shocked]OMG dude!The Nona Cat was by my bed box last night!
 
 English: [m:mocking]He thought I was named Isaac! Isn't that so funny? I'm Jack, duh!
 
-简体中文: [s:.8][m:mocking]他以为我叫以撒！是不是很搞笑？我明明是杰克诶！[/s]
+简体中文: [s:.8][m:mocking]他以为我叫以撒！是不是很搞笑？我明明是杰克！[/s]
 
 
 `NPC_JACK_JACK_MAX4_3`
@@ -701,7 +701,7 @@ English: You appear to have unlocked something, but I don't have dialog for it. 
 
 English: [m:happy]You are gonna go to the desert!? Wowza! The desert is the baddest!
 
-简体中文: [s:.8][m:happy]你要去沙漠？！哇噻！沙漠那边超级牛皮！[/s]
+简体中文: [s:.8][m:happy]你要去沙漠？！哇噻！沙漠那边超级刺激！[/s]
 
 
 `NPC_JACK_JACK_DESERT_INTRO_2`
@@ -715,7 +715,7 @@ English: [m:veryhappy]Snakes, scorpions and soooo many bones!
 
 English: [m:shocked]Just be careful, deserts are H.O.T. HOT!
 
-简体中文: [s:.8][m:shocked]小心点儿，沙漠热得要死！[/s]
+简体中文: [s:.8][m:shocked]小心点儿，沙漠超热，热得要死！[/s]
 
 
 `NPC_JACK_JACK_DESERT_INTRO_4`
@@ -729,7 +729,7 @@ English: [m:winking]Nona says to"Stay hydrated!"And Nona knows stuff!
 
 English: [m:whispering][s:.7]Cus' she's so old![/s]Hehe...
 
-简体中文: [s:.8][m:whispering][s:.7]因为她年龄超级大！[/s]嘻嘻……[/s]
+简体中文: [s:.8][m:whispering][s:.7]因为她非常老！[/s]嘻嘻……[/s]
 
 
 `NPC_JACK_JACK_DESERT_INTRO_6`

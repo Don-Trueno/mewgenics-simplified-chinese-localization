@@ -100,7 +100,7 @@ English: Idol of Chaos
 
 English: Fights are deadlier but the winning cat gets double the stat rewards.
 
-简体中文: 猫咪打架更容易死猫，但赢的那只属性加成翻倍。
+简体中文: 猫咪打架更容易死猫，但赢的那只属性加成增大1倍。
 
 
 ----

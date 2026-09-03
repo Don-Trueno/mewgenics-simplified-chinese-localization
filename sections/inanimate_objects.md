@@ -356,7 +356,7 @@ English: Explodes when destroyed.
 
 English: Harpoon Trap
 
-简体中文: 鱼叉陷阱
+简体中文: 鱼叉机关
 
 
 `OBJECT_HARPOONTRAP_DESC`

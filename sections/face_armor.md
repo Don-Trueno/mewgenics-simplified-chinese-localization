@@ -41,7 +41,7 @@ English: Bandages
 
 English: Heals heal you for twice as much.
 
-简体中文: 你获得的治疗效果翻倍。
+简体中文: 你获得的治疗效果增强1倍。
 
 
 ----

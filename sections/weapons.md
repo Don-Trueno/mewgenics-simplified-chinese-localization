@@ -1241,7 +1241,7 @@ English: Heavy Mace
 
 English: Use: A melee attack with Knockback 2 that deals damage equal to your [img:str].Cleaves and deals double damage to units with [img:shield].
 
-简体中文: 使用：近身攻击，击退2格，伤害数值等于自身的[img:str]。狠剁，对有[img:shield]的单位伤害翻倍。
+简体中文: 使用：近身攻击，击退2格，伤害数值等于自身的[img:str]。狠剁，对有[img:shield]的单位伤害增大1倍。
 
 
 ----

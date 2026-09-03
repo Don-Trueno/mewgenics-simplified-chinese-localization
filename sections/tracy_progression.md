@@ -83,7 +83,7 @@ English: [m:pondering]But personally, I go a step beyond loving animals.
 
 English: [m:default]In fact, I believe all animals should have the same rights as us.
 
-简体中文: [m:default]我认为所有动物都享受的权利应该跟我们一样多。
+简体中文: [m:default]我认为所有动物享受的权利都应该跟我们一样多。
 
 
 `NPC_TRACY_TRACY_INTRODUCTION_10`
@@ -1739,7 +1739,7 @@ English: [m:bored]Well it appears P Mart's rewards program caps out here...
 
 English: Congratulations on being the first loser to completely sell your soul to the man, or whatever!
 
-简体中文: 恭喜你成为第一个把灵魂彻底卖给资本的大冤种！
+简体中文: 恭喜你成为第一个把灵魂彻底卖给资本的废物！
 
 
 `NPC_TRACY_TRACY_MAX_INTRO_3`
@@ -1905,7 +1905,7 @@ English: [m:mocking]Look at me, I'm a big dumb idiot who keeps sending cats to P
 
 English: [m:spacedout]DUUR DURRR! I love the crap I get when I do what I'm told! HUUURRR!
 
-简体中文: [m:spacedout]呃……我照他们说的办，就能弄到一堆破烂，我喜欢！呜——
+简体中文: [m:spacedout]呃——呃——……我照他们说的办，就能弄到一堆破烂，我喜欢！呃——
 
 
 `NPC_TRACY_TRACY_MAX5_3`
@@ -1977,7 +1977,7 @@ English: [m:veryangry]Well, murder them!
 
 English: [m:pondering]Or I guess murder at least one of them?
 
-简体中文: [m:pondering]起码办掉一个？
+简体中文: [m:pondering]起码杀一个？
 
 
 `NPC_TRACY_TRACY_KAIJUFIGHT_5`

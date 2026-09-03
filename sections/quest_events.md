@@ -1044,7 +1044,7 @@ English: Enter The Infinite
 
 English: The cats pile into the time machine and activate it!What new wonders will await them in the Infinite?
 
-简体中文: 猫猫们一股脑挤进时间机器，把它发动起来了！无限世界里，会有什么稀奇玩意儿等着它们去发现呢？
+简体中文: 猫猫们一股脑挤进时间机器，把它发动起来了！无限世界里，会有什么稀奇玩意儿等着他们去发现呢？
 
 
 ----

@@ -1284,7 +1284,7 @@ English: The cats notice {catname} trying to sneak away and are offended {catnam
 
 English: The cats join in on the action. It has been a while since they have had this much fun!
 
-简体中文: 猫咪们也加入了。它们好久没这么尽兴过了！
+简体中文: 猫咪们也加入了。他们好久没这么尽兴过了！
 
 
 ----
@@ -1812,7 +1812,7 @@ English: A mob of rats scurry all around, charging at {catname}!
 
 English: {catname} hisses and strikes a terrifying pose, ready to strike!The rats scurry away in fright, terrified by the prospect of being attacked by such a fearsome creature as {catname}!
 
-简体中文: {catname}哈着气，摆出一副不好惹的架势，随时准备扑上去！老鼠吓得一哄而散。{catname}一看就很凶，它们留下来肯定只有挨打的份！
+简体中文: {catname}哈着气，摆出一副不好惹的架势，随时准备扑上去！老鼠吓得一哄而散。{catname}一看就很凶，他们留下来肯定只有挨打的份！
 
 
 ----
@@ -1868,7 +1868,7 @@ English: {catname} tries to convince the rats to leave {him} alone, but they att
 
 English: {catname} tries in vain to scare away the rats, but the rats tear into {him} with their teeth!
 
-简体中文: {catname}想把老鼠吓走，可是并没有吓走，反倒被它们啃得皮开肉绽！
+简体中文: {catname}想把老鼠吓走，可是并没有吓走，反倒被他们啃得皮开肉绽！
 
 
 ----
@@ -2276,7 +2276,7 @@ English: {catname}'s punch misses completely, smashing hard into the ground![i]"
 
 English: {catname} points cleverly behind Butch, distracting him.[i]"Well hello mr. fancy pants! You're lucky your [img:int] is so high or you'd be chewin' rocks!"[/i]
 
-简体中文: {catname}机灵地指了指布奇身后，转移了他的注意。“小家伙挺聪明啊！要不是你[img:int]这么高，现在就该在地上数牙了！”
+简体中文: {catname}机灵地指了指布奇身后，转移了他的注意。“小家伙挺聪明啊！要不是你[img:int]这么高，现在就让你在地上数牙了！”
 
 
 ----
@@ -2348,7 +2348,7 @@ English: [i]"The old sucker punch! Yeah, I like ya, kid…Here, I know a shortcu
 
 English: [i]"Fly like a butthole fly, stink like a pee, I always say!Quick, while no one's lookin'. Take this!"[/i]
 
-简体中文: “我的一贯宗旨是，‘黏上去就得像甩不掉的绿头蝇，骚起来就得像熏破天的陈年尿’！快，趁没人看着，拿着！”
+简体中文: “我一直都说：‘飞就要飞得像屁眼的苍蝇，骚就要骚出尿味’！快，趁没人看着，拿着！”
 
 
 ----
@@ -3388,7 +3388,7 @@ English: A light rain begins to fall around the cats. At first they are not worr
 
 English: The cats look up in wonder as majestic balls of fire streak through the sky.Their awe shifts to terror as the loud booms of meteors striking the ground reverberate through the air!
 
-简体中文: 猫猫们仰头望去，只见一个个巨大的火球划破天空。他们正看得出神，陨石接连砸在地上，轰隆巨响把它们吓得魂都要飞了！
+简体中文: 猫猫们仰头望去，只见一个个巨大的火球划破天空。他们正看得出神，陨石接连砸在地上，轰隆巨响把他们吓得魂都要飞了！
 
 
 ----
@@ -6412,7 +6412,7 @@ English: {catname} bites into a piece of fruit, then spits it out in disgust! It
 
 English: The fruit tastes great, at first... But after {catname} and the other cats devour it, they look down and notice that the remains are all rotted. They begin to feel sick as poison sets in...
 
-简体中文: 水果一开始尝着挺不错……{catname}和其他猫猫大口吃起来，可是吃着吃着，低头发现剩下的都烂了。毒素进入了猫猫体内，他们开始不舒服了来……
+简体中文: 水果一开始尝着挺不错……{catname}和其他猫猫大口吃起来，可是吃着吃着，低头发现剩下的都烂了。毒素进入了猫猫体内，他们开始不舒服了……
 
 
 ----
@@ -8164,7 +8164,7 @@ English: {catname} has seen enough corpses for a lifetime and doesn't need to lo
 
 English: Clam
 
-简体中文: 蛤蜊
+简体中文: 鲍鱼
 
 
 ----
@@ -8172,7 +8172,7 @@ English: Clam
 
 English: {catname} comes upon a charming little clam.It's so... beautiful! {He} feels a growing urge to lean in closer...
 
-简体中文: {catname}遇到一个迷人的小蛤蜊。它真的……好美啊！{He}忍不住想要再凑近一些……
+简体中文: {catname}遇到一个迷猫的小鲍鱼。它真的……好美啊！{He}忍不住想要再凑近一些……
 
 
 ----
@@ -8180,7 +8180,7 @@ English: {catname} comes upon a charming little clam.It's so... beautiful! {He} 
 
 English: {catname} comes upon a charming little clam.It's so... beautiful! They feel a growing urge to lean in closer...
 
-简体中文: {catname}撞见一个迷猫的小蛤蜊。它真的……好美啊！彵忍不住想要再凑近一些……
+简体中文: {catname}撞见一个迷猫的小鲍鱼。它真的……好美啊！彵忍不住想要再凑近一些……
 
 
 ----
@@ -8188,7 +8188,7 @@ English: {catname} comes upon a charming little clam.It's so... beautiful! They 
 
 English: {catname} leans in and gives the clam a kiss!The clam pops open and kisses {him} back!
 
-简体中文: {catname}探过去，亲了蛤蜊一口！蛤蜊张开了壳，也亲了{him}一下！
+简体中文: {catname}探过去，亲了鲍鱼一口！鲍鱼张开了壳，也亲了{him}一下！
 
 
 ----
@@ -8196,7 +8196,7 @@ English: {catname} leans in and gives the clam a kiss!The clam pops open and kis
 
 English: {catname} gives the clam a kiss with {his} tongue.It pops open revealing a shiny stone inside!
 
-简体中文: {catname}伸出舌头舔了舔蛤蜊。蛤蜊张开了壳，露出了一颗发光的石头！
+简体中文: {catname}伸出舌头舔了舔鲍鱼。鲍鱼张开了壳，露出了一颗发光的石头！
 
 
 ----
@@ -8204,7 +8204,7 @@ English: {catname} gives the clam a kiss with {his} tongue.It pops open revealin
 
 English: {catname} leans in to give the clam a kiss, and when {his} nose is about to touch the clam snaps at {him}!
 
-简体中文: {catname}凑过去想亲一下，鼻尖刚碰上蛤蜊，就冷不丁被夹了一下！
+简体中文: {catname}凑过去想亲一下，鼻尖刚碰上鲍鱼，就冷不丁被夹了一下！
 
 
 ----
@@ -8212,7 +8212,7 @@ English: {catname} leans in to give the clam a kiss, and when {his} nose is abou
 
 English: Drawn in by the alluring clam, {catname} closes {his} eyes and moves in close to the clam...It snaps shut on {his} face!
 
-简体中文: {catname}被蛤蜊迷住了，闭上眼睛凑了上去……结果蛤蜊“啪”地一声夹住了{his}脸！
+简体中文: {catname}被鲍鱼迷住了，闭上眼睛凑了上去……结果鲍鱼“啪”地一声夹住了{his}脸！
 
 
 ----
@@ -8220,7 +8220,7 @@ English: Drawn in by the alluring clam, {catname} closes {his} eyes and moves in
 
 English: {catname} resists the temptation and smashes the little clam instead.
 
-简体中文: {catname}抵挡住了诱惑，把这小蛤蜊拍烂了。
+简体中文: {catname}抵挡住了诱惑，把这小鲍鱼拍烂了。
 
 
 ----
@@ -8228,7 +8228,7 @@ English: {catname} resists the temptation and smashes the little clam instead.
 
 English: Ignoring the clam's charm, {catname} prys it open looking for treasure within...
 
-简体中文: {catname}不吃蛤蜊那一套，撬开壳找起了宝贝……
+简体中文: {catname}不吃鲍鱼那一套，撬开壳找起了宝贝……
 
 
 ----
@@ -8236,7 +8236,7 @@ English: Ignoring the clam's charm, {catname} prys it open looking for treasure 
 
 English: {catname} attempts to crush the clam, but it snaps at {him} instead!
 
-简体中文: {catname}想把蛤蜊砸碎，结果被它夹到了！
+简体中文: {catname}想把鲍鱼砸碎，结果被它夹到了！
 
 
 ----
@@ -8244,7 +8244,7 @@ English: {catname} attempts to crush the clam, but it snaps at {him} instead!
 
 English: {catname} jumps on the small clam, trying to crush it beneath {him}, but the clam slams shut on {his} paw!
 
-简体中文: {catname}扑了过去，想把蛤蜊砸碎，结果蛤蜊“啪”一下夹住了{his}爪子！
+简体中文: {catname}扑了过去，想把鲍鱼砸碎，结果鲍鱼“啪”一下夹住了{his}爪子！
 
 
 ----
@@ -8468,7 +8468,7 @@ English: Ya know what they say. What hurts ya makes you tougher, right? So take.
 
 English: Heck kid, you'll need tough skin out there, but that's a bit excessive tho. You do you, kiddo.
 
-简体中文: 年轻人，在外面闯，皮不能太薄，但你这有点过了。小家伙，随你便吧。
+简体中文: 年轻人，出来混皮是得厚点儿，但你这有点过了。算了，随你便吧。
 
 
 ----
@@ -10476,7 +10476,7 @@ English: {catname} tosses something from {his} backpack into the hole...
 
 English: {catname} offers up a sacrificial item to the hole...From the depths of hell below a powerful item is returned!
 
-简体中文: {catname}向地洞献上一件祭品……深处居然回赠了一件威力强大的东西！
+简体中文: {catname}向地洞献上一件祭品……地洞深处居然回赠了一件威力强大的东西！
 
 
 ----
@@ -10972,7 +10972,7 @@ English: With brute force, {catname}'s paws force the door open...
 
 English: {catname} tries to pull the heavy doors open but they are stuck fast.
 
-简体中文: {catname}使劲拽沉重的门，可它们纹丝不动。
+简体中文: {catname}使劲拽沉重的门，可门纹丝不动。
 
 
 ----
@@ -15044,7 +15044,7 @@ English: The cats devour the large and delicious eggs!
 
 English: The cats break open the eggs to eat them but are overwhelmed by a sudden stench of farts!
 
-简体中文: 猫猫们磕开蛋准备美餐一顿，结果一股冲天的屁味迎面扑来，把它们都熏懵了！
+简体中文: 猫猫们磕开蛋准备美餐一顿，结果一股冲天的屁味迎面扑来，把他们都熏懵了！
 
 
 ----
@@ -15084,7 +15084,7 @@ English: As {catname} goes to pick up one of the eggs, a large shadow falls over
 
 English: When they enter the nest, the cats are suddenly ambushed by Raptors!Beaten and bloodied, the cats manage to barely escape their wrath.
 
-简体中文: 猫猫们刚走进窝里，就被一群迅猛龙围攻了！它们被打得浑身是血，好不容易才捡回条命逃了出来。
+简体中文: 猫猫们刚走进窝里，就被一群迅猛龙围攻了！他们被打得浑身是血，好不容易才捡回条命逃了出来。
 
 
 ----
@@ -16404,7 +16404,7 @@ English: {catname}'s hand disappears into the darkness of the hole as they reach
 
 English: With great effort, {catname} pulls {his} arm from the black hole clutching a rare item in {his} paw!
 
-简体中文: {catname}使出浑身力气，总算把胳膊从黑洞里拽了出来，爪子里还攥着一件稀有东西！
+简体中文: {catname}使出浑身力气，总算把胳膊从黑洞里拽了出来，爪子里还攥着一件稀罕东西！
 
 
 ----

@@ -209,14 +209,14 @@ English: Psy Smack
 
 English: Knockback damage you and your allies deal is doubled.
 
-简体中文: 你和友方造成的击退伤害翻倍。
+简体中文: 你和友方造成的击退伤害增大1倍。
 
 
 `PASSIVE_PSYSMACK2_DESC`
 
 English: Knockback damage and distance you and your allies deal is doubled and has Chain Knockback.
 
-简体中文: 你和友方造成的击退伤害和距离翻倍，而且可以连锁击退。
+简体中文: 你和友方造成的击退伤害和距离增大1倍，而且可以连锁击退。
 
 
 ----

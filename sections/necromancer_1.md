@@ -33,14 +33,14 @@ English: One With Nothing
 
 English: If you end your turn with 0 mana, your Mana Regeneration is doubled.
 
-简体中文: 你的回合结束时，如果你的魔能为0，那么你的魔能自然恢复翻倍。
+简体中文: 你的回合结束时，如果你的魔能为0，那么你的魔能自然恢复增加1倍。
 
 
 `PASSIVE_ONEWITHNOTHING2_DESC`
 
 English: If you end your turn with 0 mana, your Mana Regeneration is doubled.Bonus ability: Slit Wrists
 
-简体中文: 你的回合结束时，如果你的魔能为0，那么你的魔能自然恢复翻倍。奖励能力：割腕。
+简体中文: 你的回合结束时，如果你的魔能为0，那么你的魔能自然恢复增加1倍。奖励能力：割腕。
 
 
 ----
@@ -363,14 +363,14 @@ English: Numbing Leeches
 
 English: Your basic attack deals 0 damage but its status and hit effects are tripled.
 
-简体中文: 你的普通攻击造成0点伤害，但它施加的状态和命中效果变成3倍。
+简体中文: 你的普通攻击造成0点伤害，但它施加的状态和命中效果增强2倍。
 
 
 `PASSIVE_NUMBINGLEECHES2_DESC`
 
 English: Your basic attack deals 0 damage, but its status and hit effects are tripled.Your basic attack inflicts Mana Leech.
 
-简体中文: 你的普通攻击造成0点伤害，但它施加的状态和命中效果变成3倍。你的普通攻击会施加【魔能吸取】。
+简体中文: 你的普通攻击造成0点伤害，但它施加的状态和命中效果增强2倍。你的普通攻击会施加【魔能吸取】。
 
 
 ----

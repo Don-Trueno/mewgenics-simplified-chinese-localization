@@ -604,7 +604,7 @@ English: [m:default]Whatever, I forgive you.
 
 English: [m:veryhappy]IT'S TIME TO UNVEIL THE "ME STONE!"
 
-简体中文: [m:veryhappy]是时候揭开“自我之石”的真面目了！
+简体中文: [m:veryhappy]是时候揭开“自我石头”的真面目了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MESTONE_2`
@@ -1468,7 +1468,7 @@ English: [m:angry]I'm so pissed at you for screwing this up!
 
 English: You better get your shit together ASAP unless you wanna wake up tomorrow with missing genitals!
 
-简体中文: 抓紧把状态给我调整好，不然你明天醒的时候，生殖器就没了！
+简体中文: 抓紧把你那个烂摊子收拾好，不然你明天醒的时候，生殖器就没了！
 
 
 ----
@@ -1582,7 +1582,7 @@ English: [m:happy]Heh...Guess you had to be there.
 
 English: [m:default]Here,I made a gun with the same tech!I call it Nuclear Gun!Pretty neat huh?[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
-简体中文: [m:default]给，我用同样的技术做了门炮！我管它叫核能炮！是不是很牛逼？[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
+简体中文: [m:default]给，我用同样的技术做了门炮！我管它叫核能炮！是不是很牛？[sfx:PickupCoin][pause:1][sfx:PickupCoin][pause:1][sfx:PickupCoin]
 
 
 ----
@@ -1611,7 +1611,7 @@ English: [m:veryangry]That's like leaving a loaded gun with a baby!
 
 English: [m:pondering]Except the gun is really cool and the baby is some kind of robot Nazi!
 
-简体中文: [m:pondering]只不过枪很牛逼，然后婴儿是个什么纳粹机器人！
+简体中文: [m:pondering]只不过枪很厉害，然后婴儿是个什么纳粹机器人！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NUCLEARKNIFE_5`
@@ -2283,7 +2283,7 @@ English: [m:winking]Well look at you, you nasty old thing!
 
 English: [m:happy]Haha, just giving you a hard time!
 
-简体中文: [m:happy]哈哈，跟你说着玩的！
+简体中文: [m:happy]哈哈，逗你玩呢！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FIGLEAF_3`
@@ -2819,7 +2819,7 @@ English: [m:winking]Eat as many bear traps as you want! Gobble 'em up! Perfect f
 
 English: [m:scared]There is one side effect... The worst shits you'll ever experience in your life!
 
-简体中文: [m:scared]有一个副作用……会让你体验到前所未有的痛苦便秘！
+简体中文: [m:scared]有一个副作用……会让你拉出这辈子最惨烈的一泡屎！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_TRAPFEST99_5`
@@ -3141,7 +3141,7 @@ English: [m:shocked]You paid off my debt!?
 
 English: [m:sad]Wow, what a pal!Honestly I think I'm tearing up...
 
-简体中文: [m:sad]哇，真心朋友！我真的快哭出来了……
+简体中文: [m:sad]哇，真够朋友！我快哭出来了，真的……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_THEIOU_3`
@@ -3255,7 +3255,7 @@ English: [m:happy]Check this baby out!It's a needle full of yellow fluid!
 
 English: Mustard water, urine, cat spray and infected sinus mucus with a dash of lemon!
 
-简体中文: 芥末水、尿、猫的喷尿、鼻窦炎黏液，外加一点点柠檬！
+简体中文: 芥末水、小便、猫的喷尿、鼻窦炎黏液，外加一点点柠檬！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_EXPERIMENTALTREATMENT_3`
@@ -4433,7 +4433,7 @@ English: Or me not able to make more brain friend thing!
 
 English: [m:questioning]Me go make 'nother gobot, ok?
 
-简体中文: [m:questioning]我去做百变勇师，好不好？
+简体中文: [m:questioning]我再做百变勇师，好不好？
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AI_7`
@@ -4690,7 +4690,7 @@ English: [m:winking]I keep her body in a trunk in the attic...
 
 English: [m:happy]Oh, I almost forgot... Your reward!It's a thing of Bubbles!
 
-简体中文: [m:happy]哦，差点忘了……给你的奖励！一团泡泡！
+简体中文: [m:happy]哦，差点忘了……给你的奖励！能吹泡泡！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_BUBBLEBOY_8`
@@ -5182,7 +5182,7 @@ English: HOW?!
 
 English: [m:pondering]Something smells fishy here...How could an idiot like you achieve something so grand!?
 
-简体中文: [m:pondering]这个事情有猫腻……你这种白痴怎么可能这么牛逼？！
+简体中文: [m:pondering]这个事情有猫腻……你这种白痴怎么可能这么了不起？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_MULTILINKCABLE_4`
@@ -5254,14 +5254,14 @@ English: [m:questioning]Have you heard of the term hive mind?
 
 English: [m:pondering]Me either, but it sounds cool right?
 
-简体中文: [m:pondering]我也没听过，但听着是不是很牛逼？
+简体中文: [m:pondering]我也没听过，但听着是不是很有意思？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HIVEMIND_3`
 
 English: [m:happy]So cool that I'm basing a whole invention on it!
 
-简体中文: [m:happy]牛逼得我决定围绕它发明个东西！
+简体中文: [m:happy]有意思得我决定围绕它发明个东西！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_HIVEMIND_4`
@@ -5325,7 +5325,7 @@ English: [m:pondering]I'm thinking it could catch on overseas.  They love dumb, 
 
 English: [m:happy]Hey that reminds me, I just finished another fashion!I call it... "Remote Head"!
 
-简体中文: [m:happy]诶，说到这个，我刚又设计了一件时尚单品！我叫它……“远程头部”！
+简体中文: [m:happy]诶，说到这个，我刚又设计了一件时尚单品！我叫它……“遥控脑袋”！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_HIVEMIND_4`
@@ -5663,7 +5663,7 @@ English: [m:angry]ARE YOU HAPPY WITH YOURSELF!?!!?
 
 English: [m:veryangry]THATS IT! IM DONE WITH YOUR BULLSHIT!  THIS IS THE FINAL STRAW!
 
-简体中文: [m:veryangry]行了！我不要再跟你折腾了！这是压死骆驼的最后一根稻草！
+简体中文: [m:veryangry]行了！你这些狗屁事情，不要再找我了！这是压死骆驼的最后一根稻草！
 
 
 `NPC_BEANIES_BEANIES_LAB_INTRO_12`
@@ -5854,14 +5854,14 @@ English: [m:scared]Just so you know, that smell isn't me...
 
 English: [m:default]It's my excrement receptacle.
 
-简体中文: [m:default]来自我的排泄容器。
+简体中文: [m:default]是我的排泄容器。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_3`
 
 English: [m:questioning]As a fellow hobo I'm sure you know, us bums defecate in bags...
 
-简体中文: [m:questioning]你也是流浪人士，肯定明白，我们拉屎都是用袋子装……
+简体中文: [m:questioning]你也是流浪人士，肯定知道，我们排便都是用袋子……
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_4`
@@ -6073,7 +6073,7 @@ English: [m:shocked]Fix shit up...
 
 English: [m:angry]Fix up the shit that you did!
 
-简体中文: [m:angry]都是拉的㞎㞎叭叭叭叭叭叭！
+简体中文: [m:angry]㞎㞎叭叭叭叭叭叭！
 
 
 `NPC_BEANIES_BEANIES_FUTURE_INTRO_9`
@@ -6179,7 +6179,7 @@ English: [m:angry]And in case hes confused on who I am, you give him my address!
 
 English: 1984 Demikhov Dr. Boon County U.S Fuckin' A!
 
-简体中文: 美利坚他妈逼的合众国布恩县德米霍夫路1984号！
+简体中文: 美利坚他妈的合众国布恩县德米霍夫路1984号！
 
 
 `NPC_BEANIES_BEANIES_SEEFUTURE_13`
@@ -6704,7 +6704,7 @@ English: [m:default]That king you stole the heart from could work.  Just mix in 
 
 English: [m:happy]Don't worry, we will beat this "Supreme Being" or die trying!
 
-简体中文: [m:happy]你放心，我们就算拼上命，就要打倒这个“至高存在”！
+简体中文: [m:happy]你放心，我们就算拼上命，也要打倒这个“至高存在”！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_BEGIN_13`
@@ -6782,7 +6782,7 @@ English: [m:veryhappy]THE GOD KILLER!!
 
 English: [m:pondering]Or maybe the"Time Ender"?I dunno, what sounds cooler?
 
-简体中文: [m:pondering]或者叫“终结时间者”？你觉得哪个更拉风？
+简体中文: [m:pondering]或者叫“时间终结者”？你觉得哪个更拉风？
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_5`

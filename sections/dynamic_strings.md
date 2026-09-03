@@ -1027,14 +1027,14 @@ English: Strength affects melee attack and melee ability damage.
 
 English: [img:dex]Dexterity
 
-简体中文: [img:dex]协调性
+简体中文: [img:dex]灵巧
 
 
 `HOUSE_CAT_INFO_DEX_DESC`
 
 English: Dexterity affects ranged attack and ranged ability damage.
 
-简体中文: 协调性影响远程攻击和远程能力的伤害。
+简体中文: 灵巧影响远程攻击和远程能力的伤害。
 
 
 ----
@@ -1412,7 +1412,7 @@ English: [img:str]Strength[img:str]affects melee attack and melee ability damage
 
 English: [img:dex]Dexterity[img:dex]affects ranged attack and ranged ability damage
 
-简体中文: [img:dex]协调性[img:dex]影响远程攻击和远程能力的伤害
+简体中文: [img:dex]灵巧[img:dex]影响远程攻击和远程能力的伤害
 
 
 ----
@@ -1724,7 +1724,7 @@ English: Strength Up
 
 English: Dexterity Up
 
-简体中文: 协调性提升
+简体中文: 灵巧提升
 
 
 ----
@@ -1780,7 +1780,7 @@ English: Strength Down
 
 English: Dexterity Down
 
-简体中文: 协调性下降
+简体中文: 灵巧下降
 
 
 ----
@@ -2036,7 +2036,7 @@ English: Holster
 
 English: Catch!
 
-简体中文: 拿到了！
+简体中文: 接住了！
 
 
 ----
@@ -2968,7 +2968,7 @@ English: VICTORY!
 
 English: Defeat!
 
-简体中文: 战败！
+简体中文: &nbsp;战败！
 
 
 ----

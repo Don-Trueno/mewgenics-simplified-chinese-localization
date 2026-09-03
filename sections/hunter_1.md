@@ -33,14 +33,14 @@ English: Tower Defense
 
 English: When an enemy comes within range, shoot them for 1 damage.
 
-简体中文: 敌人进入范围时，对它射击，造成1点伤害。
+简体中文: 敌人停在你的范围之内时，对它射击，造成1点伤害。
 
 
 `PASSIVE_TOWERDEFENSE2_DESC`
 
 English: When an enemy comes within range, use your basic attack on them.
 
-简体中文: 敌人进入范围时，对它使用普通攻击。
+简体中文: 敌人停在你的范围之内时，对它使用普通攻击。
 
 
 ----
@@ -128,7 +128,7 @@ English: Save unused basic attacks for future turns.
 
 English: Save unused basic attacks for future turns.If you haven't attacked this battle, the number you save is doubled.
 
-简体中文: 没有使用的普通攻击可以留到以后的回合使用。如果这场战斗你还没攻击，你留下的普通攻击次数翻倍。
+简体中文: 没有使用的普通攻击可以留到以后的回合使用。如果这场战斗你还没攻击，你留下的普通攻击次数增加1倍。
 
 
 ----
@@ -165,14 +165,14 @@ English: Hazardous
 
 English: Tile damage and effects are doubled.
 
-简体中文: 方格伤害和方格效果翻倍。
+简体中文: 方格伤害和方格效果增强1倍。
 
 
 `PASSIVE_HAZARDOUS2_DESC`
 
 English: Tile damage and effects are doubled.Allies are immune to tile damage and effects.
 
-简体中文: 方格伤害和方格效果翻倍。友方免疫方格伤害和方格效果。
+简体中文: 方格伤害和方格效果增强1倍。友方免疫方格伤害和方格效果。
 
 
 ----
@@ -253,14 +253,14 @@ English: Tricky Traps
 
 English: Damage and effects from your traps are doubled.
 
-简体中文: 你夹子的伤害和效果翻倍。
+简体中文: 你夹子的伤害和效果增强1倍。
 
 
 `PASSIVE_TRICKYTRAPS2_DESC`
 
 English: Damage and effects from your traps are doubled.Allies don't trigger your traps.
 
-简体中文: 你夹子的伤害和效果翻倍。友方不会触发你的夹子。
+简体中文: 你夹子的伤害和效果增强1倍。友方不会触发你的夹子。
 
 
 ----

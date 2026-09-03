@@ -4,7 +4,7 @@
 
 English: I'm gonna punch you in your stupid idiot face!
 
-简体中文: 蠢逼，我要干爆你那张脸！
+简体中文: 大傻子，我要打烂你的脸！
 
 
 `CAT_VS_BOSS_QUOTES_FIGHTER_2`
@@ -1610,7 +1610,7 @@ English: My robots will best our foes!
 
 English: I love the power glove, it's so bad.
 
-简体中文: 我喜欢这个力量手套，太牛逼了。
+简体中文: 我喜欢这个力量手套，太牛了。
 
 
 ----

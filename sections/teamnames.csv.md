@@ -2564,7 +2564,7 @@ English: Cats
 
 English: Boys
 
-简体中文: 小子
+简体中文: 小伙子
 
 
 ----
@@ -2572,7 +2572,7 @@ English: Boys
 
 English: Girls
 
-简体中文: 丫头
+简体中文: 姑娘
 
 
 ----

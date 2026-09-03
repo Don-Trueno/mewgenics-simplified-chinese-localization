@@ -11,14 +11,14 @@ English: Telekinesis
 
 English: Push a unit within your line of sight away from you 10 tiles.
 
-简体中文: 把视线内的1个单位推开10格。
+简体中文: 把你视线内的1个单位推开10格。
 
 
 `ABILITY_TELEKINESIS2_DESC`
 
 English: Push a unit within your line of sight away from you 10 tiles with Chain Knockback.
 
-简体中文: 把视线内的1个单位推开10格，带连锁击退。
+简体中文: 把你视线内的1个单位推开10格，带连锁击退。
 
 
 ----
@@ -33,14 +33,14 @@ English: Suggestion
 
 English: Cause an enemy within your line of sight to attack another enemy if it can.
 
-简体中文: 如果视线内有敌人可以攻击另一个敌人，那么就令这样的1个敌人进行攻击。
+简体中文: 如果你视线内有敌人可以攻击另一个敌人，那么就令这样的1个敌人进行攻击。
 
 
 `ABILITY_SUGGESTION2_DESC`
 
 English: Cause enemies in a target area within your line of sight to each attack another enemy if they can.
 
-简体中文: 如果视线内目标区域的敌人可以攻击另一个敌人，那么就令他们全部进行攻击。
+简体中文: 如果你视线内目标区域的敌人可以攻击另一个敌人，那么就令他们全部进行攻击。
 
 
 ----
@@ -55,14 +55,14 @@ English: Mind Control
 
 English: Charm an enemy within your line of sight for the rest of the battle.
 
-简体中文: 本场战斗期间，令视线内的1个敌人【洗脑】。
+简体中文: 本场战斗期间，令你视线内的1个敌人【洗脑】。
 
 
 `ABILITY_MINDCONTROL2_DESC`
 
 English: Charm an enemy within your line of sight for the rest of the battle. That unit immediately takes an extra turn.
 
-简体中文: 本场战斗期间，令视线内的1个敌人【洗脑】。这个单位立刻获得1个额外回合。
+简体中文: 本场战斗期间，令你视线内的1个敌人【洗脑】。这个单位立刻获得1个额外回合。
 
 
 ----
@@ -165,14 +165,14 @@ English: Psychic Choke
 
 English: Deal damage to and inflict Bruise on a unit within your line of sight.
 
-简体中文: 对视线内的1个单位造成伤害和【瘀伤】。
+简体中文: 对你视线内的1个单位造成伤害和【瘀伤】。
 
 
 `ABILITY_PSYCHICCHOKE2_DESC`
 
 English: Deal damage to and inflict Bruise on a unit within your line of sight. This damage counts as physical damage and scales with [img:str].
 
-简体中文: 对视线内的1个单位造成伤害和【瘀伤】。这次伤害视为物理伤害，而且数值随[img:str]增加。
+简体中文: 对你视线内的1个单位造成伤害和【瘀伤】。这次伤害视为物理伤害，而且数值随[img:str]增加。
 
 
 ----
@@ -187,14 +187,14 @@ English: Shatter the Sky
 
 English: Create floating glass shards on a tile within your line of sight.
 
-简体中文: 在视线内的1个方格生成飘在空中的玻璃碎片。
+简体中文: 在你视线内的1个方格生成飘在空中的玻璃碎片。
 
 
 `ABILITY_SKYSHATTER2_DESC`
 
 English: Create floating glass shards in an area within your line of sight.
 
-简体中文: 在视线内的1片区域生成飘在空中的玻璃碎片。
+简体中文: 在你视线内的1片区域生成飘在空中的玻璃碎片。
 
 
 ----
@@ -209,14 +209,14 @@ English: Supernova
 
 English: Deal damage to and inflict Blind on every unit within your line of sight.
 
-简体中文: 对视线内的每个单位造成伤害和【瞎眼】。
+简体中文: 对你视线内的每个单位造成伤害和【瞎眼】。
 
 
 `ABILITY_SUPERNOVA2_DESC`
 
 English: Deal damage to and inflict Blind on every unit within your line of sight, excluding your allies.
 
-简体中文: 对视线内的每个单位造成伤害和【瞎眼】，不包括你的友方。
+简体中文: 对你视线内的每个单位造成伤害和【瞎眼】，不包括你的友方。
 
 
 ----
@@ -231,14 +231,14 @@ English: Alter DNA
 
 English: Spend all your mana. Give a unit within your line of sight a random stat up for every 3 mana spent (rounded up). Give enemies random stat downs instead.
 
-简体中文: 耗尽你所有魔能。每耗费3点魔能，就令视线内1个单位随机1项属性提升1次（次数向上取整）。如果是敌人，那么改为随机1项属性降低1次。
+简体中文: 耗尽你所有魔能。每耗费3点魔能，就令你视线内1个单位随机1项属性提升1次（次数向上取整）。如果是敌人，那么改为随机1项属性降低1次。
 
 
 `ABILITY_ALTERDNA2_DESC`
 
 English: Spend all your mana. Give a unit within your line of sight a random stat up for every 2 mana spent (rounded up). Give enemies random stat downs instead.
 
-简体中文: 耗尽你所有魔能。每耗费2点魔能，就令视线内1个单位随机1项属性提升1次（次数向上取整）。如果是敌人，那么改为随机1项属性降低1次。
+简体中文: 耗尽你所有魔能。每耗费2点魔能，就令你视线内1个单位随机1项属性提升1次（次数向上取整）。如果是敌人，那么改为随机1项属性降低1次。
 
 
 ----
@@ -334,14 +334,14 @@ English: Ping
 
 English: Deal 1 damage to any unit within your line of sight.RELOAD: Spend mana
 
-简体中文: 对视线内任一单位造成1点伤害。冷却结束：耗费魔能
+简体中文: 对你视线内任一单位造成1点伤害。冷却结束：耗费魔能
 
 
 `ABILITY_PING2_DESC`
 
 English: Deal 1 damage to any unit within your line of sight.RELOAD: Spend manaBonus Passive: +2 [img:int].
 
-简体中文: 对视线内任一单位造成1点伤害。冷却结束：耗费魔能奖励被动：[img:int]+2。
+简体中文: 对你视线内任一单位造成1点伤害。冷却结束：耗费魔能奖励被动：[img:int]+2。
 
 
 ----
@@ -393,14 +393,14 @@ English: Order
 
 English: Force a unit within your line of sight to move and attack one of its enemies.
 
-简体中文: 强迫视线内的1个单位移动、攻击它的1个敌人。
+简体中文: 强迫你视线内的1个单位移动、攻击它的1个敌人。
 
 
 `ABILITY_ORDER2_DESC`
 
 English: Give a unit within your line of sight All Stats Up and force it to move and attack one of its enemies.
 
-简体中文: 令视线内的1个单位所有属性提升，同时强迫它移动、攻击它的1个敌人。
+简体中文: 令你视线内的1个单位所有属性提升，同时强迫它移动、攻击它的1个敌人。
 
 
 ----
@@ -415,14 +415,14 @@ English: Temporal Shards
 
 English: Give a unit within your line of sight +3 temporary Bleed Thorns until the end of its turn.
 
-简体中文: 令视线内的1个单位临时【出血尖刺】+3，持续到它的回合结束。
+简体中文: 令你视线内的1个单位临时【出血尖刺】+3，持续到它的回合结束。
 
 
 `ABILITY_TEMPORALSHARDS2_DESC`
 
 English: Give a unit within your line of sight +3 temporary Bleed Thorns until the end of its turn. If its was an ally, the bleed thorns last for the rest of the battle.
 
-简体中文: 令视线内的1个单位临时【出血尖刺】+3，持续到它的回合结束。如果目标是友方，那么它的【出血尖刺】持续到战斗结束。
+简体中文: 令你视线内的1个单位临时【出血尖刺】+3，持续到它的回合结束。如果目标是友方，那么它的【出血尖刺】持续到战斗结束。
 
 
 ----
@@ -503,14 +503,14 @@ English: Snatch
 
 English: Collect any pickup within your line of sight.
 
-简体中文: 捡起视线内任一件可以捡起的物品。
+简体中文: 捡起你视线内任一件可以捡起的物品。
 
 
 `ABILITY_SNATCH2_DESC`
 
 English: Collect any pickup within your line of sight.Gain +1 [img:lck].
 
-简体中文: 捡起视线内任一件可以捡起的物品。[img:lck]+1。
+简体中文: 捡起你视线内任一件可以捡起的物品。[img:lck]+1。
 
 
 ----
@@ -525,14 +525,14 @@ English: Future Sight
 
 English: A unit within your line of sight backflips out of the way the next time they're targeted by an enemy.
 
-简体中文: 令视线内的1个单位下一次被敌人选为目标时后空翻躲开。
+简体中文: 令你视线内的1个单位下一次被敌人选为目标时后空翻躲开。
 
 
 `ABILITY_FUTURESIGHT2_DESC`
 
 English: A unit within your line of sight backflips out of the way the next time they're targeted by an enemy. [s:.7](This spell costs less.)[/s]
 
-简体中文: 令视线内的1个单位下一次被敌人选为目标时后空翻躲开。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 令你视线内的1个单位下一次被敌人选为目标时后空翻躲开。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -620,7 +620,7 @@ English: Upgrade one of your spells at random for the rest of the battle.
 
 English: Target yourself or a unit within your line of sight and upgrade one of their spells at random for the rest of the battle.
 
-简体中文: 以自己或视线内的1个单位为目标，本场战斗期间，随机强化这个单位的1个法术。
+简体中文: 以自己或你视线内的1个单位为目标，本场战斗期间，随机强化这个单位的1个法术。
 
 
 ----
@@ -635,14 +635,14 @@ English: Cumulative Blast
 
 English: Deal damage to a unit in your line of sight, then increase this spell's damage by 1 for the rest of the battle.
 
-简体中文: 对视线内1个单位造成伤害，然后本场战斗期间这个法术伤害+1。
+简体中文: 对你视线内1个单位造成伤害，然后本场战斗期间这个法术伤害+1。
 
 
 `ABILITY_CUMULATIVEBLAST2_DESC`
 
 English: Deal damage to a unit in your line of sight, then increase this spell's damage by 1 for the rest of the battle.[s:.7](This spell costs less.)[/s]
 
-简体中文: 对视线内1个单位造成伤害，然后本场战斗期间这个法术伤害+1。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 对你视线内1个单位造成伤害，然后本场战斗期间这个法术伤害+1。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -679,14 +679,14 @@ English: Mass Hysteria
 
 English: Every enemy in your line of sight takes an extra turn. They are charmed on that turn.
 
-简体中文: 视线内的每个敌人获得1个额外回合，它们在那个回合会处于【洗脑】状态。
+简体中文: 你视线内的每个敌人获得1个额外回合，它们在那个回合会处于【洗脑】状态。
 
 
 `ABILITY_MASSHYSTERIA2_DESC`
 
 English: Every enemy in your line of sight takes an extra turn. They are charmed on that turn.[s:.7](This spell costs less.)[/s]
 
-简体中文: 视线内的每个敌人获得1个额外回合，它们在那个回合会处于【洗脑】状态。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 你视线内的每个敌人获得1个额外回合，它们在那个回合会处于【洗脑】状态。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -701,14 +701,14 @@ English: Extra Turn?
 
 English: Take an extra turn. You're stunned and don't regenerate mana on that turn.[s:.7](This spell can't be cast on extra turns.)[/s]
 
-简体中文: 获得1个额外回合。那个回合，你处于【眩晕】状态，而且不会恢复魔能。[s:.7]（这个法术不能在额外回合施放）[/s]
+简体中文: 获得1个额外回合。你在那个回合处于【眩晕】状态，而且不会恢复魔能。[s:.7]（这个法术不能在额外回合施放）[/s]
 
 
 `ABILITY_EXTRATURNQ2_DESC`
 
 English: Take an extra turn. You have a 75% chance to be stunned and don't regenerate mana on that turn.[s:.7](This spell can't be cast on extra turns.)[/s]
 
-简体中文: 获得1个额外回合。那个回合，你有75%的几率进入【眩晕】状态，而且不会恢复魔能。[s:.7]（这个法术不能在额外回合施放）[/s]
+简体中文: 获得1个额外回合。你在那个回合有75%的几率进入【眩晕】状态，而且不会恢复魔能。[s:.7]（这个法术不能在额外回合施放）[/s]
 
 
 ----
@@ -723,14 +723,14 @@ English: Mindcrack
 
 English: Inflict Magic Weakness 2 on all units in your line of sight.
 
-简体中文: 对视线内的所有单位施加2层【魔法克制】。
+简体中文: 对你视线内的所有单位施加2层【魔法克制】。
 
 
 `ABILITY_MINDCRACK2_DESC`
 
 English: Inflict Magic Weakness 2 and Confusion 1 on all non-allied units in your line of sight.
 
-简体中文: 对视线内所有非友方的单位施加2层【魔法克制】和1层【混乱】。
+简体中文: 对你视线内所有非友方的单位施加2层【魔法克制】和1层【混乱】。
 
 
 ----
@@ -767,14 +767,14 @@ English: Mimic
 
 English: Target an allied cat within your line of sight. Cast one of their spells at random for free (or use their basic attack if theres no good spells).
 
-简体中文: 以视线内的1个友方猫为目标，随机免费施放它的1个法术（如果没有合适法术，那么改为使用它的普通攻击）。
+简体中文: 以你视线内的1个友方猫为目标，随机免费施放它的1个法术（如果没有合适法术，那么改为使用它的普通攻击）。
 
 
 `ABILITY_MIMIC2_DESC`
 
 English: Target an allied cat within your line of sight. Cast one of their spells at random for free (or use their basic attack if theres no good spells).[s:.7](This spell costs less.)[/s]
 
-简体中文: 以视线内的1个友方猫为目标，随机免费施放它的1个法术（如果没有合适法术，那么改为使用它的普通攻击）。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 以你视线内的1个友方猫为目标，随机免费施放它的1个法术（如果没有合适法术，那么改为使用它的普通攻击）。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -811,14 +811,14 @@ English: Asteroid
 
 English: Make an asteroid fall onto a tile within your line of sight. The asteroid deals damage and leaves a rock.
 
-简体中文: 令1颗陨石落在视线内的1个方格。陨石会造成伤害，同时留下1块石头。
+简体中文: 令1颗陨石落在你视线内的1个方格。陨石会造成伤害，同时留下1块石头。
 
 
 `ABILITY_ASTEROID2_DESC`
 
 English: Make an asteroid fall onto a tile within your line of sight. The asteroid deals damage, bruises and leaves a boulder.
 
-简体中文: 令1颗陨石落在视线内的1个方格。陨石会造成伤害、施加【瘀伤】，同时留下1块巨石。
+简体中文: 令1颗陨石落在你视线内的1个方格。陨石会造成伤害、施加【瘀伤】，同时留下1块巨石。
 
 
 ----
@@ -833,14 +833,14 @@ English: Stasis
 
 English: Inflict Freeze on a unit within your line of sight.
 
-简体中文: 对视线内1个单位施加【冻住】。
+简体中文: 对你视线内1个单位施加【冻住】。
 
 
 `ABILITY_STASIS2_DESC`
 
 English: Inflict Freeze 1, Blind 2, and Confusion 2 on a unit within your line of sight.
 
-简体中文: 对视线内1个单位施加1层【冻住】、2层【瞎眼】和2层【混乱】。
+简体中文: 对你视线内1个单位施加1层【冻住】、2层【瞎眼】和2层【混乱】。
 
 
 ----
@@ -855,14 +855,14 @@ English: Pass
 
 English: Give a unit within your line of sight an extra turn immediately, then end your turn. Castable only if you haven't taken any actions this turn.[s:.7](This can't be cast on extra turns.)[/s]
 
-简体中文: 立刻令视线内的1个单位获得1个额外回合，然后结束你的回合。如果这个回合行动过，那么就不能施放这个法术。[s:.7]（这个法术不能在额外回合施放）[/s]
+简体中文: 立刻令你视线内的1个单位获得1个额外回合，然后结束你的回合。如果这个回合行动过，那么就不能施放这个法术。[s:.7]（这个法术不能在额外回合施放）[/s]
 
 
 `ABILITY_PASS2_DESC`
 
 English: Give a unit within your line of sight an extra turn immediately, then end your turn.Castable only if you haven't taken any actions this turn other than your movement action.[s:.7](This can't be cast on extra turns.)[/s]
 
-简体中文: 立刻令视线内的1个单位获得1个额外回合，然后结束你的回合。如果这个回合用过移动之外的其他行动，那么就不能施放这个法术。[s:.7]（这个法术不能在额外回合施放）[/s]
+简体中文: 立刻令你视线内的1个单位获得1个额外回合，然后结束你的回合。如果这个回合用过移动之外的其他行动，那么就不能施放这个法术。[s:.7]（这个法术不能在额外回合施放）[/s]
 
 
 ----
@@ -899,14 +899,14 @@ English: Puppet
 
 English: Force an enemy within your line of sight to attack in the direction it's facing.
 
-简体中文: 强迫视线内的1个敌人向它面朝的方向攻击。
+简体中文: 强迫你视线内的1个敌人向它面朝的方向攻击。
 
 
 `ABILITY_PUPPET2_DESC`
 
 English: Force a unit within your line of sight to attack in the direction it's facing.
 
-简体中文: 强迫视线内的1个单位向它面朝的方向攻击。
+简体中文: 强迫你视线内的1个单位向它面朝的方向攻击。
 
 
 ----
@@ -921,14 +921,14 @@ English: Look Away
 
 English: Every unit within your line of sight turns away from you.
 
-简体中文: 视线内的每个单位都会转身背对你。
+简体中文: 你视线内的每个单位都会转身背对你。
 
 
 `ABILITY_LOOKAWAY2_DESC`
 
 English: Every unit within your line of sight turns away from you and is inflicted with Blind 1.
 
-简体中文: 视线内的每个单位都会转身背对你，同时获得1层【瞎眼】。
+简体中文: 你视线内的每个单位都会转身背对你，同时获得1层【瞎眼】。
 
 
 ----
@@ -965,14 +965,14 @@ English: Increase Gravity
 
 English: Inflict Slow 1 on a unit within your line of sight. If you cast this from full mana, instead inflict Immobilize 1 and deal 6 damage.
 
-简体中文: 对视线内的1个单位施加1层【迟缓】。如果你这时是满魔能，那么改为施加1层【移动受限】，同时造成6点伤害。
+简体中文: 对你视线内的1个单位施加1层【迟缓】。如果你这时是满魔能，那么改为施加1层【移动受限】，同时造成6点伤害。
 
 
 `ABILITY_INCREASEGRAVITY2_DESC`
 
 English: Inflict Slow 1 on each unit in an area around a tile within your line of sight. If you cast this from full mana, instead inflict Immobilize 1 and deal 6 damage.
 
-简体中文: 对视线内1个方格周围1片区域的每个单位施加1层【迟缓】。如果你这时是满魔能，那么改为施加1层【移动受限】，同时造成6点伤害。
+简体中文: 对你视线内1个方格周围1片区域的每个单位施加1层【迟缓】。如果你这时是满魔能，那么改为施加1层【移动受限】，同时造成6点伤害。
 
 
 ----
@@ -987,14 +987,14 @@ English: Manifest
 
 English: Teleport in a straight line into a unit within your line of sight. Deal damage and displace it.
 
-简体中文: 沿直线传送到视线内1个单位所在的方格。对它造成伤害，同时把它挤开。
+简体中文: 沿直线传送到你视线内1个单位所在的方格。对它造成伤害，同时把它挤开。
 
 
 `ABILITY_MANIFEST2_DESC`
 
 English: Teleport into a unit within your line of sight. Deal damage and displace it.
 
-简体中文: 传送到视线内1个单位所在的方格。对它造成伤害，同时把它挤开。
+简体中文: 传送到你视线内1个单位所在的方格。对它造成伤害，同时把它挤开。
 
 
 ----
@@ -1009,14 +1009,14 @@ English: Flip
 
 English: Turn a unit within your line of sight 180 degrees. Inflict Confusion 1 on that unit.
 
-简体中文: 令视线内1个单位转身。对它施加1层【混乱】。
+简体中文: 令你视线内1个单位转身。对它施加1层【混乱】。
 
 
 `ABILITY_FLIP2_DESC`
 
 English: Turn a unit within your line of sight 180 degrees. Inflict Confusion 2 and Magic Weakness 1 on that unit.
 
-简体中文: 令视线内1个单位转身。对它施加2层【混乱】和1层【魔法克制】。
+简体中文: 令你视线内1个单位转身。对它施加2层【混乱】和1层【魔法克制】。
 
 
 ----
@@ -1031,14 +1031,14 @@ English: Withdraw
 
 English: Pull any unit within your line of sight to a tile adjacent to you.
 
-简体中文: 把视线内任一单位拉到你前后左右相邻的方格。
+简体中文: 把你视线内任一单位拉到你前后左右相邻的方格。
 
 
 `ABILITY_WITHDRAW2_DESC`
 
 English: Pull any unit within your line of sight to a tile adjacent to you.[s:.7](This spell costs less.)[/s]
 
-简体中文: 把视线内任一单位拉到你前后左右相邻的方格。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 把你视线内任一单位拉到你前后左右相邻的方格。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1075,14 +1075,14 @@ English: Inversion
 
 English: Swap positions with a unit in your line of sight.
 
-简体中文: 跟视线内的1个单位交换位置。
+简体中文: 跟你视线内的1个单位交换位置。
 
 
 `ABILITY_INVERSION2_DESC`
 
 English: Swap positions with a unit in your line of sight.[s:.7](This spell costs less.)[/s]
 
-简体中文: 跟视线内的1个单位交换位置。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 跟你视线内的1个单位交换位置。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----

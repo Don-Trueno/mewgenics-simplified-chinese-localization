@@ -721,14 +721,14 @@ English: Delayed damage is taken all at once at the end of your turn.
 
 English: Dexterity Up
 
-简体中文: 协调性提升
+简体中文: 灵巧提升
 
 
 `KEYWORD_DEXUP_DESC`
 
 English: Dexterity increased by {stacks}.Dexterity affects ranged attack and ranged ability damage.
 
-简体中文: 协调性提升{stacks}。协调性影响远程攻击和远程能力的伤害。
+简体中文: 灵巧提升{stacks}。灵巧影响远程攻击和远程能力的伤害。
 
 
 ----
@@ -736,14 +736,14 @@ English: Dexterity increased by {stacks}.Dexterity affects ranged attack and ran
 
 English: Dexterity Down
 
-简体中文: 协调性下降
+简体中文: 灵巧下降
 
 
 `KEYWORD_DEXDOWN_DESC`
 
 English: Dexterity decreased by {absstacks}.Dexterity affects ranged attack and ranged ability damage.
 
-简体中文: 协调性下降{absstacks}。协调性影响远程攻击和远程能力的伤害。
+简体中文: 灵巧下降{absstacks}。灵巧影响远程攻击和远程能力的伤害。
 
 
 ----
@@ -1590,7 +1590,7 @@ English: Double Ranged Damage
 
 English: All ranged physical attacks and abilities deal double damage.
 
-简体中文: 远程的物理攻击和能力伤害全部翻倍。
+简体中文: 远程的物理攻击和能力伤害全部增大1倍。
 
 
 ----

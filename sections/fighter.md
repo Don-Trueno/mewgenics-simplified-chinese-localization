@@ -436,14 +436,14 @@ English: Juiced
 
 English: Your movement range is doubled until the end of the turn.
 
-简体中文: 这个回合结束之前，你的移动范围翻倍。
+简体中文: 这个回合结束之前，你的移动范围扩大1倍。
 
 
 `ABILITY_JUICED2_DESC`
 
 English: Your movement range is doubled and you get +4 [img:str] until the end of the turn.
 
-简体中文: 这个回合结束之前，你的移动范围翻倍，同时[img:str]+4。
+简体中文: 这个回合结束之前，你的移动范围扩大1倍，同时[img:str]+4。
 
 
 ----

@@ -348,7 +348,7 @@ English: Increase your movement. You're unaffected by tile effects until the end
 
 English: Double your movement.  You're unaffected by tile effects until the end of the turn.
 
-简体中文: 你的移动范围翻倍。本回合结束之前，你不受方格效果影响。
+简体中文: 你的移动范围扩大1倍。本回合结束之前，你不受方格效果影响。
 
 
 ----
@@ -649,14 +649,14 @@ English: Stake Out
 
 English: End your turn. On your next turn, your ranged abilities deal double damage.[s:.7](Castable only if you haven't taken any other actions this turn.)[/s]
 
-简体中文: 结束你的回合。你下个回合的远程能力伤害翻倍。[s:.7]（如果这个回合用过其他行动，那么就不能施放。）[/s]
+简体中文: 结束你的回合。你下个回合的远程能力伤害增大1倍。[s:.7]（如果这个回合用过其他行动，那么就不能施放。）[/s]
 
 
 `ABILITY_STAKEOUT2_DESC`
 
 English: End your turn. On your next turn, your ranged abilities deal double damage.[s:.7](Costs 0 mana. Castable only if you haven't taken any other actions this turn other than your movement action.)[/s]
 
-简体中文: 结束你的回合。你下个回合远程能力的伤害翻倍。[s:.7]（这个法术耗费0魔能。如果这个回合用过移动之外的其他行动，那么就不能施放。）[/s]
+简体中文: 结束你的回合。你下个回合远程能力的伤害增大1倍。[s:.7]（这个法术耗费0魔能。如果这个回合用过移动之外的其他行动，那么就不能施放。）[/s]
 
 
 ----

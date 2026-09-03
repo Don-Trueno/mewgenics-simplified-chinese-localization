@@ -172,7 +172,7 @@ English: [m:pondering][s:.7]All I need is a nuke,radioactive bloodand a bit of e
 
 English: [m:winking]Don't worry,I'll be sure to harvest some from {Catname's} elbows before {he's} incinerated.
 
-简体中文: [m:winking]放心，火化{he's}不需要会中国的那种功夫，只是可能要多花一些时间。
+简体中文: [m:winking]放心，不需要中国的那种功夫，只是可能要多花一些时间。
 
 
 `NPC_BEANIES_INTRO_26`

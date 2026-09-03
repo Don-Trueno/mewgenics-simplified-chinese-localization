@@ -1376,7 +1376,7 @@ English: P Mart
 
 English: {organname}'s Box
 
-简体中文: [f:EdmundM]{organname}[/f]的箱子
+简体中文: [f:Edmundm]{organname}[/f]的箱子
 
 
 ----

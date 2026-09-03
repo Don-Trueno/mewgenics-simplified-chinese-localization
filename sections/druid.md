@@ -907,7 +907,7 @@ English: Run to any pickup and collect it.
 
 English: Run to any pickup and collect it. The effects of that pickup are doubled.
 
-简体中文: 跑向场上任一可以捡起的物品，把它捡起来。这件物品的效果翻倍。
+简体中文: 跑向场上任一可以捡起的物品，把它捡起来。这件物品的效果增强1倍。
 
 
 ----

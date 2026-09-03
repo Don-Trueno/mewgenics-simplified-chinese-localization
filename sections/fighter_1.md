@@ -165,7 +165,7 @@ English: Weapon Master
 
 English: Your weapon and item abilities deal +2 Damage and get +25% critical chance. A pipe is added to your inventory.
 
-简体中文: 你武器和物品能力的伤害+2、暴击几率+25%。你背包多了一根管子。
+简体中文: 你武器和物品能力的伤害+2、暴击几率+25%。你背包多一根管子。
 
 
 `PASSIVE_WEAPONMASTER2_DESC`
@@ -261,7 +261,7 @@ English: Excess damage you deal to units makes them explode, dealing the excess 
 
 English: Underdog
 
-简体中文: 鱼腩
+简体中文: 逆风
 
 
 `PASSIVE_FIGHTME_DESC`
@@ -488,14 +488,14 @@ English: Smash!
 
 English: Your weapons deal triple damage, but they always break when you use them.Three Sticks are added to your inventory.
 
-简体中文: 你武器的伤害变成3倍，但只要使用就会损坏。你背包里会多3根树枝。
+简体中文: 你武器的伤害增大2倍，但只要使用就会损坏。你背包里会多3根树枝。
 
 
 `PASSIVE_SMASH2_DESC`
 
 English: Your weapons deal triple damage, but they have a 50% chance to break when you use them.Three more Sticks are added to your inventory.
 
-简体中文: 你武器的伤害变成3倍，但使用时有50%的几率损坏。你背包里会多3根树枝。
+简体中文: 你武器的伤害增大2倍，但使用时有50%的几率损坏。你背包里会多3根树枝。
 
 
 ----

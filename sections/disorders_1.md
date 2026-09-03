@@ -71,7 +71,7 @@ English: Wrenched Neck
 
 English: You can't equip neck armor. Double the effects of your head armor.
 
-简体中文: 你不能装备颈部防具。头部防具效果翻倍。
+简体中文: 你不能装备颈部防具。头部防具效果增强1倍。
 
 
 ----
@@ -800,7 +800,7 @@ English: Eating Disorder
 
 English: Double the effects of your consumables but you are confused on how to eat them.
 
-简体中文: 消耗品的效果翻倍，但你不知道该怎么吃。
+简体中文: 消耗品的效果增强1倍，但你不知道该怎么吃。
 
 
 ----
@@ -1528,7 +1528,7 @@ English: Brain Dead
 
 English: Gain twice as many stats when you level up. +1 Reroll when leveling up.
 
-简体中文: 你升级时，获得的属性翻倍。升级时，重掷次数+1。
+简体中文: 你升级时，获得的属性增加1倍。升级时，重掷次数+1。
 
 
 ----
@@ -1544,7 +1544,7 @@ English: Sensory Overload
 
 English: All but your face slot is locked. Your face item's effects are tripled!
 
-简体中文: 除了脸部以外，其他栏位全部上锁。脸部物品效果变成3倍！
+简体中文: 除了脸部以外，其他栏位全部上锁。脸部物品效果增强2倍！
 
 
 ----
@@ -1552,7 +1552,7 @@ English: All but your face slot is locked. Your face item's effects are tripled!
 
 English: All but your head slot is locked. Your head item's effects are tripled!
 
-简体中文: 除了头部以外，其他栏位全部上锁。头部物品效果变成3倍！
+简体中文: 除了头部以外，其他栏位全部上锁。头部物品效果增强2倍！
 
 
 ----
@@ -1560,7 +1560,7 @@ English: All but your head slot is locked. Your head item's effects are tripled!
 
 English: All but your neck slot is locked. Your neck item's effects are tripled!
 
-简体中文: 除了颈部以外，其他栏位全部上锁。颈部物品效果变成3倍！
+简体中文: 除了颈部以外，其他栏位全部上锁。颈部物品效果增强2倍！
 
 
 ----
@@ -1568,7 +1568,7 @@ English: All but your neck slot is locked. Your neck item's effects are tripled!
 
 English: All but your trinket slot is locked. Your trinket's effects are tripled!
 
-简体中文: 除了小玩意儿以外，其他栏位全部上锁。小玩意儿效果变成3倍！
+简体中文: 除了小玩意儿以外，其他栏位全部上锁。小玩意儿效果增强2倍！
 
 
 ----
@@ -1576,7 +1576,7 @@ English: All but your trinket slot is locked. Your trinket's effects are tripled
 
 English: All but your weapon slot is locked. Your weapon's effects are tripled!
 
-简体中文: 除了武器以外，其他栏位全部上锁。你的武器效果变成3倍！
+简体中文: 除了武器以外，其他栏位全部上锁。你的武器效果增强2倍！
 
 
 ----
@@ -1652,7 +1652,7 @@ English: Intestinal Prolapse
 
 English: You receive double damage from behind.
 
-简体中文: 你受到的身后伤害翻倍。
+简体中文: 你受到的身后伤害增大1倍。
 
 
 ----
