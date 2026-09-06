@@ -1170,42 +1170,42 @@ English: [m:whispering]As a fellow corpse, I can give you a quick list of our we
 
 English: [m:default]1. Guns.
 
-简体中文: [m:default][f:EdmundM]1.[/f] 枪。
+简体中文: [m:default][f:NPCFont_OrganGrinder]1.[/f] 枪。
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_8`
 
 English: [m:happy]2. Punches.
 
-简体中文: [m:happy][f:EdmundM]2.[/f] 拳头。
+简体中文: [m:happy][f:NPCFont_OrganGrinder]2.[/f] 拳头。
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_9`
 
 English: [m:pondering][s:.8]3. Lasers.[/s]
 
-简体中文: [m:pondering][s:.8][f:EdmundM]3.[/f]  激光。[/s]
+简体中文: [m:pondering][s:.8][f:NPCFont_OrganGrinder]3.[/f]  激光。[/s]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_10`
 
 English: [m:confused][s:.6]3. Hot fudge.[/s]
 
-简体中文: [m:confused][s:.6][f:EdmundM]3.[/f] 热咖喱酱。[/s]
+简体中文: [m:confused][s:.6][f:NPCFont_OrganGrinder]3.[/f] 热咖喱酱。[/s]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_11`
 
 English: [s:.5][a:wave]3. Long walks on the beach.[/s][/a]
 
-简体中文: [s:.5][a:wave][f:EdmundM]3.[/f] 海边漫步。[/s][/a]
+简体中文: [s:.5][a:wave][f:NPCFont_OrganGrinder]3.[/f] 海边漫步。[/s][/a]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_12`
 
 English: [m:bored][a:wave][s:.4]3. Blondes.[/s][/a]
 
-简体中文: [m:bored][a:wave][s:.4][f:EdmundM]3.[/f] 金发妞。[/s][/a]
+简体中文: [m:bored][a:wave][s:.4][f:NPCFont_OrganGrinder]3.[/f] 金发妞。[/s][/a]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_13`

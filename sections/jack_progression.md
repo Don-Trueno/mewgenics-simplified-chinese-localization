@@ -363,7 +363,7 @@ English: [m:happy]Don't worry though, I'm still kicking the walls and pulling he
 
 English: [m:default]We are gonna get her out! I just need more Kitcats!
 
-简体中文: [s:.8][m:default]我们会把她救出来的！我只是还需要小猫！[/s]
+简体中文: [s:.8][m:default]我们会把她救出来的！可我还需要小猫！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE3_8`

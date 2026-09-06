@@ -8188,7 +8188,7 @@ English: {catname} comes upon a charming little clam.It's so... beautiful! They 
 
 English: {catname} leans in and gives the clam a kiss!The clam pops open and kisses {him} back!
 
-简体中文: {catname}探过去，亲了鲍鱼一口！鲍鱼张开了壳，也亲了{him}一下！
+简体中文: {catname}探过去，亲了鲍鱼一口！鲍鱼也亲了{him}一下！
 
 
 ----
@@ -8196,7 +8196,7 @@ English: {catname} leans in and gives the clam a kiss!The clam pops open and kis
 
 English: {catname} gives the clam a kiss with {his} tongue.It pops open revealing a shiny stone inside!
 
-简体中文: {catname}伸出舌头舔了舔鲍鱼。鲍鱼张开了壳，露出了一颗发光的石头！
+简体中文: {catname}伸出舌头舔了舔鲍鱼。鲍鱼露出了一颗发光的石头！
 
 
 ----
@@ -8204,7 +8204,7 @@ English: {catname} gives the clam a kiss with {his} tongue.It pops open revealin
 
 English: {catname} leans in to give the clam a kiss, and when {his} nose is about to touch the clam snaps at {him}!
 
-简体中文: {catname}凑过去想亲一下，鼻尖刚碰上鲍鱼，就冷不丁被夹了一下！
+简体中文: {catname}凑过去想亲一下，鼻尖刚碰上鲍鱼，就被它吸住了，甩脱的时候伤到了自己！
 
 
 ----
@@ -8212,7 +8212,7 @@ English: {catname} leans in to give the clam a kiss, and when {his} nose is abou
 
 English: Drawn in by the alluring clam, {catname} closes {his} eyes and moves in close to the clam...It snaps shut on {his} face!
 
-简体中文: {catname}被鲍鱼迷住了，闭上眼睛凑了上去……结果鲍鱼“啪”地一声夹住了{his}脸！
+简体中文: {catname}被鲍鱼迷住了，闭上眼睛凑了上去……结果鲍鱼狠狠吸在了{his}脸上，甩脱的时候伤到了自己！
 
 
 ----
@@ -8228,7 +8228,7 @@ English: {catname} resists the temptation and smashes the little clam instead.
 
 English: Ignoring the clam's charm, {catname} prys it open looking for treasure within...
 
-简体中文: {catname}不吃鲍鱼那一套，撬开壳找起了宝贝……
+简体中文: {catname}不吃鲍鱼那一套，扒开肉找起了宝贝……
 
 
 ----
@@ -8236,7 +8236,7 @@ English: Ignoring the clam's charm, {catname} prys it open looking for treasure 
 
 English: {catname} attempts to crush the clam, but it snaps at {him} instead!
 
-简体中文: {catname}想把鲍鱼砸碎，结果被它夹到了！
+简体中文: {catname}想把鲍鱼砸碎，结果被它吸住了，{he}用力甩脱的时候伤到了自己！
 
 
 ----
@@ -8244,7 +8244,7 @@ English: {catname} attempts to crush the clam, but it snaps at {him} instead!
 
 English: {catname} jumps on the small clam, trying to crush it beneath {him}, but the clam slams shut on {his} paw!
 
-简体中文: {catname}扑了过去，想把鲍鱼砸碎，结果鲍鱼“啪”一下夹住了{his}爪子！
+简体中文: {catname}扑了过去，想把鲍鱼砸碎，结果鲍鱼狠狠吸住了{his}爪子，{he}甩脱的时候伤到了自己！
 
 
 ----

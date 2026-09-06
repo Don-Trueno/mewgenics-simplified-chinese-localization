@@ -968,7 +968,7 @@ English: [m:pointleft]Now read what [b]Sunburn[/b] does.
 
 English: [m:happy]Sunburn makes things burnand [b]Hot Blooded[/b] make burn more burny![/m]
 
-简体中文: [m:happy]晒伤能让东西烧起来，[b]热血[/b]能让烧得更烧！[/m]
+简体中文: [m:happy]晒伤能让东西烧起来，[b]热血[/b]能让烧的更烧！[/m]
 
 
 `NPC_POPUP_LEVEL_UP_INTRO_9`
