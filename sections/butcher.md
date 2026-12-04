@@ -18,7 +18,7 @@ English: Trample over to a tile with meat on it.
 
 English: Trample over to a tile with meat on it and Cleave all units in your way.
 
-简体中文: 横冲直撞，冲到一块有肉的方格上，同时对撞开的所有单位发动狠剁。
+简体中文: 横冲直撞，冲到一块有肉的方格上，同时对撞到的所有单位发动狠剁。
 
 
 ----
@@ -33,14 +33,14 @@ English: Burp
 
 English: Inflict Rot on a unit and it moves away from you.
 
-简体中文: 对1个单位施加【腐烂】，它会远离你。
+简体中文: 对1个单位造成【腐烂】，它会远离你。
 
 
 `ABILITY_BURP2_DESC`
 
 English: Inflict Rot 2 and Poison 2 on a unit and it moves away from you.
 
-简体中文: 对1个单位施加2层【腐烂】和2层【中毒】，它会远离你。
+简体中文: 对1个单位造成2层【腐烂】和2层【中毒】，它会远离你。
 
 
 ----
@@ -77,14 +77,14 @@ English: Force Feed
 
 English: Heal an adjacent unit and give that unit +1 [img:con] and -1 [img:spd].
 
-简体中文: 治疗前后左右相邻的1个单位，同时令这个单位[img:con]+1、[img:spd]-1。
+简体中文: 治疗前后左右相邻的1个单位，同时令这个单位 [img:con]+1、[img:spd]-1。
 
 
 `ABILITY_FORCEFEED2_DESC`
 
 English: Heal a unit within range and give that unit +1 [img:con] and -1 [img:spd].
 
-简体中文: 治疗范围内的1个单位，同时令这个单位[img:con]+1、[img:spd]-1。
+简体中文: 治疗范围内的1个单位，同时令这个单位 [img:con]+1、[img:spd]-1。
 
 
 ----
@@ -121,14 +121,14 @@ English: Mutilate
 
 English: Attack 3-5 times for 1 damage each. These attacks inflict Bleed.
 
-简体中文: 攻击3到5次，每次造成1点伤害。这些攻击会施加【出血】。
+简体中文: 攻击3到5次，每次造成1点伤害。这些攻击会造成【出血】。
 
 
 `ABILITY_MUTILATE2_DESC`
 
 English: Attack 3-10 times for 1 damage each. These attacks inflict Bleed.
 
-简体中文: 攻击3到10次，每次造成1点伤害。这些攻击会施加【出血】。
+简体中文: 攻击3到10次，每次造成1点伤害。这些攻击会造成【出血】。
 
 
 ----
@@ -143,14 +143,14 @@ English: Skull Bash
 
 English: A range 1 dash attack that inflicts Stun and knockback. Also stuns yourself.
 
-简体中文: 突进攻击，距离为1。施加【眩晕】，击退，也会令自己【眩晕】。
+简体中文: 突进攻击，距离为1。造成【眩晕】，击退，也会令自己【眩晕】。
 
 
 `ABILITY_SKULLBASH2_DESC`
 
 English: A range 4 dash attack that inflicts Stun and knockback. Has a 50% chance to stun yourself.
 
-简体中文: 突进攻击，距离为4。施加【眩晕】，击退，有50%的几率令自己【眩晕】。
+简体中文: 突进攻击，距离为4。造成【眩晕】，击退，有50%的几率令自己【眩晕】。
 
 
 ----
@@ -172,7 +172,7 @@ English: Attack five times for 1 damage each. These attacks inflict all status e
 
 English: Attack five times with damage that scales with [img:str]. These attacks inflict all status effects your basic attack does.
 
-简体中文: 攻击5次，伤害随[img:str]提高。你普通攻击能施加的所有状态效果，这几次攻击都会施加。
+简体中文: 攻击5次，伤害随 [img:str]提高。你普通攻击能施加的所有状态效果，这几次攻击也会施加。
 
 
 ----
@@ -187,14 +187,14 @@ English: Chomp
 
 English: A melee attack with Life Steal. If used on an ally, gain +1[img:str]. If used on a pickup, gain double that pickup's effects.
 
-简体中文: 近身攻击，带【吸血】。如果目标是友方，那么你[img:str]+1，如果目标是可以捡起的物品，那么这件物品的效果增强1倍。
+简体中文: 近身攻击，带【吸血】。如果目标是友方，那么你 [img:str]+1，如果目标是可以捡起的物品，那么获得这件物品的双倍效果。
 
 
 `ABILITY_CHOMP2_DESC`
 
 English: A wide melee attack with Life Steal. If used on an ally, gain +1[img:str]. If used on a pickup, gain double that pickup's effects.
 
-简体中文: 范围更宽的近身攻击，带【吸血】。如果目标是友方，那么你[img:str]+1；如果目标是可以捡起的物品，那么这件物品的效果增强1倍。
+简体中文: 范围更宽的近身攻击，带【吸血】。如果目标是友方，那么你 [img:str]+1；如果目标是可以捡起的物品，那么获得这件物品的双倍效果。
 
 
 ----
@@ -282,7 +282,7 @@ English: Jump to a tile within range 2. Damage both yourself and units you land 
 
 English: Jump to a tile within range 2. Damage both yourself and units you land on equal to 25% of your current HP. This attack inflicts Bruise and has a chance to Stun.
 
-简体中文: 跳进方圆2格之内的一个方格。你和砸到的单位都会受到伤害，数值等于你当前生命的25%。这次攻击会施加【瘀伤】，还有一定几率造成【眩晕】。
+简体中文: 跳进方圆2格之内的一个方格。你和砸到的单位都会受到伤害，数值等于你当前生命的25%。这次攻击会造成【瘀伤】，还有一定几率造成【眩晕】。
 
 
 ----
@@ -451,14 +451,14 @@ English: Crushinator
 
 English: This spell only damages Shield. Cleave and inflict Stun on units with Shield. Deals 3 Knockback to units without Shield.
 
-简体中文: 这个法术只会伤害护盾。狠剁有护盾的单位，同时施加【眩晕】；把没有护盾的单位击退3格。
+简体中文: 这个法术只会伤害护盾。狠剁有护盾的单位，同时造成【眩晕】；把没有护盾的单位击退3格。
 
 
 `ABILITY_CRUSHINATOR2_DESC`
 
 English: This spell only damages Shield. Cleave and inflict Stun on units with Shield. Deals 10 Knockback to units without Shield.
 
-简体中文: 这个法术只会伤害护盾。狠剁有护盾的单位，同时施加【眩晕】；把没有护盾的单位击退10格。
+简体中文: 这个法术只会伤害护盾。狠剁有护盾的单位，同时造成【眩晕】；把没有护盾的单位击退10格。
 
 
 ----
@@ -517,14 +517,14 @@ English: Death Wind
 
 English: Blow wind that inflicts Poison 4 in a cone. The cone is larger the less health you have.
 
-简体中文: 刮起一阵风，在一片扇形区域施加4层【中毒】。你生命越低，扇形区域越大。
+简体中文: 刮起一阵风，在一片扇形区域造成4层【中毒】。你生命越低，扇形区域越大。
 
 
 `ABILITY_DEATHWIND2_DESC`
 
 English: Blow wind that inflicts Poison 4 in a cone. The cone is larger the less health you have.[s:.7](This spell costs less.)[/s]
 
-简体中文: 刮起一阵风，在一片扇形区域施加4层【中毒】。你生命越低，扇形区域越大。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 刮起一阵风，在一片扇形区域造成4层【中毒】。你生命越低，扇形区域越大。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -561,7 +561,7 @@ English: Grill
 
 English: Light a fire under a food pickup on any tile.
 
-简体中文: 在场上任一方格1份可以捡起的食物下方生火。
+简体中文: 选择场上任一可以捡起的食物，在它下方生火。
 
 
 `ABILITY_GRILL2_DESC`
@@ -605,14 +605,14 @@ English: Bad Gas
 
 English: Fart on a unit, inflicting Poison 3 and propelling yourself 3 tiles.
 
-简体中文: 对1个单位放屁，施加3层【中毒】，同时把自己推进3格。
+简体中文: 对1个单位放屁，造成3层【中毒】，同时把自己推进3格。
 
 
 `ABILITY_BADGAS2_DESC`
 
 English: Fart on a unit, inflicting Poison 3 and propelling yourself ten tiles. Units in your path get trampled over.
 
-简体中文: 对1个单位放屁，施加3层【中毒】，同时把自己推进10格。挡住你的单位会被你横冲直撞碾过去。
+简体中文: 对1个单位放屁，造成3层【中毒】，同时把自己推进10格。挡住你的单位会被你横冲直撞碾过去。
 
 
 ----
@@ -620,21 +620,21 @@ English: Fart on a unit, inflicting Poison 3 and propelling yourself ten tiles. 
 
 English: Purge
 
-简体中文: 催吐
+简体中文: 驱散
 
 
 `ABILITY_PURGE_DESC`
 
 English: Puke on the tile in front of you. You get -1 [img:con] and +2 [img:spd].
 
-简体中文: 朝你眼前的方格呕吐。你[img:con]-1、[img:spd]+2。
+简体中文: 朝你眼前的方格呕吐。你 [img:con]-1、[img:spd]+2。
 
 
 `ABILITY_PURGE2_DESC`
 
 English: Puke on a tile in range. You get -1 [img:con] and +2 [img:spd].
 
-简体中文: 朝范围内的1个方格呕吐。你[img:con]-1、[img:spd]+2。
+简体中文: 朝范围内的1个方格呕吐。你 [img:con]-1、[img:spd]+2。
 
 
 ----
@@ -781,14 +781,14 @@ English: Fire Fart
 
 English: Inflict Poison 2 and Burn 2 on a unit in melee range.
 
-简体中文: 对近身范围的1个单位施加2层【中毒】和2层【灼烧】。
+简体中文: 对近身范围的1个单位造成2层【中毒】和2层【灼烧】。
 
 
 `ABILITY_FIREFART2_DESC`
 
 English: Inflict Poison 2 and Burn 2 in a small cone.
 
-简体中文: 在1小片扇形区域施加2层【中毒】和2层【灼烧】。
+简体中文: 在1小片扇形区域造成2层【中毒】和2层【灼烧】。
 
 
 ----
@@ -876,7 +876,7 @@ English: Refresh your weapon ability.
 
 English: Refresh your weapon and movement action.
 
-简体中文: 令你的武器能力和移动行动刷新。
+简体中文: 令你的武器行动和移动行动刷新。
 
 
 ----
@@ -891,14 +891,14 @@ English: Contaminate
 
 English: Collect an adjacent pickup. Instead of that pickup's normal effects, add Poison 1 to your weapon for the rest of the battle.
 
-简体中文: 捡起前后左右相邻的1件可以捡起的物品。不会获得这件物品的正常效果，改为令你的武器在本场战斗期间获得1层【中毒】。
+简体中文: 捡起前后左右相邻的1件可以捡起的物品。不会获得这件物品的正常效果，改为令你的武器在本场战斗可以造成1层【中毒】。
 
 
 `ABILITY_CONTAMINATE2_DESC`
 
 English: Collect a pickup in range 5. Instead of that pickup's normal effects, add Poison 1 to your weapon for the rest of the battle.
 
-简体中文: 捡起方圆5格之内的1件可以捡起的物品。不会获得这件物品的正常效果，改为令你的武器在本场战斗期间获得1层【中毒】。
+简体中文: 捡起方圆5格之内的1件可以捡起的物品。不会获得这件物品的正常效果，改为令你的武器在本场战斗可以造成1层【中毒】。
 
 
 ----
@@ -913,14 +913,14 @@ English: Lodge Hook
 
 English: Inflict Bleed 10 on an adjacent unit. You can't use your weapon for the rest of the battle.[s:.7](Castable once per battle.)[/s]
 
-简体中文: 对前后左右相邻的1个单位施加10层【出血】。你本场战斗期间不能使用武器。[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 对前后左右相邻的1个单位造成10层【出血】。你本场战斗期间不能使用武器。[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_LODGEHOOK2_DESC`
 
 English: Inflict Bleed 10, Immobilize 2, and Bruise 2 on an adjacent unit. You can't use your weapon for the rest of the battle.[s:.7](Castable once per battle.)[/s]
 
-简体中文: 对前后左右相邻的1个单位施加10层【出血】、2层【移动受限】和2层【瘀伤】。你本场战斗期间不能使用武器。[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 对前后左右相邻的1个单位造成10层【出血】、2层【移动受限】和2层【瘀伤】。你本场战斗期间不能使用武器。[s:.7]（每场战斗可以施放1次）[/s]
 
 
 ----
@@ -964,7 +964,7 @@ English: Deal 5 damage to yourself. Refresh your movement action.
 
 English: Deal 5 damage to yourself. Refresh your movement action.PASSIVE: You have Trample.
 
-简体中文: 受到5点伤害。令你的移动行动刷新。被动：你拥有横冲直撞。
+简体中文: 对自己造成5点伤害。令你的移动行动刷新。被动：你拥有横冲直撞。
 
 
 ----
@@ -986,7 +986,7 @@ English: Roll the bowling ball cat. If it hits something, deal 10 damage in a la
 
 English: Roll the bowling ball cat. If it hits something, deal 15 damage and inflict Bruise in a large cone with knockback.
 
-简体中文: 打出保龄球猫。如果撞到什么，那么在1大片扇形区域造成15点伤害和击退，同时施加【瘀伤】。
+简体中文: 打出保龄球猫。如果撞到什么，那么在1大片扇形区域造成15点伤害和击退，同时造成【瘀伤】。
 
 
 ----
@@ -1001,14 +1001,14 @@ English: Tainted Offering
 
 English: Jump to any open tile and fall asleep. While asleep, inflict Rot 1 and Poison 1 on units that contact you.
 
-简体中文: 跳到场上任一空格，然后入睡。【睡着】的时候，接触到你的单位会获得1层【腐烂】和1层【中毒】。
+简体中文: 跳到场上任一空格，然后入睡。【睡着】的时候，单位接触你时，会获得1层【腐烂】和1层【中毒】。
 
 
 `ABILITY_TAINTEDOFFERING2_DESC`
 
 English: Jump to any open tile and fall asleep. While asleep, inflict Rot 2 and Poison 2 on units that contact you.
 
-简体中文: 跳到场上任一空格，然后入睡。【睡着】的时候，接触到你的单位会获得2层【腐烂】和2层【中毒】。
+简体中文: 跳到场上任一空格，然后入睡。【睡着】的时候，单位接触你时，会获得2层【腐烂】和2层【中毒】。
 
 
 ----
@@ -1067,14 +1067,14 @@ English: Reflux
 
 English: Take 2 damage and gain Burn 2, then fire a projectile that spawns a lava tile at short range.
 
-简体中文: 受到2点伤害，同时获得2层【灼烧】，然后射出1发投射物，在距离较近的地方生成1个熔岩方格。
+简体中文: 受到2点伤害，同时获得2层【灼烧】，然后射出1发投射物，在距离较近的地方生成1个岩浆方格。
 
 
 `ABILITY_REFLUX2_DESC`
 
 English: Take 2 damage and gain Burn 2, then fire a projectile that spawns a lava tile at long range.
 
-简体中文: 受到2点伤害，同时获得2层【灼烧】，然后射出1发投射物，在距离远的地方生成1个熔岩方格。
+简体中文: 受到2点伤害，同时获得2层【灼烧】，然后射出1发投射物，在距离远的地方生成1个岩浆方格。
 
 
 ----
@@ -1087,7 +1087,7 @@ English: Yawn
 
 `ABILITY_TRYPTOPHAN_DESC`
 
-English: You and adjacent units fall asleep
+English: You and adjacent units fall asleep.
 
 简体中文: 你和前后左右相邻的单位入睡。
 
@@ -1111,11 +1111,11 @@ English: Hook Bind
 
 English: Melee attack that immobilizes.
 
-简体中文: 近身攻击，施加【移动受限】。
+简体中文: 近身攻击，造成【移动受限】。
 
 
 `ABILITY_HOOKBIND2_DESC`
 
 English: Melee attack that immobilizes and inflicts Bleed 2.
 
-简体中文: 近身攻击，施加【移动受限】和2层【出血】。
+简体中文: 近身攻击，造成【移动受限】和2层【出血】。

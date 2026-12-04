@@ -40,7 +40,7 @@ English: Spend all of your mana, then deal that much electric damage to an adjac
 
 English: Spend all of your mana, then deal that much electric damage to an adjacent unit with a 10% Stun chance for each point of mana spent.
 
-简体中文: 耗费你的所有魔能，然后对前后左右相邻的1个单位造成等量的电系伤害。每耗费1点魔能，这次伤害施加【眩晕】的几率就增加10%。
+简体中文: 耗费你的所有魔能，然后对前后左右相邻的1个单位造成等量的电系伤害。每耗费1点魔能，这次伤害造成【眩晕】的几率就增加10%。
 
 
 ----
@@ -165,7 +165,7 @@ English: Flamethrower
 
 English: Shoot a flame that inflicts Burn.
 
-简体中文: 喷出火焰，施加【灼烧】。
+简体中文: 喷出火焰，造成【灼烧】。
 
 
 ----
@@ -217,21 +217,21 @@ English: Destroy your weapon to gain +1 Tech and refresh your basic action. This
 
 English: Build Turret
 
-简体中文: 搭建炮塔
+简体中文: 搭建炮台
 
 
 `ABILITY_BUILDTURRET_DESC`
 
 English: Summon a turret.
 
-简体中文: 召唤1个炮塔。
+简体中文: 召唤1个炮台。
 
 
 `ABILITY_BUILDTURRET2_DESC`
 
 English: Summon a rocket turret.
 
-简体中文: 召唤1个火箭炮塔。
+简体中文: 召唤1个火箭炮台。
 
 
 ----
@@ -334,7 +334,7 @@ English: Gain +7 [img:shield] and Burn 3.
 
 English: Give +7 [img:shield] and Burn 3 to yourself or an adjacent unit.
 
-简体中文: 令自己或前后左右相邻的1个单位获得[img:shield]+7、获得3层【灼烧】。
+简体中文: 令自己或前后左右相邻的1个单位获得 [img:shield]+7、获得3层【灼烧】。
 
 
 ----
@@ -466,7 +466,7 @@ English: Gain +1 to a random stat.
 
 English: You or an adjacent unit gain +1 to 2 random stats.
 
-简体中文: 你或前后左右相邻的1个单位随机有2项属性+1。
+简体中文: 你或前后左右相邻的1个单位属性随机提升2次，每次有1项+1。
 
 
 ----
@@ -790,7 +790,7 @@ English: Summon a mech suit that can be piloted.[s:.7](Castable once per battle.
 
 English: Summon a mech suit that can be piloted.[s:.7](Costs 0 mana. Castable once per battle.)[/s]
 
-简体中文: 召唤1台可以驾驶的机甲。[s:.7]（这个法术耗费0魔能。每场战斗可以施放1次。）[/s]
+简体中文: 召唤1台可以驾驶的机甲。[s:.7]（这个法术耗费0点魔能。每场战斗可以施放1次。）[/s]
 
 
 ----
@@ -871,14 +871,14 @@ English: Split the Atom
 
 English: Deal 50 damage to and inflict Burn 10 on all enemies. You can pay for this spell over multiple turns.[s:.7](This spell's mana cost can't be modified.)[/s]
 
-简体中文: 对所有敌人造成50点伤害，同时施加10层【灼烧】。这个法术的魔能耗费可以分摊到多个回合。[s:.7]（这个法术的魔能耗费不会改变。）[/s]
+简体中文: 对所有敌人造成50点伤害，同时造成10层【灼烧】。这个法术的魔能耗费可以分摊到多个回合。[s:.7]（这个法术的魔能耗费不会被其他效果改变。）[/s]
 
 
 `ABILITY_SPLITTHEATOM2_DESC`
 
 English: Deal 50 damage to and inflict Burn 10 on all enemies. You can pay for this spell over multiple turns.This spell absorbs the mana you spend casting other spells.[s:.7](This spell's mana cost can't be modified.)[/s]
 
-简体中文: 对所有敌人造成50点伤害，同时施加10层【灼烧】。这个法术的魔能耗费可以分摊到多个回合。这个法术会吸收你其他法术耗费的魔能。[s:.7]（这个法术的魔能耗费不会改变。）[/s]
+简体中文: 对所有敌人造成50点伤害，同时造成10层【灼烧】。这个法术的魔能耗费可以分摊到多个回合。这个法术会吸收你其他法术耗费的魔能。[s:.7]（这个法术的魔能耗费不会被其他效果改变。）[/s]
 
 
 ----
@@ -915,14 +915,14 @@ English: Shock Therapy
 
 English: Deal 1 electric damage to yourself or an adjacent unit. Cleanse debuffs from that unit, give it a random stat up, and a 25% chance to be Stunned.
 
-简体中文: 对自己或前后左右相邻的1个单位造成1点电系伤害。清除这个单位的减益，令它的属性随机提升1次，同时有25%的几率令它【眩晕】。
+简体中文: 对自己或前后左右相邻的1个单位造成1点电系伤害。清除这个单位的减益，令它随机1项属性+1，同时有25%的几率令它【眩晕】。
 
 
 `ABILITY_SHOCKTHERAPY2_DESC`
 
 English: Deal 1 electric damage to yourself or a unit in range 5. Cleanse debuffs from that unit, give it a random stat up, and a 25% chance to be Stunned.
 
-简体中文: 对自己或方圆5格之内的1个单位造成1点电系伤害。清除它的减益，令它的属性随机提升1次，同时有25%的几率令它【眩晕】。
+简体中文: 对自己或方圆5格之内的1个单位造成1点电系伤害。清除它的减益，令它随机1项属性+1，同时有25%的几率令它【眩晕】。
 
 
 ----
@@ -959,14 +959,14 @@ English: Instant Barrier
 
 English: Gain +6 [img:shield].Castable only if you have no [img:shield].
 
-简体中文: [img:shield]+6。只在你没有[img:shield]的时候可以施放。
+简体中文: [img:shield]+6。只在你没有 [img:shield]的时候可以施放。
 
 
 `ABILITY_INSTANTBARRIER2_DESC`
 
 English: Gain +6 [img:shield].This spell's mana cost is equal to your current [img:shield].
 
-简体中文: [img:shield]+6。你现在有多少[img:shield]，这个法术就消耗多少魔能。
+简体中文: [img:shield]+6。你现在有多少 [img:shield]，这个法术就消耗多少魔能。
 
 
 ----
@@ -988,7 +988,7 @@ English: Teleport to anything that's electrically conductive. Displace units you
 
 English: Teleport to anything that's electrically conductive. Displace units you teleport onto and deal electric damage to them with a 50% chance to inflict Stun.
 
-简体中文: 传送到场上任一导电的目标上。挤开这个方格上的单位，同时对它造成电系伤害，有50%的几率施加【眩晕】。
+简体中文: 传送到场上任一导电的目标上。挤开这个方格上的单位，同时对它造成电系伤害，有50%的几率造成【眩晕】。
 
 
 ----
@@ -1025,14 +1025,14 @@ English: Shed Scrap
 
 English: Lose 1 [img:shield]. Spawn a junk pile.
 
-简体中文: 失去1点[img:shield]。生成1堆废品。
+简体中文: 失去1点 [img:shield]。生成1堆废品。
 
 
 `ABILITY_SHEDSCRAP2_DESC`
 
 English: Lose 1 [img:shield]. Spawn a junk pile in range 2.
 
-简体中文: 失去1点[img:shield]。在方圆2格之内生成1堆废品。
+简体中文: 失去1点 [img:shield]。在方圆2格之内生成1堆废品。
 
 
 ----
@@ -1047,14 +1047,14 @@ English: Repair Armor
 
 English: Lose all [img:shield], then gain [img:shield] equal to your equipment's starting [img:shield].
 
-简体中文: 失去所有[img:shield]，然后你的装备有多少初始[img:shield]，就获得多少[img:shield]。
+简体中文: 失去所有 [img:shield]，然后你的装备有多少初始 [img:shield]，就获得多少 [img:shield]。
 
 
 `ABILITY_REPAIRARMOR2_DESC`
 
 English: Lose all [img:shield], then give [img:shield] equal to your equipment's starting [img:shield] to yourself or another ally.
 
-简体中文: 失去所有[img:shield]，然后你的装备有多少初始[img:shield]，就令自己或1个友方获得多少[img:shield]。
+简体中文: 失去所有 [img:shield]，然后你的装备有多少初始 [img:shield]，就令自己或1个友方获得多少 [img:shield]。
 
 
 ----
@@ -1143,14 +1143,14 @@ English: Tesla Coil
 
 English: Spawn a tesla coil that shoots lightning bolts at random units with a small chance to inflict Stun.
 
-简体中文: 生成一座特斯拉线圈，会随机向单位射出闪电，有较小的几率施加【眩晕】。
+简体中文: 生成一座特斯拉线圈，会随机向单位射出闪电，有较小的几率造成【眩晕】。
 
 
 `ABILITY_TESLACOIL2_DESC`
 
 English: Spawn a tesla coil in range 7 that shoots lightning bolts at random units with a small chance to inflict Stun.
 
-简体中文: 在7格之内生成一座特斯拉线圈，会随机向单位射出闪电，有较小的几率施加【眩晕】。
+简体中文: 在7格之内生成一座特斯拉线圈，会随机向单位射出闪电，有较小的几率造成【眩晕】。
 
 
 ----
@@ -1187,14 +1187,14 @@ English: Fabricate
 
 English: Give an ally in range 3 a temporary copy of your weapon, if they don't have a weapon.
 
-简体中文: 如果方圆3格之内有友方没有武器，那么临时产生你武器的一件复制品，给这个友方。
+简体中文: 如果方圆3格之内有友方没有武器，那么制作你武器的一件临时复制品，给这个友方。
 
 
 `ABILITY_FABRICATE2_DESC`
 
 English: Give an ally in range 3 a temporary copy of your weapon, if they don't have a weapon.[s:.7](This spell costs less.)[/s]
 
-简体中文: 如果方圆3格之内有友方没有武器，那么临时产生你武器的一件复制品，给这个友方。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 如果方圆3格之内有友方没有武器，那么制作你武器的一件临时复制品，给这个友方。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----

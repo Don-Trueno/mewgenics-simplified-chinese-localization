@@ -55,7 +55,7 @@ English: Rebirth
 
 English: Teleport into a body, destroying it to heal 4 HP, gain +1 [img:int] and +1 [img:con].
 
-简体中文: 传送到1具尸体所在的方格，把它摧毁，恢复4点生命，同时[img:int]+1、[img:con]+1。
+简体中文: 传送到1具尸体所在的方格，把它摧毁，恢复4点生命，同时 [img:int]+1、[img:con]+1。
 
 
 `ABILITY_REBIRTH2_DESC`
@@ -121,14 +121,14 @@ English: Dark Ritual
 
 English: Destroy an adjacent body. The next spell you cast costs 0 mana.
 
-简体中文: 摧毁前后左右相邻的1具尸体。你接下来施放的1个法术耗费0魔能。
+简体中文: 摧毁前后左右相邻的1具尸体。你接下来施放的1个法术耗费0点魔能。
 
 
 `ABILITY_DARKRITUAL2_DESC`
 
 English: Destroy an adjacent body. The next 2 spells you cast cost 0 mana.
 
-简体中文: 摧毁前后左右相邻的1具尸体。你接下来施放的2个法术耗费0魔能。
+简体中文: 摧毁前后左右相邻的1具尸体。你接下来施放的2个法术耗费0点魔能。
 
 
 ----
@@ -143,14 +143,14 @@ English: Evil Incarnate
 
 English: Inflict Fear on all enemies.
 
-简体中文: 对所有敌人施加【害怕】。
+简体中文: 对所有敌人造成【害怕】。
 
 
 `ABILITY_EVILINCARNATE2_DESC`
 
 English: Inflict Fear 1 and Weakness 2 on all enemies.
 
-简体中文: 对所有敌人施加1层【害怕】和2层【虚弱】。
+简体中文: 对所有敌人造成1层【害怕】和2层【虚弱】。
 
 
 ----
@@ -165,14 +165,14 @@ English: Soul Link
 
 English: Inflict Soul Link on units in an area.
 
-简体中文: 对1片区域的单位施加【灵魂链接】。
+简体中文: 对1片区域的单位造成【灵魂链接】。
 
 
 `ABILITY_SOULLINK2_DESC`
 
 English: Inflict Soul Link on units in a large area.
 
-简体中文: 对更大1片区域的单位施加【灵魂链接】。
+简体中文: 对更大1片区域的单位造成【灵魂链接】。
 
 
 ----
@@ -187,14 +187,14 @@ English: We Are One
 
 English: Inflict Soul Link on yourself and every enemy.
 
-简体中文: 对你自己和每个敌人施加【灵魂链接】。
+简体中文: 对你自己和每个敌人造成【灵魂链接】。
 
 
 `ABILITY_WEAREONE2_DESC`
 
 English: Inflict Soul Link on yourself and every enemy. Gain +2 [img:con] and heal 8 HP.
 
-简体中文: 对你自己和每个敌人施加【灵魂链接】。[img:con]+2，同时恢复8点生命。
+简体中文: 对你自己和每个敌人造成【灵魂链接】。[img:con]+2，同时恢复8点生命。
 
 
 ----
@@ -282,7 +282,7 @@ English: Teleport in front of an enemy then Knockback each adjacent unit 4 tiles
 
 English: Teleport in front of an enemy then inflict Knockback 4 and Fear on each adjacent unit.
 
-简体中文: 传送到1个敌人正前方，然后把前后左右相邻的所有单位击退4格，同时施加【害怕】。
+简体中文: 传送到1个敌人正前方，然后把前后左右相邻的所有单位击退4格，同时造成【害怕】。
 
 
 ----
@@ -297,14 +297,14 @@ English: Soul Transfer
 
 English: Give a unit +1 [img:con] and heal it 4 HP. You gain -1 [img:con] and lose 4 health.
 
-简体中文: 令1个单位[img:con]+1、恢复4点生命。你[img:con]-1、失去4点生命。
+简体中文: 令1个单位 [img:con]+1、恢复4点生命。你 [img:con]-1、失去4点生命。
 
 
 `ABILITY_SOULTRANSFER2_DESC`
 
 English: Give a unit +1 [img:con] and heal it 4 HP. You gain -1 [img:con] and lose 4 health.This spell can revive units. If the unit revived was an enemy it gets charmed for the battle.
 
-简体中文: 令1个单位[img:con]+1、恢复4点生命。你[img:con]-1、失去4点生命。这个法术可以复活单位。如果复活的是敌人，那么它本场战斗期间会被【洗脑】。
+简体中文: 令1个单位 [img:con]+1、恢复4点生命。你 [img:con]-1、失去4点生命。这个法术可以复活单位。如果复活的是敌人，那么它本场战斗期间会被【洗脑】。
 
 
 ----
@@ -334,14 +334,14 @@ English: Whisper
 
 English: Inflict Fear and Madness on an adjacent unit.
 
-简体中文: 对前后左右相邻的1个单位施加【害怕】和【癫狂】。
+简体中文: 对前后左右相邻的1个单位造成【害怕】和【癫狂】。
 
 
 `ABILITY_WHISPER2_DESC`
 
 English: Inflict Fear 1 and Madness 2 on a unit in range 4.
 
-简体中文: 对方圆4格之内的1个单位施加1层【害怕】和2层【癫狂】。
+简体中文: 对方圆4格之内的1个单位造成1层【害怕】和2层【癫狂】。
 
 
 ----
@@ -385,7 +385,7 @@ English: Teleport to an open tile.
 
 English: Teleport to a tile. If you teleport into a unit you both take 5 damage, then inflict Fear on it.
 
-简体中文: 传送到一个方格。如果那个方格有单位，那么你们各受5点伤害，然后对它施加【害怕】。
+简体中文: 传送到一个方格。如果那个方格有单位，那么你们各受5点伤害，然后对它造成【害怕】。
 
 
 ----
@@ -400,14 +400,14 @@ English: Leeches
 
 English: Inflict Leech 1 on a unit.
 
-简体中文: 对1个单位施加1层【水蛭】。
+简体中文: 对1个单位造成1层【水蛭】。
 
 
 `ABILITY_LEECHES2_DESC`
 
 English: Inflict Leech 1 and Mana Leech 1 on a unit.
 
-简体中文: 对1个单位施加1层【水蛭】和1层【魔能吸取】。
+简体中文: 对1个单位造成1层【水蛭】和1层【魔能水蛭】。
 
 
 ----
@@ -422,14 +422,14 @@ English: Shriek
 
 English: Inflict Fear 1, Confusion 2, and Madness 2 on units within a cone.
 
-简体中文: 对1片扇形区域的单位施加1层【害怕】、2层【混乱】、2层【癫狂】。
+简体中文: 对1片扇形区域的单位造成1层【害怕】、2层【混乱】、2层【癫狂】。
 
 
 `ABILITY_SHRIEK2_DESC`
 
 English: Inflict Fear 1, Confusion 2, Madness 2 and drain 2 HP from units within a cone.
 
-简体中文: 对1片扇形区域的单位施加1层【害怕】、2层【混乱】、2层【癫狂】，同时吸取它们2点生命。
+简体中文: 对1片扇形区域的单位造成1层【害怕】、2层【混乱】、2层【癫狂】，同时吸取它们2点生命。
 
 
 ----
@@ -503,14 +503,14 @@ English: Blood Geyser
 
 English: Take damage equal to half of your max HP, then deal that much damage and inflict Fear 2 on another unit.
 
-简体中文: 受到伤害，数值等于自身生命上限的一半。受到了多少伤害，就对另外1个单位造成多少伤害，同时施加2层【害怕】。
+简体中文: 受到伤害，数值等于自身生命上限的一半。受到了多少伤害，就对另外1个单位造成多少伤害，同时造成2层【害怕】。
 
 
 `ABILITY_BLOODGEYSER2_DESC`
 
 English: Take damage equal to half of your max HP, then deal that much damage and inflict Fear 2 on units in an area.
 
-简体中文: 受到伤害，数值等于自身生命上限的一半。然后受到了多少伤害，就对1片区域的单位造成多少伤害，同时施加2层【害怕】。
+简体中文: 受到伤害，数值等于自身生命上限的一半。然后受到了多少伤害，就对1片区域的单位造成多少伤害，同时造成2层【害怕】。
 
 
 ----
@@ -525,14 +525,14 @@ English: Flatline
 
 English: Down yourself. You don't get injured. Spawn a shadow copy of yourself that fades after its first turn.[s:.7]The copy can't cast this ability or give extra turns to units.[/s]
 
-简体中文: 令自己倒地。不会落下伤残。生成你的1个影子分身，会在它第一个回合后消失。[s:.7]分身不能施放这个法术，也不能赋予单位额外回合。[/s]
+简体中文: 令自己倒地。不会落下伤残。生成你的1个影子分身，会在它第一个回合结束后消失。[s:.7]分身不能施放这个法术，也不能赋予单位额外回合。[/s]
 
 
 `ABILITY_FLATLINE2_DESC`
 
-English: Down yourself. You don't get injured. Spawn a shadow copy of yourself that fades after its first turn.[s:.7]The copy can't cast this ability or give extra turns to units.[/s][s:.7](This spell costs 0 mana.)[/s]
+English: Down yourself. You don't get injured. Spawn a shadow copy of yourself with full mana that fades after its first turn.[s:.7]The copy can't cast this ability or give extra turns to units.[/s][s:.7](This spell costs 0 mana.)[/s]
 
-简体中文: 令自己倒地。不会落下伤残。生成你的1个影子分身，会在它第一个回合后消失。[s:.7]分身不能施放这个法术，也不能赋予单位额外回合。[/s][s:.7]（这个法术耗费0魔能。）[/s]
+简体中文: 令自己倒地。不会落下伤残。生成你的1个影子分身，这个分身满魔能，会在它第一个回合结束后消失。[s:.7]分身不能施放这个法术，也不能赋予单位额外回合。[/s][s:.7]（这个法术耗费0点魔能。）[/s]
 
 
 ----
@@ -613,14 +613,14 @@ English: Bloodletting
 
 English: Remove all status effects from another unit, then inflict Bleed 5 on it.
 
-简体中文: 清除另外1个单位的所有状态效果，然后对它施加5层【出血】。
+简体中文: 清除另外1个单位的所有状态效果，然后对它造成5层【出血】。
 
 
 `ABILITY_BLOODLETTING2_DESC`
 
 English: Remove all status effects from another unit, then inflict Bleed 5 on it.[s:.7](This spell costs less.)[/s]
 
-简体中文: 清除另外1个单位的所有状态效果，然后对它施加5层【出血】。[s:.7]（这个法术耗费减少。）[/s]
+简体中文: 清除另外1个单位的所有状态效果，然后对它造成5层【出血】。[s:.7]（这个法术耗费减少。）[/s]
 
 
 ----
@@ -635,14 +635,14 @@ English: Mass Psychosis
 
 English: Inflict Madness on all enemies.
 
-简体中文: 对所有敌人施加【癫狂】。
+简体中文: 对所有敌人造成【癫狂】。
 
 
 `ABILITY_MASSPSYCHOSIS2_DESC`
 
 English: Inflict Madness on all enemies.[s:.7](This spell costs less.)[/s]
 
-简体中文: 对所有敌人施加【癫狂】。[s:.7]（这个法术耗费减少。）[/s]
+简体中文: 对所有敌人造成【癫狂】。[s:.7]（这个法术耗费减少。）[/s]
 
 
 ----
@@ -657,14 +657,14 @@ English: Debone
 
 English: Deal damage and inflict Weakness on an adjacent unit. If you have no weapon, equip a bone.
 
-简体中文: 对前后左右相邻的1个单位造成伤害，同时施加【虚弱】。如果你没有武器，那么装备一根骨头。
+简体中文: 对前后左右相邻的1个单位造成伤害，同时造成【虚弱】。如果你没有武器，那么装备一根骨头。
 
 
 `ABILITY_DEBONE2_DESC`
 
 English: Deal damage, inflict Weakness and Immobile on an adjacent unit. If you have no weapon, equip a bone.
 
-简体中文: 对前后左右相邻的1个单位造成伤害，施加【虚弱】和【移动受限】。如果你没有武器，那么装备一根骨头。
+简体中文: 对前后左右相邻的1个单位造成伤害，造成【虚弱】和【移动受限】。如果你没有武器，那么装备一根骨头。
 
 
 ----
@@ -701,7 +701,7 @@ English: Haunt
 
 English: Damage any unit and inflict Fear.[s:.7]Castable while downed.[/s]
 
-简体中文: 对场上任一单位造成伤害、施加【害怕】。[s:.7]倒地期间也能施放。[/s]
+简体中文: 对场上任一单位造成伤害、造成【害怕】。[s:.7]倒地期间也能施放。[/s]
 
 
 ----
@@ -716,7 +716,7 @@ English: Spook
 
 English: Deal damage to any unit. This has a 25% chance to inflict Fear.[s:.7]Castable while downed.[/s]
 
-简体中文: 对场上任一单位造成伤害，有25%的几率施加【害怕】。[s:.7]倒地期间也能施放。[/s]
+简体中文: 对场上任一单位造成伤害，有25%的几率造成【害怕】。[s:.7]倒地期间也能施放。[/s]
 
 
 ----
@@ -731,14 +731,14 @@ English: Carrion Shot
 
 English: Deal 1 damage and inflict Leech 1.[s:.7]This spell is stronger and castable while you're downed.[/s]
 
-简体中文: 造成1点伤害，同时施加1层【水蛭】。[s:.7]这个法术效果增强，而且在你倒地期间也能施放。[/s]
+简体中文: 造成1点伤害，同时施加1层【水蛭】。[s:.7]你倒地期间，这个法术也能施放，而且效果增强。[/s]
 
 
 `ABILITY_CARRIONSHOT2_DESC`
 
 English: Deal 2 damage and inflict Leech 2.[s:.7]This spell is stronger and castable while you're downed.[/s]
 
-简体中文: 造成2点伤害，同时施加2层【水蛭】。[s:.7]这个法术效果增强，而且在你倒地期间也能施放。[/s]
+简体中文: 造成2点伤害，同时施加2层【水蛭】。[s:.7]你倒地期间，这个法术也能施放，而且效果增强。[/s]
 
 
 ----
@@ -753,14 +753,14 @@ English: Lifedrain
 
 English: Drain 2 HP at melee range.[s:.7]This spell is much stronger and castable while you're downed. If this kills a unit, revive with 50% hp.[/s]
 
-简体中文: 在近身范围吸取2点生命。[s:.7]这个法术效果大大增强，而且在你倒地期间也能施放。如果这个法术击杀单位，那么你以50%的生命复活。[/s]
+简体中文: 在近身范围吸取2点生命。[s:.7]你倒地期间，这个法术也能施放，而且效果大大增强。如果这个法术击杀单位，那么你以50%的生命复活。[/s]
 
 
 `ABILITY_LIFEDRAIN2_DESC`
 
 English: Drain 2 HP at melee range.[s:.7]This spell is much stronger and castable while you're downed. If this kills a unit, revive with max hp.[/s]
 
-简体中文: 在近身范围吸取2点生命。[s:.7]这个法术效果大大增强，而且在你倒地期间也能施放。如果这个法术击杀单位，那么你满生命复活。[/s]
+简体中文: 在近身范围吸取2点生命。[s:.7]你倒地期间，这个法术也能施放，而且效果大大增强。如果这个法术击杀单位，那么你满生命复活。[/s]
 
 
 ----
@@ -775,14 +775,14 @@ English: Coffin Flop
 
 English: Jump to an open tile in range 2.[s:.7]This spell is stronger and castable while you're downed. When downed you can land on units dealing damage and inflicting Madness. [/s]
 
-简体中文: 跳到方圆2格之内的1个空格。[s:.7]这个法术效果增强，而且你倒地期间也能施放。你倒地的时候，可以砸在单位身上，造成伤害，同时施加【癫狂】。[/s]
+简体中文: 跳到方圆2格之内的1个空格。[s:.7]你倒地期间，这个法术也能施放，而且效果增强。你倒地的时候，可以砸在单位身上，造成伤害，同时造成【癫狂】。[/s]
 
 
 `ABILITY_COFFINFLOP2_DESC`
 
 English: Jump to an open tile in range 3.[s:.7]This spell is stronger and castable while you're downed. When downed you can land on units anywhere dealing damage and inflicting Madness 2. [/s]
 
-简体中文: 跳到方圆3格之内的1个空格。[s:.7]这个法术效果增强，而且你倒地期间也能施放。你倒地的时候，可以砸在场上任一位置的单位身上，造成伤害，同时施加2层【癫狂】。[/s]
+简体中文: 跳到方圆3格之内的1个空格。[s:.7]你倒地期间，这个法术也能施放，而且效果增强。你倒地的时候，可以砸在场上任一位置的单位身上，造成伤害，同时造成2层【癫狂】。[/s]
 
 
 ----
@@ -797,14 +797,14 @@ English: Donate Blood
 
 English: Heal a unit 5 HP, then take 10 damage.[s:.7]Castable while you're downed. If you do, take no damage and give what you heal All Stats Up.[/s]
 
-简体中文: 令1个单位恢复5点生命，然后自己受到10点伤害。[s:.7]你倒地期间也能施放。如果倒地期间施放，那么你不会受到伤害，而且你治疗的目标所有属性提升。[/s]
+简体中文: 令1个单位恢复5点生命，然后自己受到10点伤害。[s:.7]你在倒地期间也能施放。如果倒地期间施放，那么你不会受到伤害，而且你治疗的目标所有属性提升。[/s]
 
 
 `ABILITY_DONATEBLOOD2_DESC`
 
 English: Heal all units in an area 5 HP, then take 10 damage.[s:.7]Castable while you're downed. If you do, take no damage and give what you heal All Stats Up.[/s]
 
-简体中文: 令1片区域所有单位恢复5点生命，然后自己受到10点伤害。[s:.7]你倒地期间也能施放。如果倒地期间施放，那么你不会受到伤害，而且你治疗的目标所有属性提升。[/s]
+简体中文: 令1片区域所有单位恢复5点生命，然后自己受到10点伤害。[s:.7]你在倒地期间也能施放。如果倒地期间施放，那么你不会受到伤害，而且你治疗的目标所有属性提升。[/s]
 
 
 ----
@@ -819,14 +819,14 @@ English: Seance
 
 English: Spawn a ghost Familiar that fades after its first turn.[s:.7]Castable while you're downed. If you do, spawn a shadow copy of yourself instead.[/s]
 
-简体中文: 生成1个鬼魂跟班，会在它的第一个回合后消失。[s:.7]你倒地期间也能施放。如果倒地期间施放，改为生成你的1个影子分身。[/s]
+简体中文: 生成1个鬼魂跟班，会在它的第一个回合后消失。[s:.7]你在倒地期间也能施放。如果倒地期间施放，改为生成你的1个影子分身。[/s]
 
 
 `ABILITY_SEANCE2_DESC`
 
 English: Spawn a ghost Familiar that fades after its second turn.[s:.7]Castable while you're downed. If you do, spawn a shadow copy of yourself instead.[/s]
 
-简体中文: 生成1个鬼魂跟班，会在它的第二个回合后消失。[s:.7]你倒地期间也能施放。如果倒地期间施放，改为生成你的1个影子分身。[/s]
+简体中文: 生成1个鬼魂跟班，会在它的第二个回合后消失。[s:.7]你在倒地期间也能施放。如果倒地期间施放，改为生成你的1个影子分身。[/s]
 
 
 ----
@@ -848,7 +848,7 @@ English: Until your next turn, you won't get injured if you're downed.
 
 English: Until your next turn, you won't get injured if you're downed.When downed, inflict Confusion 10 on the unit that downed you.
 
-简体中文: 你下个回合之前，你倒地不会落下伤残。倒地时，对击倒你的单位施加10层【混乱】。
+简体中文: 你下个回合之前，你倒地不会落下伤残。倒地时，对击倒你的单位造成10层【混乱】。
 
 
 ----
@@ -885,14 +885,14 @@ English: Curse
 
 English: Give a unit -4 [img:lck].
 
-简体中文: 令1个单位[img:lck]-4。
+简体中文: 令1个单位 [img:lck]-4。
 
 
 `ABILITY_CURSE2_DESC`
 
 English: Give a unit -4 [img:lck].[s:.7](This spell has increased range)[/s]
 
-简体中文: 令1个单位[img:lck]-4。[s:.7]（这个法术范围扩大）[/s]
+简体中文: 令1个单位 [img:lck]-4。[s:.7]（这个法术范围扩大）[/s]
 
 
 ----
@@ -951,14 +951,14 @@ English: Hush
 
 English: Inflict Sleep 1 on an adjacent unit.
 
-简体中文: 对前后左右相邻的1个单位施加1层【睡着】。
+简体中文: 对前后左右相邻的1个单位造成1层【睡着】。
 
 
 `ABILITY_HUSH2_DESC`
 
 English: Inflict Sleep 1 on a unit in range 4.
 
-简体中文: 对方圆4格之内1个单位施加1层【睡着】。
+简体中文: 对方圆4格之内1个单位造成1层【睡着】。
 
 
 ----
@@ -995,14 +995,14 @@ English: Forbidden Famine
 
 English: Inflict Weakness 5, Poison 2, and Madness 2 on all enemies.There are permanent consequences for casting this spell… but maybe not for you. [s:.7](Castable once per battle.)[/s]
 
-简体中文: 对所有敌人施加5层【虚弱】、2层【中毒】和2层【癫狂】。施放这个法术会造成永久的后果……但或许不会影响你。[s:.7]（每场战斗可以施放1次。）[/s]
+简体中文: 对所有敌人造成5层【虚弱】、2层【中毒】和2层【癫狂】。施放这个法术会造成永久的后果……但或许不会影响你。[s:.7]（每场战斗可以施放1次。）[/s]
 
 
 `ABILITY_FORBIDDENFAMINE2_DESC`
 
-English: Inflict Leech 2, Weakness 5, Poison 2, and Madness 2 on all enemies.There are permanent consequences for casting this spell… but maybe not for you. [s:.7](Castable once per battle.)[/s]
+English: Inflict Leech 2, Weakness 5, Poison 5, and Madness 2 on all enemies.There are permanent consequences for casting this spell… but maybe not for you. [s:.7](Castable once per battle.)[/s]
 
-简体中文: 对所有敌人施加2层【水蛭】、5层【虚弱】、2层【中毒】和2层【癫狂】。施放这个法术会造成永久的后果……但或许不会影响你。[s:.7]（每场战斗可以施放1次。）[/s]
+简体中文: 对所有敌人造成2层【水蛭】、5层【虚弱】、2层【中毒】和2层【癫狂】。施放这个法术会造成永久的后果……但或许不会影响你。[s:.7]（每场战斗可以施放1次。）[/s]
 
 
 ----
@@ -1039,14 +1039,14 @@ English: Trade Life
 
 English: Swap HP with an ally in range 3.[s:.7]Castable while you're downed. If this spell downs you or the ally, neither are injured.[/s]
 
-简体中文: 跟方圆3格之内1个友方对调生命。[s:.7]你倒地期间也能施放。即使这个法术令你或友方倒地，你们也不会落下伤残。[/s]
+简体中文: 跟方圆3格之内1个友方对调生命。[s:.7]你在倒地期间也能施放。即使这个法术令你或友方倒地，你们也不会落下伤残。[/s]
 
 
 `ABILITY_TRADELIFE2_DESC`
 
 English: Swap HP with any ally.[s:.7]Castable while you're downed. If this spell downs you or the ally, neither are injured.[/s]
 
-简体中文: 与场上任一友方对调生命。[s:.7]你倒地期间也能施放。即使这个法术令你或友方倒地，你们也不会落下伤残。[/s]
+简体中文: 与场上任一友方对调生命。[s:.7]你在倒地期间也能施放。即使这个法术令你或友方倒地，你们也不会落下伤残。[/s]
 
 
 ----
@@ -1127,14 +1127,14 @@ English: Spider Egg
 
 English: Inflict Infested 1 on a unit in range 3.
 
-简体中文: 对方圆3格之内的1个单位施加1层【滋生】。
+简体中文: 对方圆3格之内的1个单位造成1层【滋生】。
 
 
 `ABILITY_SPIDEREGG2_DESC`
 
 English: Deal 1 damage and inflict Infested 1 on any unit.
 
-简体中文: 对场上任一单位造成1点伤害、施加1层【滋生】。
+简体中文: 对场上任一单位造成1点伤害、造成1层【滋生】。
 
 
 ----

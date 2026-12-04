@@ -32,7 +32,7 @@ English: [m:shocked]I mean, I don't wanna die! That's insane!
 
 English: You I could live without... but what about me!?
 
-简体中文: 我没你也能活……但要是没有我呢？！
+简体中文: 没了你，我也能活……但要是没了我呢？！
 
 
 `NPC_BEANIES_ENDING_6`

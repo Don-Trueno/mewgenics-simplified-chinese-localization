@@ -33,14 +33,14 @@ English: Soul Shatter
 
 English: When you kill a unit, deal 1 damage to all enemies.
 
-简体中文: 你击杀单位时，对所有敌人造成1点伤害
+简体中文: 你击杀单位时，对所有敌人造成1点伤害。
 
 
 `PASSIVE_SOULSHATTER2_DESC`
 
 English: When you kill a unit, deal 2 damage to all enemies.
 
-简体中文: 你击杀单位时，对所有敌人造成2点伤害
+简体中文: 你击杀单位时，对所有敌人造成2点伤害。
 
 
 ----
@@ -99,14 +99,14 @@ English: Full Power
 
 English: While at full mana, your basic attack deals triple damage and has +3 Knockback.
 
-简体中文: 魔能全满时，你的普通攻击会造成3倍伤害，同时击退距离+3。
+简体中文: 魔能全满时，你的普通攻击会造成3倍伤害，同时击退+3。
 
 
 `PASSIVE_FULLPOWER2_DESC`
 
 English: While at full mana, your basic attack deals triple damage and has +3 Knockback.Bonus Ability: Grow Head.
 
-简体中文: 魔能全满时，你的普通攻击会造成3倍伤害，同时击退距离+3。奖励能力：长脑袋。
+简体中文: 魔能全满时，你的普通攻击会造成3倍伤害，同时击退+3。奖励能力：长脑袋。
 
 
 ----
@@ -231,14 +231,14 @@ English: Beckon
 
 English: Your basic attack has +4 Knockback.
 
-简体中文: 你普通攻击的击退距离+4。
+简体中文: 你普通攻击的击退+4。
 
 
 `PASSIVE_BECKON2_DESC`
 
 English: Your basic attack has +4 Knockback and Chain Knockback.
 
-简体中文: 你普通攻击的击退距离+4，而且可以连锁击退
+简体中文: 你普通攻击的击退+4，而且可以连锁击退
 
 
 ----
@@ -253,14 +253,14 @@ English: Mind Tempest
 
 English: After every sixth spell you cast, gain All Stats Up and +1 Magic Damage.
 
-简体中文: 6个法术一个周期，每个周期当你施放第6个法术时，所有属性提升，同时魔法伤害+1。
+简体中文: 每当你施放了6次法术，所有属性提升，同时魔法伤害+1。
 
 
 `PASSIVE_MINDTEMPEST2_DESC`
 
 English: After every sixth spell you cast, gain All Stats Up, +1 Magic Damage, and reduce the cost of your spells by 1 mana.
 
-简体中文: 6个法术一个周期，每个周期当你施放第6个法术时，所有属性提升、魔法伤害+1，同时你法术的魔能耗费-1。
+简体中文: 每当你施放了6次法术，所有属性提升、魔法伤害+1，同时你法术的魔能耗费-1。
 
 
 ----
@@ -275,14 +275,14 @@ English: Overflow
 
 English: While at full mana, gain +2 Brace and Flying Movement. Your mana is uncapped.
 
-简体中文: 魔能全满时，【招架】+2，同时可以飞行移动。你的魔能没有上限。
+简体中文: 魔能达到或超过上限数值时，【招架】+2，同时可以飞行移动。你的魔能没有上限。
 
 
 `PASSIVE_OVERFLOW2_DESC`
 
-English: While at full mana, gain +2 Brace and Teleportation. Your mana is uncapped.
+English: While at full mana, gain +3 Brace and Teleportation. Your mana is uncapped.
 
-简体中文: 魔能全满时，【招架】+2，同时可以传送。你的魔能没有上限。
+简体中文: 魔能达到或超过上限数值时，【招架】+3，同时可以传送。你的魔能没有上限。
 
 
 ----
@@ -297,14 +297,14 @@ English: Omniscience
 
 English: You can see EVERYTHING. Line of sight restrictions are ignored.
 
-简体中文: 你能看到一切，无视所有视线限制
+简体中文: 你能看到一切，无视所有视线限制。
 
 
 `PASSIVE_OMNISCIENCE2_DESC`
 
 English: You can see EVERYTHING. Line of sight restrictions are ignored.
 
-简体中文: 你能看到一切，无视所有视线限制
+简体中文: 你能看到一切，无视所有视线限制。
 
 
 ----
@@ -326,7 +326,7 @@ English: Units that attack or contact you get knocked back 10 tiles.
 
 English: Units that attack or contact you get knocked back 10 tiles and are Immobilized.
 
-简体中文: 攻击或接触你的单位会被击退10格，而且无法移动。
+简体中文: 攻击或接触你的单位会被击退10格，而且【移动受限】。
 
 
 ----
@@ -363,14 +363,14 @@ English: Mad Visage
 
 English: All injuries you get are Disfigured.While at full mana, your basic action inflicts Madness.While you have 0 or less [img:cha] you can attack an additional time each turn.
 
-简体中文: 你获得的所有伤残都会是毁容。魔能全满时，你的基础行动会施加【癫狂】。你的[img:cha]不高于0时，每个回合获得1次奖励攻击。
+简体中文: 你获得的所有伤残都会是毁容。魔能全满时，你的基础行动会施加【癫狂】。你的 [img:cha]不高于0时，每个回合获得1次奖励攻击。
 
 
 `PASSIVE_MADVISAGE2_DESC`
 
 English: All injuries you get are Disfigured.Units that contact or attack you get Madness.While at full mana, your basic attack inflicts Madness.While at 0 [img:cha] you can attack 2 additional times each turn.
 
-简体中文: 你获得的所有伤残都会是毁容。攻击或接触你的单位会获得【癫狂】。魔能全满时，你的普通攻击会施加【癫狂】。你的[img:cha]为0时，每个回合获得2次奖励攻击。
+简体中文: 你获得的所有伤残都会是毁容。攻击或接触你的单位会获得【癫狂】。魔能全满时，你的普通攻击会施加【癫狂】。你的 [img:cha]为0时，每个回合获得2次奖励攻击。
 
 
 ----
@@ -436,7 +436,7 @@ English: When you gain excess mana, emit that many Sparkles.
 
 English: When you gain excess mana, emit that many Sparkles and remove all your debuffs.
 
-简体中文: 你的魔能超出上限时，放出【闪光】，数量等于超出上限的魔能，同时清除自身所有减益
+简体中文: 你的魔能超出上限时，放出【闪光】，数量等于超出上限的魔能，同时清除自身所有减益。
 
 
 ----

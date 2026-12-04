@@ -11,14 +11,14 @@ English: Way of the Hare
 
 English: For the rest of the battle, you can move an extra time each turn.
 
-简体中文: 本场战斗期间，你每个回合获得1次奖励移动。
+简体中文: 本场战斗期间，你每个回合可以额外移动1次。
 
 
 `ABILITY_WAYOFTHEHARE2_DESC`
 
 English: For the rest of the battle, you can move an extra time each turn.[s:.7](This spell costs less.)[/s]
 
-简体中文: 本场战斗期间，你每个回合获得1次奖励移动。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 本场战斗期间，你每个回合可以额外移动1次。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -40,7 +40,7 @@ English: Dash forward one tile and attack.
 
 English: Dash forward one tile and attack, twice!
 
-简体中文: 向前突进1格，然后攻击。两次！
+简体中文: 向前突进1格，然后攻击。然后再来一次！
 
 
 ----
@@ -62,7 +62,7 @@ English: Shoot an energy blast in a straight line.
 
 English: Shoot a high damage energy blast in a straight line.
 
-简体中文: 直线发射1次高伤害的冲击。
+简体中文: 直线发射1次高伤害的能量冲击。
 
 
 ----
@@ -99,14 +99,14 @@ English: Stone Fists
 
 English: Gain [img:str] and [img:dex] equal to your [img:shield] until the end of your turn.
 
-简体中文: 你的回合结束之前，[img:str]和[img:dex]提升，幅度等于自身[img:shield]的数值。
+简体中文: 你的回合结束之前，[img:str]和 [img:dex]提升，幅度等于自身 [img:shield]的数值。
 
 
 `ABILITY_STONEFISTS2_DESC`
 
 English: Convert your [img:shield] to [img:str] and [img:dex] for the rest of the battle.
 
-简体中文: 本场战斗期间，你的[img:shield]转化为[img:str]和[img:dex]。
+简体中文: 本场战斗期间，你的 [img:shield]转化为 [img:str]和 [img:dex]。
 
 
 ----
@@ -121,14 +121,14 @@ English: Transcend
 
 English: Cleanse your debuffs and gain +1 [img:shield].
 
-简体中文: 清除自身减益，同时[img:shield]+1。
+简体中文: 清除自身减益，同时 [img:shield]+1。
 
 
 `ABILITY_TRANSCEND2_DESC`
 
 English: Cleanse your debuffs and gain +1 [img:shield]. At the end of each round, automatically cast this spell for free.
 
-简体中文: 清除自身减益，同时[img:shield]+1。每轮结束时，这个法术会免费自动施放。
+简体中文: 清除自身减益，同时 [img:shield]+1。每轮结束时，这个法术会免费自动施放。
 
 
 ----
@@ -165,14 +165,14 @@ English: Bruise
 
 English: Your basic attack inflicts Bruise until the end of the turn.[s:.7](Castable once per turn.)[/s]
 
-简体中文: 回合结束之前，你的普通攻击会施加【瘀伤】。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: 回合结束之前，你的普通攻击会造成【瘀伤】。[s:.7]（每个回合可以施放1次）[/s]
 
 
 `ABILITY_BRUISE2_DESC`
 
 English: Your basic attack inflicts Bruise until the end of the turn.
 
-简体中文: 回合结束之前，你的普通攻击会施加【瘀伤】。
+简体中文: 回合结束之前，你的普通攻击会造成【瘀伤】。
 
 
 ----
@@ -209,14 +209,14 @@ English: Finisher
 
 English: Dash forward three tiles and attack. This deals 2 damage for each action you've taken this turn.[s:.7](Castable once per turn.)[/s]
 
-简体中文: 向前突进3格，攻击。自身这个回合每行动过1次，这个法术就多造成2点伤害。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: 向前突进3格，攻击。这个法术的伤害数值等于自身这个回合的行动次数乘以2。[s:.7]（每个回合可以施放1次）[/s]
 
 
 `ABILITY_FINISHER2_DESC`
 
 English: Dash forward three tiles and attack. This deals 2 damage for each action you've taken this turn.[s:.7](This spell costs 0 mana. Castable once per turn.)[/s]
 
-简体中文: 向前突进3格，攻击。自身这个回合每行动过1次，这个法术就多造成2点伤害。[s:.7]（这个法术耗费0魔能。每个回合可以施放1次）[/s]
+简体中文: 向前突进3格，攻击。这个法术的伤害数值等于自身这个回合的行动次数乘以2。[s:.7]（这个法术耗费0点魔能。每个回合可以施放1次）[/s]
 
 
 ----
@@ -238,7 +238,7 @@ English: Gain +8 [img:shield] and knock back adjacent units two tiles. This spel
 
 English: Gain +8 [img:shield] and knock back adjacent units two tiles. This spell costs 3 mana less and grants 1 extra [img:shield] for each action you've taken this turn.[s:.7](Castable once per turn.)[/s]
 
-简体中文: [img:shield]+8，同时把前后左右相邻的单位击退2格。自身这个回合每行动过1次，这个法术魔能耗费就减少3点，同时[img:shield]+1。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: [img:shield]+8，同时把前后左右相邻的单位击退2格。自身这个回合每行动过1次，这个法术魔能耗费就减少3点，同时 [img:shield]+1。[s:.7]（每个回合可以施放1次）[/s]
 
 
 ----
@@ -326,7 +326,7 @@ English: Jump to a tile. Bounce off any unit you land on, damaging that unit.
 
 English: Jump to a tile. Bounce off any unit you land on, damaging and Bruising that unit.
 
-简体中文: 跳到其他方格。如果落点有单位，那么被它弹开，但对它造成伤害，同时施加【瘀伤】。
+简体中文: 跳到其他方格。如果落点有单位，那么被它弹开，但对它造成伤害，同时造成【瘀伤】。
 
 
 ----
@@ -363,14 +363,14 @@ English: Porcupine
 
 English: Gain +2 temporary Brace and +2 temporary Thorns until your next turn.
 
-简体中文: 你下个回合之前，临时【招架】和临时【尖刺】分别+2。
+简体中文: 你下个回合之前，临时【招架】+2、临时【尖刺】+2。
 
 
 `ABILITY_PORCUPINE2_DESC`
 
 English: Gain +2 temporary Brace and +2 temporary Thorns until your next turn. Also reflect the next projectile you're hit by.
 
-简体中文: 你下个回合之前，临时【招架】和临时【尖刺】分别+2。还会反弹下一次命中你的投射物。
+简体中文: 你下个回合之前，临时【招架】+2、临时【尖刺】+2。还会反弹下一次命中你的投射物。
 
 
 ----
@@ -407,14 +407,14 @@ English: Deep Dive
 
 English: Become downed. You don't get injured. At the end of the next round, you're revived with 1 HP, 15 [img:shield], and All Stats Up.
 
-简体中文: 倒地，不会落下伤残。下一轮结束时，你会以1点生命复活，获得15点[img:shield]，同时所有属性提升。
+简体中文: 倒地，不会落下伤残。下一轮结束时，你会以1点生命复活，获得15点 [img:shield]，同时所有属性提升。
 
 
 `ABILITY_DEEPDIVE2_DESC`
 
 English: Become downed. You don't get injured. At the end of the next round, you're revived with 50% HP, 20 [img:shield], 2 [img:divineshield], and All Stats Up 2.
 
-简体中文: 倒地，不会落下伤残。下一轮结束时，你会以50%的生命复活，获得20点[img:shield]、2点[img:divineshield]，同时所有属性提升2。
+简体中文: 倒地，不会落下伤残。下一轮结束时，你会以50%的生命复活，获得20点 [img:shield]、2点 [img:divineshield]，同时所有属性提升2。
 
 
 ----
@@ -429,14 +429,14 @@ English: Hop n' Block
 
 English: Jump to a tile, then gain +2 [img:shield] for each enemy adjacent to the tile you land on.
 
-简体中文: 跳到一个方格上，然后前后左右每有1个敌人相邻，就[img:shield]+2。
+简体中文: 跳到一个方格上，然后前后左右每有1个敌人相邻，就 [img:shield]+2。
 
 
 `ABILITY_HOPNBLOCK2_DESC`
 
 English: Jump to any tile, then gain +2 [img:shield] for each enemy adjacent to the tile you land on.
 
-简体中文: 跳到场上任一方格上，然后前后左右每有1个敌人相邻，就[img:shield]+2。
+简体中文: 跳到场上任一方格上，然后前后左右每有1个敌人相邻，就 [img:shield]+2。
 
 
 ----
@@ -451,14 +451,14 @@ English: Way of the Owl
 
 English: For the rest of the battle, the first spell you cast each turn is cast twice.
 
-简体中文: 本场战斗期间，你每个回合第一次施放法术会施放两次。
+简体中文: 本场战斗期间，你每个回合第一次施放法术会施放2次。
 
 
 `ABILITY_WAYOFTHEOWL2_DESC`
 
 English: For the rest of the battle, the first spell you cast each turn is cast twice.[s:.7](This spell costs less.)[/s]
 
-简体中文: 本场战斗期间，你每个回合第一次施放法术会施放两次。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 本场战斗期间，你每个回合第一次施放法术会施放2次。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -539,14 +539,14 @@ English: Air Burst
 
 English: A burst of air that knocks back units diagonally from the target.
 
-简体中文: 一股气，把目标方格的单位沿对角线方向击退。
+简体中文: 一股气，把目标方格斜角方向的单位向外击退。
 
 
 `ABILITY_AIRBURST2_DESC`
 
 English: A large burst of air that knocks back units diagonally from the target.
 
-简体中文: 气更足，把目标方格的单位沿对角线方向击退。
+简体中文: 气更足，把目标方格斜角方向的单位向外击退。
 
 
 ----
@@ -612,7 +612,7 @@ English: A melee attack that does 3 more damage each time you use it on the same
 
 English: A melee attack that does 4 more damage each time you use it on the same turn. This attack inflicts all status effects your basic attack does.[s:.7](This spell costs less.)[/s]
 
-简体中文: 近身攻击，同一回合每用一次，这个能力伤害就多4点。你普通攻击能施加的状态效果，这个攻击都会施加。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 近身攻击，同一回合每用一次，这个攻击伤害就多4点。你普通攻击能施加的状态效果，这个攻击都会施加。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -649,14 +649,14 @@ English: Perfect Form
 
 English: Gain +1 [img:shield] for each empty armor slot you have, then switch stances.
 
-简体中文: 每有1个防具栏位空着，就[img:shield]+1，然后切换架势。
+简体中文: 每有1个防具栏位空着，就 [img:shield]+1，然后切换架势。
 
 
 `ABILITY_PERFECTFORM2_DESC`
 
 English: Gain +1 [img:shield] and heal 1 HP for each empty armor slot you have, then switch stances.
 
-简体中文: 每有1个防具栏位空着，就[img:shield]+1，同时恢复1点生命，然后切换架势。
+简体中文: 每有1个防具栏位空着，就 [img:shield]+1，同时恢复1点生命，然后切换架势。
 
 
 ----
@@ -722,7 +722,7 @@ English: A ten-hit multi-strike melee attack with Knockback 10 at the end of the
 
 English: A ten-hit multi-strike melee attack with Knockback 10 at the end of the combo. Each hit has a 10% chance to inflict Bruise. The final hit deals extra damage.
 
-简体中文: 近身10段攻击，最后1段击退10格。每段攻击有10%的几率施加【瘀伤】。最后1击伤害增加。
+简体中文: 近身10段攻击，最后1段击退10格。每段攻击有10%的几率造成【瘀伤】。最后1击伤害增加。
 
 
 ----
@@ -737,14 +737,14 @@ English: Ocular Pat Down
 
 English: Inflict Marked and Magic Weakness 1 on a unit.
 
-简体中文: 对1个单位施加1层【标记】和1层【魔法克制】。
+简体中文: 对1个单位造成1层【标记】和1层【魔法克制】。
 
 
 `ABILITY_OCULARPATDOWN2_DESC`
 
 English: Inflict Marked 3 and Magic Weakness 3 on a unit.
 
-简体中文: 对1个单位施加3层【标记】和3层【魔法克制】。
+简体中文: 对1个单位造成3层【标记】和3层【魔法克制】。
 
 
 ----
@@ -759,14 +759,14 @@ English: Ki Burst
 
 English: Deal 1 damage and knockback adjacent units. Gain +1 [img:shield].
 
-简体中文: 对前后左右相邻的单位造成1点伤害并击退，同时[img:shield]+1。
+简体中文: 对前后左右相邻的单位造成1点伤害并击退，同时 [img:shield]+1。
 
 
 `ABILITY_KIBURST2_DESC`
 
 English: Deal 2 damage and knockback adjacent units 2 tiles. Gain +2 [img:shield].
 
-简体中文: 对前后左右相邻的单位造成2点伤害并击退2格，同时[img:shield]+2。
+简体中文: 对前后左右相邻的单位造成2点伤害并击退2格，同时 [img:shield]+2。
 
 
 ----
@@ -781,14 +781,14 @@ English: Dragon Punch
 
 English: A magic damage melee attack with knockback 3 that inflicts Confusion.
 
-简体中文: 近身攻击，造成魔法伤害，击退3格，同时施加【混乱】。
+简体中文: 近身攻击，造成魔法伤害，击退3格，同时造成【混乱】。
 
 
 `ABILITY_DRAGONPUNCH2_DESC`
 
 English: A strong magic damage melee attack with knockback 10 that inflicts Confusion.
 
-简体中文: 近身攻击，造成大量魔法伤害，击退10格，同时施加【混乱】。
+简体中文: 近身攻击，造成大量魔法伤害，击退10格，同时造成【混乱】。
 
 
 ----
@@ -906,14 +906,14 @@ English: Unbridled Hits
 
 English: A weak melee attack that hits an extra time for each empty armor slot you have.
 
-简体中文: 较弱的近身攻击。自身每有1个防具栏位空着，这个攻击就会额外命中1次。
+简体中文: 近身攻击，威力较小。自身每有1个防具栏位空着，这个攻击就会额外命中1次。
 
 
 `ABILITY_UNBRIDLEDHITS2_DESC`
 
 English: A weak melee attack that hits two extra times for each empty armor slot you have.
 
-简体中文: 较弱的近身攻击。自身每有1个防具栏位空着，这个攻击就会额外命中2次。
+简体中文: 近身攻击，威力较小。自身每有1个防具栏位空着，这个攻击就会额外命中2次。
 
 
 ----
@@ -928,7 +928,7 @@ English: Kamehameha
 
 English: Fire a magic blast at a unit within 5 tiles. Requires line of sight.[s:.7](Castable once per battle. If all your armor slots are empty, castable once per turn.)[/s]
 
-简体中文: 对5格之内的1个单位发射魔法冲击，需要对方在视线内。[s:.7]（每场战斗可以施放1次。如果防具栏位全空，那么每个回合可以施放1次）[/s]
+简体中文: 对5格之内的1个单位发射魔法冲击，需要有视线。[s:.7]（每场战斗可以施放1次。如果防具栏位全空，那么每个回合可以施放1次）[/s]
 
 
 `ABILITY_KAMEHAMEHA2_DESC`
@@ -950,14 +950,14 @@ English: Sidestep
 
 English: Move one tile and gain +1 [img:shield].
 
-简体中文: 移动1格，同时[img:shield]+1。
+简体中文: 移动1格，同时 [img:shield]+1。
 
 
 `ABILITY_SIDESTEP2_DESC`
 
 English: Move one tile and gain +1 [img:shield].This spell costs 0 mana the first time you cast it each turn.
 
-简体中文: 移动1格，同时[img:shield]+1。这个法术每个回合第一次施放时，魔能耗费为0。
+简体中文: 移动1格，同时 [img:shield]+1。这个法术每个回合第一次施放时，魔能耗费为0。
 
 
 ----
@@ -972,14 +972,14 @@ English: Unimpeded Lunge
 
 English: Dash forward X spaces, gain +X [img:shield], deal X damage, and deal X knockback.X is equal to the number of empty armor slots you have plus one.
 
-简体中文: 向前突进，[img:shield]增加，造成伤害和击退。突击的距离、[img:shield]的增加、伤害和击退力度都等于自身空防具栏位的数量+1。
+简体中文: 向前突进，[img:shield]增加，造成伤害和击退。突进的距离、[img:shield]的增加、伤害和击退力度都等于自身空防具栏位的数量+1。
 
 
 `ABILITY_UNIMPEDEDLUNGE2_DESC`
 
 English: Dash forward X spaces, gain +X [img:shield], deal X damage, and deal X knockback.X is equal to twice the number of empty armor slots you have.
 
-简体中文: 向前突进，[img:shield]增加，造成伤害和击退。突击的距离、[img:shield]的增加、伤害和击退力度都等于自身空防具栏位的数量乘以二。
+简体中文: 向前突进，[img:shield]增加，造成伤害和击退。突进的距离、[img:shield]的增加、伤害和击退力度都等于自身空防具栏位的数量乘以2。
 
 
 ----
@@ -994,14 +994,14 @@ English: Double Dragon
 
 English: Summon a 1 HP illusion of yourself within three tiles that mimics your basic attack, but in the opposite direction of you. It dies at the end of your turn.
 
-简体中文: 在方圆3格之内召唤1个幻象，只有1点生命，它会模仿你的普通攻击，但方向跟你相反。你的回合结束时，它会消失。
+简体中文: 在方圆3格之内召唤自身的1个幻象，只有1点生命，它会模仿你的普通攻击，但方向跟你相反。你的回合结束时，它会消失。
 
 
 `ABILITY_DOUBLEDRAGON2_DESC`
 
 English: Summon a 1 HP illusion of yourself on any tile that mimics your basic attack, but in the opposite direction of you. It dies at the end of your turn.
 
-简体中文: 在场上任意方格召唤一个幻象，只有1点生命，它会模仿你的普通攻击，但方向和你相反。你的回合结束时，它会消失。
+简体中文: 在场上任一方格召唤自身的1个幻象，只有1点生命，它会模仿你的普通攻击，但方向和你相反。你的回合结束时，它会消失。
 
 
 ----
@@ -1038,14 +1038,14 @@ English: Nirvana
 
 English: Gain +1 [img:int] and +1 [img:shield].If you have 7 or more [img:shield], this spell costs 1 mana less.
 
-简体中文: [img:int]+1、[img:shield]+1。如果你的[img:shield]不少于7，那么这个法术魔能耗费-1。
+简体中文: [img:int]+1、 [img:shield]+1。如果你的 [img:shield]不少于7，那么这个法术魔能耗费-1。
 
 
 `ABILITY_NIRVANA2_DESC`
 
 English: Gain +1 [img:int] and +2 [img:shield].If you have 7 or more [img:shield], this spell costs 1 mana less.
 
-简体中文: [img:int]+1、[img:shield]+2。如果你的[img:shield]不少于7，那么这个法术魔能耗费-1。
+简体中文: [img:int]+1、 [img:shield]+2。如果你的 [img:shield]不少于7，那么这个法术魔能耗费-1。
 
 
 ----

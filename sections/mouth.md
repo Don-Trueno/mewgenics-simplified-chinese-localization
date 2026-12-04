@@ -195,14 +195,14 @@ English: Can't eat food, use consumables, or use musical abilities.
 
 English: Your basic attack can be used two extra times each turn but is replaced with a 1-damage spit attack.
 
-简体中文: 你的普通攻击每个回合可以额外用2次，但会换成1点伤害的吐口水攻击。
+简体中文: 你的普通攻击换成1点伤害的吐口水攻击，每个回合可以额外用2次。
 
 
 `MUTATION_MOUTH_750_DESC`
 
 English: Your basic attack destroys inanimate objects and turns tiles into dirt.
 
-简体中文: 你的普通攻击会摧毁物体，还会把方格变成泥土。
+简体中文: 你的普通攻击会摧毁无生命的物体，还会把方格变成泥土。
 
 
 `MUTATION_MOUTH_752_DESC`
@@ -223,7 +223,7 @@ English: Adjacent units get All Stats Down.
 
 English: Ice Immunity.
 
-简体中文: 免疫冰冻。
+简体中文: 免疫冰霜。
 
 
 `MUTATION_MOUTH_757_DESC`

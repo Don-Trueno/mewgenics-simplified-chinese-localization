@@ -161,7 +161,7 @@ English: Gein
 
 English: Hooks and pulls units that end their movement in range, inflicting Bleed.Does a melee spin attack that spawns meat.Seeks meat pickups.Trample.
 
-简体中文: 如果有单位停在自己的范围内，就会将其勾住拉过来，施加【出血】。近身旋转攻击会产生肉。会去捡肉。横冲直撞。
+简体中文: 如果有单位在它的范围内结束移动，它就会把单位勾住拉过来，施加【出血】。近身旋转攻击会产生肉。会去捡肉。横冲直撞。
 
 
 ----
@@ -305,7 +305,7 @@ English: Frod Rocksnow
 
 English: Has a wide melee attack with Knockback and a chance to stun.Can throw rocks.
 
-简体中文: 近身范围攻击带击退，有一定几率造成【眩晕】。能扔石头。
+简体中文: 近身横扫攻击带击退，有一定几率造成【眩晕】。能扔石头。
 
 
 ----
@@ -351,7 +351,7 @@ English: D'Claude
 
 English: White Rabbit
 
-简体中文: 白兔
+简体中文: 白兔子
 
 
 `ENEMY_WHITERABBIT_DESC`
@@ -501,7 +501,7 @@ English: Zodiac
 
 English: Will shoot at anything that moves!Limited ammo.
 
-简体中文: 只要是会动的，他看见就会开枪！子弹有限。
+简体中文: 他只要看见有东西动，就会开枪！子弹有限。
 
 
 ----

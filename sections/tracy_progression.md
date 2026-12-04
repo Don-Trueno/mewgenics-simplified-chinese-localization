@@ -4,7 +4,7 @@
 
 English: [m:happy]Welcome to P Mart,where our love for your pets is never ending...
 
-简体中文: [m:happy]欢迎光临喵尔玛，我们对你家孩子的爱永无止境……
+简体中文: [m:happy]欢迎光临喵尔玛，我们对您家宠物的爱永无止境……
 
 
 `NPC_TRACY_UNPROMPTED_2`
@@ -48,7 +48,7 @@ English: [m:questioning]So you must think you're some type of pet lover?
 
 English: [m:default]I assume you identify as a "pet lover" by how you carry yourself?
 
-简体中文: [m:default]看你这副样子，我猜你觉得自己是“爱宠人士”咯？
+简体中文: [m:default]看你这个派头，我猜你的自我认同应该是“爱宠人士”咯？
 
 
 `NPC_TRACY_TRACY_INTRODUCTION_5`
@@ -111,7 +111,7 @@ English: [m:veryangry]If I had my way, using that word would be punishable by de
 
 English: [m:shocked]!
 
-简体中文: [m:shocked]！
+简体中文: [s:.8][m:shocked]！[/s]
 
 
 `NPC_TRACY_TRACY_INTRODUCTION_14`
@@ -139,7 +139,7 @@ English: [m:happy][s:1.2]Hello![/s]
 
 English: Welcome to P Mart, where our love for your pets is never ending...
 
-简体中文: 欢迎光临喵尔玛，我们全方位无止境关爱您的宠物……
+简体中文: 欢迎光临喵尔玛，我们对您家宠物的关爱永无止境……
 
 
 `NPC_TRACY_TRACY_INTRODUCTION_18`
@@ -160,7 +160,7 @@ English: [m:happy]Our cat donation center stays open 24/7!
 
 English: Every donation of a cat age 5 or older will go directly to the expansion of this location.
 
-简体中文: 我们收到的所有5岁及以上的猫，都会直接用于扩大品牌的经营规模。
+简体中文: 我们收到的所有年满5岁的猫，都会直接用于本店扩建。
 
 
 `NPC_TRACY_TRACY_INTRODUCTION_21`
@@ -256,7 +256,7 @@ English: [m:questioning]Don't ask me what it does, but that masked man with the 
 
 English: [m:angry]So I assume they have value to fellow Nazis like yourself!
 
-简体中文: [m:angry]你同为纳粹，应该会觉得这种东西有价值！
+简体中文: [m:angry]我看你跟他一样，也是纳粹，那你肯定用得上！
 
 
 `NPC_TRACY_TRACY_BLANKCOLLAR1_7`
@@ -427,14 +427,14 @@ English: [b]And would like to address some recent issues customers have been hav
 
 English: [b]If you purchased "Scratch scratch" in the last 6 years and suffered a stroke, heart attack, rectal cancer or scabies,
 
-简体中文: [b]如果您过去6年购买过“扒拉扒拉”，而且因此中风发作、心梗发作或者罹患直肠癌或疥疮，
+简体中文: [b]如果您过去6年购买过“扒拉扒拉”，而且中风发作、心梗发作或者罹患直肠癌或疥疮，
 
 
 `NPC_TRACY_TRACY_IDOL1_4`
 
 English: [b]P Mart would like to deliver a deep heartfelt apology.  And to show we care, we offer all patrons 10% off select litter products for the rest of the month![/b]
 
-简体中文: [b]喵尔玛在此致以最深切的歉意。为了表达我们对所有顾客的关心，指定猫砂产品本月将全场9折！[/b]
+简体中文: [b]喵尔玛在此向您致以诚挚的歉意。为表关怀，即日起至本月底，所有顾客购买指定猫砂产品均可享9折优惠！[/b]
 
 
 `NPC_TRACY_TRACY_IDOL1_5`
@@ -533,7 +533,7 @@ English: I dunno what your deal is with those things, but I'll tell you right no
 
 English: [m:angry]Some indigenous religion is getting exploited here...
 
-简体中文: [m:angry]这个肯定是剥削了哪个原住民的宗教……
+简体中文: [m:angry]肯定有人在拿某个原住民族的信仰牟利……
 
 
 `NPC_TRACY_TRACY_IDOL2_6`
@@ -668,7 +668,7 @@ English: [m:questioning]Why do you keep ordering these things?
 
 English: [m:default]Don't you remember that episode of that show where the kids found an idol...
 
-简体中文: [m:default]你不记得那个电视剧有一集吗，就是几个孩子捡到一个雕像……
+简体中文: [m:default]你不记得那个电视剧有一集吗，就是几个孩子捡到个雕像……
 
 
 `NPC_TRACY_TRACY_IDOL4_6`
@@ -711,7 +711,7 @@ English: [m:veryhappy]...
 
 English: [m:happy][b]P Mart wants to dispel the rumors that the tainted meat found in the storage lockers behind Pinky Winkies was in any way associated with thisP Mart chain.
 
-简体中文: [m:happy][b]丁莱士门店后面储物柜发现受污染的肉类，近期有谣言称与本喵尔玛连锁店存在关联。
+简体中文: [m:happy][b]丁莱士门店后面储物柜发现受污染的肉类，近期有谣言称与本喵尔玛连锁店存在关联。我公司在此郑重声明，请勿相信此类谣言。
 
 
 `NPC_TRACY_TRACY_IDOL5_2`
@@ -803,7 +803,7 @@ English: [m:default]If anything, I'd complement you on your contributions to soc
 
 English: [m:pondering]Plenty of people in prominent job fields are psychos... like CEOs for example.
 
-简体中文: [m:pondering]有头有脸的行业很多人都是精神病……比如那些总裁。
+简体中文: [m:pondering]很多重要岗位的人都是精神病……比如那些总裁。
 
 
 `NPC_TRACY_TRACY_IDOL6_8`
@@ -881,7 +881,7 @@ English: "Your companies eco-footprint is like a steel-toed boot to the face of 
 
 English: [m:happy]That was just one of the many thoughtful and incredibly well written zingers my letter featured.
 
-简体中文: [m:happy]这只是信上众多的金句之一，句句写得都用心，都是经过了我的推敲……
+简体中文: [m:happy]这只是信上众多的金句之一，句句写得都用心，都是经过了我的……
 
 
 `NPC_TRACY_TRACY_IDOL7_8`
@@ -930,7 +930,7 @@ English: I AM A GOOD PERSON! IT'S ALL OF YOU THAT ARE EVIL!
 
 English: WHY ARE YOU LOOKING AT ME LIKE THAT? I SWEAR TO GOD I'LL QUIT!
 
-简体中文: 这个表情看着我是什么意思？我对上帝发誓，我过两天就辞职！
+简体中文: 这个表情看着我是什么意思？我对上帝发誓，我真的会辞职！
 
 
 `NPC_TRACY_TRACY_IDOL7_15`
@@ -944,7 +944,7 @@ English: [m:shocked]...
 
 English: [m:questioning]No, tomorrow. Tomorrow I'll quit... and this store will crumble along with everyone in it!
 
-简体中文: [m:questioning]不要过两天，明天，我明天就辞职……然后这家店连人带店就都得垮了！
+简体中文: [m:questioning]明天，我明天就辞职……然后这家店连人带店就都得垮了！
 
 
 `NPC_TRACY_TRACY_IDOL7_17`
@@ -1129,7 +1129,7 @@ English: [m:shocked]No, I don't know specifically what animal shelters there are
 
 English: [m:angry]Oh, am I supposed to work for you now? It's my job to find write-offs for capitalist gains?
 
-简体中文: [m:angry]噢，我现在还得给你干活吗？我的工作内容也包括帮资本家想办法冲账避税吗？
+简体中文: [m:angry]噢，我现在还得给你干活吗？还要帮资本家想办法冲账避税吗？
 
 
 `NPC_TRACY_TRACY_FOODSTORAGE3_11`
@@ -1235,7 +1235,7 @@ English: Someone would attempt to "rescue" me, but the moment I'm in their house
 
 English: [m:veryangry][a:shake]"AN ANIMAL CAN'T BE OWNED!"[/a]I'd yell as I start going to town on 'em all!
 
-简体中文: [m:veryangry][a:shake]“动物不是财产！”[/a]我就一边喊这个，一边办了他们一家人！
+简体中文: [m:veryangry][a:shake]“动物不是财产！”[/a]我就一边喊着这个，一边办了他们一家人！
 
 
 `NPC_TRACY_TRACY_FOODSTORAGE4_10`
@@ -1356,7 +1356,7 @@ English: [m:default]Another locker appeared in the back today...
 
 English: [m:questioning]Are you some kind of prepper? What's the deal with the food lockers?
 
-简体中文: [m:questioning]你是什么有备一族吗？买这么多食物柜子干什么？
+简体中文: [m:questioning]你这是在囤物资，准备迎接末日吗？买这么多冷柜干什么？
 
 
 `NPC_TRACY_TRACY_FOODSTORAGE6_3`
@@ -1554,7 +1554,7 @@ English: [m:default]If a middle-aged white man can break out of it, it ain't wor
 
 English: [m:angry]And I don't care if he chewed off his own hand and nubbed the lock through the bars 'till it unlatched!
 
-简体中文: [m:angry]我管他是不是咬断了自己的手，再拿手穿到栏杆外边把锁捅开的！
+简体中文: [m:angry]我管他是不是咬断了自己的手，再拿那截手穿到栏杆外边把锁捅开的！
 
 
 `NPC_TRACY_TRACY_FOODSTORAGE8_9`
@@ -1590,7 +1590,7 @@ English: Seeing your face daily is like looking into some kinda horrible mirror 
 
 English: [m:pondering]Will I too become an old spinster cat hoarding maniac...
 
-简体中文: [m:pondering]我也会变成失心疯的老处女，成天没了命地养猫吗……
+简体中文: [m:pondering]我也会变成没结过婚的疯老太婆吗，成天没了命地养猫……
 
 
 `NPC_TRACY_TRACY_FOODSTORAGE9_4`
@@ -1746,7 +1746,7 @@ English: Congratulations on being the first loser to completely sell your soul t
 
 English: [m:default]Management has informed me that from here on out, you'll only be gaining items from...
 
-简体中文: [m:default]管理层通知我，从现在开始，你的物品获取渠道将限定为……
+简体中文: [m:default]管理层通知我，从现在开始，以后你要领取会员奖励，就只能通过……
 
 
 `NPC_TRACY_TRACY_MAX_INTRO_4`
@@ -1948,7 +1948,7 @@ English: [m:veryangry]That's you!I'm being you!
 
 English: You appear to have unlocked something, but I don't have dialog for it. Congrats. Also fix this.
 
-简体中文: 你好像解锁什么了，可我没有对应的台词。恭喜了，另外处理一下这个。
+简体中文: 你好像解锁什么了，但我没有对应的台词。恭喜了，另外处理一下这个。
 
 
 ----
@@ -1998,7 +1998,7 @@ English: I've been trapped in this damn store for a week now!
 
 English: [m:veryangry]And my landlord can go to hell if he thinks I'm paying for the last 7 days!
 
-简体中文: [m:veryangry]我这7天的房租，房东要是想让我白交，那他就可以去死了！
+简体中文: [m:veryangry]我这七天的房租，房东要是想让我白交，那他就可以去死了！
 
 
 `NPC_TRACY_TRACY_KAIJUFIGHT_8`

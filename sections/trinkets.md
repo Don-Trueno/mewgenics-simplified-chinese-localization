@@ -146,7 +146,7 @@ English: Bird Feed
 
 English: +50% chance for an extra bird to spawn at the start of each battle.
 
-简体中文: 每场战斗开始时，额外生成1个鸟的几率+50%。
+简体中文: 每场战斗开始时，额外出现1个鸟的几率+50%。
 
 
 ----
@@ -290,7 +290,7 @@ English: +2 Health Regen.
 
 English: Broken Mirror
 
-简体中文: 碎镜子
+简体中文: 破镜子
 
 
 ----
@@ -335,7 +335,7 @@ English: Cancer
 
 English: At the end of each battle, gain -1 to three random stats, then gain a mutation.
 
-简体中文: 每场战斗结束时，随机3项属性分别-1，然后获得1项突变。
+简体中文: 每场战斗结束时，随机降低3次属性，每次有1项-1，然后获得1项突变。
 
 
 ----
@@ -395,7 +395,7 @@ English: Charon's Obol
 
 English: +6 corpse health. Spawn a Charmed Reaper when you are downed.
 
-简体中文: 尸体耐久+6。你倒地时，生成1个【洗脑】的死神。
+简体中文: 尸体耐久+6。你倒地时，生成1个【洗脑】的讨命鬼。
 
 
 ----
@@ -598,7 +598,7 @@ English: Empty Hand
 
 English: Use: Gain +3 [img:shield] for each empty armor slot you have.When this breaks, gain +1 [img:con] permanently.
 
-简体中文: 使用：你每有1个防具栏位是空的，就[img:shield]+3。这件物品损坏时，[img:con]永久+1。
+简体中文: 使用：你每有1个防具栏位是空的，就 [img:shield]+3。这件物品损坏时， [img:con]永久+1。
 
 
 ----
@@ -673,7 +673,7 @@ English: Feather
 
 English: Take your turn earlier.
 
-简体中文: 你的行动次序提前。
+简体中文: 你的回合提前。
 
 
 ----
@@ -793,7 +793,7 @@ English: Furniture Box
 
 English: Breaks when [img:shield] is depleted.Becomes a random piece of furniture when you return home.
 
-简体中文: [img:shield]耗尽时，这个会损坏。回到家里时，会随机变成1件家具。
+简体中文: [img:shield]耗尽时，这个东西会损坏。回到家里时，会随机变成1件家具。
 
 
 ----
@@ -808,7 +808,7 @@ English: Rare Furniture Box
 
 English: Breaks when [img:shield] is depleted.Becomes a random piece of rare furniture when you return home.
 
-简体中文: [img:shield]耗尽时，这个会损坏。回到家里时，会随机变成1件稀有的家具。
+简体中文: [img:shield]耗尽时，这个东西会损坏。回到家里时，会随机变成1件稀有的家具。
 
 
 ----
@@ -1165,7 +1165,7 @@ English: Knight
 
 English: Use: Jump in an L shape.
 
-简体中文: 使用：按“日”字的对角线斜跳两格。
+简体中文: 使用：按“日”字的对角线斜跳。
 
 
 ----
@@ -1616,7 +1616,7 @@ English: Petrified Poop
 
 English: Familiars you spawn gain +2 [img:shield].
 
-简体中文: 你召唤的跟班[img:shield]+2。
+简体中文: 你召唤的跟班 [img:shield]+2。
 
 
 ----
@@ -1631,7 +1631,7 @@ English: Prayer Card
 
 English: 33% chance to gain +1 [img:divineshield] each time you take damage.
 
-简体中文: 你每次受到伤害时，有33%的几率[img:divineshield]+1。
+简体中文: 你每次受到伤害时，有33%的几率 [img:divineshield]+1。
 
 
 ----
@@ -1654,7 +1654,7 @@ English: Purple Drink
 
 English: Use: Heal 2 HP, gain 2 mana and +1 [img:shield].[s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：恢复2点生命，魔能+2，同时[img:shield]+1。[s:.7]（每场战斗可以用1次）[/s]
+简体中文: 使用：恢复2点生命，魔能+2，同时 [img:shield]+1。[s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -1730,7 +1730,7 @@ English: Razor Blade
 
 English: Use: Take 5 damage and gain +2 [img:str] and +2 [img:dex].
 
-简体中文: 使用：受到5点伤害，同时[img:str]+2、[img:dex]+2。
+简体中文: 使用：受到5点伤害，同时 [img:str]+2、[img:dex]+2。
 
 
 ----
@@ -1790,7 +1790,7 @@ English: Rubber Cement
 
 English: Your projectiles bounce to another enemy within 2 tiles.
 
-简体中文: 你的投射物会弹到2格之内的另一个敌人身上。
+简体中文: 你的投射物命中之后会弹向2格之内的另一个敌人身上。
 
 
 ----
@@ -1820,7 +1820,7 @@ English: Sacred Heart
 
 English: +1 Damage. Emit 2 Sparkles when you use your basic attack.
 
-简体中文: 伤害+1。你使用普通攻击时会放出2道【闪光】。
+简体中文: 伤害+1。你使用普通攻击时，会放出2道【闪光】。
 
 
 ----
@@ -1955,7 +1955,7 @@ English: Snake Eyes
 
 English: While you are at exactly 2 HP, you have +222 [img:lck]
 
-简体中文: 你的生命刚好是2时，你[img:lck]+222。
+简体中文: 你的生命刚好是2时，你 [img:lck]+222。
 
 
 ----
@@ -1971,7 +1971,7 @@ English: Use: Summon a ghost copy of {aux_cat_name}.[s:.7](Usable once per battl
 
 English: When your body is destroyed, this item is recovered and permanently gains the ability to summon a ghost copy of you.
 
-简体中文: 你的尸体摧毁时，这个物品会被回收，同时永久获得召唤自己幽灵复制体的能力。
+简体中文: 你的尸体摧毁时，这个物品会被回收，同时永久获得召唤你的幽灵复制体的能力。
 
 
 `ITEM_SOULJAR_NAME`
@@ -2084,7 +2084,7 @@ English: Steven Marrow
 
 English: Any [img:shield] you gain is increased by 4.
 
-简体中文: 你每次获得[img:shield]时，额外获得4点。
+简体中文: 你每次获得 [img:shield]时，额外获得4点。
 
 
 ----
@@ -2158,7 +2158,7 @@ English: Strange Marble
 
 English: Your basic attack inflicts Mana Leech 1.
 
-简体中文: 你的普通攻击会施加1层【魔能吸取】。
+简体中文: 你的普通攻击会施加1层【魔能水蛭】。
 
 
 ----
@@ -2520,4 +2520,4 @@ English: Skull Of Glorg
 
 English: Your spells cost -1 mana for each parasite you have equipped.
 
-简体中文: 你装备了几个寄生体，你法术的魔能耗费就减几。
+简体中文: 你装备了几个寄生虫，你法术的魔能耗费就减几。

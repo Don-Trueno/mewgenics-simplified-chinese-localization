@@ -9,9 +9,9 @@ English: Rabies
 
 `DISORDER_RABIES_DESC`
 
-English: Your basic attack is a melee attack. You can't equip face armor.After each battle, gain +2 [img:str] and -1 [img:int].If your [img:int] is 0 or less, you have Madness.
+English: Your basic attack is a melee attack. You can't equip face armor.After each battle, gain +2 [img:str] and -1 [img:int].If your [img:int] is 0 or less, you have Madness.You can no longer level up.
 
-简体中文: 你的普通攻击变成近身攻击，你不能装备脸部防具。每场战斗之后，[img:str]+2、[img:int]-1。如果你的[img:int]不高于0，那么获得【癫狂】。
+简体中文: 你的普通攻击变成近身攻击，你不能装备脸部防具。每场战斗之后，[img:str]+2、[img:int]-1。如果你的 [img:int]不高于0，那么获得【癫狂】。你不能升级了。
 
 
 ----
@@ -131,7 +131,7 @@ English: Punctured Eye
 
 English: +10% miss chance.You can't equip face armor. Gain an eyeball trinket.
 
-简体中文: 落空几率+10%。你不能装备脸部防具，获得1个眼球小玩意儿
+简体中文: 落空几率+10%。你不能装备脸部防具，获得1个眼球小玩意儿。
 
 
 ----
@@ -199,7 +199,7 @@ English: Severed Thumb
 
 English: You can't equip weapons. Spawn a Food pickup at the start of each battle.
 
-简体中文: 你不能装备武器。每场战斗开始时，生成1份可以捡起的食物
+简体中文: 你不能装备武器。每场战斗开始时，生成1份可以捡起的食物。
 
 
 ----
@@ -287,9 +287,9 @@ English: Infestation
 
 `DISORDER_INFESTATION_DESC`
 
-English: At the start of your turn, you have a 50% chance to spawn a Maggot Familiar and 15% chance to spawn an enemy Flea.
+English: At the end of your turn, you have a 50% chance to spawn a Maggot Familiar and 15% chance to spawn an enemy Flea.
 
-简体中文: 你的回合开始时，有50%的几率生成1个蛆跟班，15%的几率生成1个敌方跳蚤。
+简体中文: 你的回合结束时，有50%的几率生成1个蛆跟班，15%的几率生成1个敌方跳蚤。
 
 
 ----
@@ -407,9 +407,9 @@ English: Kamikaze
 
 `DISORDER_KAMIKAZE_DESC`
 
-English: You explode when you are downed.
+English: You explode when you are downed.+20% Crit Chance.
 
-简体中文: 你倒地时会爆炸。
+简体中文: 你倒地时会爆炸。暴击几率+20%。
 
 
 ----
@@ -603,9 +603,9 @@ English: The Common Cold
 
 `DISORDER_COMMONCOLD_DESC`
 
-English: Start each battle with All Stats Down. 30% chance of recovering at the end of each round. Contagious.
+English: Start each battle with All Stats Down. 30% chance of recovering at the end of each battle. Contagious.
 
-简体中文: 战斗开始时，所有属性下降。每轮结束时，有30%的几率痊愈。可以传染。
+简体中文: 战斗开始时，所有属性下降。每场战斗结束时，有30%的几率痊愈。可以传染。
 
 
 ----
@@ -618,9 +618,9 @@ English: Pox
 
 `DISORDER_POX_DESC`
 
-English: 10% chance to skip your turn to scratch yourself. Your basic attack has a 50% chance to inflict Poison 1. 5% chance of recovering at the end of each round. Contagious.
+English: 10% chance to skip your turn to scratch yourself. Your basic attack has a 50% chance to inflict Poison 1. 5% chance of recovering at the end of each battle. Contagious.
 
-简体中文: 有10%的几率因为抓痒跳过回合。你的普通攻击有50%的几率施加1层【中毒】。每轮结束时，有5%的几率痊愈。可以传染。
+简体中文: 有10%的几率因为抓痒跳过回合。你的普通攻击有50%的几率施加1层【中毒】。每场战斗结束时，有5%的几率痊愈。可以传染。
 
 
 ----
@@ -633,9 +633,9 @@ English: Psychosis
 
 `DISORDER_PSYCHOSIS_DESC`
 
-English: After your first turn, you have permanent madness.
+English: You have madness while at half or less health.
 
-简体中文: 你第一个回合之后，永久【癫狂】。
+简体中文: 你生命少于等于一半时，会【癫狂】。
 
 
 ----
@@ -710,7 +710,7 @@ English: Bad Gas
 
 English: On the first round, take your turn last. At the start of that turn, do a Mega Fart attack that inflicts Poison 2.
 
-简体中文: 每场战斗第一轮，你会最后行动。你那次行动之前会进行一次超级屁攻击，施加2层【中毒】。
+简体中文: 每场战斗第一轮，你会最后行动。你那次行动会首先进行一次超级屁攻击，施加2层【中毒】。
 
 
 ----
@@ -738,9 +738,9 @@ English: Ebola
 
 `DISORDER_EBOLA_DESC`
 
-English: Start each battle with Bleed 3. Your basic attack inflicts Bleed 2.5% chance of recovering at the end of each round. Contagious.
+English: Start each battle with Bleed 3. Your basic attack inflicts Bleed 2.5% chance of recovering at the end of each battle. Contagious.
 
-简体中文: 每场战斗开始时，自带3层【出血】。你的普通攻击会施加2层【出血】。每轮结束时，有5%的几率痊愈。可以传染。
+简体中文: 每场战斗开始时，自带3层【出血】。你的普通攻击会施加2层【出血】。每场战斗结束时，有5%的几率痊愈。可以传染。
 
 
 ----
@@ -875,7 +875,7 @@ English: Cancer
 
 English: At the end of each battle, lose 3 random stats permanently and gain a random mutation.
 
-简体中文: 每场战斗结束时，随机永久失去3点属性，同时随机获得1项突变。
+简体中文: 每场战斗结束时，属性随机永久扣减3次，每次有1项-1，同时随机获得1项突变。
 
 
 ----
@@ -995,7 +995,7 @@ English: Sleep Paralysis
 
 English: When you fall asleep, a Sleep Paralysis Demon with Madness spawns! You can't wake up until it's killed.Learn the spell Rest (if you have a free spell slot).
 
-简体中文: 你入睡时，会生成1个【癫狂】的梦魇！这个梦魇击杀之前，你会始终处于【睡着】状态。学会法术【睡觉】。（前提是还有空闲的法术栏位）
+简体中文: 你入睡时，会生成1个【癫狂】的梦魇！这个梦魇被击杀之前，你无法醒来。你如果还有空闲的法术栏位，学会法术“睡觉”。
 
 
 ----
@@ -1010,7 +1010,7 @@ English: Diabetes
 
 English: When you end your turn, if you haven't eaten food, gain All Stats Down and Confusion 1. Each time you eat food, cleanse all your debuffs and gain +1 [img:int].
 
-简体中文: 你的回合结束时，如果没有吃过食物，那么所有属性下降，同时获得1层【混乱】。你每次吃食物时，清除自身所有减益，同时[img:int]+1。
+简体中文: 你的回合结束时，如果没有吃过食物，那么所有属性下降，同时获得1层【混乱】。你每次吃食物时，清除自身所有减益，同时 [img:int]+1。
 
 
 ----
@@ -1055,7 +1055,7 @@ English: The Shining
 
 English: Your attacks can't miss.+15% dodge chance and +15% chance to gain Fear at the start of each turn.
 
-简体中文: 你的攻击不会落空。每个回合开始时，闪避几率+15%，【害怕】的几率+15%。
+简体中文: 你的攻击不会落空。闪避几率+15%；每个回合开始时，获得【害怕】的几率+15%。
 
 
 ----
@@ -1173,9 +1173,9 @@ English: Feline Aids
 
 `DISORDER_FELINEAIDS_DESC`
 
-English: Your basic attack inflicts Poison 3 and Weakness 1.Inflict Poison 3 and Weakness 1 on units that contact you.Gain -1 [img:con] and -1 [img:spd] at the end of each battle permanently.
+English: Your basic attack inflicts Poison 3 and Weakness 1.Inflict Poison 3 and Weakness 1 on units that contact you.Gain -1 [img:con] at the end of each battle permanently.
 
-简体中文: 你的普通攻击会施加3层【中毒】和1层【虚弱】。接触你的单位会获得3层【中毒】和1层【虚弱】。每场战斗结束时，永久[img:con]-1，[img:spd]-1。
+简体中文: 你的普通攻击会施加3层【中毒】和1层【虚弱】。接触你的单位会获得3层【中毒】和1层【虚弱】。每场战斗结束时，永久 [img:con]-1。
 
 
 ----
@@ -1203,9 +1203,9 @@ English: Covid
 
 `DISORDER_COVID_DESC`
 
-English: Start each battle with All Stats Down, Poison 1, and Weakness 1.Your basic attack inflicts Poison 1 and Weakness 1.15% chance of recovering at the end of each round. Contagious.
+English: Start each battle with All Stats Down, Poison 1, and Weakness 1.Your basic attack inflicts Poison 1 and Weakness 1.15% chance of recovering at the end of each battle. Contagious.
 
-简体中文: 战斗开始时，所有属性下降，获得1层【中毒】和1层【虚弱】。你普通攻击会施加1层【中毒】和1层【虚弱】。每轮结束时，有15%的几率痊愈。可以传染。
+简体中文: 战斗开始时，所有属性下降，获得1层【中毒】和1层【虚弱】。你普通攻击会施加1层【中毒】和1层【虚弱】。每场战斗结束时，有15%的几率痊愈。可以传染。
 
 
 ----
@@ -1218,9 +1218,9 @@ English: The Flu
 
 `DISORDER_THEFLU_DESC`
 
-English: Start each battle with Slow 5 and Weakness 5.Your basic attack inflicts Slow 1 and Weakness 1.20% chance of recovering at the end of each round. Contagious.
+English: Start each battle with Slow 5 and Weakness 5.Your basic attack inflicts Slow 1 and Weakness 1.20% chance of recovering at the end of each battle. Contagious.
 
-简体中文: 战斗开始时，获得5层【迟缓】和5层【虚弱】。你普通攻击会施加1层【迟缓】和1层【虚弱】。每轮结束时，有20%的几率痊愈。可以传染。
+简体中文: 战斗开始时，获得5层【迟缓】和5层【虚弱】。你普通攻击会施加1层【迟缓】和1层【虚弱】。每场战斗结束时，有20%的几率痊愈。可以传染。
 
 
 ----
@@ -1265,7 +1265,7 @@ English: Elephantiasis
 
 English: At the end of each battle, gain -1 [img:spd] and +2 starting [img:shield] permanently. After 8 battles, gain Trample.
 
-简体中文: 每场战斗结束时，永久[img:spd]-1，开场[img:shield]+2。8场战斗之后，获得横冲直撞。
+简体中文: 每场战斗结束时，永久 [img:spd]-1，开场[img:shield]+2。8场战斗之后，获得横冲直撞。
 
 
 ----
@@ -1391,9 +1391,9 @@ English: Singleton
 
 `DISORDER_SINGLETON_DESC`
 
-English: Your max HP and mana are reduced to 1.Damage you take is reduced to 1.Your spells cost 1 mana.
+English: Your max HP and mana are reduced to 1.Damage you take is reduced to 1.Your spells cost 1 mana.You only need 1 piece of equipment to get set bonuses.
 
-简体中文: 你的生命上限和魔能上限都变成1。你受到的伤害减为1。你的法术耗费1点魔能。
+简体中文: 你的生命上限和魔能上限都变成1。你受到的伤害减为1。你的法术耗费1点魔能。你只需要1件装备就能享受套装加成。
 
 
 ----
@@ -1408,7 +1408,7 @@ English: Insomnia
 
 English: You can't fall asleep.You can move an extra time each turn. Exhaustion sets in on round 3.
 
-简体中文: 你不能入睡。你每个回合获得1次奖励移动。第3轮开始逐渐【累瘫】。
+简体中文: 你不能入睡。你每个回合可以额外移动1次。第3轮开始逐渐【累瘫】。
 
 
 ----
@@ -1650,9 +1650,9 @@ English: Intestinal Prolapse
 ----
 `DISORDER_INTESTINALPROLAPSE_DESC`
 
-English: You receive double damage from behind.
+English: You receive double damage from behind.Intestines are added to your inventory.
 
-简体中文: 你受到的身后伤害增大1倍。
+简体中文: 你受到的身后伤害增大1倍。你的背包里多了肠子。
 
 
 ----
@@ -1675,7 +1675,7 @@ English: You can unequip cursed items.
 
 English: Deja Vu
 
-简体中文: 既视感
+简体中文: 似曾相识
 
 
 `DISORDER_DEJAVU_DESC`

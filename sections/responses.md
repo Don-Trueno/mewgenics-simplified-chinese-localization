@@ -84,7 +84,7 @@ English: Attack
 
 English: Sneak by
 
-简体中文: 悄悄溜走
+简体中文: 悄悄溜过去
 
 
 ----
@@ -172,7 +172,7 @@ English: No thanks
 
 English: Wheezies
 
-简体中文: 蔫蔫
+简体中文: 病病
 
 
 ----

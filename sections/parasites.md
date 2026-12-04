@@ -24,9 +24,9 @@ English: Bean Parasite
 
 `ARMOR_BEANPARASITE_DESC`
 
-English: Confusion 99.
+English: Confusion 5.
 
-简体中文: 99层【混乱】。
+简体中文: 5层【混乱】。
 
 
 ----
@@ -41,7 +41,7 @@ English: Beepis
 
 English: Your passives are duplicated during battle.Your spells cost +2 mana and can only be used once per turn.
 
-简体中文: 战斗期间，你的被动会成对出现。你法术的魔能耗费+2，而且每个回合只能用一次。
+简体中文: 战斗期间，你的被动能力都会复制一份。你法术的魔能耗费+2，而且每个法术每回合只能用1次。
 
 
 ----
@@ -86,7 +86,7 @@ English: Cordyceps
 
 English: 30% chance to gain +2 [img:spd] and become AI controlled at the start of your turn.
 
-简体中文: 你的回合开始时，有30%的几率[img:spd]+2，同时变成AI控制。
+简体中文: 你的回合开始时，有30%的几率 [img:spd]+2，同时变成AI控制。
 
 
 ----
@@ -139,7 +139,7 @@ English: Feebis
 
 English: Your spells cost -2 mana and the first one you cast each turn is double cast.Your basic attack is Poke and your movement range is 1.
 
-简体中文: 你法术的魔能耗费-2，而且你每个回合第一次施放的法术会施放两次。你的普通攻击变成“我戳”，移动范围变成1。
+简体中文: 你法术的魔能耗费-2，而且你每个回合第一次施放的法术会施放2次。你的普通攻击变成“我戳”，移动范围变成1。
 
 
 ----
@@ -197,9 +197,9 @@ English: Malaria
 
 `ARMOR_MALARIA_DESC`
 
-English: At the end of each battle, all your [img:con] is permanently reduced by 1.Spawn 2 Charmed Fly Swarms when you're downed.If your [img:con] is 0 or less, start each battle downed.
+English: At the end of each battle, all your [img:con] is permanently reduced by 1.Spawn 2 Charmed Fly Swarms when you're downed.If your [img:con] is 0 or less, start each battle downed.You can no longer level up.
 
-简体中文: 每场战斗结束时，你的[img:con]永久-1。你倒地时，生成2群【洗脑】的苍蝇。如果你的[img:con]不高于0，那么你每场战斗开始时都会倒地。
+简体中文: 每场战斗结束时，你的 [img:con]永久-1。你倒地时，生成2群【洗脑】的苍蝇。如果你的 [img:con]不高于0，那么你每场战斗开始时都会倒地。你不能升级了。
 
 
 ----
@@ -214,7 +214,7 @@ English: Naegleria Fowleri
 
 English: Brace {aux}.Gain -1 [img:int] at the end of each battle, permanently.This gains +2 [img:shield] and +1 Brace at the end of each battle. If your [img:int] is 0 or less, you are uncontrollable.
 
-简体中文: {aux}层【招架】。每场战斗结束时，永久[img:int]-1。每场战斗结束时，这个东西[img:shield]+2、【招架】+1。如果你的[img:int]不高于0，那么你不受控制。
+简体中文: {aux}层【招架】。每场战斗结束时，永久 [img:int]-1。每场战斗结束时，这个东西 [img:shield]+2、【招架】+1。如果你的 [img:int]不高于0，那么你不受控制。
 
 
 ----
@@ -312,7 +312,7 @@ English: Roundworm
 
 English: Units that contact you get knocked back 5 tiles.
 
-简体中文: 单位接触你时会被击退5格。
+简体中文: 单位接触你时，会被击退5格。
 
 
 ----

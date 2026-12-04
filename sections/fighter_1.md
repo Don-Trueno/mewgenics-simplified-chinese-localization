@@ -268,14 +268,14 @@ English: Underdog
 
 English: You have +2 [img:str] and +1 Brace for each enemy adjacent to you.
 
-简体中文: 前后左右每有1个敌方和你相邻，就[img:str]+2，【招架】+1。
+简体中文: 前后左右每有1个敌方和你相邻，就 [img:str]+2，【招架】+1。
 
 
 `PASSIVE_FIGHTME2_DESC`
 
 English: You have +3 [img:str] and +2 Brace for each enemy adjacent to you.
 
-简体中文: 前后左右每有1个敌方和你相邻，就[img:str]+3，【招架】+2。
+简体中文: 前后左右每有1个敌方和你相邻，就 [img:str]+3，【招架】+2。
 
 
 ----
@@ -312,14 +312,14 @@ English: Dumb Muscle
 
 English: Lose 1 [img:int] each time you take damage.If you have 4 or less [img:int], gain +2 [img:str] and your basic attack inflicts Bruise. at 0 [img:int], gain +100% critical hit chance.
 
-简体中文: 你每次受到伤害时，[img:int]-1。如果你的[img:int]小于等于4，那么[img:str]+2，而且普通攻击会施加【瘀伤】。[img:int]为0时，暴击几率+100%。
+简体中文: 你每次受到伤害时， [img:int]-1。如果你的 [img:int]小于等于4，那么 [img:str]+2，而且普通攻击会施加【瘀伤】。 [img:int]为0时，暴击几率+100%。
 
 
 `PASSIVE_DUMBMUSCLE2_DESC`
 
 English: Lose 2 [img:int] each time you take damage.If you have 4 or less [img:int], gain +2 [img:str] and your basic attack inflicts Bruise. At 0 [img:int], gain +100% critical hit chance. At -10 [img:int], you can use your basic move and attack an additional time each turn.
 
-简体中文: 你每次受到伤害时，[img:int]-2。如果你的[img:int]小于等于4，那么[img:str]+2，而且普通攻击会施加【瘀伤】。[img:int]为0时，暴击几率+100%。[img:int]为-10时，你每个回合可以额外使用1次基础移动和1次攻击。
+简体中文: 你每次受到伤害时， [img:int]-2。如果你的 [img:int]小于等于4，那么 [img:str]+2，而且普通攻击会施加【瘀伤】。 [img:int]为0时，暴击几率+100%。 [img:int]为-10时，你每个回合可以额外使用1次基础移动和1次普通攻击。
 
 
 ----
@@ -334,14 +334,14 @@ English: Thick Skull
 
 English: All injuries you get are Concussions.You get +3 [img:shield] for each concussion you have. This caps at 30 [img:shield].
 
-简体中文: 你获得的所有伤残都会变成脑震荡。你每有1个脑震荡，就[img:shield]+3（[img:shield]最多30）。
+简体中文: 你落下的所有伤残都会变成脑震荡。你每有1处脑震荡，就[img:shield]+3，这项加成最多[img:shield]+30。
 
 
 `PASSIVE_THICKSKULL2_DESC`
 
 English: All injuries you get are Concussions.You get +3 [img:shield] and +1 [img:str] for each concussion you have. This caps at 30 [img:shield] and 10 [img:str].
 
-简体中文: 你获得的所有伤残都会变成脑震荡。你每有1个脑震荡，就[img:shield]+3、[img:str]+1（[img:shield]最多30，[img:str]最多10）。
+简体中文: 你获得的所有伤残都会变成脑震荡。你每有1个脑震荡，就[img:shield]+3、[img:str]+1，这项加成最多[img:shield]+30、[img:str]+10。
 
 
 ----
@@ -356,14 +356,14 @@ English: Most Valuable Cat
 
 English: When you or an ally downs another unit, they become the Alpha.If you're the Alpha, take an extra turn at the end of each round.
 
-简体中文: 你或友方击倒单位，就会成为头猫。如果你是头猫，那么每轮结束时获得1个额外回合。
+简体中文: 你或友方击倒其他单位时，就会成为头猫。如果你是头猫，那么每轮结束时获得1个额外回合。
 
 
 `PASSIVE_MOSTVALUABLECAT2_DESC`
 
 English: You start the battle as the Alpha.Whenever you or an ally downs another unit, they become the Alpha.If you're the Alpha, take an extra turn at the end of each round.
 
-简体中文: 你战斗开场是头猫。每当你或友方击倒单位，就会成为头猫。如果你是头猫，那么每轮结束时获得1个额外回合。
+简体中文: 你战斗开场是头猫。每当你或友方击倒其他单位，就会成为头猫。如果你是头猫，那么每轮结束时获得1个额外回合。
 
 
 ----

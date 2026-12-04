@@ -152,7 +152,7 @@ English: [m:happy]Well you are now!Send me a specimen like that and I may have a
 
 English: [m:happy]Ok, check this out..While I was condensing that cat you sent into grease...I had this amazing idea!
 
-简体中文: [m:happy]行，我跟你说啊……你送来的那个猫，我为了浓缩成油脂，费了不少工夫……就是那个时候，我想到个绝妙的点子！
+简体中文: [m:happy]行，我跟你说啊……我当时正在用你送来的那个猫熬油呢……然后突然就想到个绝妙的点子！
 
 
 `NPC_BEANIES_BEANIES_QUESTS_INTRO_2`
@@ -726,7 +726,7 @@ English: [m:pondering]Actually.. wanna test it out?
 
 English: [m:default]I drew an angry face on it, so obviously it will turn the cat that wears it into a total psycho.
 
-简体中文: [m:default]我在上面画了张生气的脸，所以猫戴上了应该就会变成彻彻底底的疯子。
+简体中文: [m:default]我在上面画了张生气的脸，猫要是戴上了，还不得彻底疯掉？
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ANGRYFACE_4`
@@ -920,7 +920,7 @@ English: [m:mocking]It was called Fart Face...How could you think I was serious?
 
 English: [m:angry]I'm a scientist doing real science stuff, not some street walker with a fart fetish!
 
-简体中文: [m:angry]我是搞正经科学的科研人士，不是什么痴迷臭屁的站街的！
+简体中文: [m:angry]我是科学家，搞的是正经科研，不是痴迷臭屁、站街接客的！
 
 
 ----
@@ -1141,7 +1141,7 @@ English: It causes anything that is downed to explode into a festive poof of col
 
 English: [m:default]Bring the party all the way through {questdestination} then come back for some cake!
 
-简体中文: [m:default]带着队伍打进{questdestination}，一路派对开到底，然后回来吃蛋糕！
+简体中文: [m:default]派对一路开到底，打通了{questdestination}，然后回来吃蛋糕！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PARTYDETONATOR_10`
@@ -1362,7 +1362,7 @@ English: [m:winking]Pretty interesting right? Science is like that sometimes!
 
 English: [m:happy]Anyway, I'm having a very hard time hearing you right now because I've been working on a NEW air horn.
 
-简体中文: [m:happy]我现在听不太清你说啥，在研究新的气喇叭。
+简体中文: [m:happy]我现在听不太清你说啥，我在研究新的气喇叭。
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_AIRHORN_9`
@@ -1426,7 +1426,7 @@ English: [m:angry]No fudging outcomes!All theories must be tested and proven!
 
 English: [m:pondering]We also have this other rule "First, do no harm".
 
-简体中文: [m:pondering]我们还有条规则：“首先，不要伤害。”
+简体中文: [m:pondering]我们还有条规矩：“首先，不要伤害。”
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_AIRHORN_8`
@@ -2283,14 +2283,14 @@ English: [m:winking]Well look at you, you nasty old thing!
 
 English: [m:happy]Haha, just giving you a hard time!
 
-简体中文: [m:happy]哈哈，逗你玩呢！
+简体中文: [m:happy]哈哈，逗你玩呢！就想让你难受！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FIGLEAF_3`
 
 English: [m:winking]Walking around like that, I assume everyone in town is having a hard time, if you get what I mean!
 
-简体中文: [m:winking]就那个样子到处乱晃，我估计大家是不是都立起来了，懂我什么意思吧！
+简体中文: [m:winking]你那个样子到处乱晃，我估计不少人都憋得难受，懂我什么意思吧！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_FIGLEAF_4`
@@ -2447,7 +2447,7 @@ English: [m:default]As far as payment goes, here is the cash we agreed upon...
 
 English: [m:winking]and a little jar of diseases just for you!
 
-简体中文: [m:winking]另外送你一小罐病菌，专门给你的！
+简体中文: [m:winking]另外送你一罐子病菌，专门给你的！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_DISEASEJAR_5`
@@ -3219,7 +3219,7 @@ English: Here, take this gun, enter the time machine and kill me on another time
 
 English: But bring the body back here so we can fake my death again...
 
-简体中文: 尸体务必带回来，我们好再给我制造一次死亡现场……
+简体中文: 尸体务必带回来，好帮我再诈死一回……
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_THEIOU_6`
@@ -3269,7 +3269,7 @@ English: [m:winking]AKA:The Experimental Treatment!
 
 English: [m:veryhappy]Inject that concoction into the cat of your choosing and lord only knows what will happen!
 
-简体中文: [m:veryhappy]挑一个猫，用这个东西给猫打一针，上帝知道会有什么效果！
+简体中文: [m:veryhappy]挑个猫打一针，上帝知道会有什么效果！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_EXPERIMENTALTREATMENT_5`
@@ -3291,7 +3291,7 @@ English: [m:winking]I have a good feeling about this invention!
 
 English: [m:shocked]The Experimental Treatment did what!?
 
-简体中文: [m:shocked]你说什么效果？！
+简体中文: [m:shocked]你说实验性疗法有什么效果？！
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_EXPERIMENTALTREATMENT_2`
@@ -3305,7 +3305,7 @@ English: [m:winking]Awesome!Just as I wrote in my notes!
 
 English: [m:pondering]Now if we just copy down your findings into my handy dandy palm pilot...
 
-简体中文: [m:pondering]我现在把你的发现写进我这个趁手好用的掌上电脑……
+简体中文: [m:pondering]只要把你发现的东西记到我这个趁手好用的掌上电脑上……
 
 
 `NPC_BEANIES_BEANIESQUEST_COMPLETE_EXPERIMENTALTREATMENT_4`
@@ -3426,7 +3426,7 @@ English: [m:questioning]I tried to figure it out myself but I couldn't see a god
 
 English: [m:shocked]Imagine trying to skin the roof of somethings mouth when you're basically blind!
 
-简体中文: [m:shocked]你可以想象一下，基本上什么都看不见的时候，去刮什么东西的上腭，就那种感觉！
+简体中文: [m:shocked]你可以想象一下，基本上什么都看不见的时候，去刮什么东西上腭的皮，就那种感觉！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_MYSTERIOUSGLASSES_5`
@@ -3562,7 +3562,7 @@ English: [m:questioning]Don't like a specific gender, race or political party?
 
 English: [m:veryhappy]Poof! Gone! You'll never be able to see or hear them again!
 
-简体中文: [m:veryhappy]噗得一下就没了！就再也看不见、听不见他们了！
+简体中文: [m:veryhappy]噗的一下就没了！就再也看不见、听不见了！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REDACTED_8`
@@ -3791,7 +3791,7 @@ English: [m:pondering]Failed huh? did you push the device in deep enough?
 
 English: [m:questioning]Did you do the swirly thing with it so the frontal lobe gets all scrambled up?
 
-简体中文: [m:questioning]插进去有没有搅一搅？那样才能完全破坏前额叶。
+简体中文: [m:questioning]插进去有没有搅一搅？那样才能让前额叶碎得像炒鸡蛋一样。
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_PARTIALLOBOTOMY_3`
@@ -3862,7 +3862,7 @@ English: [m:questioning]How does it work you ask? Well, let me tell you!
 
 English: [m:happy]You put this visor over your eyes and you can see forever!
 
-简体中文: [m:happy]这个眼镜往头上一戴，就能一路看到时间尽头！
+简体中文: [m:happy]这个眼镜往头上一戴，想看多远看多远！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_ULTRAVISION3000_7`
@@ -3969,7 +3969,7 @@ English: [m:angry]I knew I shouldn't have trusted you with the only existing ver
 
 English: [m:veryangry]GET THE HELL OUT OF HERE!
 
-简体中文: [m:veryangry]你特马给我出去！
+简体中文: [m:veryangry]给我滚出去！
 
 
 ----
@@ -4026,7 +4026,7 @@ English: [m:default]I also added a little strap just in case.  We have had a few
 
 English: [m:questioning]Looking this good does have its downsides though.  You will become functionally brain dead.
 
-简体中文: [m:questioning]不过变这么帅是有代价的，你会变成功能性的脑死亡。
+简体中文: [m:questioning]不过变这么帅是有代价的，你植入之后，基本就算是脑死亡了。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_CHADIMPLANT_9`
@@ -4105,7 +4105,7 @@ English: [m:shocked]NO! NOT MY CHAD IMPLANT!
 
 English: [m:scared]GODDAMNIT! HOW AM I SUPOSED TO PAY RENT WITH A FACE LIKE THIS!?
 
-简体中文: [m:scared]我特马的！我这张脸长成这样，还怎么面对房东啊？！
+简体中文: [m:scared]我特马的！我脸成了这样，还拿什么付房租啊？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHADIMPLANT_3`
@@ -4133,7 +4133,7 @@ English: [m:angry]UGH!Well there is no point in putting on makeup now! I hope yo
 
 English: [m:veryangry]You ruined my invention, ruined my looks, and ruined my chances in manipulating an elderly man into coitus in exchange for rent!
 
-简体中文: [m:veryangry]你毁了我的发明，毁了我的形象，还毁了我的大好机会，我现在没法用交媾来抵老男人的房租了！
+简体中文: [m:veryangry]你毁了我的发明，毁了我的形象，还坏了我的好事，我现在没法用交媾来抵老男人的房租了！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_CHADIMPLANT_7`
@@ -4483,21 +4483,21 @@ English: [m:pondering]So I was trying to make a device that scrambled eggs...
 
 English: [m:shocked]But i ended up creating something that scrambles time and space...
 
-简体中文: [m:shocked]结果做出来的东西能搅乱时空……
+简体中文: [m:shocked]结果做出来的东西连时空都搅烂了……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REALITYSCRAMBLER_3`
 
 English: [m:winking]It still scrambles eggs, but they aren't actually eggs after you scramble them.
 
-简体中文: [m:winking]倒也还是能炒蛋，只不过炒完以后就不是蛋了。
+简体中文: [m:winking]蛋倒也还是能炒，只是炒完以后就不是蛋了。
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REALITYSCRAMBLER_4`
 
 English: [m:questioning]They look more like a ball of hair and cysts...
 
-简体中文: [m:questioning]变成更像毛团和囊肿之类的东西……
+简体中文: [m:questioning]变成了类似毛团和囊肿之类的东西……
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_REALITYSCRAMBLER_5`
@@ -5068,7 +5068,7 @@ English: [m:questioning]How hard can it be to suffocate a cat!?
 
 English: [m:angry]How am i supposed to kill God with your dumb ass just screwing around being extra large!?
 
-简体中文: [m:angry]你个蠢猪大屁股晃啊晃，就知道乱搞一气，怎么叫我指望你能帮忙去干掉上帝？！
+简体中文: [m:angry]你个大屁股蠢猪，就知道乱搞一气，怎么叫我能指望你去帮忙干掉上帝？！
 
 
 `NPC_BEANIES_BEANIESQUEST_FAIL_NDEDEVICE_4`
@@ -5404,7 +5404,7 @@ English: [m:pondering]Technically it's a Hennin...[s:.7]But people like you don'
 
 English: [m:default]Pop that thing on someone's head and they instantly start acting like a helpless woman!
 
-简体中文: [m:default]这个东西扣谁头上，谁就会立刻变成可怜的女人一样！
+简体中文: [m:default]这个东西扣谁头上，谁就会立马变成可怜女人！
 
 
 `NPC_BEANIES_BEANIESQUEST_INTRO_PRINCESSHAT_5`
@@ -5882,7 +5882,7 @@ English: [m:spacedout]Bag defecation, thieving and copious amounts of pills... [
 
 English: [m:default]But i digress.I see you have a cooler with the still beating heart of our lord and savior, super meat ball.
 
-简体中文: [m:default]说远了。我看你拿了个冷藏箱，里面有颗还在跳的心脏，那是我们的主与救主“超级肉肉球球”的心脏。
+简体中文: [m:default]说远了。我看你拿了个冷藏箱，里面有颗还在跳的心脏，那是我们的主与救主、“超级肉肉球球”的心脏。
 
 
 `NPC_BEANIES_BEANIES_TIMEMACHINE_2_7`
@@ -6591,14 +6591,14 @@ English: [m:default]If I can boost the signal on those things high enough, they 
 
 English: [m:veryhappy]Revealing...THE INFINITE!!!!!
 
-简体中文: [m:veryhappy]进而揭示……无限！！！！！！
+简体中文: [m:veryhappy]进而打开……无限世界！！！！！！
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_10`
 
 English: [m:happy]What is the Infinite you ask? Well that is for me to know, and for you to find out!
 
-简体中文: [m:happy]你问无限是什么？我知道答案，但你需要自己去解答！
+简体中文: [m:happy]你问无限世界是什么？我知道答案，但你需要自己去解答！
 
 
 `NPC_BEANIES_BEANIES_HITLER3_DEFEAT_11`
@@ -6796,14 +6796,14 @@ English: [m:questioning]It needs to convey that it kills God, but should also in
 
 English: [m:bored]Bombageddon?the Backdoor Boom Boom?...eh..
 
-简体中文: [m:bored]炸弹吉多顿？后门嗵嗵嗵？……哎……
+简体中文: [m:bored]叫末日炸弹？还是菊部爆破？……哎……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_7`
 
 English: [m:default]Whatever.  I'll come up with the name later...
 
-简体中文: [m:default]算了，名字我后面再想……
+简体中文: [m:default]算了，名字后面再想……
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_8`
@@ -6817,7 +6817,7 @@ English: [m:happy]I'm adding a little hologram projector to the bomb, so once yo
 
 English: [m:winking]I'll chime in and do this little action hero one liner I've prepared.
 
-简体中文: [m:winking]我就可以插一句嘴，说出我准备好的动作英雄式霸气台词。
+简体中文: [m:winking]我就出来亮个相，学动作片主角说句霸气的，词我都想好了。
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_3_10`
@@ -7016,7 +7016,7 @@ English: [m:shocked]Or wait.. no.No we are supposed to be killing God!
 
 English: [m:confused]You got my brain all focused on that damn purple drank!
 
-简体中文: [m:confused]你弄得我满脑子特么都是那个紫水饮料！
+简体中文: [m:confused]你弄得我满脑子特么都是那个紫色药水！
 
 
 `NPC_BEANIES_BEANIES_BOMBQUEST_FAIL_JAROFCHAOS_8`

@@ -4,7 +4,7 @@
 
 English: You appear to have unlocked something, but I don't have dialog for it. Congrats. Also fix this.
 
-简体中文: 你好像解锁什么了，可我没有对应的台词。恭喜了，另外处理一下这个。
+简体中文: 你好像解锁什么了，但我没有对应的台词。恭喜了，另外处理一下这个。
 
 
 ----
@@ -226,7 +226,7 @@ English: [m:bored]And if you pussy out, just lower it.
 
 English: [m:winking]You can also resummon old house bosses too!
 
-简体中文: [m:winking]还能把之前房子的头目再召唤出来！
+简体中文: [m:winking]还能把之前打过的家园头目再召唤出来！
 
 
 `NPC_STEVEN_STEVEN_INTRODUCTION_14`
@@ -284,7 +284,7 @@ English: Huh?...
 
 English: [m:shocked]NO ONE EXPECTS THE STEVEN ENDING!
 
-简体中文: [m:shocked][s:1.5]谁都没想到有史蒂文结局！[/s]
+简体中文: [m:shocked][s:1.5]谁都没想到，还有个史蒂文结局！[/s]
 
 
 `NPC_STEVEN_STEVEN_POSTENDGAME_2`
@@ -591,7 +591,7 @@ English: [m:winking]And by the looks of you, you probably got a lot of something
 
 English: [m:veryhappy]HA! Gotcha, bitch!
 
-简体中文: [m:veryhappy]哈！贱人，想歪了吧！
+简体中文: [m:veryhappy]哈！想歪了吧，贱人！
 
 
 `NPC_STEVEN_STEVEN_UNLOCK_ACT2_IMPOSSIBLE_5`
@@ -634,7 +634,7 @@ English: Speaking of, I hear it's your birthday today...
 
 English: [m:shocked]!
 
-简体中文: [m:shocked]！
+简体中文: [s:.8][m:shocked]！[/s]
 
 
 `NPC_STEVEN_STEVEN_UNLOCK_ACT3_HARD_5`
@@ -662,7 +662,7 @@ English: Isn't that right, David!?
 
 English: [m:shocked]!
 
-简体中文: [m:shocked]！
+简体中文: [s:.8][m:shocked]！[/s]
 
 
 `NPC_STEVEN_STEVEN_UNLOCK_ACT3_HARD_9`

@@ -40,7 +40,7 @@ English: Cause an enemy within your line of sight to attack another enemy if it 
 
 English: Cause enemies in a target area within your line of sight to each attack another enemy if they can.
 
-简体中文: 如果你视线内目标区域的敌人可以攻击另一个敌人，那么就令他们全部进行攻击。
+简体中文: 如果你视线内目标区域的敌人可以攻击另一个敌人，那么就令它们全部进行攻击。
 
 
 ----
@@ -143,14 +143,14 @@ English: Mindblast
 
 English: Push away each unit near you. This inflicts Madness and has a small chance to inflict Stun.
 
-简体中文: 推开你附近的所有单位。施加【癫狂】，还有较小几率施加【眩晕】。
+简体中文: 推开你附近的所有单位。造成【癫狂】，还有较小几率造成【眩晕】。
 
 
 `ABILITY_MINDBLAST2_DESC`
 
 English: Push away each unit near a target area. This inflicts Madness and has a small chance to inflict Stun.
 
-简体中文: 推开目标区域附近的所有单位。施加【癫狂】，还有较小几率施加【眩晕】。
+简体中文: 推开目标区域附近的所有单位。造成【癫狂】，还有较小几率造成【眩晕】。
 
 
 ----
@@ -172,7 +172,7 @@ English: Deal damage to and inflict Bruise on a unit within your line of sight.
 
 English: Deal damage to and inflict Bruise on a unit within your line of sight. This damage counts as physical damage and scales with [img:str].
 
-简体中文: 对你视线内的1个单位造成伤害和【瘀伤】。这次伤害视为物理伤害，而且数值随[img:str]增加。
+简体中文: 对你视线内的1个单位造成伤害和【瘀伤】。这次伤害视为物理伤害，而且数值随 [img:str]增加。
 
 
 ----
@@ -231,14 +231,14 @@ English: Alter DNA
 
 English: Spend all your mana. Give a unit within your line of sight a random stat up for every 3 mana spent (rounded up). Give enemies random stat downs instead.
 
-简体中文: 耗尽你所有魔能。每耗费3点魔能，就令你视线内1个单位随机1项属性提升1次（次数向上取整）。如果是敌人，那么改为随机1项属性降低1次。
+简体中文: 选择你视线内的1个单位。耗尽你所有魔能，每耗费3点魔能，就令这个单位的属性随机提升1次（次数向上取整），每次有1项+1。如果是敌人，那么改为属性随机降低1次，每次有1项-1。
 
 
 `ABILITY_ALTERDNA2_DESC`
 
 English: Spend all your mana. Give a unit within your line of sight a random stat up for every 2 mana spent (rounded up). Give enemies random stat downs instead.
 
-简体中文: 耗尽你所有魔能。每耗费2点魔能，就令你视线内1个单位随机1项属性提升1次（次数向上取整）。如果是敌人，那么改为随机1项属性降低1次。
+简体中文: 选择你视线内的1个单位。耗尽你所有魔能，每耗费2点魔能，就令这个单位的属性随机提升1次（次数向上取整），每次有1项+1。如果是敌人，那么改为属性随机降低1次，每次有1项-1。
 
 
 ----
@@ -260,7 +260,7 @@ English: Teleport two tiles away. Displace any units you teleport into.
 
 English: Teleport two tiles away. Displace any units you teleport into and inflict them with Confusion 2 and Blind 2.
 
-简体中文: 传送到2格远的位置。会把目标方格的单位挤开，同时对它施加2层【混乱】和2层【瞎眼】。
+简体中文: 传送到2格远的位置。会把目标方格的单位挤开，同时对它造成2层【混乱】和2层【瞎眼】。
 
 
 ----
@@ -304,7 +304,7 @@ English: Teleport all enemies within an area as close to the center of that area
 
 English: Teleport all enemies within a large area as close to the center of that area as possible and inflict Confusion on those units.
 
-简体中文: 把更大1片区域之内的所有敌人尽可能传送到区域中心的附近，同时对它们施加【混乱】。
+简体中文: 把更大1片区域之内的所有敌人尽可能传送到区域中心的附近，同时对它们造成【混乱】。
 
 
 ----
@@ -356,14 +356,14 @@ English: Flash Forward
 
 English: Teleport to any tile. At the end of your turn, teleport back to your original tile and deal 10 damage to any unit you teleport into.
 
-简体中文: 传送到场上任意方格。在你的回合结束时，传送回原来的位置，同时对那个方格上的单位造成10点伤害。
+简体中文: 传送到场上任一方格。在你的回合结束时，传送回原来的位置，同时对那个方格上的单位造成10点伤害。
 
 
 `ABILITY_FLASHFORWARD2_DESC`
 
 English: Teleport to any tile. At the end of your turn, teleport back to your original tile and deal 10 damage to any unit you teleport into.[s:.7](This spell costs less.)[/s]
 
-简体中文: 传送到场上任意方格。在你的回合结束时，传送回原来的位置，同时对那个方格上的单位造成10点伤害。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 传送到场上任一方格。在你的回合结束时，传送回原来的位置，同时对那个方格上的单位造成10点伤害。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -459,14 +459,14 @@ English: Glare
 
 English: Inflict Madness on a unit in your line of sight.
 
-简体中文: 对视线内的1个单位施加【癫狂】。
+简体中文: 对视线内的1个单位造成【癫狂】。
 
 
 `ABILITY_GLARE2_DESC`
 
 English: Inflict Madness and Confusion on a unit in your line of sight.
 
-简体中文: 对视线内的1个单位施加【癫狂】和【混乱】。
+简体中文: 对视线内的1个单位造成【癫狂】和【混乱】。
 
 
 ----
@@ -481,14 +481,14 @@ English: Blinding Flash
 
 English: Inflict Blind 2 on each unit near you in your line of sight.
 
-简体中文: 对你视线内附近的所有单位施加2层【瞎眼】。
+简体中文: 对你视线内附近的所有单位造成2层【瞎眼】。
 
 
 `ABILITY_BLINDINGFLASH2_DESC`
 
 English: Inflict Blind 2 on each enemy within five tiles of you in your line of sight.
 
-简体中文: 对你视线内距你5格之内的所有敌人施加2层【瞎眼】。
+简体中文: 对你视线内距你5格之内的所有敌人造成2层【瞎眼】。
 
 
 ----
@@ -547,14 +547,14 @@ English: Mass Mana Leech
 
 English: Inflict Mana Leech 2 and Weakness 2 on all units within 3 tiles of you.
 
-简体中文: 对周围3格之内的所有单位施加2层【魔能吸取】和2层【虚弱】。
+简体中文: 对周围3格之内的所有单位造成2层【魔能水蛭】和2层【虚弱】。
 
 
 `ABILITY_MASSMANALEECH2_DESC`
 
 English: Inflict Mana Leech 2 and Weakness 2 on all units within 5 tiles of you.
 
-简体中文: 对周围5格之内的所有单位施加2层【魔能吸取】和2层【虚弱】。
+简体中文: 对周围5格之内的所有单位造成2层【魔能水蛭】和2层【虚弱】。
 
 
 ----
@@ -569,14 +569,14 @@ English: Become Entropy
 
 English: Vaporize everything on a tile within your line of sight. Against a boss, this deals 10 damage and inflicts Stun instead.
 
-简体中文: 汽化视线之内1个方格上的所有东西。如果方格上有头目，那么改为对其造成10点伤害，同时施加【眩晕】。
+简体中文: 汽化视线之内1个方格上的所有东西。如果方格上有头目，那么改为对其造成10点伤害，同时造成【眩晕】。
 
 
 `ABILITY_BECOMEENTROPY2_DESC`
 
 English: Vaporize everything on a tile within your line of sight. Against a boss, this deals 25 damage and inflicts Stun instead.
 
-简体中文: 汽化视线之内1个方格上的所有东西。如果方格上有头目，那么改为对其造成25点伤害，同时施加【眩晕】。
+简体中文: 汽化视线之内1个方格上的所有东西。如果方格上有头目，那么改为对其造成25点伤害，同时造成【眩晕】。
 
 
 ----
@@ -598,7 +598,7 @@ English: Every ally that hasn't taken their turn yet takes their turn right afte
 
 English: Every ally that hasn't taken their turn yet takes their turn right after yours. Those units get +4 temporary [img:spd]. You go first next round.
 
-简体中文: 友方只要这一轮还没行动过，就会在你之后立刻行动。这些单位临时[img:spd]+4。你下一轮先行动。
+简体中文: 友方只要这一轮还没行动过，就会在你之后立刻行动。这些单位临时 [img:spd]+4。你下一轮先行动。
 
 
 ----
@@ -606,7 +606,7 @@ English: Every ally that hasn't taken their turn yet takes their turn right afte
 
 English: Ancestral Recall
 
-简体中文: 先祖回忆
+简体中文: 先人的召还
 
 
 `ABILITY_ANCESTRALRECALL_DESC`
@@ -664,7 +664,7 @@ English: Spawn a friendly illusion of a random unit that fades away after one tu
 
 English: Spawn a friendly illusion of a random unit that fades away after one turn. The illusion gets +4 [img:spd] and +2 Damage.
 
-简体中文: 随机生成1个单位的幻象，这个幻象会是友方，1回合之后消散。这个幻象[img:spd]+4、伤害+2。
+简体中文: 随机生成1个单位的幻象，这个幻象会是友方，1回合之后消散。这个幻象 [img:spd]+4、伤害+2。
 
 
 ----
@@ -723,14 +723,14 @@ English: Mindcrack
 
 English: Inflict Magic Weakness 2 on all units in your line of sight.
 
-简体中文: 对你视线内的所有单位施加2层【魔法克制】。
+简体中文: 对你视线内的所有单位造成2层【魔法克制】。
 
 
 `ABILITY_MINDCRACK2_DESC`
 
 English: Inflict Magic Weakness 2 and Confusion 1 on all non-allied units in your line of sight.
 
-简体中文: 对你视线内所有非友方的单位施加2层【魔法克制】和1层【混乱】。
+简体中文: 对你视线内所有非友方的单位造成2层【魔法克制】和1层【混乱】。
 
 
 ----
@@ -752,7 +752,7 @@ English: Revive all bodies, fully heal all units, and clear all status effects.[
 
 English: Revive all bodies, fully heal all units, and clear all status effects.Castable while you're downed. It costs 0 mana if you're downed.[s:.7](This spell can be cast only once per battle.)[/s]
 
-简体中文: 复活所有尸体，令所有单位生命回满，同时清除所有状态效果。你在倒地期间也能施放。如果你倒地了，那么这个法术耗费0魔能。[s:.7]（一场战斗只能施放一次。）[/s]
+简体中文: 复活所有尸体，令所有单位生命回满，同时清除所有状态效果。你在倒地期间也能施放。如果你倒地了，那么这个法术耗费0点魔能。[s:.7]（一场战斗只能施放一次。）[/s]
 
 
 ----
@@ -796,7 +796,7 @@ English: Swap positions with a random unit.
 
 English: Swap positions with a random unit. If that unit was an enemy, you inflict Confusion on it.
 
-简体中文: 随机跟1个单位交换位置。如果这个单位是敌人，那么对它施加【混乱】。
+简体中文: 随机跟1个单位交换位置。如果这个单位是敌人，那么对它造成【混乱】。
 
 
 ----
@@ -811,14 +811,14 @@ English: Asteroid
 
 English: Make an asteroid fall onto a tile within your line of sight. The asteroid deals damage and leaves a rock.
 
-简体中文: 令1颗陨石落在你视线内的1个方格。陨石会造成伤害，同时留下1块石头。
+简体中文: 令1颗小行星落在你视线内的1个方格。小行星会造成伤害，同时留下1块石头。
 
 
 `ABILITY_ASTEROID2_DESC`
 
 English: Make an asteroid fall onto a tile within your line of sight. The asteroid deals damage, bruises and leaves a boulder.
 
-简体中文: 令1颗陨石落在你视线内的1个方格。陨石会造成伤害、施加【瘀伤】，同时留下1块巨石。
+简体中文: 令1颗小行星落在你视线内的1个方格。小行星会造成伤害、造成【瘀伤】，同时留下1块巨石。
 
 
 ----
@@ -833,14 +833,14 @@ English: Stasis
 
 English: Inflict Freeze on a unit within your line of sight.
 
-简体中文: 对你视线内1个单位施加【冻住】。
+简体中文: 对你视线内1个单位造成【冻住】。
 
 
 `ABILITY_STASIS2_DESC`
 
 English: Inflict Freeze 1, Blind 2, and Confusion 2 on a unit within your line of sight.
 
-简体中文: 对你视线内1个单位施加1层【冻住】、2层【瞎眼】和2层【混乱】。
+简体中文: 对你视线内1个单位造成1层【冻住】、2层【瞎眼】和2层【混乱】。
 
 
 ----
@@ -884,7 +884,7 @@ English: Restore all of your mana and fall asleep.[s:.7](Castable once per turn.
 
 English: Restore all of your mana and fall asleep.[s:.7](Castable once per turn. This spell costs 0 mana.)[/s]
 
-简体中文: 令你恢复所有魔能，然后入睡。[s:.7]（每个回合可以施放1次。这个法术耗费0魔能。）[/s]
+简体中文: 令你恢复所有魔能，然后入睡。[s:.7]（每个回合可以施放1次。这个法术耗费0点魔能。）[/s]
 
 
 ----
@@ -943,14 +943,14 @@ English: Gravity Blast
 
 English: Deal 10 Knockback to adjacent units. If you cast this from full mana, the units take 10 damage on collision.
 
-简体中文: 把前后左右相邻的单位击退10格。如果你这时是满魔能，那么被击退的单位发生碰撞时会受到10点伤害。
+简体中文: 把前后左右相邻的单位击退10格。如果你施放这个法术之前是满魔能，那么被击退的单位发生碰撞时会受到10点伤害。
 
 
 `ABILITY_GRAVITYBLAST2_DESC`
 
 English: Deal 10 Knockback to adjacent units. If you cast this from full mana, the units take 10 damage on collision and get stunned.
 
-简体中文: 把前后左右相邻的单位击退10格。如果你这时是满魔能，那么被击退的单位发生碰撞时会受到10点伤害并被【眩晕】。
+简体中文: 把前后左右相邻的单位击退10格。如果你施放这个法术之前是满魔能，那么被击退的单位发生碰撞时会受到10点伤害并被【眩晕】。
 
 
 ----
@@ -965,14 +965,14 @@ English: Increase Gravity
 
 English: Inflict Slow 1 on a unit within your line of sight. If you cast this from full mana, instead inflict Immobilize 1 and deal 6 damage.
 
-简体中文: 对你视线内的1个单位施加1层【迟缓】。如果你这时是满魔能，那么改为施加1层【移动受限】，同时造成6点伤害。
+简体中文: 对你视线内的1个单位造成1层【迟缓】。如果你施放这个法术之前是满魔能，那么改为造成1层【移动受限】，同时造成6点伤害。
 
 
 `ABILITY_INCREASEGRAVITY2_DESC`
 
 English: Inflict Slow 1 on each unit in an area around a tile within your line of sight. If you cast this from full mana, instead inflict Immobilize 1 and deal 6 damage.
 
-简体中文: 对你视线内1个方格周围1片区域的每个单位施加1层【迟缓】。如果你这时是满魔能，那么改为施加1层【移动受限】，同时造成6点伤害。
+简体中文: 对你视线内1个方格周围1片区域的每个单位造成1层【迟缓】。如果你施放这个法术之前是满魔能，那么改为造成1层【移动受限】，同时造成6点伤害。
 
 
 ----
@@ -1009,14 +1009,14 @@ English: Flip
 
 English: Turn a unit within your line of sight 180 degrees. Inflict Confusion 1 on that unit.
 
-简体中文: 令你视线内1个单位转身。对它施加1层【混乱】。
+简体中文: 令你视线内1个单位转身。对它造成1层【混乱】。
 
 
 `ABILITY_FLIP2_DESC`
 
 English: Turn a unit within your line of sight 180 degrees. Inflict Confusion 2 and Magic Weakness 1 on that unit.
 
-简体中文: 令你视线内1个单位转身。对它施加2层【混乱】和1层【魔法克制】。
+简体中文: 令你视线内1个单位转身。对它造成2层【混乱】和1层【魔法克制】。
 
 
 ----
@@ -1060,7 +1060,7 @@ English: Deal damage with Knockback 4 and Chain Knockback in a cone.
 
 English: Deal damage with Knockback 4, Chain Knockback and inflict Bruise 1 in a cone.
 
-简体中文: 在1片扇形区域造成伤害，击退4格，而且连锁击退，同时施加1层【瘀伤】。
+简体中文: 在1片扇形区域造成伤害，击退4格，而且连锁击退，同时造成1层【瘀伤】。
 
 
 ----
@@ -1097,14 +1097,14 @@ English: Echo
 
 English: Teleport to the last tile you targeted with an ability if it's empty.
 
-简体中文: 如果你上一次能力的目标是空方格，那么就传送过去。
+简体中文: 如果你最近一次用能力选中的方格现在是空的，那么就传送过去。
 
 
 `ABILITY_ECHO2_DESC`
 
 English: Teleport to the last tile you targeted with an ability. Displace and damage any units on that tile.
 
-简体中文: 你上一次能力的目标是哪个方格，就传送到哪个方格。挤开这个方格上的单位，对它造成伤害。
+简体中文: 你最近一次用能力选中过哪个方格，就传送到哪个方格。挤开这个方格上的单位，对它造成伤害。
 
 
 ----

@@ -132,7 +132,7 @@ English: Her
 
 English: her
 
-简体中文: 她
+简体中文: 她的
 
 
 ----
@@ -140,7 +140,7 @@ English: her
 
 English: Her
 
-简体中文: 她
+简体中文: 她的
 
 
 ----

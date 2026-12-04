@@ -101,7 +101,7 @@ English: Elite Buff: Shielded
 
 English: At the start of each round, if it has less than 3 [img:shield], set [img:shield] to 3. -20% max health.
 
-简体中文: 每轮开始时，如果[img:shield]层数少于3，那么[img:shield]数量变成3。生命上限-20%。
+简体中文: 每轮开始时，如果 [img:shield]层数少于3，那么 [img:shield]数量变成3。生命上限-20%。
 
 
 ----
@@ -116,7 +116,7 @@ English: Elite Buff: Shielded
 
 English: At the start of each round, if it has less than 4 [img:shield], set [img:shield] to 4. -20% max health.
 
-简体中文: 每轮开始时，如果[img:shield]层数少于4，那么[img:shield]数量变成4。生命上限-20%。
+简体中文: 每轮开始时，如果 [img:shield]层数少于4，那么 [img:shield]数量变成4。生命上限-20%。
 
 
 ----
@@ -131,7 +131,7 @@ English: Elite Buff: Shielded
 
 English: At the start of each round, if it has less than 5 [img:shield], set [img:shield] to 5. -20% max health.
 
-简体中文: 每轮开始时，如果[img:shield]层数少于5，那么[img:shield]数量变成5。生命上限-20%。
+简体中文: 每轮开始时，如果 [img:shield]层数少于5，那么 [img:shield]数量变成5。生命上限-20%。
 
 
 ----
@@ -146,7 +146,7 @@ English: Elite Buff: Shielded
 
 English: At the start of each round, if it has less than 8 [img:shield], set [img:shield] to 8. -20% max health.
 
-简体中文: 每轮开始时，如果[img:shield]层数少于8，那么[img:shield]数量变成8。生命上限-20%。
+简体中文: 每轮开始时，如果 [img:shield]层数少于8，那么 [img:shield]数量变成8。生命上限-20%。
 
 
 ----
@@ -161,7 +161,7 @@ English: Elite Buff: Shielded
 
 English: At the start of each round, if it has less than 7 [img:shield], set [img:shield] to 7. -20% max health.
 
-简体中文: 每轮开始时，如果[img:shield]层数少于7，那么[img:shield]数量变成7。生命上限-20%。
+简体中文: 每轮开始时，如果 [img:shield]层数少于7，那么 [img:shield]数量变成7。生命上限-20%。
 
 
 ----
@@ -176,7 +176,7 @@ English: Elite Buff: Shielded
 
 English: At the start of each round, if it has less than 12 [img:shield], set [img:shield] to 12. -20% max health.
 
-简体中文: 每轮开始时，如果[img:shield]层数少于12，那么[img:shield]数量变成12。生命上限-20%。
+简体中文: 每轮开始时，如果 [img:shield]层数少于12，那么 [img:shield]数量变成12。生命上限-20%。
 
 
 ----
@@ -191,7 +191,7 @@ English: Elite Buff: Shielded
 
 English: At the start of each round, if it has less than 9 [img:shield], set [img:shield] to 9. -20% max health.
 
-简体中文: 每轮开始时，如果[img:shield]层数少于9，那么[img:shield]数量变成9。生命上限-20%。
+简体中文: 每轮开始时，如果 [img:shield]层数少于9，那么 [img:shield]数量变成9。生命上限-20%。
 
 
 ----
@@ -206,7 +206,7 @@ English: Elite Buff: Shielded
 
 English: At the start of each round, if it has less than 16 [img:shield], set [img:shield] to 16. -20% max health.
 
-简体中文: 每轮开始时，如果[img:shield]层数少于16，那么[img:shield]数量变成16。生命上限-20%。
+简体中文: 每轮开始时，如果 [img:shield]层数少于16，那么 [img:shield]数量变成16。生命上限-20%。
 
 
 ----
@@ -221,7 +221,7 @@ English: Elite Buff: Protected
 
 English: At the end of each turn, set [img:divineshield] to 1 if it had no [img:divineshield]. -20% max health.
 
-简体中文: 每个回合结束时，如果没有[img:divineshield]，那么[img:divineshield]数量变成1。生命上限-20%。
+简体中文: 每个回合结束时，如果没有 [img:divineshield]，那么 [img:divineshield]数量变成1。生命上限-20%。
 
 
 ----
@@ -249,9 +249,9 @@ English: Elite Buff: Flaming
 
 `KEYWORD_ELITE_FLAMING_DESC`
 
-English: Fire Immune. Leaves a trail of fire.
+English: Immune to Burn. Leaves a trail of fire.
 
-简体中文: 免疫火焰。移动时身后留下火焰。
+简体中文: 免疫灼烧。移动时身后留下火焰。
 
 
 ----
@@ -264,9 +264,9 @@ English: Elite Buff: Flaming
 
 `KEYWORD_ELITE_BOSSFLAMING_DESC`
 
-English: Fire Immune. Leaves a trail of fire. Applies Burn 1 to attackers.
+English: Immune to Burn. Leaves a trail of fire. Applies Burn 1 to attackers.
 
-简体中文: 免疫火焰。移动时身后留下火焰。受到攻击时令对方获得1层【灼烧】。
+简体中文: 免疫灼烧。移动时身后留下火焰。受到攻击时令对方获得1层【灼烧】。
 
 
 ----
@@ -274,14 +274,14 @@ English: Fire Immune. Leaves a trail of fire. Applies Burn 1 to attackers.
 
 English: Elite Buff: Creepy
 
-简体中文: 精英增益：粘液
+简体中文: 精英增益：黏液
 
 
 `KEYWORD_ELITE_CREEPY_DESC`
 
 English: Basic attack inflicts Poison. Leaves a trail of creep.
 
-简体中文: 普通攻击会施加【中毒】。移动时身后留下粘液。
+简体中文: 普通攻击会施加【中毒】。移动时身后留下黏液。
 
 
 ----
@@ -371,7 +371,7 @@ English: Elite Buff: Undying
 
 English: Revives to 50% health at the end of the round. +2 Corpse Health.
 
-简体中文: 一轮结束时，复活，获得50%的生命。尸体耐久+2。
+简体中文: 一轮结束时，以50%的生命复活。尸体耐久+2。
 
 
 ----
@@ -386,7 +386,7 @@ English: Elite Buff: Undying
 
 English: Revives to 50% health at the end of the round.
 
-简体中文: 一轮结束时，复活，获得50%的生命。
+简体中文: 一轮结束时，以50%的生命复活。
 
 
 ----
@@ -401,7 +401,7 @@ English: Elite Buff: Healthy
 
 English: +3 Health Regen. +20 unfilled max health.
 
-简体中文: 生命自然恢复+3。生命上限+20（生命不补满）。
+简体中文: 生命自然恢复+3。生命上限+20（当前生命不变）。
 
 
 ----
@@ -446,7 +446,7 @@ English: Elite Buff: Absorbent
 
 English: Drains all unused mana from units when they end their turn, and deals damage to them equal to the amount of mana drained.
 
-简体中文: 其他单位结束回合时，只要它们还有魔能，就全部吸走。吸取了多少魔能，就分别对它们造成多少伤害。
+简体中文: 其他单位结束回合时，只要它们还有魔能，就全部吸走。吸了它们多少魔能，就分别对它们造成多少伤害。
 
 
 ----
@@ -491,7 +491,7 @@ English: Elite Buff: Evolving
 
 English: At the end of each round, gain a random Elite Buff.
 
-简体中文: 每轮次结束时，随机获得1项精英增益。
+简体中文: 每轮结束时，随机获得1项精英增益。
 
 
 ----

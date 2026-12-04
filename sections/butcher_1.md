@@ -35,7 +35,7 @@ English: Never Full
 
 English: You can heal over your max HP.Excess HP is lost between battles.
 
-简体中文: 生命恢复可以超出上限。超出上限的生命会在战斗结束时消失。
+简体中文: 生命恢复可以超出上限。超出上限的生命会在战斗结束后消失。
 
 
 `PASSIVE_NEVERFULL2_DESC`
@@ -101,7 +101,7 @@ English: Masochist
 
 English: When you take damage, gain +1 [img:str], [img:con], or [img:spd] at random.
 
-简体中文: 你受到伤害时，[img:str]、[img:con]或[img:spd]随机1项+1。
+简体中文: 你受到伤害时，[img:str]、[img:con]或 [img:spd]随机1项+1。
 
 
 `PASSIVE_MASOCHIST2_DESC`
@@ -445,14 +445,14 @@ English: Schadenfreude
 
 English: Your [img:str] and [img:con] are increased by 2 for each disorder your party has.
 
-简体中文: 队里成员每有1种毛病，你的[img:str]和[img:con]就分别+2。
+简体中文: 队里成员每有1个毛病，你的 [img:str]和 [img:con]就分别+2。
 
 
 `PASSIVE_SCHADENFREUDE2_DESC`
 
 English: All of your stats are increased by 2 for each disorder your party has.
 
-简体中文: 队里成员每有1种毛病，你的属性就分别+2。
+简体中文: 队里成员每有1个毛病，你的属性就分别+2。
 
 
 ----
@@ -511,14 +511,14 @@ English: Hack
 
 English: Your basic attack is always critical against enemies with [img:shield].Your basic attack's critical hits remove buffs from units.
 
-简体中文: 如果敌人有[img:shield]，你对它进行普通攻击一定暴击。你的普通攻击暴击会移除单位身上的增益。
+简体中文: 如果敌人有 [img:shield]，你对它进行普通攻击一定暴击。你的普通攻击暴击会移除单位身上的增益。
 
 
 `PASSIVE_HACK2_DESC`
 
 English: Your basic attack is always critical against enemies with [img:shield].Your basic attack's critical hits remove buffs from units.Your critical hits deal +100% damage.
 
-简体中文: 如果敌人有[img:shield]，你对它进行普通攻击一定暴击。你的普通攻击暴击会移除单位身上的增益。你的暴击伤害+100%。
+简体中文: 如果敌人有 [img:shield]，你对它进行普通攻击一定暴击。你的普通攻击暴击会移除单位身上的增益。你的暴击伤害+100%。
 
 
 ----

@@ -71,7 +71,7 @@ English: Toxic Waste
 
 English: Mutates some things that step in this. Get random stat ups or stat downs when entering or starting your turn on this tile. Moving through this tile costs 2 movement.
 
-简体中文: 有些东西进到这里会发生突变。进入这种方格或在这里开始回合时，会有属性随机提升或下降。穿过这种方格会耗费2点移动。
+简体中文: 有些东西踩上去会发生突变。进入这种方格或在这里开始回合时，会有属性随机提升或下降。穿过这种方格会耗费2点移动。
 
 
 ----
@@ -116,7 +116,7 @@ English: Floating Glass Tile
 
 English: 2 Damage and Bleed to anything that walks through this, then it falls. Stops Knockback.
 
-简体中文: 穿过它会受到2点伤害、获得【出血】。然后玻璃会掉下来。可以阻止击退。
+简体中文: 穿过它会受到2点伤害、获得【出血】。然后玻璃会掉下来。被击退的单位撞到这里会停下。
 
 
 ----
@@ -447,7 +447,7 @@ English: Web Trap
 
 English: Tangles what it catches. Interrupts movement.
 
-简体中文: 会缠住进入的单位，会打断移动。
+简体中文: 会【缠住】进入的单位，打断移动。
 
 
 ----

@@ -260,7 +260,7 @@ English: Set a bait trap that attracts enemies.
 
 English: Set a bait trap that attracts enemies and inflicts Poison and Slow when eaten.
 
-简体中文: 设置1个诱饵陷阱，会吸引敌人，被吃掉时会施加【中毒】和【迟缓】。
+简体中文: 设置1个诱饵陷阱，会吸引敌人，被吃掉时会造成【中毒】和【迟缓】。
 
 
 ----
@@ -319,14 +319,14 @@ English: Fire Shot
 
 English: Shoot a projectile that inflicts Burn 2 and lights fires.
 
-简体中文: 射出1发投射物，施加2层【灼烧】，还会点火。
+简体中文: 射出1发投射物，造成2层【灼烧】，还会点火。
 
 
 `ABILITY_FIRESHOT2_DESC`
 
 English: Shoot a projectile with infinite range that inflicts Burn 4 and lights fires.
 
-简体中文: 射出1发投射物，射程无限，施加4层【灼烧】，还会点火。
+简体中文: 射出1发投射物，范围无限，造成4层【灼烧】，还会点火。
 
 
 ----
@@ -392,7 +392,7 @@ English: Shoot a projectile that spawns glass.
 
 English: Shoot a projectile that spawns glass in an area and inflicts Bleed 2.
 
-简体中文: 射出1发投射物，会在1片区域生成玻璃，同时施加2层【出血】。
+简体中文: 射出1发投射物，会在1片区域生成玻璃，同时造成2层【出血】。
 
 
 ----
@@ -473,14 +473,14 @@ English: Needle Shot
 
 English: Shoot a needle that deals damage, gives Thorns, and ignores shield.
 
-简体中文: 射出1根针，可以造成伤害、施加【尖刺】、无视护盾。
+简体中文: 射出1根针，可以造成伤害、造成【尖刺】、无视护盾。
 
 
 `ABILITY_NEEDLESHOT2_DESC`
 
 English: Shoot a needle that deals damage, gives Thorns, and ignores shield. This deals extra damage to enemies and gives extra Thorns to allies.
 
-简体中文: 射出1根针，可以造成伤害、施加【尖刺】、无视护盾。这次攻击会对敌人造成额外伤害，对友方施加额外的【尖刺】。
+简体中文: 射出1根针，可以造成伤害、造成【尖刺】、无视护盾。这次攻击会对敌人造成额外伤害，对友方造成额外的【尖刺】。
 
 
 ----
@@ -583,14 +583,14 @@ English: Cupid's Arrow
 
 English: A shot that damages and inflicts Charm.
 
-简体中文: 射箭，造成伤害，同时施加【洗脑】。
+简体中文: 射箭，造成伤害，同时造成【洗脑】。
 
 
 `ABILITY_CUPIDSARROW2_DESC`
 
 English: A shot that damages and inflicts Charm 2.[s:.7](This spell costs less.)[/s]
 
-简体中文: 射箭，造成伤害，同时施加2层【洗脑】。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 射箭，造成伤害，同时造成2层【洗脑】。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -656,7 +656,7 @@ English: End your turn. On your next turn, your ranged abilities deal double dam
 
 English: End your turn. On your next turn, your ranged abilities deal double damage.[s:.7](Costs 0 mana. Castable only if you haven't taken any other actions this turn other than your movement action.)[/s]
 
-简体中文: 结束你的回合。你下个回合远程能力的伤害增大1倍。[s:.7]（这个法术耗费0魔能。如果这个回合用过移动之外的其他行动，那么就不能施放。）[/s]
+简体中文: 结束你的回合。你下个回合远程能力的伤害增大1倍。[s:.7]（这个法术耗费0点魔能。如果这个回合用过移动之外的其他行动，那么就不能施放。）[/s]
 
 
 ----
@@ -781,14 +781,14 @@ English: Infest
 
 English: Toss a spider egg that deals low damage and inflicts Infested.
 
-简体中文: 扔出1枚蜘蛛卵，可以造成较低的伤害，同时施加【滋生】。
+简体中文: 扔出1枚蜘蛛卵，可以造成较低的伤害，同时造成【滋生】。
 
 
 `ABILITY_INFEST2_DESC`
 
 English: Toss a spider egg that deals low damage and inflicts Infested 2.
 
-简体中文: 扔出1枚蜘蛛卵，可以造成较低的伤害，同时施加2层【滋生】。
+简体中文: 扔出1枚蜘蛛卵，可以造成较低的伤害，同时造成2层【滋生】。
 
 
 ----
@@ -847,14 +847,14 @@ English: Pheromones
 
 English: Inflict Charm on a unit. If it's an enemy, it takes an extra turn immediately.
 
-简体中文: 对1个单位施加【洗脑】。它如果是敌人，那么立刻获得1个额外回合。
+简体中文: 对1个单位造成【洗脑】。它如果是敌人，那么立刻获得1个额外回合。
 
 
 `ABILITY_PHEROMONES2_DESC`
 
 English: Inflict Charm on a unit. It takes an extra turn immediately.
 
-简体中文: 对1个单位施加【洗脑】。它会立刻获得1个额外回合。
+简体中文: 对1个单位造成【洗脑】。它会立刻获得1个额外回合。
 
 
 ----
@@ -898,7 +898,7 @@ English: Until next turn, allied cats gain a bonus ability that can let you shoo
 
 English: Until next turn, allied cats gain a bonus ability that can let you shoot a tile of their choice.[s:.7](Castable once per turn. This spell costs 0 mana.)[/s]
 
-简体中文: 你下个回合之前，友方猫咪获得1个奖励能力，令你可以向它们选择的方格射箭。[s:.7]（每个回合可以施放1次。这个法术耗费0魔能。）[/s]
+简体中文: 你下个回合之前，友方猫咪获得1个奖励能力，令你可以向它们选择的方格射箭。[s:.7]（每个回合可以施放1次。这个法术耗费0点魔能。）[/s]
 
 
 ----
@@ -935,7 +935,7 @@ English: Collect an adjacent pickup and gain +1 Bonus Attack instead of its norm
 
 English: Collect all pickups within two tiles of you. Gain +1 Bonus Attack for each pickup instead of their normal effects.[s:.7](This spell costs 1 mana.)[/s]
 
-简体中文: 捡起你周围2格之内的所有可以捡起的物品，不会触发它们的原有效果。每捡起1件，就获得1次奖励攻击。[s:.7]（这个法术的魔能耗费为1。）[/s]
+简体中文: 捡起你周围2格之内的所有可以捡起的物品，不会触发它们的原有效果。每捡起1件，就获得1次奖励攻击。[s:.7]（这个法术耗费1点魔能。）[/s]
 
 
 ----
@@ -950,14 +950,14 @@ English: Charm Trap
 
 English: Spawn a trap that deals damage and inflicts Charm 1.
 
-简体中文: 生成1个陷阱，可以造成伤害、施加1层【洗脑】。
+简体中文: 生成1个陷阱，可以造成伤害、造成1层【洗脑】。
 
 
 `ABILITY_CHARMTRAP2_DESC`
 
 English: Spawn a trap that deals damage and inflicts Charm 1.[s:.7](This spell costs less.)[/s]
 
-简体中文: 生成1个陷阱，可以造成伤害、施加1层【洗脑】。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 生成1个陷阱，可以造成伤害、造成1层【洗脑】。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1016,14 +1016,14 @@ English: Soothing Shot
 
 English: A ranged shot that heals and inflicts Charmed 1.
 
-简体中文: 远程射箭，可以治疗，同时施加1层【洗脑】。
+简体中文: 远程射箭，可以治疗，同时造成1层【洗脑】。
 
 
 `ABILITY_SOOTHINGSHOT2_DESC`
 
 English: A ranged shot that heals and inflicts Charmed 2.Against allies this cleanses debuffs and inflicts Charmed 1 instead.
 
-简体中文: 远程射箭，可以治疗，同时施加2层【洗脑】。如果目标是友方，那么改为清除减益，同时施加1层【洗脑】。
+简体中文: 远程射箭，可以治疗，同时造成2层【洗脑】。如果目标是友方，那么改为清除减益，同时造成1层【洗脑】。
 
 
 ----
@@ -1082,14 +1082,14 @@ English: Slop the Pigs
 
 English: Each familiar in an area gains All Stats Up and heals 4 HP. Other units in the area gain +1 [img:con] and heal 2 HP.
 
-简体中文: 1片区域的每个跟班所有属性提升、恢复4点生命。这片区域的其他单位[img:con]+1、恢复2点生命。
+简体中文: 1片区域的每个跟班所有属性提升、恢复4点生命。这片区域的其他单位 [img:con]+1、恢复2点生命。
 
 
 `ABILITY_SLOPTHEPIGS2_DESC`
 
 English: Each familiar in an area gains All Stats Up and heals 4 HP. Other units in the area gain +1 [img:con] and heal 2 HP.[s:.7](This spell costs less.)[/s]
 
-简体中文: 1片区域的每个跟班所有属性提升、恢复4点生命。这片区域的其他单位[img:con]+1、恢复2点生命。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 1片区域的每个跟班所有属性提升、恢复4点生命。这片区域的其他单位 [img:con]+1、恢复2点生命。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1104,14 +1104,14 @@ English: Egg Sac Trap
 
 English: Spawn a spider egg trap that inflicts Infested 4.
 
-简体中文: 生成1个蜘蛛卵陷阱，可以施加4层【滋生】。
+简体中文: 生成1个蜘蛛卵陷阱，可以造成4层【滋生】。
 
 
 `ABILITY_EGGSACTRAP2_DESC`
 
 English: Spawn a spider egg trap that deals damage and inflicts Infested 4.
 
-简体中文: 生成1个蜘蛛卵陷阱，可以造成伤害，同时施加4层【滋生】。
+简体中文: 生成1个蜘蛛卵陷阱，可以造成伤害，同时造成4层【滋生】。
 
 
 ----

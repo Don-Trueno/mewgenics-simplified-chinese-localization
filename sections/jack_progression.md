@@ -28,7 +28,7 @@ English: Also...
 
 English: [m:happy]Oh hey, it's you!I was just telling my Nona about you!
 
-简体中文: [s:.8][m:happy]哦，是你呀！刚刚还在跟阿婆说你！[/s]
+简体中文: [m:happy][s:.8]哦，是你呀！刚刚还在跟阿婆说你！[/s]
 
 
 `NPC_JACK_JACK_BEGIN_ACCEPTING_CATS_2`
@@ -63,7 +63,7 @@ English: [m:sad]Shes been stuck back there for like tons of days now...
 
 English: [m:happy]But I'm workin' on getting her out!
 
-简体中文: [s:.8][m:happy]我正在想办法救她出来！[/s]
+简体中文: [m:happy][s:.8]我正在想办法救她出来！[/s]
 
 
 `NPC_JACK_JACK_BEGIN_ACCEPTING_CATS_7`
@@ -77,7 +77,7 @@ English: [m:default]I bet if I can sell all the stuff that falled on her I could
 
 English: [m:happy]And buy a rocket to the moon!
 
-简体中文: [s:.8][m:happy]还能买架火箭去月球！[/s]
+简体中文: [m:happy][s:.8]还能买架火箭去月球！[/s]
 
 
 `NPC_JACK_JACK_BEGIN_ACCEPTING_CATS_9`
@@ -98,7 +98,7 @@ English: [m:default]So I need your help!Buy my treasures and help me save Nona!
 
 English: [m:spacedout]...
 
-简体中文: [s:.8][m:spacedout]……[/s]
+简体中文: [m:spacedout]……
 
 
 `NPC_JACK_JACK_BEGIN_ACCEPTING_CATS_12`
@@ -126,7 +126,7 @@ English: [m:pondering]Smashed heads, Breaky bones...I need cats like that.
 
 English: [m:happy]I'll tell you why later, it's a secret I just made up!
 
-简体中文: [s:.8][m:happy]以后再告诉你为什么，是个秘密，我刚刚编的！[/s]
+简体中文: [m:happy][s:.8]以后再告诉你为什么，是个秘密，我刚刚编的！[/s]
 
 
 `NPC_JACK_JACK_BEGIN_ACCEPTING_CATS_16`
@@ -149,7 +149,7 @@ English: Oh, I don't got nothing. Come back Sunday.
 
 English: [m:happy]Oh cool, money!
 
-简体中文: [s:.8][m:happy]好诶，赚钱啦！[/s]
+简体中文: [m:happy][s:.8]好诶，赚钱啦！[/s]
 
 
 ----
@@ -165,7 +165,7 @@ English: [m:questioning]Uhhh, I think you are too poor for that right now...
 
 English: [m:happy]Oh hey!
 
-简体中文: [s:.8][m:happy]诶！[/s]
+简体中文: [m:happy][s:.8]诶！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE1_2`
@@ -179,7 +179,7 @@ English: [m:questioning]My Nona says you are super rich!Is that true?
 
 English: [m:happy]I bet you could buy all her treasures in no time!
 
-简体中文: [s:.8][m:happy]肯定要不了几天就能买光她的宝贝！[/s]
+简体中文: [m:happy][s:.8]肯定要不了几天就能买光她的宝贝！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE1_4`
@@ -207,7 +207,7 @@ English: [m:pondering]Then they grow back all huge and strong like a daddy guy?
 
 English: [m:happy]Well that's what I'm doing to those cats you'd send me!
 
-简体中文: [s:.8][m:happy]你给我的猫，我就是把它们的骨头全都弄断了！[/s]
+简体中文: [m:happy][s:.8]你给我的猫，我就是把它们的骨头全都弄断了！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE1_8`
@@ -235,7 +235,7 @@ English: [m:mocking]When my eye grows back in I betcha I'm gonna see through wal
 
 English: [m:happy]Send me more of those broken kitties!
 
-简体中文: [s:.8][m:happy]再有残废小猫，就继续送过来！[/s]
+简体中文: [m:happy][s:.8]再有残废小猫，就继续送过来！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE1_12`
@@ -285,7 +285,7 @@ English: [m:pondering]I'm thinking I need more of those meowers.  They can help 
 
 English: [m:happy]Yeah, I bet if I had a whole army of those guys I could save my Nona so fast, fires would happen!
 
-简体中文: [s:.8][m:happy]对！我要是能有一支喵喵大军，那救阿婆肯定超级快，快到起火！[/s]
+简体中文: [m:happy][s:.8]对！我要是能有一支喵喵大军，那救阿婆肯定超级快，快到起火！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE2_6`
@@ -299,7 +299,7 @@ English: [m:shocked]?!?
 
 English: [m:angry]NO NONA!
 
-简体中文: [s:.8][m:angry]没有啊，阿婆![/s]
+简体中文: [s:.8][m:angry]没有啊，阿婆！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE2_8`
@@ -356,7 +356,7 @@ English: [m:angry]She can be a big liar sometimes and it makes it really hard to
 
 English: [m:happy]Don't worry though, I'm still kicking the walls and pulling her arms!
 
-简体中文: [s:.8][m:happy]不过放心，我还在踹墙、拉她胳膊！[/s]
+简体中文: [m:happy][s:.8]不过放心，我还在踹墙、拉她胳膊！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE3_7`
@@ -384,7 +384,7 @@ English: [m:default]Heh, Nona you so crazy!
 
 English: [m:happy]LOL
 
-简体中文: [s:.8][m:happy]笑死了[/s]
+简体中文: [m:happy][s:.8]笑死了[/s]
 
 
 ----
@@ -441,14 +441,14 @@ English: [m:pondering]Pretty sure it goes down into the bunker place! What the h
 
 English: [m:happy]That's my new mystery to solve!
 
-简体中文: [s:.8][m:happy]我要去破解这个新的谜团！[/s]
+简体中文: [m:happy][s:.8]我要去破解这个新的谜团！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE4_9`
 
 English: [m:default]Nona is old news, and I don't even know how to read the newspaper!
 
-简体中文: [s:.8][m:default]阿婆已经是旧新闻了，而且我都看不懂报纸！[/s]
+简体中文: [s:.8][m:default]阿婆的事情已经是旧新闻了，再说了，我都看不懂报纸！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE4_10`
@@ -462,7 +462,7 @@ English: [m:winking]This pipe mystery is just what this hero needs!
 
 English: [m:happy]Anyway, keep sending me kitties and I'll give you goodies!
 
-简体中文: [s:.8][m:happy]总而言之，继续送我小猫，我就给你好东西！[/s]
+简体中文: [m:happy][s:.8]总而言之，继续送我小猫，我就给你好东西！[/s]
 
 
 `NPC_JACK_JACK_SHOPUPGRADE4_12`
@@ -512,14 +512,14 @@ English: [m:scared]So uh,I don't have any more space for new treasures up here..
 
 English: [m:shocked]There are like 81 hundred things up here now! It's crazy!
 
-简体中文: [s:.8][m:shocked]这上边现在有差不多81百个东西了！难以置信！[/s]
+简体中文: [s:.8][m:shocked]这上边东西特别多，有八十一个一百！太多啦！[/s]
 
 
 `NPC_JACK_JACK_MAX_INTRO_3`
 
 English: [m:paranoid]...
 
-简体中文: [s:.8][m:paranoid]……[/s]
+简体中文: [m:paranoid]……
 
 
 `NPC_JACK_JACK_MAX_INTRO_4`
@@ -533,7 +533,7 @@ English: [m:shocked]WHAT NONA!?FOR REALS!?
 
 English: [m:happy]Oh wow, Nona says something special might happen if you keep sending me those bent fluffies!
 
-简体中文: [s:.8][m:happy]哇，阿婆说你如果继续送我那些歪七扭八的毛球，有可能发生不一般的事情！[/s]
+简体中文: [m:happy][s:.8]哇，阿婆说你如果继续送我那些歪七扭八的毛球，有可能发生不一般的事情！[/s]
 
 
 `NPC_JACK_JACK_MAX_INTRO_6`
@@ -569,7 +569,7 @@ English: [m:veryhappy]He was floating around the room last night! I wonder if he
 
 English: [m:happy]We'll stay on the lookout.  Maybe you'll see something he touched in the shop soon!
 
-简体中文: [s:.8][m:happy]我们会多留心的，你说不定这两天就会在店里看到它碰过的东西！[/s]
+简体中文: [m:happy][s:.8]我们会多留心的，你说不定这两天就会在店里看到它碰过的东西！[/s]
 
 
 ----
@@ -577,7 +577,7 @@ English: [m:happy]We'll stay on the lookout.  Maybe you'll see something he touc
 
 English: [m:happy]All these kitties you are sending is making the Nona Cat happy!
 
-简体中文: [s:.8][m:happy]你送来了那些猫，阿婆猫好开心！[/s]
+简体中文: [m:happy][s:.8]你送来了那些猫，阿婆猫好开心！[/s]
 
 
 `NPC_JACK_JACK_MAX2_2`
@@ -613,7 +613,7 @@ English: [m:veryhappy]HAHAHA!I spooked you good!
 
 English: [m:happy]I spooked Nona once so bad. She just went to sleep, she was so scared!
 
-简体中文: [s:.8][m:happy]我有次把阿婆吓得够呛，吓得她直接睡过去了！[/s]
+简体中文: [m:happy][s:.8]我有次把阿婆吓得够呛，吓得她直接睡过去了！[/s]
 
 
 `NPC_JACK_JACK_MAX3_4`
@@ -649,7 +649,7 @@ English: [m:mocking]He thought I was named Isaac! Isn't that so funny? I'm Jack,
 
 English: [m:happy]Then he went meowing around the room touching stuff!
 
-简体中文: [s:.8][m:happy]然后他就喵喵叫，在房间里碰这碰那！[/s]
+简体中文: [m:happy][s:.8]然后他就喵喵叫，在房间里碰这碰那！[/s]
 
 
 `NPC_JACK_JACK_MAX4_4`
@@ -664,7 +664,7 @@ English: [m:winking]Be on the lookout for his paw prints!
 
 English: [m:happy]So me and the Nona cat are friends now!
 
-简体中文: [s:.8][m:happy]我跟阿婆猫交朋友了！[/s]
+简体中文: [m:happy][s:.8]我跟阿婆猫交朋友了！[/s]
 
 
 `NPC_JACK_JACK_MAX5_2`
@@ -693,7 +693,7 @@ English: [m:winking]Makin' friends and solving crimes! What can't this boy do!? 
 
 English: You appear to have unlocked something, but I don't have dialog for it. Congrats. Also fix this.
 
-简体中文: [s:.8]你好像解锁什么了，可我没有对应的台词。恭喜了，另外处理一下这个。[/s]
+简体中文: 你好像解锁什么了，但我没有对应的台词。恭喜了，另外处理一下这个。
 
 
 ----
@@ -701,7 +701,7 @@ English: You appear to have unlocked something, but I don't have dialog for it. 
 
 English: [m:happy]You are gonna go to the desert!? Wowza! The desert is the baddest!
 
-简体中文: [s:.8][m:happy]你要去沙漠？！哇噻！沙漠那边超级刺激！[/s]
+简体中文: [m:happy][s:.8]你要去沙漠？！哇噻！沙漠那边超级刺激！[/s]
 
 
 `NPC_JACK_JACK_DESERT_INTRO_2`
@@ -750,7 +750,7 @@ English: [m:default]But for reals, if you want to heal in the desert, drink wate
 
 English: [m:happy]Or at least get wet!
 
-简体中文: [s:.8][m:happy]或者起码把自己身上弄湿！[/s]
+简体中文: [m:happy][s:.8]或者起码把自己身上弄湿！[/s]
 
 
 `NPC_JACK_JACK_DESERT_INTRO_9`
@@ -764,7 +764,7 @@ English: [m:winking]Sometimes I wet my pants just to cool off when I'm sleeping!
 
 English: [m:happy]It's called a water bed for a reason, silly!
 
-简体中文: [s:.8][m:happy]所以叫水床嘛！[/s]
+简体中文: [m:happy][s:.8]所以叫水床嘛！[/s]
 
 
 `NPC_JACK_JACK_DESERT_INTRO_11`
@@ -828,7 +828,7 @@ English: [m:questioning]Can you please get that thing in a sleeper hold for me?
 
 English: [m:happy]Really twist his arm when you do it too!
 
-简体中文: [s:.8][m:happy]顺便再使劲儿拧他的胳膊！[/s]
+简体中文: [m:happy][s:.8]顺便再使劲儿拧他的胳膊！[/s]
 
 
 `NPC_JACK_JACK_ZARA_8`
@@ -878,14 +878,14 @@ English: [m:shocked]Look! look at it close. You can see the paw print of the Non
 
 English: [m:veryhappy]This is so rare you don't even know! Gotta be worth like 10 hundred cans!
 
-简体中文: [s:.8][m:veryhappy]你都不知道这个东西有多稀有！能值10百个易拉罐！[/s]
+简体中文: [s:.8][m:veryhappy]你都不知道这个东西有多稀有！能值十百个易拉罐！[/s]
 
 
 `NPC_JACK_JACK_GAINALTFURNITURE_5`
 
 English: [m:happy]Good work finding that! Seriously, I only seen like 7 of those things in like ever!
 
-简体中文: [s:.8][m:happy]你能找到这个，太厉害了！我这辈子好像才见过七个！[/s]
+简体中文: [m:happy][s:.8]你能找到这个，太厉害了！我这辈子好像才见过七个！[/s]
 
 
 `NPC_JACK_JACK_GAINALTFURNITURE_6`
@@ -906,4 +906,4 @@ English: [m:winking]Anyway these things are[a:shake]" Foil-alt-ultra-mythic-rare
 
 English: [m:happy]Go find more!You'll look so cool!
 
-简体中文: [s:.8][m:happy]再去找！你会变得超级酷！[/s]
+简体中文: [m:happy][s:.8]再去找！你会变得超级酷！[/s]

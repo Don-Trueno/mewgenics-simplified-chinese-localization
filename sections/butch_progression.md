@@ -12,7 +12,7 @@ English: Why are you here?
 
 English: You appear to have unlocked something, but I don't have dialog for it. Congrats. Also fix this.
 
-简体中文: 你好像解锁什么了，可我没有对应的台词。恭喜了，另外处理一下这个。
+简体中文: 你好像解锁什么了，但我没有对应的台词。恭喜了，另外处理一下这个。
 
 
 ----
@@ -624,7 +624,7 @@ English: [m:veryangry]GAH!I hate this!I need to do something to keep my mind occ
 
 English: [m:angry]I think I'll go murder that doctor guy... There is something about that dude.
 
-简体中文: [m:angry]我可能要去宰了那个博士……那家伙有些地方不对劲。
+简体中文: [m:angry]我可能要去宰了那个医生……那家伙有些地方不对劲。
 
 
 `NPC_BUTCH_UPGRADE_STORAGE_7_8`
@@ -989,7 +989,7 @@ English: [m:mocking]And don't get me started on how quick they are!
 
 English: [m:whispering]Just hope the girls don't find out!
 
-简体中文: [m:whispering]只要那些女孩没发现就行！
+简体中文: [m:whispering]只要妞们没发现就行！
 
 
 `NPC_BUTCH_CLASS_UNLOCK_THIEF_7`
@@ -1254,14 +1254,14 @@ English: So if you're into getting beat up or watching people get beat up
 
 English: [m:happy]The Monk is right up your alley!
 
-简体中文: [m:happy]武僧绝对适合你的路子！
+简体中文: [m:happy]武僧绝对对你的路子！
 
 
 `NPC_BUTCH_CLASS_UNLOCK_MONK_7`
 
 English: [m:whispering][s:.6]...yeah, right next to their fist probably.[/s]
 
-简体中文: [m:whispering][s:.6]……嗯，上了路可能就该吃他拳头了。[/s]
+简体中文: [m:whispering][s:.6]……嗯，上了路可能就能吃拳头了。[/s]
 
 
 `NPC_BUTCH_CLASS_UNLOCK_MONK_8`
@@ -1434,7 +1434,7 @@ English: [m:happy]That means you can cast it every single turn!
 
 English: [m:default]Always check your [img:int] and the mana costs of your abilities when you level up and make sure you can cast them!
 
-简体中文: [m:default]每次升级，都别忘了看看猫的[img:int]，还有能力的魔能耗费，免得选了个法术，结果放不出来！
+简体中文: [m:default]每次升级，都别忘了看看猫的 [img:int]，还有能力的魔能耗费，免得选了个法术，结果放不出来！
 
 
 ----
@@ -1442,14 +1442,14 @@ English: [m:default]Always check your [img:int] and the mana costs of your abili
 
 English: [m:default][img:cha] doesn't only affect your max mana.
 
-简体中文: [m:default][img:cha]不光影响你魔能的上限。
+简体中文: [m:default][img:cha]不光影响你的魔能上限。
 
 
 `NPC_BUTCH_BUTCH_TIPS_CHARISMA_2`
 
 English: Your [img:cha] number is literally how much mana your cat starts battle with.
 
-简体中文: 猫[img:cha]的数值是多少，战斗开局就有多少魔能。
+简体中文: 猫 [img:cha]的数值是多少，战斗开局就有多少魔能。
 
 
 `NPC_BUTCH_BUTCH_TIPS_CHARISMA_3`
@@ -1530,7 +1530,7 @@ English: Be efficient with your attacks!
 
 English: [m:angry]Turn order matters!
 
-简体中文: [m:angry]行动次序很重要！
+简体中文: [m:angry]回合次序很重要！
 
 
 `NPC_BUTCH_BUTCH_TIPS_TURNORDER_2`
@@ -1654,7 +1654,7 @@ English: [m:default]Don't be hesitant to move your equipment around between comb
 
 English: Moving an item that gives +1 [img:int] could enable someone to cast a big spell every turn!
 
-简体中文: 猫换上一件[img:int]+1的装备，说不定就能每回合都能放强力法术！
+简体中文: 猫换上一件 [img:int]+1的装备，说不定每回合都能放强力法术！
 
 
 ----

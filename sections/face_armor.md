@@ -176,7 +176,7 @@ English: Conjoined Ameoba
 
 English: Brace 2. +2 Health Regen. Units that contact you are knocked back 2 tiles.20% chance to spawn a Charmed Ameoba at the end of the turn.
 
-简体中文: 2层【招架】，生命自然恢复+2。单位接触你时会被击退2格。回合结束时，有20%的几率生成1个【洗脑】的变形虫。
+简体中文: 2层【招架】，生命自然恢复+2。单位接触你时，会被击退2格。回合结束时，有20%的几率生成1个【洗脑】的变形虫。
 
 
 ----
@@ -380,7 +380,7 @@ English: Permanent Madness.Take 2 extra turns at the start of each round.
 
 English: Hockey Mask
 
-简体中文: 曲棍球面罩
+简体中文: 冰球面罩
 
 
 `ARMOR_HOCKEYMASK_DESC`
@@ -402,7 +402,7 @@ English: Holy Tears
 
 English: Allies gain 2 [img:divineshield] when you are downed.Your spells cost -1 mana.
 
-简体中文: 你倒地时，友方[img:divineshield]+2。你法术的魔能耗费-1。
+简体中文: 你倒地时，友方 [img:divineshield]+2。你法术的魔能耗费-1。
 
 
 ----
@@ -417,7 +417,7 @@ English: Horse Blinders
 
 English: Your abilities have 100% accuracy and +50% Crit Chance.You are unable to hit any unit that isn't in a straight line directly in front of you.
 
-简体中文: 你技能的准度是100%，同时暴击几率+50%。你只能命中正前方的单位。
+简体中文: 你能力的准度是100%，同时暴击几率+50%。你只能命中正前方的单位。
 
 
 ----
@@ -477,7 +477,7 @@ English: Lil' Tumor
 
 English: At the end of each battle, gain -1 to three random stats, then gain a mutation.
 
-简体中文: 每场战斗结束时，随机3项属性分别-1，然后获得1项突变。
+简体中文: 每场战斗结束时，随机降低3次属性，每次有1项-1，然后获得1项突变。
 
 
 ----
@@ -613,7 +613,7 @@ English: Peace Symbol
 
 English: If you end your turn without dealing damage, gain +1 [img:divineshield].
 
-简体中文: 如果你在自己的回合没造成伤害，那么[img:divineshield]+1。
+简体中文: 你的回合结束时，如果你在这个回合没造成伤害，那么 [img:divineshield]+1。
 
 
 ----
@@ -658,7 +658,7 @@ English: Rad Glasses
 
 English: Your explosions deal +1 damage and have +1 area.
 
-简体中文: 你爆炸的伤害+1、区域+1。
+简体中文: 你爆炸的伤害+1、区域面积+1。
 
 
 ----
@@ -718,7 +718,7 @@ English: Steven
 
 English: Your musical abilities are always double cast.
 
-简体中文: 你的音乐能力一定二次施放。
+简体中文: 你的音乐能力一定施放2次。
 
 
 `ARMOR_STEVENMASK2_NAME`
@@ -747,7 +747,7 @@ English: Steven's Fart Face
 
 English: At the end of your turn, inflict Poison 1 on all units. Repeat for each turn you've taken this battle.
 
-简体中文: 你的回合结束时，对所有单位施加1层【中毒】。本场战斗期间，你行动过几回合，就再施加几次。
+简体中文: 你的回合结束时，对所有单位施加1层【中毒】。本场战斗期间，你行动过几回合，就施加几次。
 
 
 ----

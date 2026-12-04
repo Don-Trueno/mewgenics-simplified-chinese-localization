@@ -40,7 +40,7 @@ English: +2 Knockback Damage.
 
 English: +3 Knockback Damage.Your basic attack gains +3 Knockback.
 
-简体中文: 击退伤害+3。你普通攻击的击退距离+3。
+简体中文: 击退伤害+3。你普通攻击的击退+3。
 
 
 ----
@@ -62,7 +62,7 @@ English: If you end your turn with unused movement actions, gain 8 HP.
 
 English: If you end your turn with unused movement actions, gain +2 [img:con], 8 HP and 5 mana.
 
-简体中文: 回合结束时，如果你还有移动行动没有用，那么[img:con]+2，同时恢复8点生命和5点魔能。
+简体中文: 回合结束时，如果你还有移动行动没有用，那么 [img:con]+2，同时恢复8点生命和5点魔能。
 
 
 ----
@@ -106,7 +106,7 @@ English: Trample.
 
 English: Trample 9.
 
-简体中文: 9层横冲直撞。
+简体中文: 9点横冲直撞。
 
 
 ----
@@ -128,7 +128,7 @@ English: When you knock back a unit, leave a rock where that unit was.
 
 English: When you knock back a unit, leave a rock where that unit was.All damage you deal has +1 Knockback.
 
-简体中文: 你击退单位时，在它原来的位置留下1块石头。你造成的所有伤害击退距离+1。
+简体中文: 你击退单位时，在它原来的位置留下1块石头。你造成的所有伤害击退+1。
 
 
 ----
@@ -187,14 +187,14 @@ English: Chain Knockback
 
 English: Your basic attack gains +1 Knockback.Units you knockback will Knockback other units.
 
-简体中文: 你普通攻击的击退距离+1。你击退的单位也会击退其他单位。
+简体中文: 你普通攻击的击退+1。你击退的单位也会击退其他单位。
 
 
 `PASSIVE_CHAINKNOCKBACK2_DESC`
 
 English: Your basic attack gains +1 Knockback.All knockback you deal is increased by 2 and deals +1 extra damage.Units you knockback will Knockback other units further.
 
-简体中文: 你普通攻击的击退距离+1。你造成的所有击退距离+2，同时伤害+1。你击退的单位也会击退其他单位，而且击退得更远。
+简体中文: 你普通攻击的击退+1。你造成的所有击退+2，同时击退伤害+1。你击退的单位也会击退其他单位，而且击退得更远。
 
 
 ----
@@ -229,16 +229,16 @@ English: Wrestlemaniac
 
 `PASSIVE_WRESTLEMANIAC_DESC`
 
-English: Your basic attack becomes Suplex when adjacent to enemies.You gain the ability Toss.
+English: Your basic attack is Suplex while you're next to a unit that can be suplexed.You gain the ability Toss.
 
-简体中文: 前后左右有敌人和你相邻时，你的普通攻击变成【背摔】。你获得能力【我丢】。
+简体中文: 如果旁边有单位可以背摔，那么你的普通攻击变成【背摔】。你获得能力【我丢】。
 
 
 `PASSIVE_WRESTLEMANIAC2_DESC`
 
-English: Your basic attack is Suplex while you're next to a unit that can be suplexed and Your basic attack becomes Suplex when adjacent to enemies. +1 Bonus Move.You gain the ability Toss+.
+English: Your basic attack is Suplex while you're next to a unit that can be suplexed. +1 Bonus Move.You gain the ability Toss+.
 
-简体中文: 如果前后左右相邻的方格有单位可以背摔，你的普通攻击就变成【背摔】；前后左右有敌人和你相邻时，你的普通攻击变成【背摔】。奖励移动+1你获得能力【我丢+】。
+简体中文: 如果旁边有单位可以背摔，那么你的普通攻击变成【背摔】。奖励移动+1。你获得能力【我丢+】。
 
 
 ----
@@ -275,14 +275,14 @@ English: Home Run
 
 English: Knockback you deal is increased by 10.
 
-简体中文: 你造成的击退距离+10。
+简体中文: 你造成的击退+10。
 
 
 `PASSIVE_HOMERUN2_DESC`
 
 English: Knockback you deal is increased by 10 and inflicts Bruise 1.
 
-简体中文: 你造成的击退距离+10，而且施加1层【瘀伤】。
+简体中文: 你造成的击退+10，而且施加1层【瘀伤】。
 
 
 ----
@@ -407,14 +407,14 @@ English: Slow and Steady
 
 English: Gain -2 [img:spd] and +1 Range at the end of each turn. If your [img:spd] is 0, you can attack an extra time each turn.
 
-简体中文: 每个回合结束时，[img:spd]-2，范围+1。如果你的[img:spd]为0，那么每个回合获得1次奖励攻击。
+简体中文: 每个回合结束时，[img:spd]-2，范围+1。如果你的 [img:spd]为0，那么每个回合可以额外攻击1次。
 
 
 `PASSIVE_SLOWANDSTEADY2_DESC`
 
 English: Gain -2 [img:spd], +1 Range, +1 [img:str], and +1 [img:int] at the end of each turn. If your [img:spd] is 0, you can attack an extra time each turn.
 
-简体中文: 每个回合结束时，[img:spd]-2，范围+1，[img:str]+1，[img:int]+1。如果你的[img:spd]为0，那么每个回合获得1次奖励攻击。
+简体中文: 每个回合结束时，[img:spd]-2，范围+1，[img:str]+1，[img:int]+1。如果你的 [img:spd]为0，那么每个回合可以额外攻击1次。
 
 
 ----
@@ -473,14 +473,14 @@ English: Shoving Match
 
 English: When you knock a unit into an ally, or knock an ally into an enemy, that ally uses their basic attack on the other unit.Your basic attack has +1 Knockback.
 
-简体中文: 你把单位撞到友方身上或把友方撞到敌人身上时，这个友方会对那个单位使用普通攻击。你普通攻击的击退距离+1。
+简体中文: 你把单位撞到友方身上或把友方撞到敌人身上时，这个友方会对那个单位使用普通攻击。你普通攻击的击退+1。
 
 
 `PASSIVE_SHOVINGMATCH2_DESC`
 
 English: When you knock a unit into an ally, or knock an ally into an enemy, that ally uses their basic attack on the other unit.Your basic attack has +2 Knockback. You deal no damage to allies.
 
-简体中文: 你把单位撞到友方身上或把友方撞到敌人身上时，这个友方会对那个单位使用普通攻击。你普通攻击的击退距离+2。你对友方不会造成伤害。
+简体中文: 你把单位撞到友方身上或把友方撞到敌人身上时，这个友方会对那个单位使用普通攻击。你普通攻击的击退+2。你对友方不会造成伤害。
 
 
 ----

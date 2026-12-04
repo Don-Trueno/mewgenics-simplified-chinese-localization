@@ -764,7 +764,7 @@ English: Transcendent
 
 English: Animalistic
 
-简体中文: 野性
+简体中文: 兽性
 
 
 ----

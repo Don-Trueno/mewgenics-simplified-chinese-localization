@@ -95,7 +95,7 @@ English: Gain 1 HP when your basic attack deals damage.
 
 English: If you're wet, gain +1 Charge and +1 [img:shield] at the end of your turn.
 
-简体中文: 潮湿的时候，你在回合结束时【蓄能】和[img:shield]各+1。
+简体中文: 潮湿的时候，你在回合结束时【蓄能】和 [img:shield]各+1。
 
 
 `MUTATION_EARS_326_DESC`
@@ -130,7 +130,7 @@ English: Your basic attack leaves water tiles.
 
 English: Thorns 1. 10% chance to inflict Immobile on units that contact you.
 
-简体中文: 1层【尖刺】。单位接触到你时，有10%的几率移动受限。
+简体中文: 1层【尖刺】。单位接触到你时，有10%的几率【移动受限】。
 
 
 `MUTATION_EARS_331_DESC`
@@ -151,7 +151,7 @@ English: Brace 1.
 
 English: Spawn 1-3 more coins/scrap around the map on random tiles at the start of each battle.
 
-简体中文: 每场战斗开始时，场景内随机多产生1-3个硬币/边角料。
+简体中文: 每场战斗开始时，场上多产生1-3个硬币/边角料，位置随机。
 
 
 `MUTATION_EARS_335_DESC`
@@ -179,7 +179,7 @@ English: Your basic attack inflicts Burn 1.
 
 English: Your basic attack has a 15% chance to inflict Freeze.
 
-简体中文: 你的普通攻击有15%的几率施加【冻住】。
+简体中文: 你的普通攻击有15%的几率【冻住】目标。
 
 
 `MUTATION_EARS_339_DESC`

@@ -67,7 +67,7 @@ English: At the start of each battle, swap your highest and lowest stats.
 
 English: When you take damage from an attack, gain a random buff.
 
-简体中文: 你受到攻击所造成的伤害时，随机获得1个增益。
+简体中文: 因攻击受到伤害时，随机获得1个增益。
 
 
 `MUTATION_HEAD_317_DESC`
@@ -144,7 +144,7 @@ English: +1 Thorns.
 
 English: You are immune to ice.
 
-简体中文: 你免疫冰冻。
+简体中文: 你免疫冰霜。
 
 
 `MUTATION_HEAD_759_DESC`

@@ -121,14 +121,14 @@ English: Ice Paws
 
 English: Your basic attack deals Ice Damage, inflicts Slow 2, and has a 20% chance to Freeze. You can damage frozen units.
 
-简体中文: 你的普通攻击会造成冰冻伤害，施加2层【迟缓】，同时有20%的几率【冻住】目标。你可以对冻住的单位造成伤害。
+简体中文: 你的普通攻击会造成冰系伤害，施加2层【迟缓】，同时有20%的几率【冻住】目标。你可以对【冻住】的单位造成伤害。
 
 
 `PASSIVE_ICEPAWS2_DESC`
 
 English: Your basic attack deals Ice Damage, inflicts Slow 5, and has a 50% chance to Freeze. You can damage frozen units.
 
-简体中文: 你的普通攻击会造成冰冻伤害，施加5层【迟缓】，同时有50%的几率【冻住】目标。你可以对冻住的单位造成伤害。
+简体中文: 你的普通攻击会造成冰系伤害，施加5层【迟缓】，同时有50%的几率【冻住】目标。你可以对【冻住】的单位造成伤害。
 
 
 ----
@@ -143,14 +143,14 @@ English: Paw Missile
 
 English: Your basic attack is Magic Missile.(its damage scales with [img:int]).
 
-简体中文: 你的普通攻击变成【魔法飞弹】。（伤害随[img:int]变化）
+简体中文: 你的普通攻击变成【魔法飞弹】。（伤害随 [img:int]变化）
 
 
 `PASSIVE_PAWMISSILE2_DESC`
 
 English: Your basic attack is Magic Missile.(its damage scales with [img:int]).Emit 4 Sparkles when you use your basic attack.
 
-简体中文: 你的普通攻击变成【魔法飞弹】。（伤害随[img:int]变化）你使用普通攻击时，会发出4道【闪光】。
+简体中文: 你的普通攻击变成【魔法飞弹】。（伤害随 [img:int]变化）你使用普通攻击时，会放出4道【闪光】。
 
 
 ----
@@ -194,7 +194,7 @@ English: If you end your turn with 0 mana, the next spell you cast is free
 
 English: If you end your turn with 0 mana, gain +1 Magic Damage and the next spell you cast is free.
 
-简体中文: 你的回合结束时，如果你的魔能是0，那么魔法伤害+1，而且下一次施放的法术不耗费魔能
+简体中文: 你的回合结束时，如果你的魔能是0，那么魔法伤害+1，而且下一次施放的法术不耗费魔能。
 
 
 ----
@@ -253,14 +253,14 @@ English: Three
 
 English: Every 3rd spell you cast in a turn is cast twice.
 
-简体中文: 一个回合之内，3个法术为一个周期，每个周期的第3个法术施放两次
+简体中文: 一个回合之内，3个法术为一个周期，每个周期的第3个法术施放2次。
 
 
 `PASSIVE_ENERGYSTORM2_DESC`
 
 English: The first spell and every 3rd spell you cast is cast twice.
 
-简体中文: 第1个法术施放两次。另外，3个法术为一个周期，每个周期第3个法术施放两次
+简体中文: 第1个法术施放2次。另外，3个法术为一个周期，每个周期第3个法术也会施放2次。
 
 
 ----
@@ -275,14 +275,14 @@ English: Fire Aspect
 
 English: Fire immunity.Inflict Burn 1 on units that contact you.Your Fire element damage is increased by 1 and inflicts +1 Burn.
 
-简体中文: 免疫火烧。接触你的单位会获得1层【灼烧】。你造成的火系伤害+1，同时额外施加1层【灼烧】
+简体中文: 免疫火焰。接触你的单位会获得1层【灼烧】。你造成的火系伤害+1，同时额外施加1层【灼烧】。
 
 
 `PASSIVE_FIREASPECT2_DESC`
 
 English: Fire immunity.Inflict Burn 3 on units that contact you.Your Fire element damage is increased by 2 and inflicts +3 Burn.
 
-简体中文: 免疫火烧。接触你的单位会获得3层【灼烧】。你造成的火系伤害+2，同时额外施加3层【灼烧】
+简体中文: 免疫火焰。接触你的单位会获得3层【灼烧】。你造成的火系伤害+2，同时额外施加3层【灼烧】。
 
 
 ----
@@ -297,14 +297,14 @@ English: Ice Aspect
 
 English: Ice immunity. You can damage frozen units.Units that contact you take 1 Ice Damage, Slow 2, and have a 5% chance to Freeze.
 
-简体中文: 免疫冰冻。你可以伤害【冻住】的单位。接触你的单位受到1点冰冻伤害，获得2层【迟缓】，同时有5%的几率被【冻住】
+简体中文: 免疫冰霜。你可以伤害【冻住】的单位。接触你的单位受到1点冰系伤害，获得2层【迟缓】，同时有5%的几率被【冻住】。
 
 
 `PASSIVE_ICEASPECT2_DESC`
 
 English: +2 Brace. Ice immunity. You can damage frozen units.Units that contact you take 3 Ice Damage, Slow 2, and have a 15% chance to Freeze.
 
-简体中文: 【招架】+2。免疫冰冻。你可以伤害【冻住】的单位。接触你的单位受到3点冰冻伤害，获得2层【迟缓】，同时有15%的几率被【冻住】
+简体中文: 【招架】+2。免疫冰霜。你可以伤害【冻住】的单位。接触你的单位受到3点冰系伤害，获得2层【迟缓】，同时有15%的几率被【冻住】。
 
 
 ----
@@ -319,14 +319,14 @@ English: Resonance
 
 English: When you cast a spell gain +1 Magic Damage for the rest of the turn.
 
-简体中文: 施放法术之后，这个回合魔法伤害+1
+简体中文: 施放法术之后，这个回合魔法伤害+1。
 
 
 `PASSIVE_RESONANCE2_DESC`
 
 English: When you cast a spell gain +1 Magic Damage and +1 Damage for the rest of the turn.
 
-简体中文: 施放法术之后，这个回合魔法伤害+1、伤害+1
+简体中文: 施放法术之后，这个回合魔法伤害+1、伤害+1。
 
 
 ----
@@ -495,14 +495,14 @@ English: Magic Guru
 
 English: Your allies have +1 Mana Regeneration. When an ally spends 7+ mana to cast a spell, they gain All Stats Up.
 
-简体中文: 你的友方魔能自然恢复+1。如果友方施放了魔能耗费不低于7的法术，那么它所有属性提升。
+简体中文: 你的友方魔能自然恢复+1。如果友方单次施放法术消耗了不少于7点的魔能，那么它所有属性提升。
 
 
 `PASSIVE_MAGICGURU2_DESC`
 
 English: Your allies have +1 Mana Regeneration. When an ally spends 7+ mana to cast a spell, they gain All Stats Up. When you spend mana, each ally gains +1 mana.
 
-简体中文: 你的友方魔能自然恢复+1。如果友方施放了魔能耗费不低于7的法术，那么它所有属性提升。你耗费魔能时，每个友方魔能+1。
+简体中文: 你的友方魔能自然恢复+1。如果友方单次施放法术消耗了不少于7点的魔能，那么它所有属性提升。你耗费魔能时，每个友方魔能+1。
 
 
 ----
@@ -561,11 +561,11 @@ English: Four
 
 English: When you end your turn with exactly 4 mana or HP, gain +1 [img:int] and +1 Magic Damage.
 
-简体中文: 你的回合结束时，如果魔能或生命刚好是4点，那么[img:int]+1、魔法伤害+1
+简体中文: 你的回合结束时，如果魔能或生命刚好是4点，那么 [img:int]+1、魔法伤害+1。
 
 
 `PASSIVE_FOUR2_DESC`
 
 English: When you end your turn with exactly 4 mana or HP, gain +1 [img:int], +1 Magic Damage, +1 Kinetic Spikes, and +1 Holy Shield.
 
-简体中文: 你的回合结束时，如果魔能或生命刚好是4点，那么[img:int]+1、魔法伤害+1、【动能尖刺】+1、【圣盾】+1。
+简体中文: 你的回合结束时，如果魔能或生命刚好是4点，那么 [img:int]+1、魔法伤害+1、【动能尖刺】+1、【圣盾】+1。

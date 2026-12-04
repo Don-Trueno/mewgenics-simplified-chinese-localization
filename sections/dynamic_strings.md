@@ -276,7 +276,7 @@ English: {Catname} stored 1 food!
 
 English: {Catname} lost {amount} food!
 
-简体中文: {Catname}失去了1份食物！
+简体中文: {Catname}失去了{amount}份食物！
 
 
 ----
@@ -420,7 +420,7 @@ English: {Catname1} {gendericon1} got it on with {Catname2} {gendericon2}...
 
 English: {Catname1} {gendericon1} got together with {Catname2} {gendericon2}...
 
-简体中文: {Catname1}{gendericon1}想和{Catname2}{gendericon2}干一场……
+简体中文: {Catname1}{gendericon1}和{Catname2}{gendericon2}凑在了一起……
 
 
 ----
@@ -476,7 +476,7 @@ English: but {Catname2} {gendericon2} wasn't into it.
 
 English: {Catname1} started a fight with {Catname2}!
 
-简体中文: {Catname1}和{Catname2}打起来了！
+简体中文: {Catname1}挑衅{Catname2}，两只猫打起来了！
 
 
 ----
@@ -868,7 +868,7 @@ English: Trash
 
 English: (will be emptied at the end of the day)
 
-简体中文: （会在一天结束时清空）
+简体中文: （会在一天结束清空）
 
 
 ----
@@ -1049,7 +1049,7 @@ English: [img:con]Constitution
 
 English: Constitution affects max health and post-combat regen.
 
-简体中文: 体质影响生命上限和生命在战场之外的自然恢复。
+简体中文: 体质影响生命上限，也影响生命在战斗结束之后的自然恢复。
 
 
 ----
@@ -1064,7 +1064,7 @@ English: [img:int]Intelligence
 
 English: Intelligence affects mana regen.
 
-简体中文: 智力影响魔能的自然恢复。
+简体中文: 智力影响魔能自然恢复。
 
 
 ----
@@ -1404,7 +1404,7 @@ English: & Full Heal
 
 English: [img:str]Strength[img:str]affects melee attack and melee ability damage
 
-简体中文: [img:str]力量[img:str]影响普通近身攻击和近身能力的伤害
+简体中文: [img:str]力量 [img:str]影响近身攻击和近身能力的伤害
 
 
 ----
@@ -1412,7 +1412,7 @@ English: [img:str]Strength[img:str]affects melee attack and melee ability damage
 
 English: [img:dex]Dexterity[img:dex]affects ranged attack and ranged ability damage
 
-简体中文: [img:dex]灵巧[img:dex]影响远程攻击和远程能力的伤害
+简体中文: [img:dex]灵巧 [img:dex]影响远程攻击和远程能力的伤害
 
 
 ----
@@ -1420,7 +1420,7 @@ English: [img:dex]Dexterity[img:dex]affects ranged attack and ranged ability dam
 
 English: [img:con]Constitution[img:con]affects max health and post-combat regen
 
-简体中文: [img:con]体质[img:con]影响生命上限和战场之外的生命自然恢复
+简体中文: [img:con]体质 [img:con]影响生命上限，也影响生命在战斗结束之后的自然恢复
 
 
 ----
@@ -1428,7 +1428,7 @@ English: [img:con]Constitution[img:con]affects max health and post-combat regen
 
 English: [img:int]Intelligence[img:int]affects mana regen
 
-简体中文: [img:int]智力[img:int]影响魔能的自然恢复
+简体中文: [img:int]智力 [img:int]影响魔能自然恢复
 
 
 ----
@@ -1436,7 +1436,7 @@ English: [img:int]Intelligence[img:int]affects mana regen
 
 English: [img:cha]Charisma[img:cha]affects max mana and starting mana
 
-简体中文: [img:cha]魅力[img:cha]影响魔能上限和开场魔能
+简体中文: [img:cha]魅力 [img:cha]影响魔能上限和开场魔能
 
 
 ----
@@ -1444,7 +1444,7 @@ English: [img:cha]Charisma[img:cha]affects max mana and starting mana
 
 English: [img:spd]Speed[img:spd]affects turn order and movement range
 
-简体中文: [img:spd]速度[img:spd]影响回合次序和移动范围
+简体中文: [img:spd]速度 [img:spd]影响回合次序和移动范围
 
 
 ----
@@ -1452,7 +1452,7 @@ English: [img:spd]Speed[img:spd]affects turn order and movement range
 
 English: [img:lck]Luck[img:lck]affects base crit chance and all randomness
 
-简体中文: [img:lck]运气[img:lck]影响基础的暴击几率和所有随机结果
+简体中文: [img:lck]运气 [img:lck]影响基础的暴击几率和所有随机结果
 
 
 ----
@@ -1484,7 +1484,7 @@ English: Select a disorder to replace
 
 English: Choose an active ability to learn:
 
-简体中文: 选择要学哪个能力：
+简体中文: 选择要学哪个主动能力：
 
 
 ----
@@ -1492,7 +1492,7 @@ English: Choose an active ability to learn:
 
 English: Choose a passive ability to learn:
 
-简体中文: 选择要学哪个被动：
+简体中文: 选择要学哪个被动能力：
 
 
 ----
@@ -2456,7 +2456,7 @@ English: Wants retired cats.
 
 English: Wants cats with injuries.
 
-简体中文: 只要有伤的猫。
+简体中文: 只要落下伤残的猫。
 
 
 ----
@@ -2536,7 +2536,7 @@ English: Once equipped, this item cannot be removed. Are you sure you wish to eq
 
 English: Once applied, this cannot be undone, and the item will be consumed. Are you sure you wish to apply it to this cat?
 
-简体中文: 这个东西用了就没了，没了就回不来了。确定要给这只猫用吗？
+简体中文: 这个用了就不能反悔了，东西也回不来了。确定要给这只猫用吗？
 
 
 ----
@@ -3338,7 +3338,7 @@ English: derp
 
 English: poop
 
-简体中文: 㞎㞎㞎㞎
+简体中文: 㞎㞎
 
 
 `STRINGFUCKUP_CAVESPEAK_4CH_10`

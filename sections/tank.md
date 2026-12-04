@@ -11,14 +11,14 @@ English: Headbutt
 
 English: A melee attack that inflicts Stun.
 
-简体中文: 近身攻击，施加【眩晕】。
+简体中文: 近身攻击，造成【眩晕】。
 
 
 `ABILITY_HEADBUTT2_DESC`
 
 English: A melee attack that inflicts Stun.[s:.7](This spell costs less.)[/s]
 
-简体中文: 近身攻击，施加【眩晕】。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 近身攻击，造成【眩晕】。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -33,14 +33,14 @@ English: Throw Scrap
 
 English: Give +3 [img:shield] to a unit or spawn a scrap pickup on an empty tile.
 
-简体中文: 令1个单位[img:shield]+3，或者在1个空格生成1份可以捡起的边角料。
+简体中文: 令1个单位 [img:shield]+3，或者在1个空格生成1份可以捡起的边角料。
 
 
 `ABILITY_THROWSCRAP2_DESC`
 
 English: Give +3 [img:shield] to units in an area and spawn scrap pickups on the empty tiles in that area.
 
-简体中文: 令1片区域之内的单位[img:shield]+3，同时在这片范围的空格生成可以捡起的边角料。
+简体中文: 令1片区域之内的单位 [img:shield]+3，同时在这片区域的空格生成可以捡起的边角料。
 
 
 ----
@@ -70,7 +70,7 @@ English: Heal yourself more.
 
 English: Ass Blast
 
-简体中文: 屁股冲击
+简体中文: 放屁冲击
 
 
 `ABILITY_ASSBLAST_DESC`
@@ -106,7 +106,7 @@ English: A melee attack with Lifesteal.
 
 English: A melee attack with Lifesteal that inflicts Bleed 2 and ignores shield.
 
-简体中文: 近身攻击，带【吸血】，会施加2层【出血】，而且无视护盾。
+简体中文: 近身攻击，带【吸血】，会造成2层【出血】，而且无视护盾。
 
 
 ----
@@ -143,14 +143,14 @@ English: Backbreaker
 
 English: A melee attack that Immobilizes.
 
-简体中文: 近身攻击，会施加【移动受限】。
+简体中文: 近身攻击，会造成【移动受限】。
 
 
 `ABILITY_BACKBREAKER2_DESC`
 
 English: A melee attack that Immobilizes and gives -2 [img:spd].
 
-简体中文: 近身攻击，会施加【移动受限】，同时令目标[img:spd]-2。
+简体中文: 近身攻击，会造成【移动受限】，同时令目标 [img:spd]-2。
 
 
 ----
@@ -165,14 +165,14 @@ English: Intimidate
 
 English: Inflict Fear on an adjacent unit.
 
-简体中文: 对前后左右相邻的1个单位施加【害怕】。
+简体中文: 对前后左右相邻的1个单位造成【害怕】。
 
 
 `ABILITY_INTIMIDATE2_DESC`
 
 English: Inflict Fear on a unit up to five tiles away.
 
-简体中文: 对方圆5格之内的1个单位施加【害怕】。
+简体中文: 对方圆5格之内的1个单位造成【害怕】。
 
 
 ----
@@ -284,7 +284,7 @@ English: Dash forward with Trample, then spawn a rock.
 
 English: Dash forward with Trample, then spawn a rock. Deals more damage and has a 20% chance to inflict Stun.
 
-简体中文: 向前横冲直撞突进，然后生成1块石头。造成更多伤害，同时有20%的几率施加【眩晕】。
+简体中文: 向前横冲直撞突进，然后生成1块石头。造成更多伤害，同时有20%的几率造成【眩晕】。
 
 
 ----
@@ -365,14 +365,14 @@ English: Earthquake
 
 English: Deal damage in a cone with a 10% chance to Petrify. Has a chance to spawn rocks.[s:.7](This spell spawns rocks.)[/s]
 
-简体中文: 在一片扇形区域造成伤害，有10%的几率施加【石化】。有一定的几率生成石头。[s:.7]（这个法术会生成石头。）[/s]
+简体中文: 在一片扇形区域造成伤害，有10%的几率造成【石化】。有一定的几率生成石头。[s:.7]（这个法术会生成石头。）[/s]
 
 
 `ABILITY_EARTHQUAKE2_DESC`
 
 English: Deal more damage in a cone with a 20% chance to Petrify. Has a chance to spawn rocks.[s:.7](This spell spawns rocks.)[/s]
 
-简体中文: 在一片扇形区域造成更多伤害，有20%的几率施加【石化】。有一定的几率生成石头。[s:.7]（这个法术会生成石头。）[/s]
+简体中文: 在一片扇形区域造成更多伤害，有20%的几率造成【石化】。有一定的几率生成石头。[s:.7]（这个法术会生成石头。）[/s]
 
 
 ----
@@ -387,14 +387,14 @@ English: Rock Toss
 
 English: Throw a rock with a 10% chance to Stun.
 
-简体中文: 扔出1块石头，有10%的几率施加【眩晕】。
+简体中文: 扔出1块石头，有10%的几率造成【眩晕】。
 
 
 `ABILITY_ROCKTOSS2_DESC`
 
 English: Throw a rock with a 33% chance to Stun.
 
-简体中文: 扔出1块石头，有33%的几率施加【眩晕】。
+简体中文: 扔出1块石头，有33%的几率造成【眩晕】。
 
 
 ----
@@ -460,7 +460,7 @@ English: Trample over one tile diagonally.
 
 English: Trample over two tiles diagonally with a 10% chance to inflict Stun.
 
-简体中文: 沿对角线横冲直撞2格，有10%的几率施加【眩晕】。
+简体中文: 沿对角线横冲直撞2格，有10%的几率造成【眩晕】。
 
 
 ----
@@ -475,14 +475,14 @@ English: Clap
 
 English: Knock 2 enemies in front of you together.
 
-简体中文: 击退你前方的2个敌人，令他们撞在一起。
+简体中文: 击退你前方的2个敌人，令它们撞在一起。
 
 
 `ABILITY_CLAP2_DESC`
 
 English: Knock 2 enemies in front of you together with +2 knockback damage.
 
-简体中文: 击退你前方的2个敌人，令他们撞在一起，本次击退伤害+2。
+简体中文: 击退你前方的2个敌人，令它们撞在一起，本次击退伤害+2。
 
 
 ----
@@ -548,7 +548,7 @@ English: The next time an ally is targeted by an enemy, switch places with that 
 
 English: The next time an ally is targeted by an enemy, switch places with that ally and gain +4 [img:shield].
 
-简体中文: 下一次有友方被敌人选为目标时，跟这个友方交换位置，同时[img:shield]+4。
+简体中文: 下一次有友方被敌人选为目标时，跟这个友方交换位置，同时 [img:shield]+4。
 
 
 ----
@@ -563,14 +563,14 @@ English: Gore
 
 English: Dash 3 tiles, damage, inflict Bruise and throw what you hit towards your original tile.
 
-简体中文: 突进3个方格，造成伤害、施加【瘀伤】，同时把你撞到的东西扔向你本来所在的方格。
+简体中文: 突进3个方格，造成伤害、造成【瘀伤】，同时把你撞到的东西扔向你本来所在的方格。
 
 
 `ABILITY_GORE2_DESC`
 
 English: Dash 10 tiles, damage, inflict Bruise and throw what you hit towards your original tile.
 
-简体中文: 突进10个方格，造成伤害、施加【瘀伤】，同时把你撞到的东西扔向你本来所在的方格。
+简体中文: 突进10个方格，造成伤害、造成【瘀伤】，同时把你撞到的东西扔向你本来所在的方格。
 
 
 ----
@@ -636,7 +636,7 @@ English: Pull a unit within 2 tiles towards you, knocking it into you.
 
 English: Pull a unit within 4 tiles towards you, knocking it into you and inflicting Grappled.
 
-简体中文: 把周围4格之内的1个单位拉到自己身边，令它撞在你身上，同时对它施加【被擒】。
+简体中文: 把周围4格之内的1个单位拉到自己身边，令它撞在你身上，同时对它造成【被擒】。
 
 
 ----
@@ -651,14 +651,14 @@ English: Fissure
 
 English: Pull all units in a wide line towards the center of that line. This has a 10% chance to Petrify.
 
-简体中文: 把一条宽直线上的所有单位拉向直线的中间。这个法术有10%的几率施加【石化】。
+简体中文: 把宽直线区域两侧的单位拉向中间。这个法术有10%的几率造成【石化】。
 
 
 `ABILITY_FISSURE2_DESC`
 
 English: Pull all units in a wide line towards the center of that line. This has a 15% chance to Petrify and spawns rocks.
 
-简体中文: 把一条宽直线上的所有单位拉向直线的中间。这个法术有15%的几率施加【石化】，同时生成石头。
+简体中文: 把宽直线区域两侧的单位拉向中间。这个法术有15%的几率造成【石化】，同时生成石头。
 
 
 ----
@@ -695,14 +695,14 @@ English: Flip Flop
 
 English: Jump up to 3 tiles away, damage units you land on, then gain -1 [img:spd].[s:.7](This spell's mana cost is equal to your [img:spd].At 0 [img:spd], this spell is Castable once per turn.)[/s]
 
-简体中文: 跳跃，最远3格，对你砸到的单位造成伤害，然后[img:spd]-1。[s:.7]（这个法术的魔能耗费跟你的[img:spd]相等。[img:spd]为0时，这个法术每个回合可以施放1次）[/s]
+简体中文: 跳跃，最远3格，对你砸到的单位造成伤害，然后[img:spd]-1。[s:.7]（这个法术的魔能耗费跟你的 [img:spd]相等。[img:spd]为0时，这个法术每个回合可以施放1次）[/s]
 
 
 `ABILITY_FLIPFLOP2_DESC`
 
 English: Jump up to 4 tiles away, damage units you land on, then gain -1 [img:spd].If your [img:spd] is 0, this has increased range and damage.[s:.7](This spell's mana cost is equal to your [img:spd].At 0 [img:spd], this spell is Castable once per turn.)[/s]
 
-简体中文: 跳跃，最远4格，对你砸到的单位造成伤害，然后[img:spd]-1。如果你的[img:spd]是0，那么这个法术的范围和伤害提高。[s:.7]（这个法术的魔能耗费跟你的[img:spd]相等。[img:spd]为0时，这个法术每个回合可以施放1次）[/s]
+简体中文: 跳跃，最远4格，对你砸到的单位造成伤害，然后[img:spd]-1。如果你的 [img:spd]是0，那么这个法术的范围和伤害提高。[s:.7]（这个法术的魔能耗费跟你的 [img:spd]相等。[img:spd]为0时，这个法术每个回合可以施放1次）[/s]
 
 
 ----
@@ -724,7 +724,7 @@ English: Dash forward one tile and attack with Knockback.This spell uses up your
 
 English: Dash forward one tile, attack with Knockback and inflict Stun.This spell uses up your movement action.
 
-简体中文: 向前突进1格，攻击，会击退，同时施加【眩晕】。这个法术会耗尽你的移动行动。
+简体中文: 向前突进1格，攻击，会击退，同时造成【眩晕】。这个法术会耗尽你的移动行动。
 
 
 ----
@@ -739,14 +739,14 @@ English: Nudge
 
 English: Push a unit back 1 tile.[s:.7](This spell costs 0 mana the first time it's used each turn.)[/s]
 
-简体中文: 把1个单位推后1格。[s:.7]（这个法术每个回合第一次使用耗费0魔能）[/s]
+简体中文: 把1个单位推后1格。[s:.7]（这个法术每个回合第一次使用耗费0点魔能）[/s]
 
 
 `ABILITY_NUDGE2_DESC`
 
 English: Push a unit back 10 tiles.[s:.7](This spell costs 0 mana the first time it's used each turn.)[/s]
 
-简体中文: 把1个单位推后10格。[s:.7]（这个法术每个回合第一次使用耗费0魔能）[/s]
+简体中文: 把1个单位推后10格。[s:.7]（这个法术每个回合第一次使用耗费0点魔能）[/s]
 
 
 ----
@@ -761,14 +761,14 @@ English: Stone Breath
 
 English: Inflict Petrify on the first unit in a line.
 
-简体中文: 对1条直线上的第一个单位施加【石化】。
+简体中文: 对1条直线上的第一个单位造成【石化】。
 
 
 `ABILITY_STONEBREATH2_DESC`
 
 English: Inflict Petrify and Knockback on the first unit in a line.[s:.7](This spell costs less.)[/s]
 
-简体中文: 对1条直线上的第一个单位施加【石化】，而且击退。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 对1条直线上的第一个单位造成【石化】，而且击退。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -783,14 +783,14 @@ English: Gorgon Glare
 
 English: Inflict Petrify on all units in your line of sight.
 
-简体中文: 对你视线内的所有单位施加【石化】。
+简体中文: 对你视线内的所有单位造成【石化】。
 
 
 `ABILITY_MEDUSA2_DESC`
 
 English: Inflict Petrify on all units in your line of sight.[s:.7](This spell costs less.)[/s]
 
-简体中文: 对你视线内的所有单位施加【石化】。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 对你视线内的所有单位造成【石化】。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -805,14 +805,14 @@ English: Anchor
 
 English: Gain +4 Brace until the next time you move.
 
-简体中文: 只要你还没移动，就【招架】+4。
+简体中文: 你下次移动之前，【招架】+4。
 
 
 `ABILITY_ANCHOR2_DESC`
 
 English: Gain +4 Brace until the next time you move.Bonus Passive: Knockback immunity.
 
-简体中文: 只要你还没移动，就【招架】+4。奖励被动：你免疫击退。
+简体中文: 你下次移动之前，【招架】+4。奖励被动：你免疫击退。
 
 
 ----
@@ -827,7 +827,7 @@ English: Eat Rock
 
 English: Eat a rock to gain +5 [img:shield] and +1 [img:str].
 
-简体中文: 吃掉1块石头，[img:shield]+5，同时[img:str]+1。
+简体中文: 吃掉1块石头，[img:shield]+5，同时 [img:str]+1。
 
 
 `ABILITY_EATROCK2_DESC`
@@ -849,14 +849,14 @@ English: Plant Your Feet
 
 English: Gain +5 [img:shield] and -1 [img:spd]. If you are at 0 [img:spd], instead cleanse all of your debuffs.[s:.7](Castable once per turn.)[/s]
 
-简体中文: [img:shield]+5、[img:spd]-1。如果你[img:spd]是0，那么改为清除你所有减益。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: [img:shield]+5、 [img:spd]-1。如果你 [img:spd]是0，那么改为清除你所有减益。[s:.7]（每个回合可以施放1次）[/s]
 
 
 `ABILITY_PLANTFEET2_DESC`
 
 English: Gain +6 [img:shield] and -1 [img:spd].If you are at 0 [img:spd], instead cleanse all of your debuffs and gain All Stats Up.[s:.7](Castable once per turn.)[/s]
 
-简体中文: [img:shield]+6、[img:spd]-1。如果你[img:spd]是0，那么改为清除你所有减益，同时所有属性提升。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: [img:shield]+6、[img:spd]-1。如果你 [img:spd]是0，那么改为清除你所有减益，同时所有属性提升。[s:.7]（每个回合可以施放1次）[/s]
 
 
 ----
@@ -869,16 +869,16 @@ English: Iron Head
 
 `ABILITY_IRONHEAD_DESC`
 
-English: Dash forward up to 3 tiles, gain +4 [img:shield] then damage and knock back adjacent units.
+English: Dash forward up to 3 tiles, gain +4 [img:shield] then knock back adjacent units.
 
-简体中文: 向前突进，最远3格，[img:shield]+4，然后对前后左右相邻的单位造成伤害，同时击退。
+简体中文: 向前突进，最远3格，[img:shield]+4，然后击退前后左右相邻的单位。
 
 
 `ABILITY_IRONHEAD2_DESC`
 
-English: Dash forward up to 10 tiles, gain +4 [img:shield] then damage and knock back adjacent units with +5 knockback damage.
+English: Dash forward up to 10 tiles, gain +4 [img:shield] then knock back adjacent units with +5 knockback damage.
 
-简体中文: 向前突进，最远10格，[img:shield]+4，然后对前后左右相邻的单位造成伤害，同时击退，而且击退伤害+5。
+简体中文: 向前突进，最远10格，[img:shield]+4，然后击退前后左右相邻的单位，而且本次击退伤害+5。
 
 
 ----
@@ -900,7 +900,7 @@ English: Toss a unit to an empty tile within 3 tiles of you, then your allies at
 
 English: Toss a unit to an empty tile within 6 tiles of you and inflict Bruise, then your allies attack it if they can.
 
-简体中文: 把1个单位扔到周围6格之内的空格，同时对它施加【瘀伤】，然后你的友方如果能攻击它，就发动攻击。
+简体中文: 把1个单位扔到周围6格之内的空格，同时对它造成【瘀伤】，然后你的友方如果能攻击它，就发动攻击。
 
 
 ----
@@ -937,14 +937,14 @@ English: Steelskin
 
 English: Gain +99 Brace until your next turn, then disable this spell until you take a total of 25 damage.
 
-简体中文: 你下个回合之前，【招架】+99，然后这个法术会被禁用，直到你累计受到25点伤害。
+简体中文: 【招架】+99（持续到你下个回合开始），然后这个法术会被禁用，直到你累计受到25点伤害。
 
 
 `ABILITY_STEELSKIN2_DESC`
 
 English: Gain +99 Brace until your next turn, then disable this spell until you take a total of 15 damage.
 
-简体中文: 你下个回合之前，【招架】+99，然后这个法术会被禁用，直到你累计受到15点伤害。
+简体中文: 【招架】+99（持续到你下个回合开始），然后这个法术会被禁用，直到你累计受到15点伤害。
 
 
 ----
@@ -1003,14 +1003,14 @@ English: Cat-A-Pult!
 
 English: Get flung to a tile and deal damage to anything you land on.This doesn't use up your movement action.
 
-简体中文: 把自己甩到其他方格，同时对你砸到的东西造成伤害。这个能力不会耗费你的移动行动。
+简体中文: 被甩到其他方格，同时对你砸到的东西造成伤害。这个能力不会耗费你的移动行动。
 
 
 `ABILITY_CATAPULT2_DESC`
 
 English: Get flung to a tile and deal damage to anything you land on.This doesn't use up your movement action.
 
-简体中文: 把自己甩到其他方格，同时对你砸到的东西造成伤害。这个能力不会耗费你的移动行动。
+简体中文: 被甩到其他方格，同时对你砸到的东西造成伤害。这个能力不会耗费你的移动行动。
 
 
 ----
@@ -1032,7 +1032,7 @@ English: Trample over 2 tiles in a straight line destroying any inanimate object
 
 English: Trample over 4 tiles in a straight line destroying any inanimate objects and inflicting Bruise 1 on units you trample.
 
-简体中文: 沿直线横冲直撞4格，摧毁路上所有无生命的物体，同时对你撞到的单位施加1层【瘀伤】。
+简体中文: 沿直线横冲直撞4格，摧毁路上所有无生命的物体，同时对你撞到的单位造成1层【瘀伤】。
 
 
 ----
@@ -1069,7 +1069,7 @@ English: Supper
 
 English: Heal 15 HP and gain -2 [img:spd].[s:.7](Castable once per battle.)[/s]
 
-简体中文: 恢复15点生命，同时[img:spd]-2。[s:.7]（每场战斗可以施放1次。）[/s]
+简体中文: 恢复15点生命，同时 [img:spd]-2。[s:.7]（每场战斗可以施放1次。）[/s]
 
 
 `ABILITY_SUPPER2_DESC`
@@ -1091,14 +1091,14 @@ English: Full Force
 
 English: Deal damage equal to your [img:con] and inflict Stun. Also stuns yourself.
 
-简体中文: 你有多少[img:con]，就造成多少伤害，同时施加【眩晕】。也会令自己【眩晕】。
+简体中文: 你有多少 [img:con]，就造成多少伤害，同时造成【眩晕】。也会令自己【眩晕】。
 
 
 `ABILITY_FULLFORCE2_DESC`
 
 English: Deal damage equal to your [img:con] and inflict Stun and Bruise 4. Also stuns yourself.
 
-简体中文: 你有多少[img:con]，就造成多少伤害，同时施加【眩晕】和4层【瘀伤】。也会令自己【眩晕】。
+简体中文: 你有多少 [img:con]，就造成多少伤害，同时造成【眩晕】和4层【瘀伤】。也会令自己【眩晕】。
 
 
 ----
@@ -1120,7 +1120,7 @@ English: Start a sandstorm.(Sandstorm deals 1 damage to all units at the end of 
 
 English: Start a sandstorm.(Sandstorm deals 1 damage to all units at the end of round.)If a sandstorm was already active, increase its damage by 1.[s:.7](This spell costs 0 mana the first time you cast it each turn.)[/s]
 
-简体中文: 扬起沙暴。（沙暴在一轮结束时对所有单位造成1点伤害。）如果场上已有沙暴，那么改为令它伤害+1。[s:.7]（这个法术每个回合第一次施放时，耗费0魔能）[/s]
+简体中文: 扬起沙尘暴。（沙尘暴在一轮结束时对所有单位造成1点伤害。）如果场上已有沙尘暴，那么改为令它伤害+1。[s:.7]（这个法术每个回合第一次施放时，耗费0点魔能）[/s]
 
 
 ----

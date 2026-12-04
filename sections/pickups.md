@@ -72,7 +72,7 @@ English: Heals 10 HP when eaten.
 
 English: Poisoned Food
 
-简体中文: 有毒食物
+简体中文: 有毒的食物
 
 
 `PICKUP_POISONEDFOOD_DESC`
@@ -124,7 +124,7 @@ English: Cooked Food
 
 English: Heals 4 HP and +1 [img:str] when eaten.
 
-简体中文: 吃下可以恢复4点生命，而且[img:str]+1。
+简体中文: 吃下可以恢复4点生命，而且 [img:str]+1。
 
 
 ----
@@ -139,7 +139,7 @@ English: Cooked Medium Food
 
 English: Heals 7 HP and +1 [img:str] when eaten.
 
-简体中文: 吃下可以恢复7点生命，而且[img:str]+1。
+简体中文: 吃下可以恢复7点生命，而且 [img:str]+1。
 
 
 ----
@@ -154,7 +154,7 @@ English: Cooked Big Food
 
 English: Heals 10 HP and +1 [img:str] when eaten.
 
-简体中文: 吃下可以恢复10点生命，而且[img:str]+1。
+简体中文: 吃下可以恢复10点生命，而且 [img:str]+1。
 
 
 ----
@@ -169,7 +169,7 @@ English: Cooked Poisoned Food
 
 English: Gain Poison 2, Slow 2 and +1 [img:str] if eaten.
 
-简体中文: 吃下会获得2层【中毒】、2层【迟缓】，同时[img:str]+1。
+简体中文: 吃下会获得2层【中毒】、2层【迟缓】，同时 [img:str]+1。
 
 
 ----
@@ -199,7 +199,7 @@ English: Cooked Purified Food
 
 English: Heals 4 HP and +1 [img:str] when eaten.
 
-简体中文: 吃下可以恢复4点生命，而且[img:str]+1。
+简体中文: 吃下可以恢复4点生命，而且 [img:str]+1。
 
 
 ----
@@ -214,7 +214,7 @@ English: Cooked Bait
 
 English: Attracts enemies toward it.Heals 1 HP and +1 [img:str] when eaten.
 
-简体中文: 会吸引敌人。吃下可以恢复1点生命，而且[img:str]+1。
+简体中文: 会吸引敌人。吃下可以恢复1点生命，而且 [img:str]+1。
 
 
 ----
@@ -229,7 +229,7 @@ English: Cooked Poisoned Bait
 
 English: Attracts enemy units toward it.Gain Poison 2, Slow 2 and +1 [img:str] if eaten.
 
-简体中文: 会吸引敌方单位。吃下会获得2层【中毒】、2层【迟缓】，同时[img:str]+1。
+简体中文: 会吸引敌方单位。吃下会获得2层【中毒】、2层【迟缓】，同时 [img:str]+1。
 
 
 ----
@@ -244,7 +244,7 @@ English: Scrap
 
 English: Gain +2 [img:shield] when collected.
 
-简体中文: 捡起时[img:shield]+2。
+简体中文: 捡起时 [img:shield]+2。
 
 
 ----
@@ -259,7 +259,7 @@ English: Medium Scrap
 
 English: Gain +4 [img:shield] when collected.
 
-简体中文: 捡起时[img:shield]+4。
+简体中文: 捡起时 [img:shield]+4。
 
 
 ----
@@ -274,7 +274,7 @@ English: Big Scrap
 
 English: Gain +6 [img:shield] when collected.
 
-简体中文: 捡起时[img:shield]+6。
+简体中文: 捡起时 [img:shield]+6。
 
 
 ----
@@ -289,7 +289,7 @@ English: Blessing
 
 English: Gain +1 [img:divineshield] when collected.
 
-简体中文: 捡起时[img:divineshield]+1。
+简体中文: 捡起时 [img:divineshield]+1。
 
 
 ----

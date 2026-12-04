@@ -3,9 +3,10 @@ import re
 from typing import List, Dict
 from pathlib import Path
 
-INPUT_FILE = Path(__file__).with_name("combined.csv")
-OUTPUT_DIR = Path(__file__).with_name("sections")
+P = Path(__file__).parent
 
+INPUT_NAME= ["combined.csv", "butchquests_dlc.csv"]
+OUTPUT_NAME= ["sections", "butchquests_dlc"]
 
 def parse_encoding(path: Path) -> str:
     raw = path.read_bytes()
@@ -23,9 +24,9 @@ def parse_encoding(path: Path) -> str:
 def sanitize_cells(value: str) -> str:
     if value is None:
         return ""
-    # 处理 BOM、制表符、ZWSP
+    # 处理 BOM、制表符、ZWSP、字连接符
     text = value.strip().replace("\ufeff", "")
-    text = text.replace("\r", "").replace("\u200b", "")
+    text = text.replace("\r", "").replace("\u200b", "").replace("\u2060", "")
     return text
 
 
@@ -155,17 +156,21 @@ def build_filename(title: str, used_names: dict) -> str:
 
 
 def main():
-    sections = parse_csv_rows(INPUT_FILE)
-    OUTPUT_DIR.mkdir(exist_ok=True)
-    used_names = {}
+    for input_name, output_name in zip(INPUT_NAME, OUTPUT_NAME):
+        INPUT_FILE = P / input_name
+        OUTPUT_DIR = P / output_name
 
-    for section in sections:
-        title = section["title"]
-        file_name = build_filename(title, used_names)
-        output_path = OUTPUT_DIR / file_name
-        content = render_section(title, section["entries"])
-        output_path.write_text(content, encoding="utf-8")
-        print(f"Generated: {output_path}")
+        sections = parse_csv_rows(INPUT_FILE)
+        OUTPUT_DIR.mkdir(exist_ok=True)
+        used_names = {}
+
+        for section in sections:
+            title = section["title"]
+            file_name = build_filename(title, used_names)
+            output_path = OUTPUT_DIR / file_name
+            content = render_section(title, section["entries"])
+            output_path.write_text(content, encoding="utf-8")
+            print(f"Generated: {output_path}")
 
 
 if __name__ == "__main__":

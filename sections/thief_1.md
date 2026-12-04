@@ -18,7 +18,7 @@ English: Your backstabs are always critical.
 
 English: Your backstabs are always critical.When you land a critical hit, gain a random stat up.
 
-简体中文: 你的背刺一定暴击。你每次暴击时，随机1种属性提升。
+简体中文: 你的背刺一定暴击。你每次暴击时，随机1项属性+1。
 
 
 ----
@@ -165,14 +165,14 @@ English: Double Throw
 
 English: Your basic attack hits twice for half damage.
 
-简体中文: 你的普通攻击会打2下，每下只有1/2伤害。
+简体中文: 你的普通攻击会打2下，每下只有1/2的伤害。
 
 
 `PASSIVE_DOUBLETHROW2_DESC`
 
 English: Your basic attack hits thrice for 1/3rd damage.
 
-简体中文: 你的普通攻击会打3下，每下只有1/3伤害。
+简体中文: 你的普通攻击会打3下，每下只有1/3的伤害。
 
 
 ----
@@ -231,14 +231,14 @@ English: Swift Looter
 
 English: When you collect a coin pickup, refresh your movement action.1-2 extra coins spawn in each battle.
 
-简体中文: 你捡起钱时，你的移动行动刷新。每场战斗会额外生成1–2块钱。
+简体中文: 你捡起钱时，你的移动行动刷新。每场战斗会额外出现1到2块钱。
 
 
 `PASSIVE_SWIFTLOOTER2_DESC`
 
 English: When you collect a coin pickup, refresh your movement action and gain +1 [img:dex] and +1 [img:spd].2-3 extra coins spawn in each battle.
 
-简体中文: 你捡起钱时，你的移动行动刷新，同时[img:dex]+1、[img:spd]+1。每场战斗会额外生成2–3块钱。
+简体中文: 你捡起钱时，你的移动行动刷新，同时 [img:dex]+1、[img:spd]+1。每场战斗会额外生成2–3块钱。
 
 
 ----
@@ -282,7 +282,7 @@ English: Your movement action is Shadowstep.
 
 English: Your movement action is Shadowstep.You can use your movement action an extra time each turn.
 
-简体中文: 你的移动行动变成【暗影步】。每个回合获得1次奖励移动。
+简体中文: 你的移动行动变成【暗影步】。每个回合可以额外使用1次移动。
 
 
 ----
@@ -368,9 +368,9 @@ English: Your basic attack has +2 damage, +25% critical chance, and inflicts Ble
 
 `PASSIVE_SHIV2_DESC`
 
-English: Your basic attack has +2 damage, +50% critical chance, and inflicts Bleed 2 when attacking a unit in melee range.
+English: Your basic attack has +3 damage, +50% critical chance, and inflicts Bleed 2 when attacking a unit in melee range.
 
-简体中文: 你对近身范围的单位发动普通攻击时，伤害+2、暴击几率+50%，同时施加2层【出血】。
+简体中文: 你对近身范围的单位发动普通攻击时，伤害+3、暴击几率+50%，同时施加2层【出血】。
 
 
 ----
@@ -385,14 +385,14 @@ English: Critical
 
 English: Your critical hits deal +100% more damage. Gain +1 [img:lck] whenever you make a critical hit.
 
-简体中文: 你的暴击伤害+100%。你只要暴击，就[img:lck]+1。
+简体中文: 你的暴击伤害+100%。你只要暴击，就 [img:lck]+1。
 
 
 `PASSIVE_CRITICAL2_DESC`
 
 English: Your critical hits deal +100% more damage and inflict Bleed and Weakness 1.  Gain +1 [img:lck] whenever you make a critical hit.
 
-简体中文: 你的暴击伤害+100%，同时会造成1层【出血】和1层【虚弱】。你只要暴击，就[img:lck]+1。
+简体中文: 你的暴击伤害+100%，同时会造成1层【出血】和1层【虚弱】。你只要暴击，就 [img:lck]+1。
 
 
 ----
@@ -495,14 +495,14 @@ English: Flip a Coin
 
 English: When you gain a coin, you have a 50% chance to spawn a coin on a random tile and a 50% chance to gain +2 [img:spd] and +2 [img:lck].
 
-简体中文: 你获得钱时，有50%的几率随机在1个方格生成1块钱，有50%的几率[img:spd]+2、[img:lck]+2。
+简体中文: 你获得钱时，有50%的几率随机在1个方格生成1块钱，有50%的几率 [img:spd]+2、[img:lck]+2。
 
 
 `PASSIVE_FLIPACOIN2_DESC`
 
 English: When you gain a coin, you have a 50% chance to spawn 2 coins on random tiles and a 50% chance to gain +2 [img:spd], +2 [img:lck] and +2 [img:dex].
 
-简体中文: 你获得钱时，有50%的几率随机在2个方格分别生成1块钱，有50%的几率[img:spd]+2、[img:lck]+2、[img:dex]+2。
+简体中文: 你获得钱时，有50%的几率随机在2个方格分别生成1块钱，有50%的几率 [img:spd]+2、[img:lck]+2、[img:dex]+2。
 
 
 ----

@@ -53,14 +53,14 @@ English: Poison Ivy
 
 `PASSIVE_POISONIVY_DESC`
 
-English: You and familiar you spawn are Poisonous.
+English: You and familiars you spawn are Poisonous.
 
 简体中文: 你和你召唤的跟班都【带毒】。
 
 
 `PASSIVE_POISONIVY2_DESC`
 
-English: You and familiar you spawn have Poisonous 2.
+English: You and familiars you spawn have Poisonous 2.
 
 简体中文: 你和你召唤的跟班都有2层【带毒】。
 
@@ -77,14 +77,14 @@ English: Pathfinder
 
 English: Grass tiles are free to move through for you and familiars you spawn. Plant grass as you walk.
 
-简体中文: 你和你召唤的跟班在草地的移动不会迟缓。你走到哪里，草就长到哪里。
+简体中文: 你和你召唤的跟班穿过草地不消耗移动。你们走到哪里，草就长到哪里。
 
 
 `PASSIVE_PATHFINDER2_DESC`
 
 English: Grass tiles are free to move through for you and familiars you spawn. Gain +1 HP when moving through grass tiles. Plant grass as you walk.
 
-简体中文: 你和你召唤的跟班在草地的移动不会迟缓。穿过草方格时，生命+1。你走到哪里，草就长到哪里。
+简体中文: 你和你召唤的跟班穿过草地不消耗移动。穿过草方格时，生命+1。你们走到哪里，草就长到哪里。
 
 
 ----
@@ -165,14 +165,14 @@ English: Love Song
 
 English: Your basic action has +2 area, and heals 1 additional HP.
 
-简体中文: 你基础行动的区域+2，同时可以额外恢复1点生命。
+简体中文: 你基础行动的区域面积+2，同时可以额外恢复1点生命。
 
 
 `PASSIVE_LOVESONG2_DESC`
 
 English: Your basic action has +2 area, and heals 2 additional HP. The Damage your basic action grants lasts until the end of the battle.
 
-简体中文: 你基础行动的区域+2，同时可以额外恢复2点生命。你基础行动提供的伤害加成会持续到战斗结束。
+简体中文: 你基础行动的区域面积+2，同时可以额外恢复2点生命。你基础行动提供的伤害加成会持续到战斗结束。
 
 
 ----
@@ -260,7 +260,7 @@ English: Your basic action deals 1 damage to enemies, and inflicts temporary -1 
 
 English: Your basic action has +1 area, deals 1 damage to enemies, and inflicts temporary -1 Damage. Your basic attack wont apply debuffs to allies or buffs to enemies.
 
-简体中文: 你基础行动的区域+1，会对敌人造成1点伤害，同时临时施加“伤害-1”。你的普通攻击不会对友方施加减益，也不会对敌人施加增益。
+简体中文: 你基础行动的区域面积+1，会对敌人造成1点伤害，同时临时施加“伤害-1”。你的普通攻击不会对友方施加减益，也不会对敌人施加增益。
 
 
 ----
@@ -275,14 +275,14 @@ English: Like a Fish
 
 English: Water tiles don't slow you down.Gain +1 Holy Shield at the end of the turn if you're wet and have no Holy Shield.Familiars you spawn also have this passive.
 
-简体中文: 你在水格移动不会额外消耗移动次数。如果你身上潮湿而且没有圣盾，那么回合结束时圣盾+1。你召唤的跟班也拥有这个被动。
+简体中文: 你穿过水方格不会额外消耗移动。如果你身上潮湿而且没有圣盾，那么回合结束时圣盾+1。你召唤的跟班也拥有这个被动。
 
 
 `PASSIVE_LIKEAFISH2_DESC`
 
 English: Water tiles don't slow you down.Gain +1 Holy Shield at the end of the turn if you're wet and have no Holy Shield.  Gain +1 Health Regeneration.Familiars you spawn also have this passive.
 
-简体中文: 你在水格移动不会额外消耗移动次数。如果你身上潮湿而且没有圣盾，那么回合结束时圣盾+1。生命自然恢复+1。你召唤的跟班也拥有这个被动。
+简体中文: 你穿过水方格不会额外消耗移动。如果你身上潮湿而且没有圣盾，那么回合结束时圣盾+1。生命自然恢复+1。你召唤的跟班也拥有这个被动。
 
 
 ----
@@ -385,14 +385,14 @@ English: Buddy System
 
 English: When you lose [img:divineshield], your crow gains +1 [img:divineshield]. When your crow loses [img:divineshield], gain +1 [img:divineshield].
 
-简体中文: 你失去[img:divineshield]时，你的乌鸦[img:divineshield]+1。你的乌鸦失去[img:divineshield]时，你[img:divineshield]+1。
+简体中文: 你失去 [img:divineshield]时，你的乌鸦 [img:divineshield]+1。你的乌鸦失去 [img:divineshield]时，你 [img:divineshield]+1。
 
 
 `PASSIVE_BUDDYSYSTEM2_DESC`
 
 English: When you lose [img:divineshield], all your familiars gain +1 [img:divineshield]. When your crow loses [img:divineshield], gain +1 [img:divineshield].
 
-简体中文: 你失去[img:divineshield]时，你所有跟班[img:divineshield]+1。你的乌鸦失去[img:divineshield]时，你[img:divineshield]+1。
+简体中文: 你失去 [img:divineshield]时，你所有跟班 [img:divineshield]+1。你的乌鸦失去 [img:divineshield]时，你 [img:divineshield]+1。
 
 
 ----
@@ -429,14 +429,14 @@ English: Suicide Squad
 
 English: Your controllable familiars gain Self Destruct as their bonus ability.
 
-简体中文: 你控制的跟班获得奖励能力【自毁】。
+简体中文: 你可以控制的跟班获得奖励能力【自毁】。
 
 
 `PASSIVE_SUICIDESQUAD2_DESC`
 
 English: Your controllable familiars gain Self Destruct+ as their bonus ability.
 
-简体中文: 你控制的跟班获得奖励能力【自毁+】。
+简体中文: 你可以控制的跟班获得奖励能力【自毁+】。
 
 
 ----
@@ -473,14 +473,14 @@ English: Rap God
 
 English: Your basic action also gives temporary +4 [img:spd].
 
-简体中文: 你的基础行动还会令[img:spd]临时+4。
+简体中文: 你的基础行动还会令 [img:spd]临时+4。
 
 
 `PASSIVE_RAPGOD2_DESC`
 
 English: Your basic action also gives temporary +4 [img:spd], enemies gain Confusion 2 instead.
 
-简体中文: 你的基础行动还会令[img:spd]临时+4；如果目标是敌人，则改为令其获得2层【混乱】。
+简体中文: 你的基础行动还会令 [img:spd]临时+4；如果目标是敌人，则改为令其获得2层【混乱】。
 
 
 ----

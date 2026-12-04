@@ -33,14 +33,14 @@ English: Weapon Proficiency
 
 English: Your weapon damage scales with your stats and counts as a basic attack.
 
-简体中文: 你武器的伤害会随你的属性提高，而且算作普通攻击。
+简体中文: 你武器的伤害会随你的属性提高，而且武器攻击算作普通攻击。
 
 
 `PASSIVE_WEAPONPROFICIENCY2_DESC`
 
 English: Your weapon damage scales with your stats and counts as a basic attack.You can use your weapon an extra time each turn.
 
-简体中文: 你武器的伤害会随你的属性提高，而且算作普通攻击。你的武器每个回合可以额外使用1次。
+简体中文: 你武器的伤害会随你的属性提高，而且武器攻击算作普通攻击。你的武器每个回合可以额外使用1次。
 
 
 ----
@@ -282,7 +282,7 @@ English: When you take damage, craft a Tinkerer weapon or armor piece and equip 
 
 English: When you take damage, craft a Tinkerer weapon or armor piece and equip it in an empty slot and gain +1 [img:shield].
 
-简体中文: 你受到伤害时，制作1件工匠武器或防具，然后装备到空的栏位，同时[img:shield]+1。
+简体中文: 你受到伤害时，制作1件工匠武器或防具，然后装备到空的栏位，同时 [img:shield]+1。
 
 
 ----
@@ -319,14 +319,14 @@ English: Scrapper
 
 English: Find an extra consumable item at the end of each battle.When you use up a consumable or trinket, equip a new consumable from your inventory if you have any.
 
-简体中文: 每场战斗结束时，额外获得1个消耗品。你用光1个消耗品或小玩意儿时，如果背包里还有消耗品，就自动再装备1个。
+简体中文: 每场战斗结束时，额外获得1个消耗品。你用光1个消耗品或小玩意儿时，如果背包还有消耗品，就自动再装备1个。
 
 
 `PASSIVE_SCRAPPER2_DESC`
 
 English: Find an extra item at the end of each battle.When you use up a consumable or trinket, equip a new consumable from your inventory if you have any.
 
-简体中文: 每场战斗结束时，额外获得1件物品。你用光1个消耗品或小玩意儿时，如果背包里还有消耗品，就自动再装备1个。
+简体中文: 每场战斗结束时，额外获得1件物品。你用光1个消耗品或小玩意儿时，如果背包还有消耗品，就自动再装备1个。
 
 
 ----
@@ -473,14 +473,14 @@ English: Napalm
 
 English: Your explosions inflict Burn 3 and light tiles on fire.+2 Blast Resistance.
 
-简体中文: 你的爆炸会施加3层灼烧，同时点燃方格。冲击抗性+2。
+简体中文: 你的爆炸会施加3层【灼烧】，同时点燃方格。冲击抗性+2。
 
 
 `PASSIVE_NAPALM2_DESC`
 
 English: Your explosions inflict Burn 6 and light tiles on fire.+3 Blast Resistance.
 
-简体中文: 你的爆炸会施加6层灼烧，同时点燃方格。冲击抗性+3。
+简体中文: 你的爆炸会施加6层【灼烧】，同时点燃方格。冲击抗性+3。
 
 
 ----
@@ -525,7 +525,7 @@ English: When you break an item, gain +1 Thorns.
 
 English: When you break an item, gain +2 Thorns and +3 [img:shield].
 
-简体中文: 你有物品损坏时，【尖刺】+2，同时[img:shield]+3。
+简体中文: 你有物品损坏时，【尖刺】+2，同时 [img:shield]+3。
 
 
 ----

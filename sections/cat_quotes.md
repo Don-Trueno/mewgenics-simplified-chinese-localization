@@ -1064,7 +1064,7 @@ English: Have you heard about our Lord and Savior?
 
 English: The path of the righteous man is beset on all sides by theinequities of the selfish, and the tyranny of evil men.
 
-简体中文: 义人之路四面受困：尽是卑鄙小人之恶与邪恶暴政之祸。
+简体中文: 正义之士的道路，周围皆是自私之人与邪恶之徒的恶行。
 
 
 `CAT_EMBARK_QUOTES_MEDIC_12`

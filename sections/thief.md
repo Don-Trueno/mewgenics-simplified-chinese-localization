@@ -40,7 +40,7 @@ English: Until end of turn, your backstabs do +75% more damage and ignore shield
 
 English: Until end of turn, your backstabs do +75% more damage, ignore shield, and inflict Bleed and Poison.
 
-简体中文: 这个回合结束之前，你的背刺伤害+75%，无视护盾，而且施加【出血】和【中毒】。
+简体中文: 这个回合结束之前，你的背刺伤害+75%，无视护盾，而且造成【出血】和【中毒】。
 
 
 ----
@@ -55,14 +55,14 @@ English: Poison Gas
 
 English: Inflict Poison 2 on all units adjacent to you.
 
-简体中文: 对前后左右相邻的所有单位施加2层【中毒】。
+简体中文: 对前后左右相邻的所有单位造成2层【中毒】。
 
 
 `ABILITY_POISONGAS2_DESC`
 
 English: Inflict Poison 4 on all units adjacent to you (even diagonally).
 
-简体中文: 对前后左右以及斜向相邻的所有单位施加4层【中毒】。
+简体中文: 对前后左右以及斜向相邻的所有单位造成4层【中毒】。
 
 
 ----
@@ -77,14 +77,14 @@ English: Poison Nail
 
 English: Throw a nail that inflicts Poison and ignores shield.
 
-简体中文: 扔出1根钉子，无视护盾，同时施加【中毒】。
+简体中文: 扔出1根钉子，无视护盾，同时造成【中毒】。
 
 
 `ABILITY_POISONNAIL2_DESC`
 
 English: Throw 2 nails that inflict Poison and ignore shield.
 
-简体中文: 扔出2根钉子，无视护盾，同时施加【中毒】。
+简体中文: 扔出2根钉子，无视护盾，同时造成【中毒】。
 
 
 ----
@@ -99,14 +99,14 @@ English: Weakening Nail
 
 English: Throw a nail that inflicts Weakness and ignores shield.
 
-简体中文: 扔出1根钉子，无视护盾，同时施加【虚弱】。
+简体中文: 扔出1根钉子，无视护盾，同时造成【虚弱】。
 
 
 `ABILITY_WEAKENINGNAIL2_DESC`
 
 English: Throw 2 nails that inflict Weakness and ignore shield.
 
-简体中文: 扔出2根钉子，无视护盾，同时施加【虚弱】。
+简体中文: 扔出2根钉子，无视护盾，同时造成【虚弱】。
 
 
 ----
@@ -121,14 +121,14 @@ English: Sharp Nail
 
 English: Throw a nail that inflicts Bleed and ignores shield.
 
-简体中文: 扔出1根钉子，无视护盾，同时施加【出血】。
+简体中文: 扔出1根钉子，无视护盾，同时造成【出血】。
 
 
 `ABILITY_SHARPNAIL2_DESC`
 
 English: Throw 2 nails that inflict Bleed and ignore shield.
 
-简体中文: 扔出2根钉子，无视护盾，同时施加【出血】。
+简体中文: 扔出2根钉子，无视护盾，同时造成【出血】。
 
 
 ----
@@ -172,7 +172,7 @@ English: Throw a coin that deals damage.RELOAD: Collect a coin.[s:.7]This spell 
 
 English: Throw a coin at infinite range with +50% crit chance that ignores shield.RELOAD: Collect a coin.[s:.7]This spell costs more mana each additional time you use it on the same turn.[/s]
 
-简体中文: 扔出1块钱，射程无限，无视护盾，暴击几率+50%。冷却结束：捡1块钱。[s:.7]这个法术同一回合每多用1次，魔能耗费就会增加一次。[/s]
+简体中文: 扔出1块钱，范围无限，无视护盾，暴击几率+50%。冷却结束：捡1块钱。[s:.7]这个法术同一回合每多用1次，魔能耗费就会增加一次。[/s]
 
 
 ----
@@ -326,7 +326,7 @@ English: Make a unit face away from you.
 
 English: Make any unit look away from you. This has a 33% chance to inflict Confusion.
 
-简体中文: 令场上任一单位背对你。有33%的几率施加【混乱】。
+简体中文: 令场上任一单位背对你。有33%的几率造成【混乱】。
 
 
 ----
@@ -502,7 +502,7 @@ English: Target any enemy. Teleport behind it at the start of your next turn.[s:
 
 English: Target any enemy. Teleport behind it at the start of your next turn.[s:.7](Castable once per turn. Costs 0 mana.)[/s]
 
-简体中文: 指定场上任一敌人。你下个回合开始时，传送到它身后。[s:.7]（每个回合可以施放1次。这个法术耗费0魔能。）[/s]
+简体中文: 指定场上任一敌人。你下个回合开始时，传送到它身后。[s:.7]（每个回合可以施放1次。这个法术耗费0点魔能。）[/s]
 
 
 ----
@@ -524,7 +524,7 @@ English: Throw 10 1-damage nails that ignore shield.
 
 English: Throw 10 1-damage nails that ignore shield. Throw extra nails equal to your [img:dex].
 
-简体中文: 扔出10根钉子，每根造成1点伤害，而且无视护盾。你的[img:dex]是多少，就再扔出多少根钉子。
+简体中文: 扔出10根钉子，每根造成1点伤害，而且无视护盾。你的 [img:dex]是多少，就再扔出多少根钉子。
 
 
 ----
@@ -539,14 +539,14 @@ English: Declaw
 
 English: A melee attack that inflicts -1 Damage and Bleed.
 
-简体中文: 近身攻击，令目标伤害-1，同时施加【出血】。
+简体中文: 近身攻击，令目标伤害-1，同时造成【出血】。
 
 
 `ABILITY_DECLAW2_DESC`
 
 English: A 2-hit melee attack that inflicts -1 Damage and Bleed.
 
-简体中文: 2段近身攻击，令目标伤害-1，同时施加【出血】。
+简体中文: 2段近身攻击，分别令目标伤害-1，同时造成【出血】。
 
 
 ----
@@ -605,14 +605,14 @@ English: Pocket Sand
 
 English: Inflict Blind on all units in a small cone.
 
-简体中文: 对1小片扇形区域的所有单位施加【瞎眼】。
+简体中文: 对1小片扇形区域的所有单位造成【瞎眼】。
 
 
 `ABILITY_POCKETSAND2_DESC`
 
 English: Inflict Blind 2 on all units in a larger cone.
 
-简体中文: 对更大1片扇形区域的所有单位施加2层【瞎眼】。
+简体中文: 对更大1片扇形区域的所有单位造成2层【瞎眼】。
 
 
 ----
@@ -627,14 +627,14 @@ English: Nightshade
 
 English: Inflict Poison 4 on an adjacent unit.
 
-简体中文: 对前后左右相邻的1个单位施加4层【中毒】。
+简体中文: 对前后左右相邻的1个单位造成4层【中毒】。
 
 
 `ABILITY_NIGHTSHADE2_DESC`
 
 English: Inflict Poison 4 on an adjacent unit.[s:.7](This spell costs less.)[/s]
 
-简体中文: 对前后左右相邻的1个单位施加4层【中毒】。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 对前后左右相邻的1个单位造成4层【中毒】。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -722,7 +722,7 @@ English: Throw a nail that passes through units and ignores shield.
 
 English: Throw an infinite range nail that passes through units and ignores shield.
 
-简体中文: 扔出1根钉子，射程无限，可以穿透单位，而且无视护盾。
+简体中文: 扔出1根钉子，范围无限，可以穿透单位，而且无视护盾。
 
 
 ----
@@ -759,14 +759,14 @@ English: Venom Barrage
 
 English: Throw a nail that inflicts Poison 1 and ignores shield at each enemy in your line of sight.
 
-简体中文: 对你视线内的每个敌人分别扔出1根钉子，这种钉子无视护盾而且施加1层【中毒】。
+简体中文: 对你视线内的每个敌人分别扔出1根钉子，这种钉子无视护盾而且造成1层【中毒】。
 
 
 `ABILITY_VENOMBARRAGE2_DESC`
 
 English: Throw 2 nails that inflict Poison 1 and ignore shield at each enemy in your line of sight.
 
-简体中文: 对你视线内的每个敌人分别扔出2根钉子，这种钉子无视护盾而且施加1层【中毒】。
+简体中文: 对你视线内的每个敌人分别扔出2根钉子，这种钉子无视护盾而且造成1层【中毒】。
 
 
 ----
@@ -803,14 +803,14 @@ English: Sever Artery
 
 English: A weak melee attack. If this crits, inflict Bleed 5.
 
-简体中文: 近身攻击，威力较小。如果暴击，那么施加5层【出血】。
+简体中文: 近身攻击，威力较小。如果暴击，那么造成5层【出血】。
 
 
 `ABILITY_SEVERARTERY2_DESC`
 
 English: A weak melee attack. If this crits inflict Bleed 5 and you gain All Stats Up.
 
-简体中文: 近身攻击，威力较小。如果暴击，那么施加5层【出血】，同时所有属性提升。
+简体中文: 近身攻击，威力较小。如果暴击，那么造成5层【出血】，同时所有属性提升。
 
 
 ----
@@ -913,14 +913,14 @@ English: Steal Kidney
 
 English: A melee attack with increased critical hit chance. If this crits and your trinket slot is empty, gain a kidney, then inflict Bleed 1.
 
-简体中文: 近身攻击，暴击几率提高。如果暴击，而且你的小玩意儿栏位是空的，那么获得1颗肾，然后施加1层【出血】。
+简体中文: 近身攻击，暴击几率提高。如果暴击，而且你的小玩意儿栏位是空的，那么获得1颗肾，然后造成1层【出血】。
 
 
 `ABILITY_STEALKIDNEY2_DESC`
 
 English: A melee attack with increased critical hit chance that inflicts Bleed and Bruise 1. If this crits and your trinket slot is empty, gain a kidney, then inflict Bleed 1.
 
-简体中文: 近身攻击，暴击几率提高，施加【出血】和1层【瘀伤】。如果暴击，而且你的小玩意儿栏位是空的，那么获得1颗肾，然后施加1层【出血】。
+简体中文: 近身攻击，暴击几率提高，造成【出血】和1层【瘀伤】。如果暴击，而且你的小玩意儿栏位是空的，那么获得1颗肾，然后造成1层【出血】。
 
 
 ----
@@ -935,14 +935,14 @@ English: Steal Luck
 
 English: A weak melee attack. If this crits, inflict -1 [img:lck] and you gain +1 [img:lck].
 
-简体中文: 近身攻击，威力比较弱。如果暴击，那么令目标[img:lck]-1，你[img:lck]+1。
+简体中文: 近身攻击，威力比较弱。如果暴击，那么令目标 [img:lck]-1，你 [img:lck]+1。
 
 
 `ABILITY_STEALLUCK2_DESC`
 
 English: A weak melee attack that inflicts -1 [img:lck] and you gain +1 [img:lck].
 
-简体中文: 近身攻击，威力比较弱，令目标[img:lck]-1，你[img:lck]+1。
+简体中文: 近身攻击，威力比较弱，令目标 [img:lck]-1，你 [img:lck]+1。
 
 
 ----
@@ -964,7 +964,7 @@ English: Swap positions with an ally. Swap back at the end of your turn.[s:.7](C
 
 English: Swap positions with any unit. Swap back at the end of your turn. If the unit was an enemy, inflict Confusion 1.[s:.7](Castable once per turn.)[/s]
 
-简体中文: 跟场上任一单位交换位置，在你的回合结束时换回去。如果交换的目标是敌人，那么对它施加1层【混乱】。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: 跟场上任一单位交换位置，在你的回合结束时换回去。如果交换的目标是敌人，那么对它造成1层【混乱】。[s:.7]（每个回合可以施放1次）[/s]
 
 
 ----
@@ -1089,14 +1089,14 @@ English: Jitter
 
 English: Inflict Confusion 1 on each adjacent unit.
 
-简体中文: 对前后左右相邻的每个单位施加1层【混乱】。
+简体中文: 对前后左右相邻的每个单位造成1层【混乱】。
 
 
 `ABILITY_JITTER2_DESC`
 
 English: Inflict Confusion 1 on each unit within 3 tiles of you.
 
-简体中文: 对3格之内的每个单位施加1层【混乱】。
+简体中文: 对3格之内的每个单位造成1层【混乱】。
 
 
 ----
@@ -1155,14 +1155,14 @@ English: Poison Dip
 
 English: Spend all your mana. For every 5 mana spent, your basic attack inflicts +1 Poison.[s:.7](Castable once per battle.)[/s]
 
-简体中文: 消耗你的所有魔能。每消耗5点魔能，你的普通攻击就额外施加1层【中毒】。[s:.7]（每场战斗可以施放1次。）[/s]
+简体中文: 消耗你的所有魔能。每消耗5点魔能，你的普通攻击就额外造成1层【中毒】。[s:.7]（每场战斗可以施放1次。）[/s]
 
 
 `ABILITY_POISONDIP2_DESC`
 
 English: Spend all your mana. For every 3 mana spent, your basic attack inflicts +1 Poison.[s:.7](Castable once per battle.)[/s]
 
-简体中文: 消耗你的所有魔能。每消耗3点魔能，你的普通攻击就额外施加1层【中毒】。[s:.7]（每场战斗可以施放1次。）[/s]
+简体中文: 消耗你的所有魔能。每消耗3点魔能，你的普通攻击就额外造成1层【中毒】。[s:.7]（每场战斗可以施放1次。）[/s]
 
 
 ----
@@ -1177,11 +1177,11 @@ English: Lucky Penny
 
 English: Collect an adjacent pickup and gain +2 [img:lck] instead of its normal effects.
 
-简体中文: 捡起前后左右相邻的1件可以捡起的物品，不会触发它的原有效果，而是改为[img:lck]+2。
+简体中文: 捡起前后左右相邻的1件可以捡起的物品，不会触发它的原有效果，而是改为 [img:lck]+2。
 
 
 `ABILITY_LUCKYPENNY2_DESC`
 
 English: Collect a pickup within four tiles of you. Gain +2 [img:lck] instead of its normal effects.
 
-简体中文: 捡起你方圆4格之内的1件可以捡起的物品，不会触发它的原有效果，而是改为[img:lck]+2。
+简体中文: 捡起你方圆4格之内的1件可以捡起的物品，不会触发它的原有效果，而是改为 [img:lck]+2。

@@ -184,7 +184,7 @@ English: Sharky
 
 English: Its bite inflicts Bleed.Takes bonus turns for each bleeding unit.Focuses on bleeding units.
 
-简体中文: 会施加【出血】。场上每有1个【出血】单位，就会获得奖励回合。专门攻击【出血】的单位。
+简体中文: 咬中会施加【出血】。场上每有1个【出血】单位，就会获得奖励回合。优先攻击【出血】的单位。
 
 
 ----
@@ -229,7 +229,7 @@ English: Albino Tom Tom
 
 English: Its wide melee attacks have Knockback 2.
 
-简体中文: 近身范围攻击可以击退2格。
+简体中文: 近身横扫攻击，可以击退2格。
 
 
 ----
@@ -289,7 +289,7 @@ English: Zombie Cat
 
 English: Eats corpses and becomes stronger!Taking damage weakens it and spawns poison food.Undead.
 
-简体中文: 会吃尸体变强！它受到伤害会变弱，同时生成有毒食物。亡灵。
+简体中文: 会吃尸体变强！它受到伤害会变弱，同时生成有毒的食物。亡灵。
 
 
 ----
@@ -500,7 +500,7 @@ English: Robo-Cat
 
 English: Its wide melee attacks have Knockback 10.
 
-简体中文: 近身范围攻击，击退10格。
+简体中文: 近身横扫攻击，可以击退10格。
 
 
 ----
@@ -620,7 +620,7 @@ English: Infested
 
 English: Its ranged attack has a chance to break equipment and attach a parasite.Spawns a Gamete when killed.
 
-简体中文: 远程攻击有一定几率损坏目标装备，同时附上寄生体。被击杀时会生成配子。
+简体中文: 远程攻击有一定几率损坏目标装备，同时附上寄生虫。被击杀时会生成配子。
 
 
 ----
@@ -635,7 +635,7 @@ English: Spun Cat
 
 English: Has a random class basic attack that inflicts a randomly assigned debuff.
 
-简体中文: 会随机使用某个职业的普通攻击，同时随机施加1个减益。
+简体中文: 会随机获得某个职业的普通攻击，这个普通攻击会随机获得1个减益。
 
 
 ----
@@ -650,7 +650,7 @@ English: Stacy #{stacy_number}
 
 English: Its melee attack inflicts Charm.Can heal and grant All Stats Up to its allies.
 
-简体中文: 近身攻击会施加【洗脑】。能治疗友方，同时令对方所有属性提升。
+简体中文: 近身攻击会施加【洗脑】。能治疗友方，同时令友方所有属性提升。
 
 
 ----
@@ -695,7 +695,7 @@ English: Ankylosaurus
 
 English: Has a wide melee attack with Knockback 10 and a chance to inflict Stun.Does a spin attack when it takes damage.
 
-简体中文: 近身范围攻击，击退10格，有一定几率施加【眩晕】。受到伤害时会旋转攻击。
+简体中文: 近身横扫攻击，击退10格，有一定几率施加【眩晕】。受到伤害时会旋转攻击。
 
 
 ----
@@ -830,7 +830,7 @@ English: Katzebot
 
 English: Melee attacker. Focuses its lowest health enemy. Will Suplex others out of the way.
 
-简体中文: 近身攻击单位。专门攻击生命最少的敌人。会把其他敌人背摔到一边。
+简体中文: 近身攻击单位。优先攻击生命最少的敌人。会把挡路的其他敌人背摔到一边。
 
 
 ----
@@ -858,9 +858,9 @@ English: Cancer Cat
 
 `ENEMY_CANCERCAT_DESC`
 
-English: Its melee attack causes cats it hits to lose 1 [img:con] permanently and has a chance to give them cancer.Explodes after 3 turns.
+English: Its melee attack causes cats it hits to lose 1 [img:con] and has a chance to give them cancer.Explodes after 3 turns.
 
-简体中文: 近身攻击命中时会令目标永久[img:con]-1，同时有一定几率令其得癌症。3回合之后会爆炸。
+简体中文: 近身攻击命中猫咪时，会令它 [img:con]-1，同时有一定几率令它得癌症。3回合之后会爆炸。
 
 
 ----
@@ -965,4 +965,4 @@ English: Loan Shark
 
 English: Its bite inflicts Bleed.Takes bonus turns for each bleeding unit.Focuses on bleeding units.
 
-简体中文: 会施加【出血】。场上每有1个【出血】单位，就会获得奖励回合。专门攻击【出血】的单位。
+简体中文: 咬中会施加【出血】。场上每有1个【出血】单位，就会获得奖励回合。优先攻击【出血】的单位。

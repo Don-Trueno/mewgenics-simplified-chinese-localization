@@ -95,7 +95,7 @@ English: 15% chance to counter attack with Chain Lightning when you get hit.
 
 English: Gain a random stat up at the end of each turn.
 
-简体中文: 每个回合结束时，随机有1项属性提升。
+简体中文: 每个回合结束时，随机有1项属性+1。
 
 
 `MUTATION_EYES_318_DESC`

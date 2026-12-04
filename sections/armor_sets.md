@@ -416,7 +416,7 @@ English: Bionic Set Bonus!
 
 English: Your movement action becomes an infinite range Teleport.Bionic Set Pieces are no longer Fragile.
 
-简体中文: 你的移动行动变成无限距离传送。仿生套装物品不再易损。
+简体中文: 你的移动行动变成无限范围传送。仿生套装物品不再易损。
 
 
 ----
@@ -431,7 +431,7 @@ English: Skull Cap
 
 English: Breaks when [img:shield] is depleted.When it breaks, gain +1 [img:int] and +3 Health Regen for the rest of the battle.
 
-简体中文: [img:shield]耗尽时会损坏。损坏时，本场战斗期间[img:int]+1、生命自然恢复+3。
+简体中文: [img:shield]耗尽时，这个东西会损坏。损坏时，本场战斗期间 [img:int]+1、生命自然恢复+3。
 
 
 ----
@@ -446,7 +446,7 @@ English: Jawbone
 
 English: Breaks when [img:shield] is depleted.When it breaks, gain +1 [img:str] and +3 Health Regen for the rest of the battle.
 
-简体中文: [img:shield]耗尽时会损坏。损坏时，本场战斗期间[img:str]+1、生命自然恢复+3。
+简体中文: [img:shield]耗尽时，这个东西会损坏。损坏时，本场战斗期间 [img:str]+1、生命自然恢复+3。
 
 
 ----
@@ -461,7 +461,7 @@ English: Bone Necklace
 
 English: Breaks when [img:shield] is depleted.When it breaks, gain +1 [img:dex] and +3 Health Regen for the rest of the battle.
 
-简体中文: [img:shield]耗尽时会损坏。损坏时，本场战斗期间[img:dex]+1、生命自然恢复+3。
+简体中文: [img:shield]耗尽时，这个东西会损坏。损坏时，本场战斗期间 [img:dex]+1、生命自然恢复+3。
 
 
 ----
@@ -491,7 +491,7 @@ English: Brick Hat
 
 English: Inflict Bruise 1 on units that contact you.
 
-简体中文: 单位接触你时会获得1层【瘀伤】。
+简体中文: 单位接触你时，会获得1层【瘀伤】。
 
 
 ----
@@ -506,7 +506,7 @@ English: Brick Mask
 
 English: Inflict Bruise 1 on units that contact you.
 
-简体中文: 单位接触你时会获得1层【瘀伤】。
+简体中文: 单位接触你时，会获得1层【瘀伤】。
 
 
 ----
@@ -521,7 +521,7 @@ English: Brick Necklace
 
 English: Inflict Bruise 1 on units that contact you.
 
-简体中文: 单位接触你时会获得1层【瘀伤】。
+简体中文: 单位接触你时，会获得1层【瘀伤】。
 
 
 ----
@@ -716,7 +716,7 @@ English: Carapace Set Bonus!
 
 English: Gain 3 random stat ups at the end of your turn.
 
-简体中文: 你的回合结束时，属性随机提升3次。
+简体中文: 你的回合结束时，属性随机提升3次，每次有1项+1。
 
 
 ----
@@ -896,7 +896,7 @@ English: Caveman Set Bonus!
 
 English: If your [img:int] is 1 or less, gain Brace 5.
 
-简体中文: 如果你的[img:int]不大于1，那么【招架】+5。
+简体中文: 如果你的 [img:int]不大于1，那么【招架】+5。
 
 
 ----
@@ -956,7 +956,7 @@ English: Chip Set Bonus!
 
 English: When you end your turn, if you cast exactly 5 spells, double cast your next spell.
 
-简体中文: 你的回合结束时，如果这个回合施放了刚好5个法术，那么下1个法术会施放两次。
+简体中文: 你的回合结束时，如果这个回合施放了刚好5个法术，那么下1个法术会施放2次。
 
 
 ----
@@ -1220,7 +1220,7 @@ English: Cerebellum Implant
 
 English: +10% Crit Chance.
 
-简体中文: 暴击几率+10%
+简体中文: 暴击几率+10%。
 
 
 ----
@@ -1370,7 +1370,7 @@ English: Dino Hat
 
 English: Allies gain +1 [img:str] at the start of each battle.
 
-简体中文: 每场战斗开始时，友方[img:str]+1。
+简体中文: 每场战斗开始时，友方 [img:str]+1。
 
 
 ----
@@ -1385,7 +1385,7 @@ English: Dino Mask
 
 English: Allies gain +1 [img:con] at the start of each battle.
 
-简体中文: 每场战斗开始时，友方[img:con]+1。
+简体中文: 每场战斗开始时，友方 [img:con]+1。
 
 
 ----
@@ -1400,7 +1400,7 @@ English: Dino Necklace
 
 English: Allies gain +1 [img:spd] at the start of each battle.
 
-简体中文: 每场战斗开始时，友方[img:spd]+1。
+简体中文: 每场战斗开始时，友方 [img:spd]+1。
 
 
 ----
@@ -1415,7 +1415,7 @@ English: Dino Set Bonus!
 
 English: Allies gain +5 [img:shield] at the start of each battle.
 
-简体中文: 每场战斗开始时，友方[img:shield]+5。
+简体中文: 每场战斗开始时，友方 [img:shield]+5。
 
 
 ----
@@ -1520,7 +1520,7 @@ English: Ring of Mushrooms
 
 English: All of your area abilities gain +1 area.
 
-简体中文: 你所有区域能力的区域+1。
+简体中文: 你所有区域能力的效果面积+1。
 
 
 ----
@@ -1550,7 +1550,7 @@ English: Dry Bone Necklace
 
 English: +1 Thorns.Inflict Bruise 1 on units that contact you.
 
-简体中文: 【尖刺】+1。单位接触你时会获得1层【瘀伤】。
+简体中文: 【尖刺】+1。单位接触你时，会获得1层【瘀伤】。
 
 
 ----
@@ -1565,7 +1565,7 @@ English: Dry Bone Helm
 
 English: +1 Thorns.Inflict Bruise 1 on units that contact you.
 
-简体中文: 【尖刺】+1。单位接触你时会获得1层【瘀伤】。
+简体中文: 【尖刺】+1。单位接触你时，会获得1层【瘀伤】。
 
 
 ----
@@ -1580,7 +1580,7 @@ English: Dry Bone Mask
 
 English: +1 Thorns.Inflict Bruise 1 on units that contact you.
 
-简体中文: 【尖刺】+1。单位接触你时会获得1层【瘀伤】。
+简体中文: 【尖刺】+1。单位接触你时，会获得1层【瘀伤】。
 
 
 ----
@@ -1595,7 +1595,7 @@ English: Dry Bone Set Bonus!
 
 English: Find a bone club at the end of each battle.
 
-简体中文: 每场战斗结束时，获得一根骨棒。
+简体中文: 每场战斗结束时，获得一根骨头棒。
 
 
 ----
@@ -1603,7 +1603,7 @@ English: Find a bone club at the end of each battle.
 
 English: Elite Alloy Hat
 
-简体中文: 精英合金帽子
+简体中文: 精英合金头盔
 
 
 `ARMOR_ELITEHAT_DESC`
@@ -1618,7 +1618,7 @@ English: +2 Brace, +3 Thorns, All Stats Up 1.Brittle.
 
 English: Elite Alloy Mask
 
-简体中文: 精英合金面具
+简体中文: 精英合金面罩
 
 
 `ARMOR_ELITEMASK_DESC`
@@ -1694,7 +1694,7 @@ English: Experimental Set Bonus!
 
 English: Find a pill at the end of each battle.Whenever you eat a pill, gain a random stat and lose another random stat, permanently.
 
-简体中文: 每场战斗结束时，获得一粒药。你每次吃药时，随机1项属性永久提升，同时随机1项属性永久降低。
+简体中文: 每场战斗结束时，获得一粒药。你每次吃药时，随机1项属性永久+1，同时随机另1项属性永久-1。
 
 
 ----
@@ -2055,7 +2055,7 @@ English: Frozen Hat
 
 English: Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.
 
-简体中文: 你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时会获得【迟缓】，而且有10%的几率被【冻住】。
+简体中文: 你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时，会获得【迟缓】，而且有10%的几率被【冻住】。
 
 
 ----
@@ -2070,7 +2070,7 @@ English: Frozen Mask
 
 English: Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.
 
-简体中文: 你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时会获得【迟缓】，而且有10%的几率被【冻住】。
+简体中文: 你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时，会获得【迟缓】，而且有10%的几率被【冻住】。
 
 
 ----
@@ -2085,7 +2085,7 @@ English: Frozen Necklace
 
 English: Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.
 
-简体中文: 你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时会获得【迟缓】，而且有10%的几率被【冻住】。
+简体中文: 你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时，会获得【迟缓】，而且有10%的几率被【冻住】。
 
 
 ----
@@ -2220,7 +2220,7 @@ English: Gimp Set Bonus!
 
 English: Gain +1 Random Stat Up whenever you take damage.
 
-简体中文: 你每次受到伤害时，就随机1项属性+1。
+简体中文: 你每次受到伤害时，就随机有1项属性+1。
 
 
 ----
@@ -2274,7 +2274,7 @@ English: Face Grub
 
 English: When your [img:shield] is depleted, this transforms into a Maggot familiar.
 
-简体中文: 你的[img:shield]耗尽时，它会变成1个蛆跟班。
+简体中文: 你的 [img:shield]耗尽时，它会变成1个蛆跟班。
 
 
 ----
@@ -2289,7 +2289,7 @@ English: Head Grub
 
 English: When your [img:shield] is depleted, this transforms into a Maggot familiar.
 
-简体中文: 你的[img:shield]耗尽时，它会变成1个蛆跟班。
+简体中文: 你的 [img:shield]耗尽时，它会变成1个蛆跟班。
 
 
 ----
@@ -2304,7 +2304,7 @@ English: Neck Grub
 
 English: When your [img:shield] is depleted, this transforms into a Maggot familiar.
 
-简体中文: 你的[img:shield]耗尽时，它会变成1个蛆跟班。
+简体中文: 你的 [img:shield]耗尽时，它会变成1个蛆跟班。
 
 
 ----
@@ -2409,7 +2409,7 @@ English: Human Face
 
 English: Your basic attack has a +25% chance to inflict Fear.Spawn a food pickup at the start of each battle.
 
-简体中文: 你的普通攻击施加【害怕】的几率+25%。每场战斗开始时，生成1个可以捡起的食物。
+简体中文: 你的普通攻击施加【害怕】的几率+25%。每场战斗开始时，生成1份可以捡起的食物。
 
 
 ----
@@ -2424,7 +2424,7 @@ English: Human Scalp
 
 English: Your crit hits inflict Fear.Spawn a food pickup at the start of each battle.
 
-简体中文: 你的暴击会施加【害怕】。每场战斗开始时，生成1个可以捡起的食物。
+简体中文: 你的暴击会施加【害怕】。每场战斗开始时，生成1份可以捡起的食物。
 
 
 ----
@@ -2439,7 +2439,7 @@ English: Human Hide
 
 English: Units that contact or attack you have a +25% chance to be Feared.Spawn a food pickup at the start of each battle.
 
-简体中文: 单位接触或攻击你时，【害怕】的几率+25%。每场战斗开始时，生成1个可以捡起的食物。
+简体中文: 单位接触或攻击你时，【害怕】的几率+25%。每场战斗开始时，生成1份可以捡起的食物。
 
 
 ----
@@ -2454,7 +2454,7 @@ English: Human Flesh Set Bonus!
 
 English: +50% Crit Chance on humanoid enemies.When downed, inflict Fear 2 on all enemies.
 
-简体中文: 对人形敌人的暴击几率+50%。你倒地时，对所有敌人施加2层【害怕】。
+简体中文: 对类人敌人的暴击几率+50%。你倒地时，对所有敌人施加2层【害怕】。
 
 
 ----
@@ -2574,7 +2574,7 @@ English: Hybrid Set Bonus!
 
 English: Bruise 1. Poison 1. Bleed 1.The first spell you cast each turn is cast twice.
 
-简体中文: 1层【瘀伤】、1层【中毒】、1层【出血】。你每个回合第一次施放的法术会施放两次。
+简体中文: 1层【瘀伤】、1层【中毒】、1层【出血】。你每个回合第一次施放的法术会施放2次。
 
 
 ----
@@ -2582,7 +2582,7 @@ English: Bruise 1. Poison 1. Bleed 1.The first spell you cast each turn is cast 
 
 English: Jank Alloy Mask
 
-简体中文: 劣质合金面具
+简体中文: 劣质合金面罩
 
 
 `ARMOR_JANKMASK_DESC`
@@ -2612,7 +2612,7 @@ English: +1 Brace.Brittle.
 
 English: Jank Alloy Hat
 
-简体中文: 劣质合金帽子
+简体中文: 劣质合金头盔
 
 
 `ARMOR_JANKHAT_DESC`
@@ -2649,7 +2649,7 @@ English: Clown Makeup
 
 English: Triple the effects of your Head armor.
 
-简体中文: 你头部防护的效果增强2倍。
+简体中文: 你头部防具的效果增强2倍。
 
 
 ----
@@ -2679,7 +2679,7 @@ English: Ruffle
 
 English: Triple the effects of your Face armor.
 
-简体中文: 你脸部防护的效果增强2倍。
+简体中文: 你脸部防具的效果增强2倍。
 
 
 ----
@@ -2733,7 +2733,7 @@ English: Lead Set Bonus!
 
 English: Trample 9.
 
-简体中文: 9层横冲直撞。
+简体中文: 9点横冲直撞。
 
 
 ----
@@ -3087,7 +3087,7 @@ English: Meat Set Bonus!
 
 English: +1 Damage.Gain +1 Damage when you get a kill.After three kills, gains +2 [img:con], +4 Health Regen and Madness for the rest of the battle.
 
-简体中文: 伤害+1。你击杀单位时，伤害加成+1。击杀3个单位之后，本场战斗期间[img:con]+2、生命自然恢复+4，同时获得【癫狂】。
+简体中文: 伤害+1。你击杀单位时，伤害加成+1。击杀3个单位之后，本场战斗期间 [img:con]+2、生命自然恢复+4，同时获得【癫狂】。
 
 
 ----
@@ -3222,7 +3222,7 @@ English: Molten Hat
 
 English: Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.
 
-简体中文: 每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时会获得1层【灼烧】。
+简体中文: 每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时，会获得1层【灼烧】。
 
 
 ----
@@ -3237,7 +3237,7 @@ English: Molten Mask
 
 English: Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.
 
-简体中文: 每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时会获得1层【灼烧】。
+简体中文: 每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时，会获得1层【灼烧】。
 
 
 ----
@@ -3252,7 +3252,7 @@ English: Molten Necklace
 
 English: Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.
 
-简体中文: 每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时会获得1层【灼烧】。
+简体中文: 每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时，会获得1层【灼烧】。
 
 
 ----
@@ -3267,7 +3267,7 @@ English: Molten Set Bonus!
 
 English: Fire immunity.
 
-简体中文: 免疫火烧。
+简体中文: 免疫火焰。
 
 
 ----
@@ -3312,7 +3312,7 @@ English: Prayer Beads
 
 English: Each time you take damage, gain +3 Brace until your next turn.[s:.7](This counts as an empty armor slot.)[/s]
 
-简体中文: 每当你受到伤害时，你下个回合之前，你的招架+3。[s:.7]（这个栏位算作空的）[/s]
+简体中文: 每当你受到伤害时，你下个回合之前，你的【招架】+3。[s:.7]（这个栏位算作空的）[/s]
 
 
 ----
@@ -3477,7 +3477,7 @@ English: Death Mask
 
 English: Get downed at the start of each battle, then revive at the end of the first round with full HP and +2 [img:shield].
 
-简体中文: 你会每场战斗开始时倒地，然后在第一轮结束时以满生命复活，同时[img:shield]+2。
+简体中文: 你会每场战斗开始时倒地，然后在第一轮结束时以满生命复活，同时 [img:shield]+2。
 
 
 ----
@@ -3687,7 +3687,7 @@ English: Obelisk Set Bonus!
 
 English: If you end your turn with unused movement actions, gain +1 [img:divineshield].
 
-简体中文: 你的回合结束时，如果移动行动还有次数，那么[img:divineshield]+1。
+简体中文: 你的回合结束时，如果移动行动还有次数，那么 [img:divineshield]+1。
 
 
 ----
@@ -3762,7 +3762,7 @@ English: Parasite Set Bonus!
 
 English: At the end of each battle, lose a random stat permanently and gain a random mutation.
 
-简体中文: 每场战斗结束时，随机1项属性永久损失，同时随机获得1项突变。
+简体中文: 每场战斗结束时，随机1项属性永久-1，同时随机获得1项突变。
 
 
 ----
@@ -3822,7 +3822,7 @@ English: Phoenix Set Bonus!
 
 English: Flying. You can move an extra time each turn.
 
-简体中文: 飞行。你每个回合获得1次奖励移动。
+简体中文: 飞行。你每个回合可以额外移动1次。
 
 
 ----
@@ -3852,7 +3852,7 @@ English: Tiny Planet
 
 English: Your basic attack pulls units towards you.Inflict Bruise on units who contact you.
 
-简体中文: 你的普通攻击会把单位拉到身边。单位接触你时会获得【瘀伤】。
+简体中文: 你的普通攻击会把单位拉到身边。单位接触你时，会获得【瘀伤】。
 
 
 ----
@@ -4295,7 +4295,7 @@ English: Rock Set Bonus!
 
 English: +1 Brace. Spawn a pet rock familiar whenever you lose [img:shield].
 
-简体中文: 【招架】+1。你每次失去[img:shield]时，生成1个宠物石头跟班。
+简体中文: 【招架】+1。你每次失去 [img:shield]时，生成1个宠物石头跟班。
 
 
 ----
@@ -4355,7 +4355,7 @@ English: Rocky Set Bonus!
 
 English: Spawn a pet rock familiar whenever you lose [img:shield].Broken Rocky equipment pieces have a 75% chance of being recovered at the end of the battle.
 
-简体中文: 你每次失去[img:shield]时，就生成1个宠物石头跟班。战斗结束时，损坏的岩石套装物品有75%的几率找回。
+简体中文: 你每次失去 [img:shield]时，就生成1个宠物石头跟班。战斗结束时，损坏的岩石套装物品有75%的几率找回。
 
 
 ----
@@ -4430,7 +4430,7 @@ English: Rubber Hat
 
 English: Units that contact you are knocked back 2 tiles.
 
-简体中文: 单位接触你时会被击退2格。
+简体中文: 单位接触你时，会被击退2格。
 
 
 ----
@@ -4445,7 +4445,7 @@ English: Rubber Mask
 
 English: Units that contact you are knocked back 2 tiles.
 
-简体中文: 单位接触你时会被击退2格。
+简体中文: 单位接触你时，会被击退2格。
 
 
 ----
@@ -4460,7 +4460,7 @@ English: Tire
 
 English: Units that contact you are knocked back 2 tiles.
 
-简体中文: 单位接触你时会被击退2格。
+简体中文: 单位接触你时，会被击退2格。
 
 
 ----
@@ -4582,7 +4582,7 @@ English: Slimy Hat
 
 English: +15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.
 
-简体中文: 接住投射物的几率+15%。单位接触你时会获得1层【移动受限】。
+简体中文: 接住投射物的几率+15%。单位接触你时，会获得1层【移动受限】。
 
 
 ----
@@ -4597,7 +4597,7 @@ English: Slimy Mask
 
 English: +15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.
 
-简体中文: 接住投射物的几率+15%。单位接触你时会获得1层【移动受限】。
+简体中文: 接住投射物的几率+15%。单位接触你时，会获得1层【移动受限】。
 
 
 ----
@@ -4612,7 +4612,7 @@ English: Slimy Necklace
 
 English: +15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.
 
-简体中文: 接住投射物的几率+15%。单位接触你时会获得1层【移动受限】。
+简体中文: 接住投射物的几率+15%。单位接触你时，会获得1层【移动受限】。
 
 
 ----
@@ -4816,7 +4816,7 @@ English: Superhero Mask
 
 English: +1 Damage. Your basic attack knocks units into the air, lobbing them back 3 tiles.
 
-简体中文: 伤害+1。你的普通攻击会把单位击飞，令它落到后方3格之外的位置。
+简体中文: 伤害+1。你的普通攻击会把单位击飞，令它落到后方3格远的位置。
 
 
 ----
@@ -4876,7 +4876,7 @@ English: Survivalist Set Bonus!
 
 English: Find a consumable item at the end of each battle.When you use up a consumable or trinket, equip a new consumable from your inventory if you have any.
 
-简体中文: 每场战斗结束时，获得1个消耗品。你用光一个消耗品或小玩意儿时，如果背包里还有消耗品，就自动再装备一个。
+简体中文: 每场战斗结束时，获得1个消耗品。你用光一个消耗品或小玩意儿时，如果背包还有消耗品，就自动再装备一个。
 
 
 ----
@@ -5116,7 +5116,7 @@ English: Thrumming Set Bonus!
 
 English: If you end your turn without using your basic attack, movement action, or casting a spell, gain All Stats Up.
 
-简体中文: 如果你一个回合没有用过普通攻击、移动行动、也没施放法术，那么所有属性提升。
+简体中文: 如果你一个回合没有用过普通攻击、移动行动、也没施放法术，那么在回合结束时，所有属性提升。
 
 
 ----
@@ -5221,7 +5221,7 @@ English: Energy Transmitter
 
 English: All allies gain +2 [img:spd].
 
-简体中文: 所有友方[img:spd]+2。
+简体中文: 所有友方 [img:spd]+2。
 
 
 ----
@@ -5236,7 +5236,7 @@ English: Transmitter Set Bonus!
 
 English: All allies gain +1 [img:int] and +1 [img:lck].
 
-简体中文: 所有友方[img:int]+1、[img:lck]+1。
+简体中文: 所有友方 [img:int]+1、[img:lck]+1。
 
 
 ----
@@ -5296,7 +5296,7 @@ English: Twine Set Bonus!
 
 English: +10% Dodge Chance.Bruise units that contact you.
 
-简体中文: 闪避几率+10%。单位接触你时会获得【瘀伤】。
+简体中文: 闪避几率+10%。单位接触你时，会获得【瘀伤】。
 
 
 ----

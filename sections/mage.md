@@ -33,14 +33,14 @@ English: Bolt
 
 English: A lightning bolt that has a 25% chance to Stun.
 
-简体中文: 一道闪电，有25%的几率施加【眩晕】。
+简体中文: 一道闪电，有25%的几率造成【眩晕】。
 
 
 `ABILITY_BOLT2_DESC`
 
 English: A stronger lightning bolt that has a 50% chance to Stun.
 
-简体中文: 更强的一道闪电，有50%的几率施加【眩晕】。
+简体中文: 更强的一道闪电，有50%的几率造成【眩晕】。
 
 
 ----
@@ -55,14 +55,14 @@ English: Fire Blast
 
 English: A fireblast that inflicts Burn 2 in an area.
 
-简体中文: 火焰冲击，在1片区域施加2层【灼烧】。
+简体中文: 火焰冲击，在1片区域造成2层【灼烧】。
 
 
 `ABILITY_FIREBLAST2_DESC`
 
 English: A more damaging fireblast that inflicts Burn 3 in an area.
 
-简体中文: 火焰冲击，伤害提升，在1片区域施加3层【灼烧】。
+简体中文: 火焰冲击，伤害提升，在1片区域造成3层【灼烧】。
 
 
 ----
@@ -106,7 +106,7 @@ English: A high damage spell that hits a single target.
 
 English: A high damage spell that hits a single target and deals extra damage equal to your [img:int].
 
-简体中文: 高伤害法术，可以命中单个目标，并额外造成等同于自身[img:int]的伤害。
+简体中文: 高伤害法术，可以命中单个目标，并额外造成等同于自身 [img:int]的伤害。
 
 
 ----
@@ -121,7 +121,7 @@ English: Magic Missile
 
 English: Shoot an infinite-range projectile that can't miss.
 
-简体中文: 发射1发射程无限的投射物，不会落空。
+简体中文: 发射1发范围无限的投射物，不会落空。
 
 
 `ABILITY_MAGICMISSILE2_DESC`
@@ -143,14 +143,14 @@ English: Wall of Fire
 
 English: A fire spell that inflicts Burn 1 and spawns fires in a perpendicular line.
 
-简体中文: 火系法术，施加1层【灼烧】，同时在与施放方向垂直的1条直线上生成火焰。
+简体中文: 火系法术，造成1层【灼烧】，同时在与施放方向垂直的1条直线上生成火焰。
 
 
 `ABILITY_WALLOFFIRE2_DESC`
 
 English: A fire spell that damages, inflicts Burn 3 and spawns fires in a perpendicular line.
 
-简体中文: 火系法术，造成伤害，施加3层【灼烧】，同时在与施放方向垂直的1条直线上生成火焰。
+简体中文: 火系法术，造成伤害，造成3层【灼烧】，同时在与施放方向垂直的1条直线上生成火焰。
 
 
 ----
@@ -231,14 +231,14 @@ English: Chill
 
 English: Inflict Slow on a unit.
 
-简体中文: 对1个单位施加【迟缓】。
+简体中文: 对1个单位造成【迟缓】。
 
 
 `ABILITY_CHILL2_DESC`
 
 English: Inflict Slow on units in an area.
 
-简体中文: 对1片区域的单位施加【迟缓】。
+简体中文: 对1片区域的单位造成【迟缓】。
 
 
 ----
@@ -370,7 +370,7 @@ English: Spend all of your mana and heal that much HP.
 
 English: Spend all of your mana and heal that much HP. Excess healing is converted into [img:shield].
 
-简体中文: 耗费自身所有魔能，恢复等量的生命。溢出的恢复会转化为[img:shield]。
+简体中文: 耗费自身所有魔能，恢复等量的生命。溢出的恢复会转化为 [img:shield]。
 
 
 ----
@@ -517,14 +517,14 @@ English: Cryo-Heal
 
 English: Heal and inflict Freeze 1 on a unit in range 3.
 
-简体中文: 治疗方圆3格之内的1个单位，同时对它施加1层【冻住】。
+简体中文: 治疗方圆3格之内的1个单位，同时对它造成1层【冻住】。
 
 
 `ABILITY_CRYOHEAL2_DESC`
 
 English: Heal and inflict Freeze 1 on any unit.[s:.7](This spell costs less.)[/s]
 
-简体中文: 治疗场上任意1个单位，同时施加1层【冻住】。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 治疗场上任意1个单位，同时造成1层【冻住】。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -561,14 +561,14 @@ English: Blizzard
 
 English: Deal ice damage in a wide line with Knockback 1 that inflicts Freeze.
 
-简体中文: 对较宽的一条直线造成冰冻伤害，击退1格，【冻住】目标。
+简体中文: 对较宽的一条直线造成冰系伤害，击退1格，【冻住】目标。
 
 
 `ABILITY_BLIZZARD2_DESC`
 
 English: Deal more ice damage in a wide line with Knockback 10 that inflicts Freeze.
 
-简体中文: 对较宽的一条直线造成更高的冰冻伤害，击退10格，并【冻住】目标。
+简体中文: 对较宽的一条直线造成更高的冰系伤害，击退10格，并【冻住】目标。
 
 
 ----
@@ -583,14 +583,14 @@ English: Inferno
 
 English: Deal fire damage and inflict Burn 8 to all units in a large circle around you.
 
-简体中文: 对你周围一大片圆形区域的所有单位造成火系伤害，同时施加8层【灼烧】。
+简体中文: 对你周围一大片圆形区域的所有单位造成火系伤害，同时造成8层【灼烧】。
 
 
 `ABILITY_INFERNO2_DESC`
 
 English: Deal more fire damage and inflict Burn 10 to all units in a large circle around you.
 
-简体中文: 对你周围一大片圆形区域的所有单位造成更高的火系伤害，同时施加10层【灼烧】。
+简体中文: 对你周围一大片圆形区域的所有单位造成更高的火系伤害，同时造成10层【灼烧】。
 
 
 ----
@@ -605,14 +605,14 @@ English: Thunderburst
 
 English: Shoot lightning bolts in eight directions with a 50% chance to Stun.
 
-简体中文: 向八个方向射出闪电，有50%的几率施加【眩晕】。
+简体中文: 向八个方向射出闪电，有50%的几率造成【眩晕】。
 
 
 `ABILITY_THUNDERBURST2_DESC`
 
 English: Shoot stronger lightning bolts in eight directions with a 100% chance to Stun.
 
-简体中文: 向八个方向射出更强的闪电，有100%的几率施加【眩晕】。
+简体中文: 向八个方向射出更强的闪电，有100%的几率造成【眩晕】。
 
 
 ----
@@ -649,14 +649,14 @@ English: Forbidden Flame
 
 English: Damage and inflict Burn 7 on all enemies and light the map on fire. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 对所有敌人造成伤害、施加7层【灼烧】，同时点燃整张地图。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 对所有敌人造成伤害、造成7层【灼烧】，同时点燃整张地图。施放这个法术会造成永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_FORBIDDENFLAME2_DESC`
 
 English: Heavily damage and inflict Burn 10 on all enemies and light the map on fire. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 对所有敌人造成大量伤害、施加10层【灼烧】，同时点燃整张地图。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 对所有敌人造成大量伤害、造成10层【灼烧】，同时点燃整张地图。施放这个法术会造成永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 ----
@@ -671,14 +671,14 @@ English: Forbidden Flood
 
 English: Knock back and damage all enemies, then flood the entire map. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 击退并伤害所有敌人，然后淹没整张地图。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 击退并伤害所有敌人，然后淹没整张地图。施放这个法术会造成永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_FORBIDDENFLOOD2_DESC`
 
 English: Knock back and damage all enemies, heal all allies, then flood the entire map. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 击退并伤害所有敌人，治疗所有友方，然后淹没整张地图。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 击退并伤害所有敌人，治疗所有友方，然后淹没整张地图。施放这个法术会造成永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 ----
@@ -693,14 +693,14 @@ English: Whirlpool
 
 English: Create a whirlpool that spins units and inflicts Confusion on them.
 
-简体中文: 制造1个漩涡，导致单位打转，同时施加【混乱】。
+简体中文: 制造1个漩涡，导致单位打转，同时造成【混乱】。
 
 
 `ABILITY_WATERSPHERE2_DESC`
 
 English: Create a larger whirlpool that spins units and inflicts Confusion on them.
 
-简体中文: 制造1个更大的漩涡，导致单位打转，同时施加【混乱】。
+简体中文: 制造1个更大的漩涡，导致单位打转，同时造成【混乱】。
 
 
 ----
@@ -737,14 +737,14 @@ English: Shatter
 
 English: A melee attack that instantly kills frozen units. If used on a boss, it instead removes Frozen to deal 15 damage and inflict Slow 2.
 
-简体中文: 近身攻击，瞬间击杀【冻住】的单位。如果单位是头目，那么改为移除【冻住】，造成15点伤害，施加2层【迟缓】。
+简体中文: 近身攻击，瞬间击杀【冻住】的单位。如果单位是头目，那么改为移除【冻住】，造成15点伤害，造成2层【迟缓】。
 
 
 `ABILITY_SHATTER2_DESC`
 
 English: A spell that instantly kills frozen units in an area. If used on a boss, it instead removes Frozen to deal 15 damage and inflict Slow 2.
 
-简体中文: 法术，瞬间击杀1片区域内【冻住】的单位。如果命中头目，那么改为移除【冻住】，造成15点伤害，同时施加2层【迟缓】。
+简体中文: 法术，瞬间击杀1片区域内【冻住】的单位。如果命中头目，那么改为移除【冻住】，造成15点伤害，同时造成2层【迟缓】。
 
 
 ----
@@ -759,14 +759,14 @@ English: Forbidden Fulmination
 
 English: Strike all enemies with lightning, inflicting Stun. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 降下闪电，击中所有敌人，施加【眩晕】。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 降下闪电，击中所有敌人，造成【眩晕】。施放这个法术会造成永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_FORBIDDENFULMINATION2_DESC`
 
 English: Strike all enemies with lightning, inflicting Stun 2. There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 降下闪电，击中所有敌人，施加2层【眩晕】。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 降下闪电，击中所有敌人，造成2层【眩晕】。施放这个法术会造成永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 ----
@@ -781,14 +781,14 @@ English: Firebolt
 
 English: Cast a fire/electric spell that inflicts Burn 1 and has a 15% chance to inflict Stun in an X shaped area.
 
-简体中文: 施放火/电法术，在一片叉形区域施加1层【灼烧】，同时有15%的几率施加【眩晕】。
+简体中文: 施放火/电法术，在一片叉形区域造成1层【灼烧】，同时有15%的几率造成【眩晕】。
 
 
 `ABILITY_FIREBOLT2_DESC`
 
 English: Cast a fire/electric spell that inflicts Burn 2 and has a 30% chance to inflict Stun in an X shaped area.
 
-简体中文: 施放火/电法术，在一片叉形区域施加2层【灼烧】，同时有30%的几率施加【眩晕】。
+简体中文: 施放火/电法术，在一片叉形区域造成2层【灼烧】，同时有30%的几率造成【眩晕】。
 
 
 ----
@@ -803,14 +803,14 @@ English: Icicle Zapper
 
 English: Shoot an ice/electric bolt in a straight line. It inflicts Slow 2, has a 25% chance to Stun and a 25% chance to Freeze.
 
-简体中文: 直线发射1道冰/电霹雳。施加2层【迟缓】，同时有25%的几率【眩晕】、25%的几率【冻住】。
+简体中文: 直线发射1道冰/电霹雳。造成2层【迟缓】，同时有25%的几率【眩晕】、25%的几率【冻住】。
 
 
 `ABILITY_ICICLETASER2_DESC`
 
 English: Shoot 2 ice/electric bolts in a straight line. They inflict Slow 2, have a 25% chance to Stun and a 25% chance to Freeze.
 
-简体中文: 直线发射2道冰/电霹雳。施加2层【迟缓】，同时有25%的几率【眩晕】、25%的几率【冻住】。
+简体中文: 直线发射2道冰/电霹雳。每道造成2层【迟缓】，同时有25%的几率【眩晕】、25%的几率【冻住】。
 
 
 ----
@@ -825,14 +825,14 @@ English: Freezer Burn
 
 English: Cast a fire/ice spell that inflicts Burn 2, Slow 2 and Knockback 2 on all units around you.
 
-简体中文: 施放火/冰法术，对自身周围所有单位施加2层【灼烧】、2层【迟缓】和击退2格。
+简体中文: 施放火/冰法术，对自身周围所有单位造成2层【灼烧】、2层【迟缓】和击退2格。
 
 
 `ABILITY_FREEZERBURN2_DESC`
 
 English: Cast a fire/ice spell that inflicts Burn 3, Slow 3 and Knockback 3 on all units around you in a larger area.
 
-简体中文: 施放火/冰法术：对自身周围更大1片区域的所有单位施加3层【灼烧】、3层【迟缓】和击退3格。
+简体中文: 施放火/冰法术：对自身周围更大1片区域的所有单位造成3层【灼烧】、3层【迟缓】和击退3格。
 
 
 ----
@@ -891,14 +891,14 @@ English: Smolder
 
 English: Inflict Burn 1 and +1 [img:spd] to a unit in range.
 
-简体中文: 对范围内1个单位施加1层【灼烧】，同时令它[img:spd]+1。
+简体中文: 对范围内1个单位造成1层【灼烧】，同时令它 [img:spd]+1。
 
 
 `ABILITY_SMOLDER2_DESC`
 
 English: Inflict Burn 1 and +1 [img:spd] to any unit.[s:.7](This spell costs less.)[/s]
 
-简体中文: 对场上任意1个单位施加1层【灼烧】，同时令它[img:spd]+1。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 对场上任意1个单位造成1层【灼烧】，同时令它 [img:spd]+1。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -913,14 +913,14 @@ English: Fire Surge
 
 English: A fire spell that increases its range, area, damage, and Burn by 1 every turn.
 
-简体中文: 火系法术，每个回合范围、区域面积、伤害和【灼烧】层数都会+1。
+简体中文: 火系法术，每个回合范围、效果区域面积、伤害和【灼烧】层数都会+1。
 
 
 `ABILITY_FIRESURGE2_DESC`
 
 English: A fire spell that increases its range, area, damage, and Burn by 1 every turn. Starts stronger.
 
-简体中文: 火系法术，每个回合范围、区域面积、伤害和【灼烧】层数都会+1。初始更强。
+简体中文: 火系法术，每个回合范围、效果区域面积、伤害和【灼烧】层数都会+1。初始更强。
 
 
 ----
@@ -979,14 +979,14 @@ English: Crescendo
 
 English: This spell gains +1 damage, range and area, and -1 mana cost each time you cast a spell.This spell resets after you cast it.
 
-简体中文: 你每施放一个法术，这个法术就伤害+1、范围+1、效果区域+1、魔能耗费-1。这个法术施放之后，加成会重置。
+简体中文: 你每施放一个法术，这个法术就伤害+1、范围+1、效果区域面积+1、魔能耗费-1。这个法术施放之后，加成会重置。
 
 
 `ABILITY_CRESHENDO2_DESC`
 
 English: This spell gains +1 damage, range and area, and -1 mana cost each time you cast a spell.This spell loses half its boosts after you cast it.
 
-简体中文: 你每施放一个法术，这个法术就伤害+1、范围+1、效果区域+1、魔能耗费-1。这个法术施放之后，加成会减半。
+简体中文: 你每施放一个法术，这个法术就伤害+1、范围+1、效果区域面积+1、魔能耗费-1。这个法术施放之后，加成会减半。
 
 
 ----
@@ -1023,14 +1023,14 @@ English: Forbidden Frost
 
 English: Apply Freeze 2 to each unit except for yourself and 1 other chosen unit.Deal 10 Damage to enemies and heal each ally 10 HP.There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 除自身和你选定的另外1个单位之外，对所有单位施加2层【冻住】。对敌人造成10点伤害，同时令每个友方恢复10点生命。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 除自身和你选定的另外1个单位之外，对所有单位造成2层【冻住】。对敌人造成10点伤害，同时令每个友方恢复10点生命。施放这个法术会造成永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_FORBIDDENFROST2_DESC`
 
 English: Apply Freeze 2 to each unit except for yourself and 1 other chosen unit.Deal 15 Damage to enemies and fully heal each ally.There will be permanent consequences for casting this spell…[s:.7](Castable once per battle.)[/s]
 
-简体中文: 除自身和你选定的另外1个单位之外，对所有单位施加2层【冻住】。对敌人造成15点伤害，同时令每个友方完全恢复生命。施放这个法术会有永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: 除自身和你选定的另外1个单位之外，对所有单位造成2层【冻住】。对敌人造成15点伤害，同时令每个友方完全恢复生命。施放这个法术会造成永久的后果……[s:.7]（每场战斗可以施放1次）[/s]
 
 
 ----
@@ -1111,14 +1111,14 @@ English: Replicate
 
 English: The next spell you cast is cast twice.
 
-简体中文: 你下一次施放法术会施放两次。
+简体中文: 你下一次施放法术会施放2次。
 
 
 `ABILITY_REPLICATE2_DESC`
 
 English: The next spell you or another unit casts is cast twice.
 
-简体中文: 你或另外1个单位下一次施放法术会施放两次。
+简体中文: 你或另外1个单位下一次施放法术会施放2次。
 
 
 ----
@@ -1133,14 +1133,14 @@ English: Magnify
 
 English: Your basic attack gains +1 range and area until the end of the turn.
 
-简体中文: 回合结束之前，你普通攻击的范围+1、区域+1。
+简体中文: 回合结束之前，你普通攻击的范围+1、区域面积+1。
 
 
 `ABILITY_MAGNIFY2_DESC`
 
 English: Your basic attack gains +2 range and +1 area until the end of the turn.[s:.7](This spell costs less.)[/s]
 
-简体中文: 回合结束之前，你普通攻击的范围+2、区域+1。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 回合结束之前，你普通攻击的范围+2、区域面积+1。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1155,11 +1155,11 @@ English: Tri-Attack
 
 English: A Fire / Ice / Electric spell that inflicts Burn 1, Slow 1, and has a 5% chance to inflict Stun.
 
-简体中文: 火冰电法术，施加1层【灼烧】、1层【迟缓】，有5%的几率施加【眩晕】。
+简体中文: 火冰电法术，造成1层【灼烧】、1层【迟缓】，有5%的几率造成【眩晕】。
 
 
 `ABILITY_TRIATTACK2_DESC`
 
 English: A Fire / Ice / Electric spell that inflicts Burn 1, Slow 1, and has a 5% chance to inflict Stun in an area.
 
-简体中文: 火冰电法术，在1片区域施加1层【灼烧】、1层【迟缓】，有5%的几率施加【眩晕】。
+简体中文: 火冰电法术，在1片区域造成1层【灼烧】、1层【迟缓】，有5%的几率造成【眩晕】。

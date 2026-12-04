@@ -9,9 +9,9 @@ English: .22 Rifle
 
 `ITEM_22RIFLE_DESC`
 
-English: Use: Fire a shot anywhere within your line of sight.
+English: Use: Fire a shot anywhere.
 
-简体中文: 使用：向你视线之内的任意位置开枪。
+简体中文: 使用：向任意位置开枪。
 
 
 ----
@@ -281,7 +281,7 @@ English: The Bible
 
 English: Use: Cleanse one stack of a random debuff from a unit at melee range. Passive: Your heals heal for 1 extra.
 
-简体中文: 使用：随机清除近身范围1个单位身上的1层减益。被动：你的治疗效果+1。
+简体中文: 使用：清除近身范围1个单位身上的1层减益，清除的减益随机。被动：你的治疗效果+1。
 
 
 ----
@@ -394,7 +394,7 @@ English: Use: A lobbed attack that creates a creep puddle.
 
 English: Bloody Bag of Glass
 
-简体中文: 带血的一袋玻璃
+简体中文: 带血的一袋玻璃碴
 
 
 `ITEM_BLOODYBAGOFGLASS_DESC`
@@ -686,7 +686,7 @@ English: Burning Coals
 
 English: Use: A lobbed attack that inflicts Burn 2 and +2 [img:spd].Passive: Gain Burn 1 and +2 [img:spd] at the start of each turn.
 
-简体中文: 使用：抛射攻击，施加2层【灼烧】，同时[img:spd]+2。被动：每个回合开始时，你获得1层【灼烧】，[img:spd]+2。
+简体中文: 使用：抛射攻击，施加2层【灼烧】，同时 [img:spd]+2。被动：每个回合开始时，你获得1层【灼烧】，[img:spd]+2。
 
 
 ----
@@ -1144,7 +1144,7 @@ English: - {str_aux_active_name} -{str_aux_active_desc}
 
 English: Gnarled Claw
 
-简体中文: 粗糙的爪子
+简体中文: 扭曲的爪子
 
 
 `ITEM_GNARLEDCLAW_DESC`
@@ -1241,7 +1241,7 @@ English: Heavy Mace
 
 English: Use: A melee attack with Knockback 2 that deals damage equal to your [img:str].Cleaves and deals double damage to units with [img:shield].
 
-简体中文: 使用：近身攻击，击退2格，伤害数值等于自身的[img:str]。狠剁，对有[img:shield]的单位伤害增大1倍。
+简体中文: 使用：近身攻击，击退2格，伤害数值等于自身的 [img:str]。如果目标有 [img:shield]，就狠剁，造成双倍伤害。
 
 
 ----
@@ -1426,7 +1426,7 @@ English: Jitte
 
 English: Use: A melee attack that deals damage equal to half your [img:str] rounded up, inflicts Weakness 1, and gives you +1 [img:str] and +1 HP on hit.
 
-简体中文: 使用：近身攻击，造成的伤害等于自身[img:str]的一半（向上取整），施加1层【虚弱】。命中时，你[img:str]+1，恢复1点生命。
+简体中文: 使用：近身攻击，造成的伤害等于自身 [img:str]的一半（向上取整），施加1层【虚弱】。命中时，你 [img:str]+1，恢复1点生命。
 
 
 ----
@@ -1681,7 +1681,7 @@ English: Mini Jetpack
 
 English: Use: Fly to a random tile within a target area. If you land on a unit, explode dealing 5 damage in an area (including to yourself).
 
-简体中文: 使用：随机飞到目标区域内的一格。如果落在单位身上，那么爆炸，对1片区域（包括你自己）造成5点伤害。
+简体中文: 使用：随机飞到目标区域内的1个方格。如果落到单位身上，那么爆炸，对自己和1片区域内的单位造成5点伤害。
 
 
 ----
@@ -1885,7 +1885,7 @@ English: Nail Board
 
 English: Use: A wide melee attack.
 
-简体中文: 使用：近身范围攻击。
+简体中文: 使用：近身横扫攻击。
 
 
 ----
@@ -2148,7 +2148,7 @@ English: Use: A ranged attack that inflicts Confusion 2.[s:.7](Usable once per b
 
 English: Puzzle Box
 
-简体中文: 魔方盒子
+简体中文: 机关魔盒
 
 
 `ITEM_PUZZLEBOX_DESC`
@@ -2568,7 +2568,7 @@ English: Use: Fire a shot that instakills units and deals 25 damage to bosses.
 
 English: Soul Claw
 
-简体中文: 灵魂爪
+简体中文: 魂爪
 
 
 `ITEM_SOULCLAW_DESC`
@@ -2588,9 +2588,9 @@ English: Spear of Destiny
 
 `ITEM_SPEAROFDESTINY_DESC`
 
-English: Use: A melee attack with +1 reach that penetrates through units.RELOAD: Collect a blessing pickup or get hit by a Holy Element spell.
+English: Use: A melee attack with +1 reach that penetrates through units.RELOAD: Gain holy shield or get hit by a Holy Element spell.
 
-简体中文: 使用：近身攻击，近身距离+1，可以贯穿。冷却结束：捡起一个祝福，或被神圣系法术击中。
+简体中文: 使用：近身攻击，近身距离+1，可以贯穿。冷却结束：获得圣盾，或被神圣系法术击中。
 
 
 ----
@@ -2859,7 +2859,7 @@ English: Textbook
 
 English: Use: Gain +1 [img:int] for the rest of the battle.
 
-简体中文: 使用：本场战斗期间[img:int]+1。
+简体中文: 使用：本场战斗期间 [img:int]+1。
 
 
 ----
@@ -2904,7 +2904,7 @@ English: Tractor Beam
 
 English: Use: Pull a unit within 3 tiles all the way towards you. Requires line of sight.
 
-简体中文: 使用：把3格之内的1个单位拉到自己身边。需要它在你的视线内。
+简体中文: 使用：把3格之内的1个单位拉到自己身边。需要有视线。
 
 
 ----
@@ -2964,7 +2964,7 @@ English: Uranium Rod
 
 English: Use: A melee attack that inflicts -1 [img:con], Poison 2 and Weakness 1.At the end of each battle, if you are downed, gain a random mutation.
 
-简体中文: 使用：近身攻击，施加[img:con]-1、2层【中毒】和1层【虚弱】。每场战斗结束时，如果你倒地了，那么随机获得1项突变。
+简体中文: 使用：近身攻击，施加 [img:con]-1、2层【中毒】和1层【虚弱】。每场战斗结束时，如果你倒地了，那么随机获得1项突变。
 
 
 ----
@@ -3039,7 +3039,7 @@ English: The Pact
 
 English: Use: Permanently lose 1 [img:con] to gain +1 [img:str], +2 [img:dex] and +2 [img:spd] for the rest of the battle.
 
-简体中文: 使用：永久失去1点[img:con]，换来本场战斗期间[img:str]+1、[img:dex]+2、[img:spd]+2。
+简体中文: 使用：永久失去1点 [img:con]，换来本场战斗期间 [img:str]+1、[img:dex]+2、[img:spd]+2。
 
 
 ----

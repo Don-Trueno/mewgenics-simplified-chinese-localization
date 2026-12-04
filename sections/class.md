@@ -49,7 +49,7 @@ English: Soul Dagger
 
 English: Use: A melee attack. If this weapon damages an allied cat, gain one of their spells at random in your bonus ability slot.If this weapon downs an ally it becomes Charged for the rest of the battle.
 
-简体中文: 使用：近身攻击。如果这个武器伤害到友方猫咪，那么你的奖励能力会随机获得对方的1个法术。如果这个武器击倒友方，那么本场战斗期间它会处于【蓄能】状态。
+简体中文: 使用：近身攻击。如果这个武器伤害到友方猫咪，那么你的奖励能力栏位会随机获得对方的1个法术。如果这个武器击倒友方，那么本场战斗期间它会处于【蓄能】状态。
 
 
 ----
@@ -64,7 +64,7 @@ English: Charged Soul Dagger
 
 English: Use: A melee attack with Lifesteal. If this weapon damages an allied cat, gain one of their spells at random in your bonus ability slot.Loses its charge at the end of the battle.
 
-简体中文: 使用：近身攻击，附带【吸血】。如果这个武器伤害到友方猫咪，那么你的奖励能力会随机获得对方的1个法术。本场战斗结束时，失去蓄能。
+简体中文: 使用：近身攻击，附带【吸血】。如果这个武器伤害到友方猫咪，那么你的奖励能力栏位会随机获得对方的1个法术。本场战斗结束时，失去蓄能。
 
 
 ----

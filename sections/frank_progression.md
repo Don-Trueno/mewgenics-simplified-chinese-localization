@@ -4,7 +4,7 @@
 
 English: You appear to have unlocked something, but I don't have dialog for it. Congrats. Also fix this.
 
-简体中文: [s:.8]你好像解锁什么了，可我没有对应的台词。恭喜了，另外处理一下这个。[/s]
+简体中文: 你好像解锁什么了，但我没有对应的台词。恭喜了，另外处理一下这个。
 
 
 ----
@@ -12,7 +12,7 @@ English: You appear to have unlocked something, but I don't have dialog for it. 
 
 English: Also...
 
-简体中文: [s:.8]还有……[/s]
+简体中文: 另外……
 
 
 ----
@@ -34,7 +34,7 @@ English: [m:happy]Oh, are you here for one of Frank's big tips!?
 
 English: [m:sad][s:.6]*cough cough*[/s]
 
-简体中文: [s:.8][m:sad][s:.6]*咳嗽*[/s]
+简体中文: [m:sad][s:.5]*咳嗽*[/s]
 
 
 ----
@@ -570,7 +570,7 @@ English: [m:shocked]AAAAAAHHHH!We were saying that so loud!
 
 English: ...
 
-简体中文: [s:.8]……[/s]
+简体中文: ……
 
 
 `NPC_FRANK_HOUSE_UPGRADE_MEDIUMHOUSE_8`
@@ -980,7 +980,7 @@ English: [m:winking]Here, I got this one from my rumpus!Haha!
 
 English: [m:happy]It's a bit little stinky but still the best one I gots!
 
-简体中文: [s:.8][m:happy]有点点臭，但这个最痒！[/s]
+简体中文: [s:.8][m:happy]有一点点臭，但弗兰克最喜欢这个！[/s]
 
 
 `NPC_FRANK_FRANK_MAX1_7`
@@ -1109,7 +1109,7 @@ English: [m:winking]Frank won't tell you where this itchy is from though...
 
 English: [m:whispering][s:.5]It's from that secret spot...[/s]
 
-简体中文: [s:.8][m:whispering][s:.5]是个秘密位置……[/s]
+简体中文: [m:whispering][s:.5]是个秘密位置……[/s]
 
 
 `NPC_FRANK_FRANK_MAX4_5`
@@ -1123,7 +1123,7 @@ English: [m:sad][s:.6]*huff huff*[/s]
 
 English: [m:happy]That's a hint that only you and Frank can know about!
 
-简体中文: [s:.8][m:happy]这个提示只有你和弗兰克知道！[/s]
+简体中文: [m:happy][s:.8]这个提示只有你和弗兰克知道！[/s]
 
 
 `NPC_FRANK_FRANK_MAX4_7`
@@ -1138,28 +1138,28 @@ English: [m:sad][s:.6]*cough cough*[/s]
 
 English: [m:happy]LOOK AT THIS ONE!
 
-简体中文: [s:.8][m:happy]看看这个！[/s]
+简体中文: [m:happy][s:.8]看看这个！[/s]
 
 
 `NPC_FRANK_FRANK_MAX5_2`
 
 English: [m:veryhappy]ANOTHER ITCHY!And Frank was finding it in Frank's brown town!
 
-简体中文: [s:.8][m:veryhappy]另外一个痒痒！而且是弗兰克在弗兰克的棕色小镇找到的！[/s]
+简体中文: [m:veryhappy][s:.8]又一个痒痒！是弗兰克在弗兰克的㞎㞎窝里找到的！[/s]
 
 
 `NPC_FRANK_FRANK_MAX5_3`
 
 English: [m:winking]Extra sticky just the way you is liking it!
 
-简体中文: [s:.8][m:winking]特别黏糊糊，刚好是你喜欢的那样！[/s]
+简体中文: [m:winking][s:.8]特别黏糊糊，刚好是你喜欢的那样！[/s]
 
 
 `NPC_FRANK_FRANK_MAX5_4`
 
 English: [m:happy]Here take it!We gots lots more!
 
-简体中文: [s:.8][m:happy]给你吧！我们还有好多！[/s]
+简体中文: [m:happy][s:.8]给你吧！我们还有好多！[/s]
 
 
 `NPC_FRANK_FRANK_MAX5_5`
@@ -1180,7 +1180,7 @@ English: [m:veryhappy]Frank is loving this deal we made!
 
 English: [m:happy]See you next times!
 
-简体中文: [s:.8][m:happy]下次见！[/s]
+简体中文: [m:happy][s:.8]下次见！[/s]
 
 
 ----
@@ -1242,7 +1242,7 @@ English: [m:shocked]The Cave are a dark spooky thing...Frank was a dead guy in t
 
 English: [m:happy]But don't worry, we got so smart and builded a new Frank out of the old one!
 
-简体中文: [s:.8][m:happy]不过别怕，我们变得很聪明，用原来的弗兰克造了个新的弗兰克！[/s]
+简体中文: [m:happy][s:.8]不过别怕，我们变得很聪明，用原来的弗兰克造了个新的弗兰克！[/s]
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_4`
@@ -1277,7 +1277,7 @@ English: [m:sad][s:.6]*cough cough*[/s]
 
 English: [m:happy]Frank can't dance like old Frank can... but look again!
 
-简体中文: [s:.8][m:happy]新的弗兰克没有原来的弗兰克跳得好……但你再看！[/s]
+简体中文: [m:happy][s:.8]新的弗兰克没有原来的弗兰克跳得好……但你再看！[/s]
 
 
 `NPC_FRANK_FRANK_CAVES_INTRO_9`
@@ -1411,7 +1411,7 @@ English: [m:sad][s:.6]*huff huff*[/s]
 
 English: [m:sad]...
 
-简体中文: [s:.8][m:sad]……[/s]
+简体中文: [m:sad]……
 
 
 `NPC_FRANK_FRANK_TERMINATOR2_15`
@@ -1440,7 +1440,7 @@ English: [m:veryhappy]Frank founded a new body!
 
 English: [m:happy]This one is more better than the old one too!
 
-简体中文: [s:.8][m:happy]这个比原来的更要还好！[/s]
+简体中文: [m:happy][s:.8]这个比原来的更要还好！[/s]
 
 
 `NPC_FRANK_FRANK_ENDING_4`
@@ -1489,7 +1489,7 @@ English: [m:questioning]Is that OK?Can Frank call you our mommy?
 
 English: [m:shocked]!!!
 
-简体中文: [s:.8][m:shocked]！！！[/s]
+简体中文: [m:shocked]！！！
 
 
 `NPC_FRANK_FRANK_ENDING_11`
@@ -1503,7 +1503,7 @@ English: [m:veryhappy]Holy Molar!!
 
 English: [m:happy]Frank gotted our wish!A mommy AND not being dead!
 
-简体中文: [s:.8][m:happy]弗兰克愿望成真啦！有妈咪了。而且！他也没死！[/s]
+简体中文: [m:happy][s:.8]弗兰克愿望成真啦！有妈咪了。而且！没死！[/s]
 
 
 `NPC_FRANK_FRANK_ENDING_13`
@@ -1517,7 +1517,7 @@ English: [m:veryhappy]This is the best Frankin' day of all times!
 
 English: [m:happy]Make sure you keep visiting Frank, mommy.
 
-简体中文: [s:.8][m:happy]妈咪，记得经常看弗兰克喔。[/s]
+简体中文: [m:happy][s:.8]妈咪，记得经常看弗兰克喔。[/s]
 
 
 `NPC_FRANK_FRANK_ENDING_15`

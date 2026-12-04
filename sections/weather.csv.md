@@ -71,7 +71,7 @@ English: Windy
 
 English: At the end of each round, wind blows everything 1 space in a random direction.
 
-简体中文: 每轮结束时，风会把所有东西随机吹动1格。
+简体中文: 每轮结束时，风会把所有东西随机向1个方向吹动1格。
 
 
 ----
@@ -116,7 +116,7 @@ English: Earthquake
 
 English: There was an earthquake! Objects in each battle have been destroyed and there are rocks everywhere!
 
-简体中文: 地震了！每场战斗的物体都已经毁坏，地上到处是石头！
+简体中文: 地震了！每场战斗都有一部分物体震坏了，地上到处是石头！
 
 
 ----
@@ -176,7 +176,7 @@ English: Acid Rain
 
 English: At the end of each round, damages everything by 2 with a chance to lower a random stat as well.
 
-简体中文: 每轮结束时，全场都会受到2点伤害，而且有几率随机令1项属性降低。
+简体中文: 每轮结束时，全场都会受到2点伤害，而且有几率随机令1项属性-1。
 
 
 ----
@@ -206,7 +206,7 @@ English: Thunderstorm
 
 English: Persistent Water Element. At the end of each round, wind blows everything 1 space in a random direction. After each turn, there's a chance for a random lightning strike.
 
-简体中文: 场上持续出现水元素。每轮结束时，风会把所有东西随机吹动1格。每个回合结束后，都有几率落下闪电，随机劈中1个方格。
+简体中文: 场上持续出现水元素。每轮结束时，风会把所有东西随机朝1个方向吹动1格。每个回合结束后，都有几率落下闪电，随机劈中1个方格。
 
 
 ----
@@ -236,7 +236,7 @@ English: Trash Day
 
 English: There is extra junk in every battle.
 
-简体中文: 每场战斗都会出现额外的垃圾。
+简体中文: 每场战斗都会出现额外的废品。
 
 
 ----
@@ -386,7 +386,7 @@ English: Low Gravity
 
 English: Jumps, throws, and projectile abilities have +2 range. All physical abilities have +1 Knockback. Other abilities that cause Knockback have +1 Knockback as well.
 
-简体中文: 跳跃、抛投和投射类能力的范围+2。所有物理能力的击退距离+1。其他会击退的能力击退距离也+1。
+简体中文: 跳跃、抛投和投射类能力的范围+2。原本就能击退的能力多击退1格。其他物理能力现在也会击退1格。
 
 
 ----
@@ -896,7 +896,7 @@ English: Bonus Knockback
 
 English: Knockback you inflict is increased by {stacks}.
 
-简体中文: 你造成的击退距离增加{stacks}。
+简体中文: 你造成的击退增加{stacks}。
 
 
 ----
@@ -974,7 +974,7 @@ English: Thank you for releasing me!
 
 English: This save file was last saved with a more recent version of the game ({version_file}). Loading it on this version ({version_current}) may cause unexpected issues.Do you still want to attempt to load it?
 
-简体中文: 这个存档上次保存用的是{version_file}版本的游戏，比现在这个版本（{version_current}）更新。这个版本加载这个存档，有可能出现意外问题。还是想加载吗？
+简体中文: 这个存档上次保存时，游戏版本是{version_file}，比现在的版本（{version_current}）更新。加载这个存档可能会出问题。还是想加载吗？
 
 
 ----
@@ -990,7 +990,7 @@ English: in {rounds} rounds:
 
 English: Korean: WhiteBearPooh
 
-简体中文: 韩文：WhiteBearPooh
+简体中文: 한국어：WhiteBearPooh
 
 
 ----
@@ -998,7 +998,7 @@ English: Korean: WhiteBearPooh
 
 English: Russian: Alexander Preymak Arina Bedrina
 
-简体中文: 俄文：Alexander Preymak Arina Bedrina
+简体中文: Русский：Alexander Preymak Arina Bedrina
 
 
 ----
@@ -1014,4 +1014,4 @@ English: Simplified Chinese: Walter Bei Luna Han
 
 English: Japanese:Nana ItohMinomaruZShu MiyasakaOn Takahashi
 
-简体中文: 日文：Nana ItohMinomaruZShu MiyasakaOn Takahashi
+简体中文: 日本語：Nana ItohMinomaruZShu MiyasakaOn Takahashi

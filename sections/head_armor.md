@@ -71,7 +71,7 @@ English: Blessed Halo
 
 English: 50% chance to gain +1 [img:divineshield] when you take damage.
 
-简体中文: 你受到伤害时，有50%的几率[img:divineshield]+1。
+简体中文: 你受到伤害时，有50%的几率 [img:divineshield]+1。
 
 
 ----
@@ -371,7 +371,7 @@ English: Friendly Amoeba
 
 English: Brace 1, +2 Health Regen, Shield 3. Units that contact you get knocked back 1.
 
-简体中文: 1层【招架】，生命自然恢复+2，3层护盾。单位接触你时会被击退1格。
+简体中文: 1层【招架】，生命自然恢复+2，3层护盾。单位接触你时，会被击退1格。
 
 
 ----
@@ -416,7 +416,7 @@ English: Happy Helmet
 
 English: Fragile. Gain Psychosis when this breaks.
 
-简体中文: 易损。这个头盔损坏时，你获得【思觉失调】。
+简体中文: 易损。这个头盔损坏时，你获得【精神错乱】。
 
 
 ----
@@ -446,7 +446,7 @@ English: Head Spring
 
 English: Units that contact you are knocked back 10 tiles.
 
-简体中文: 单位接触你时会被击退10格。
+简体中文: 单位接触你时，会被击退10格。
 
 
 ----
@@ -574,7 +574,7 @@ English: Magneto
 
 English: When you end your movement, pull all adjacent pickups towards you.When you gain coins, gain that much [img:shield].
 
-简体中文: 你结束移动时，把前后左右相邻的可以捡起的物品吸过来。你获得钱时，获得等量的[img:shield]。
+简体中文: 你结束移动时，把前后左右相邻的可以捡起的物品吸过来。你获得钱时，获得等量的 [img:shield]。
 
 
 ----
@@ -589,7 +589,7 @@ English: Mangy Wig
 
 English: Spawn a Spiderling for every 4 [img:lck] you have at the start of each battle.
 
-简体中文: 每场战斗开始时，你每有4点[img:lck]，就生成1个小蜘蛛。
+简体中文: 每场战斗开始时，你每有4点 [img:lck]，就生成1个小蜘蛛。
 
 
 ----
@@ -739,7 +739,7 @@ English: Nisshōki Bandana
 
 English: While at 5 or less health, you have +3 Damage and can move an extra time each turn.
 
-简体中文: 你生命不大于5时，你的伤害+3，而且每个回合获得1次奖励移动。
+简体中文: 你生命不大于5时，你的伤害+3，而且每个回合可以额外移动1次。
 
 
 ----
@@ -814,7 +814,7 @@ English: Snakeskin Hat
 
 English: Spawn a Charmed Rattlesnek at the start of each battle.
 
-简体中文: 每场战斗开始时，生成1条【洗脑】的响尾蛇。
+简体中文: 每场战斗开始时，生成1条【洗脑】的响尾虫它。
 
 
 ----
@@ -888,7 +888,7 @@ English: Steven
 
 English: Each time you cast a spell, gain +1 range and +1 reach until the end of the turn.
 
-简体中文: 你每次施放法术时，范围+1、距离+1，持续到回合结束。
+简体中文: 你每次施放法术时，范围+1、近身距离+1，持续到回合结束。
 
 
 ----
@@ -948,7 +948,7 @@ English: The Relic
 
 English: When you lose [img:divineshield], emit a Sparkle for every point of damage blocked.
 
-简体中文: 你失去[img:divineshield]时，挡住几点伤害，就放出几道【闪光】。
+简体中文: 你失去 [img:divineshield]时，挡住几点伤害，就放出几道【闪光】。
 
 
 ----
@@ -1023,7 +1023,7 @@ English: Top Hat
 
 English: Start with a bomb if you have no weapon equipped.Your explosions have +1 area.
 
-简体中文: 如果你没装备武器，那么每场战斗开始时，自带1枚炸弹。你的爆炸区域+1。
+简体中文: 如果你没装备武器，那么每场战斗开始时，自带1枚炸弹。你爆炸的区域面积+1。
 
 
 ----
@@ -1038,7 +1038,7 @@ English: Toxic Canister
 
 English: Inflict Poison 1 on all units at the start of the battle.Your basic attack inflicts Poison 1.Inflict Poison 1 on units that contact you.
 
-简体中文: 战斗开始时，对所有单位施加1层【中毒】。你的普通攻击施加1层【中毒】。单位接触你时会获得1层【中毒】。
+简体中文: 战斗开始时，对所有单位施加1层【中毒】。你的普通攻击施加1层【中毒】。单位接触你时，会获得1层【中毒】。
 
 
 ----

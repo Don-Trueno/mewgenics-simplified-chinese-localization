@@ -334,7 +334,7 @@ English: At the start of each battle, if you don't have a weapon, gain a tempora
 
 English: Undeath
 
-简体中文: 不死
+简体中文: 死而不僵
 
 
 `PASSIVE_UNDEATH_DESC`
@@ -370,7 +370,7 @@ English: Your basic attack deals 0 damage but its status and hit effects are tri
 
 English: Your basic attack deals 0 damage, but its status and hit effects are tripled.Your basic attack inflicts Mana Leech.
 
-简体中文: 你的普通攻击造成0点伤害，但它施加的状态和命中效果增强2倍。你的普通攻击会施加【魔能吸取】。
+简体中文: 你的普通攻击造成0点伤害，但它施加的状态和命中效果增强2倍。你的普通攻击会施加【魔能水蛭】。
 
 
 ----
@@ -383,16 +383,16 @@ English: Eternal Health
 
 `PASSIVE_ETERNALHEALTH_DESC`
 
-English: Suffer only Jinxed when downed. When your party wins a battle, if you were downed, heal to full.
+English: Suffer only Jinxed when downed. When your party wins a battle, if you were downed, heal to full.When you're downed, allies get +1 [img:lck] for each Jinxed injury you have.
 
-简体中文: 你倒地时只会获得“触霉头了”。队伍取得胜利时，如果你处于倒地状态，那么生命回满。
+简体中文: 你倒地时只会获得“触霉头了”。队伍取得胜利时，如果你处于倒地状态，那么生命回满。你倒地时，自身每有1处“触霉头”，友方就 [img:lck]+1。
 
 
 `PASSIVE_ETERNALHEALTH2_DESC`
 
-English: Suffer only Jinxed when downed. When your party wins a battle, if you were downed, heal to full. Your body is indestructible. When you're downed, allies get +1 [img:lck] for each Jinxed injury you have.
+English: Suffer only Jinxed when downed. When your party wins a battle, if you were downed, heal to full.Your body is indestructible.When you're downed, allies get +1 [img:lck] and +1 random stat up for each Jinxed injury you have.
 
-简体中文: 你倒地时只会获得“触霉头了”。队伍取得胜利时，如果你倒地了，那么生命回满。你的尸体不能摧毁。你倒地时，自身每有1个“触霉头”，友方就[img:lck]+1。
+简体中文: 你倒地时只会获得“触霉头了”。队伍取得胜利时，如果你倒地了，那么生命回满。你的尸体无法摧毁。你倒地时，自身每有1处“触霉头”，友方就 [img:lck]+1，而且随机1项属性+1。
 
 
 ----
@@ -451,14 +451,14 @@ English: Superstition
 
 English: Your basic attack inflicts -1[img:lck]. When a unit damages you, inflict -1[img:lck] on it.
 
-简体中文: 你的普通攻击会施加“[img:lck]-1”。有单位伤害你时，对它施加“[img:lck]-1”。
+简体中文: 你的普通攻击会施加“ [img:lck]-1”。有单位伤害你时，对它施加“ [img:lck]-1”。
 
 
 `PASSIVE_SUPERSTITION2_DESC`
 
 English: Your basic attack inflicts -1[img:lck] and has a 15% chance to inflict Fear.When a unit damages you, inflict -1[img:lck] and a 15% to Fear on it.
 
-简体中文: 你的普通攻击会施加“[img:lck]-1”，同时有15%的几率施加【害怕】。有单位伤害你时，对它施加“[img:lck]-1”，同时有15%的几率施加【害怕】。
+简体中文: 你的普通攻击会施加“ [img:lck]-1”，同时有15%的几率施加【害怕】。有单位伤害你时，对它施加“ [img:lck]-1”，同时有15%的几率施加【害怕】。
 
 
 ----
@@ -473,14 +473,14 @@ English: Immortal Leeches
 
 English: When a unit you inflicted Leeches on dies or loses its leeches, your next basic attack inflicts that many additional leeches.
 
-简体中文: 你施加过水蛭的单位死亡或失去水蛭时，你下一次普通攻击会额外施加等量的水蛭。
+简体中文: 你施加过【水蛭】的单位死亡或失去水蛭时，你下一次普通攻击会额外施加等量的水蛭。
 
 
 `PASSIVE_IMMORTALLEECHES2_DESC`
 
 English: When a unit you inflicted Leeches on dies or loses its leeches, your next basic attack inflicts that many additional leeches.Your basic attack inflicts +1 leech.
 
-简体中文: 你施加过水蛭的单位死亡或失去水蛭时，你下一次普通攻击会额外施加等量的水蛭。你普通攻击额外施加1层水蛭。
+简体中文: 你施加过【水蛭】的单位死亡或失去水蛭时，你下一次普通攻击会额外施加等量的水蛭。你普通攻击额外施加1层【水蛭】。
 
 
 ----

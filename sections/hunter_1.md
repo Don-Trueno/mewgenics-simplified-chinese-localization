@@ -99,14 +99,14 @@ English: Tainted Mother
 
 English: Your familiars and units you charm gain +4 [img:spd] and inflict Poison and Bleed.
 
-简体中文: 你的跟班和你【洗脑】的单位[img:spd]+4，而且会施加【中毒】和【出血】。
+简体中文: 你的跟班和你【洗脑】的单位 [img:spd]+4，而且会施加【中毒】和【出血】。
 
 
 `PASSIVE_TAINTEDMOTHER2_DESC`
 
 English: Your familiars and units you charm gain +4 [img:spd] and inflict Poison and Bleed.Start each battle with 4 fly familiars.
 
-简体中文: 你的跟班和你【洗脑】的单位[img:spd]+4，而且会施加【中毒】和【出血】。每场战斗开始时，自带4个苍蝇跟班。
+简体中文: 你的跟班和你【洗脑】的单位 [img:spd]+4，而且会施加【中毒】和【出血】。每场战斗开始时，自带4个苍蝇跟班。
 
 
 ----
@@ -143,14 +143,14 @@ English: Split Shot
 
 English: Your basic attack has +1 area but deals 50% less damage.
 
-简体中文: 你普通攻击的区域+1，但伤害降低50%。
+简体中文: 你普通攻击的区域面积+1，但伤害降低50%。
 
 
 `PASSIVE_SPLITSHOT2_DESC`
 
 English: Your basic attack has +2 area but deals 50% less damage.
 
-简体中文: 你普通攻击的区域+2，但伤害降低50%。
+简体中文: 你普通攻击的区域面积+2，但伤害降低50%。
 
 
 ----
@@ -209,14 +209,14 @@ English: Traps
 
 English: Your basic attack spawns a bear trap if you shoot an empty tile.Whenever one of your traps triggers, gain +2 [img:dex].
 
-简体中文: 如果你向空格进行普通攻击，那么生成1个捕兽夹。每当你的夹子触发，就[img:dex]+2。
+简体中文: 如果你向空格进行普通攻击，那么生成1个捕兽夹。每当你的夹子触发，就 [img:dex]+2。
 
 
 `PASSIVE_TRAPS2_DESC`
 
 English: Your basic attack spawns a bear trap if you shoot an empty tile.Whenever one of your traps triggers, gain +2 [img:dex] and +1 Bonus Attack.
 
-简体中文: 如果你向空格进行普通攻击，那么生成1个捕兽夹。每当你的夹子触发，就[img:dex]+2、奖励攻击+1。
+简体中文: 如果你向空格进行普通攻击，那么生成1个捕兽夹。每当你的夹子触发，就 [img:dex]+2、奖励攻击+1。
 
 
 ----
@@ -341,14 +341,14 @@ English: Luck Swing
 
 English: +50% critical hit chance but +25% chance to miss.
 
-简体中文: 暴击几率+50%，但有25%的几率落空。
+简体中文: 暴击几率+50%，但落空几率+25%。
 
 
 `PASSIVE_LUCKSWING2_DESC`
 
 English: +50% critical hit chance but +25% chance to miss.
 
-简体中文: 暴击几率+50%，但有25%的几率落空。
+简体中文: 暴击几率+50%，但落空几率+25%。
 
 
 ----
@@ -363,14 +363,14 @@ English: Host
 
 English: Start each battle with 2 tiny spider familiars. A spider egg parasite is added to your inventory. You can unequip parasites freely.
 
-简体中文: 每场战斗开始时，自带2个小小蜘蛛跟班。背包会多1个寄生体“蜘蛛卵”。寄生体可以自由取下。
+简体中文: 每场战斗开始时，自带2个小小蜘蛛跟班。背包会多1个寄生虫“蜘蛛卵”。寄生虫可以自由取下。
 
 
 `PASSIVE_HOST2_DESC`
 
-English: Start each battle with 2 tiny spider familiars. A spider webber parasite is added to your inventory. You can unequip parasites freely.
+English: Start each battle with 3 tiny spider familiars. A spider webber parasite is added to your inventory. You can unequip parasites freely.
 
-简体中文: 每场战斗开始时，自带2个小小蜘蛛跟班。背包会多1个寄生体“织网蛛”。寄生体可以自由取下。
+简体中文: 每场战斗开始时，自带3个小小蜘蛛跟班。背包会多1个寄生虫“织网蛛”。寄生虫可以自由取下。
 
 
 ----
@@ -378,7 +378,7 @@ English: Start each battle with 2 tiny spider familiars. A spider webber parasit
 
 English: Sniper
 
-简体中文: 狙击手
+简体中文: 狙击
 
 
 `PASSIVE_SNIPER_DESC`
@@ -407,7 +407,7 @@ English: Rubber Arrows
 
 English: Your projectiles bounce to another enemy within 3 tiles.
 
-简体中文: 你的投射物命中之后会弹到3格之内另一个敌人身上。
+简体中文: 你的投射物命中之后会弹向3格之内另一个敌人身上。
 
 
 `PASSIVE_RUBBERARROWS2_DESC`
@@ -539,11 +539,11 @@ English: Thrill of the Hunt
 
 English: At the end of each battle, if you killed at least 3 enemies, gain +1 [img:dex] permanently and find a random consumable item.
 
-简体中文: 每场战斗结束时，如果你击杀了至少3个敌人，那么[img:dex]永久+1，同时随机获得1个消耗品。
+简体中文: 每场战斗结束时，如果你击杀了至少3个敌人，那么 [img:dex]永久+1，同时随机获得1个消耗品。
 
 
 `PASSIVE_THRILLOFTHEHUNT2_DESC`
 
-English: At the end of each battle, if you killed at least 3 enemies, gain +1 [img:dex] permanently and find a random consumable item. +1 Range and +1 Health Regeneration for every 5 [img:dex] you have.
+English: At the end of each battle, if you killed at least 3 enemies, gain +1 [img:dex] permanently and find a random item. +1 Range and +1 Health Regeneration for every 5 [img:dex] you have.
 
-简体中文: 每场战斗结束时，如果你击杀了至少3个敌人，那么[img:dex]永久+1，同时随机获得1个消耗品。你每有5点[img:dex]，就范围+1，生命自然恢复+1。
+简体中文: 每场战斗结束时，如果你击杀了至少3个敌人，那么 [img:dex]永久+1，同时随机获得1个物品。你每有5点 [img:dex]，就范围+1，生命自然恢复+1。

@@ -18,7 +18,7 @@ English: You have a 5% chance to inflict Fear on units who contact or attack you
 
 English: +1 Mana Regeneration. +1 Health Regeneration.
 
-简体中文: 魔能自动恢复+1，生命自然恢复+1。
+简体中文: 魔能自然恢复+1，生命自然恢复+1。
 
 
 `MUTATION_EYEBROWS_309_DESC`

@@ -258,7 +258,7 @@ English: [m:pointdiagonal]This is how much [b]mana[/b] you have.
 
 English: [m:default]You gain [b]mana[/b] at the end of your turn equal to your [img:int].There's nothing left to do, so end your turn.
 
-简体中文: [m:default]每个回合结束时，你有多少[img:int]，就会获得多少[b]魔能[/b]。现在没什么能干的了，结束回合吧。
+简体中文: [m:default]每个回合结束时，你有多少 [img:int]，就会获得多少[b]魔能[/b]。现在没什么能干的了，结束回合吧。
 
 
 ----
@@ -492,7 +492,7 @@ English: You can still roll towards the Tom Tom so you can be in a better positi
 
 English: [m:sad]OK well, you just wasted your attack. That rat was already dead. You sure desecrated its body though.
 
-简体中文: [m:sad]行吧，你把攻击浪费了。那个老鼠刚才就已经死了，你倒是毁辱了它的遗体。
+简体中文: [m:sad]行吧，你把攻击浪费了。那个老鼠刚才就已经死了，你倒是连它尸体都不放过。
 
 
 `NPC_POPUP_RANGED_CAT_EARLY_ATTACK2_RAT_2`
@@ -618,14 +618,14 @@ English: OK, it's {Catname's} turn again.
 
 English: You now have enough mana to cast your spell, [b]Spit[/b].
 
-简体中文: 你的魔能现在够放法术[b]我啐[/b]了。
+简体中文: 你的魔能现在够放法术[b]“我啐”[/b]了。
 
 
 `NPC_POPUP_MELEE_CAT_SPIT_3`
 
 English: [m:pointleft]Select [b]Spit[/b], and aim it at the enemy!
 
-简体中文: [m:pointleft]选[b]我啐[/b]，然后对准敌人！
+简体中文: [m:pointleft]选[b]“我啐”[/b]，然后对准敌人！
 
 
 ----
@@ -640,14 +640,14 @@ English: [m:happy]That was some good spittin'!
 
 English: [m:default]You actually still have enough mana to cast [b]Spit[/b] again.
 
-简体中文: [m:default]你的魔能其实还能再[b]我啐[/b]一次。
+简体中文: [m:default]你的魔能其实还能再[b]“我啐”[/b]一次。
 
 
 `NPC_POPUP_MELEE_CAT_SPIT_SUCCESS_3`
 
 English: You can cast spells as many times per turn as you want, as long as you have the [b]mana[/b].
 
-简体中文: 你只要还有[b]魔能[/b]，法术一回合想放几次都行。
+简体中文: 只要还有[b]魔能[/b]，法术一回合想放几次都行。
 
 
 `NPC_POPUP_MELEE_CAT_SPIT_SUCCESS_4`
@@ -676,7 +676,7 @@ English: [m:default]Luckily you still have enough mana to cast [b]Spit[/b] again
 
 English: You can cast spells as many times per turn as you want, as long as you have the mana.
 
-简体中文: 你只要还有魔能，法术一回合想放几次都行。
+简体中文: 只要还有魔能，法术一回合想放几次都行。
 
 
 `NPC_POPUP_MELEE_CAT_SPIT_FAIL_MISS_4`
@@ -698,21 +698,21 @@ English: [m:confused]I mean sure, destroying that rat's body was cool and all, b
 
 English: [m:default]Good thing you still have enough mana to cast [b]Spit[/b] again.
 
-简体中文: [m:default]幸好你的魔能还够再[b]我啐[/b]一次。
+简体中文: [m:default]幸好你的魔能还够再[b]“我啐”[/b]一次。
 
 
 `NPC_POPUP_MELEE_CAT_SPIT_FAIL_RAT_3`
 
 English: You can cast spells as many times per turn as you want, as long as you have the mana.
 
-简体中文: 你只要还有魔能，法术一回合想放几次都行。
+简体中文: 只要还有魔能，法术一回合想放几次都行。
 
 
 `NPC_POPUP_MELEE_CAT_SPIT_FAIL_RAT_4`
 
 English: So [b]Spit[/b] again!
 
-简体中文: 再[b]我啐[/b]一次！
+简体中文: 再[b]啐[/b]它一次！
 
 
 ----
@@ -727,21 +727,21 @@ English: [m:angry]There is a time and a place for stuff like that, keep your eye
 
 English: [m:default]Good thing you still have enough mana to cast [b]Spit[/b] again.
 
-简体中文: [m:default]幸好你的魔能还够再[b]我啐[/b]一次。
+简体中文: [m:default]幸好你的魔能还够再[b]“我啐”[/b]一次。
 
 
 `NPC_POPUP_MELEE_CAT_SPIT_FAIL_ALLY_3`
 
 English: You can cast spells as many times per turn as you want, as long as you have the mana.
 
-简体中文: 你只要还有魔能，法术一回合想放几次都行。
+简体中文: 只要还有魔能，法术一回合想放几次都行。
 
 
 `NPC_POPUP_MELEE_CAT_SPIT_FAIL_ALLY_4`
 
 English: So [b]Spit[/b] again!
 
-简体中文: 再[b]我啐[/b]一次！
+简体中文: 再[b]啐[/b]一次！
 
 
 ----
@@ -1069,7 +1069,7 @@ English: It is time for a Boss Fight!
 
 English: [m:happy]I trained Pebbles here myself.[a:shake]He's about to rock your world.[/a]
 
-简体中文: [m:happy]这个石头是我亲手练出来的。[a:shake]他马上就让你明白什么叫以卵击石。[/a]
+简体中文: [m:happy]这个石头是我亲手练出来的。[a:shake]马上就让你见识见识什么叫以卵击石。[/a]
 
 
 `NPC_POPUP_BOSS_FIGHT_INTRO_3`
@@ -1156,7 +1156,7 @@ English: This is the order that you and your enemies take their turns.
 
 English: The turn order is usually the same every round. So pay attention to it!Or don't.
 
-简体中文: 行动次序一般来说每轮都一样，所以多注意！注不注意随你。
+简体中文: 回合次序一般来说每轮都一样，所以多注意！注不注意随你。
 
 
 ----
@@ -1277,7 +1277,7 @@ English: [m:happy]Yes, it's me,Mr. Tinkles.
 
 English: [m:default]You've no doubt heard about me around town...[m:happy]And yes, all the rumors are true!
 
-简体中文: [m:default]我知道，你必然在城里听过我的大名……[m:happy]而且对，那些传闻都是真的！
+简体中文: [m:default]你肯定在县里听过我的大名……[m:happy]对，那些传闻都是真的！
 
 
 `NPC_POPUP_HOUSE_INTRO_4`
@@ -1305,7 +1305,7 @@ English: [m:shocked][a:shake]WHAT AM I SAYING!?[/a]
 
 English: [m:veryhappy]God I'm so bad.[m:default]Anyway, you can call me [b][s:1.2]Tink[/s][/b].
 
-简体中文: [m:veryhappy]上帝啊，我怎么能这样。[m:default]不说那些了，反正以后叫我[b][s:1.2]汀可[/s][/b]就行。
+简体中文: [m:veryhappy]上帝啊，我怎么能这样。[m:default]不说那些了，叫我[b][s:1.2]汀可[/s][/b]就好。
 
 
 `NPC_POPUP_HOUSE_INTRO_8`
@@ -1533,7 +1533,7 @@ English: [m:paranoid]Rain is a spookie one. [s:.8]I think it rain cuz we did bad
 
 English: [m:bored]The rain man sees what we be doing[s:.8]and he tells on us.[/s]
 
-简体中文: [s:.8][m:bored]下雨的人能看见我们在干什么，[/s][s:.6]然后就去告密。[/s]
+简体中文: [s:.8][m:bored]下雨的人能看见我们在干什么，[/s][s:.6]然后就去告状。[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_4`
@@ -1547,7 +1547,7 @@ English: [m:sad][s:.6]*huff huff*[/s]
 
 English: [m:happy]We are Frank and we live under your house!
 
-简体中文: [s:.8][m:happy]我们是弗兰克，住在你家下面！[/s]
+简体中文: [m:happy][s:.8]我们是弗兰克，住在你家下面！[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_6`
@@ -1596,21 +1596,21 @@ English: [m:veryhappy]Hahaha![s:.8]We are just kidding on you![/s]
 
 English: [m:happy]But really we love to build! So if you gonna wanna have more house made, just ask Frank.
 
-简体中文: [s:.8][m:happy]但我们真的喜欢盖房子！你要是还想盖房子，就找弗兰克。[/s]
+简体中文: [m:happy][s:.8]但我们真的喜欢盖房子！你要是还想盖房子，就找弗兰克。[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_13`
 
 English: [m:default]Frank do needto be paid though,[s:.8]we don't work forkisses no more.[/s][s:.7]No... Frank wants friends.[/s]
 
-简体中文: [s:.8][m:default]但弗兰克也得收钱，[/s][s:.6]我们不能再为亲亲白干活。[/s][s:.5]不行……弗兰克想交朋友。[/s]
+简体中文: [s:.8][m:default]可弗兰克也得收钱呀，[/s][s:.6]现在光给亲亲，我们可不干活了。[/s][s:.5]不行……弗兰克想交朋友。[/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_14`
 
 English: [m:happy][a:shake][s:1.4]Cat friends![/s][/a]
 
-简体中文: [s:.8][m:happy][a:shake][s:1.4]想要猫猫朋友！[/s][/a][/s]
+简体中文: [m:happy][s:.8][a:shake][s:1.4]想要猫猫朋友！[/s][/a][/s]
 
 
 `NPC_POPUP_HOUSE_PIPE_15`
@@ -1738,7 +1738,7 @@ English: [m:happy]First, make sure you bring weapons and armor. Don't be fightin
 
 English: [m:bored][s:.7]Sadly...[/s]
 
-简体中文: [m:bored][s:.7]可惜了……
+简体中文: [m:bored][s:.7]可惜了……[/s]
 
 
 `NPC_POPUP_FIRST_HOUSE_BOSS_TOMORROW_7`
@@ -2038,21 +2038,21 @@ English: [m:happy]See you soon!
 
 English: i
 
-简体中文: 我
+简体中文: i
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_100_2`
 
 English: am
 
-简体中文: 是
+简体中文: am
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_100_3`
 
 English: error
 
-简体中文: 错误
+简体中文: error
 
 
 ----
@@ -2074,7 +2074,7 @@ English: [m:pondering]You may know me from such games as Time Fcuk,The End is Ni
 
 English: [m:default]But from here on out you're probably going to remember me as that Mr. Resetti guy.
 
-简体中文: [m:default]不过从现在开始，我可能要变成你的“电源叔叔”了。
+简体中文: [b][m:default]不过从现在开始，我可能要变成你的“电源叔叔”了。[/b]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_HOUSEBOSS_4`
@@ -2088,7 +2088,7 @@ English: . . .
 
 English: [m:happy]Yeah, I'm here because I can see you are [a:shake]fcuking[/a] with the game save.
 
-简体中文: [m:happy]对，我冒出来是因为看见你[a:shake]他妈乱搞[/a]存档。
+简体中文: [m:happy]对，我冒出来就是因为看见你[a:shake]他妈乱搞[/a]存档。
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_HOUSEBOSS_6`
@@ -2158,7 +2158,7 @@ English: . . .
 
 English: [m:veryangry][s:1.5]SO STOP SAVE SCUMMING![/s]
 
-简体中文: [m:veryangry][s:1.7]所以别再刷存档了！！[/s]
+简体中文: [m:veryangry][s:1.7]所以别再回档耍赖了！！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_INTRO_HOUSEBOSS_16`
@@ -2271,7 +2271,7 @@ English: [m:happy]See ya![/m]
 
 English: [m:veryangry][s:1.2]CHEATER! [a:shake]FCUKING[/a] CHEATER![/s]
 
-简体中文: [m:veryangry][s:1.5]赖、皮！[a:shake]淦你妈的[/a]赖皮鬼！[/s]
+简体中文: [m:veryangry][s:1.5]赖、皮！赖皮鬼！[/s]
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_HOUSEBOSS_2_2`
@@ -2474,21 +2474,21 @@ English: [s:.03]and maybe Steven[/s]
 
 English: i
 
-简体中文: 我
+简体中文: i
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_HOUSEBOSS_100_2`
 
 English: am
 
-简体中文: 是
+简体中文: am
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_HOUSEBOSS_100_3`
 
 English: error
 
-简体中文: 错误
+简体中文: error
 
 
 ----
@@ -3073,7 +3073,7 @@ English: [m:angry]If you want me to play the game for you, just ask!
 
 English: We don't need to do this whole song and dance every damn time!
 
-简体中文: 不用每次都又唱又跳地来这一套！
+简体中文: 不用每次都折腾这么一大圈！
 
 
 `NPC_POPUP_STEVEN_SAVESCUM_4ALT2_3`
@@ -3123,7 +3123,7 @@ English: You're being cut off!
 
 English: [m:veryhappy]IT'S STEVEN'S TURN!
 
-简体中文: [m:veryhappy]该史蒂文上了！[/s]
+简体中文: [m:veryhappy]该史蒂文上啦！
 
 
 ----
@@ -3329,7 +3329,7 @@ English: [m:default]OK well, let's get to the fun part... the plan!
 
 English: [m:happy]It's simple, bring this narcissist down to his primordial form and I'll pop back in and help you arm the nuke.
 
-简体中文: [m:happy]很简单，把这个自恋狂打回元初形态，我就回来帮你启动核弹。
+简体中文: [m:happy]很简单，把这个自恋狂打回元初形态，我就回来帮你解除核弹保险。
 
 
 `NPC_POPUP_BEANIES_VSCREATORINTRO_8`
@@ -3386,7 +3386,7 @@ English: "Something that wasn't yours! The Soul of my kitten Stacy!"
 
 English: [m:veryangry]"And for 35 long years I've tried to bring her back, rebuilding her from her original DNA 100 times over!"
 
-简体中文: [m:veryangry]“35年来，我一直想让她活过来，用她原来的基因来来回回重构了一百次！”
+简体中文: [m:veryangry]“三十五年了，我一直想让她回来，用她原来的基因来来回回造了她一百次！”
 
 
 `NPC_POPUP_BEANIES_VSCREATOR1_8`
@@ -3519,9 +3519,9 @@ English: Don't you remember what this monster took from you as well, Magdalene?
 
 `NPC_POPUP_BEANIES_VSCREATOR3_4`
 
-English: [m:veryangry]Did all that deja vu cause too much damage do your brain?
+English: [m:veryangry]Did all that deja vu cause too much damage to your brain?
 
-简体中文: [m:veryangry]你不是因为那些既视感，大脑损伤太严重？
+简体中文: [m:veryangry]既视感是不是把你的脑子弄坏了？
 
 
 `NPC_POPUP_BEANIES_VSCREATOR3_5`

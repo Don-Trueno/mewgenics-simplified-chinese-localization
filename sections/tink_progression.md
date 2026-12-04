@@ -12,7 +12,7 @@ English: [m:shocked]Um, why are you in my house?!
 
 English: You appear to have unlocked something, but I don't have dialog for it. Congrats. Also fix this.
 
-简体中文: 你好像解锁什么了，可我没有对应的台词。恭喜了，另外处理一下这个。
+简体中文: 你好像解锁什么了，但我没有对应的台词。恭喜了，另外处理一下这个。
 
 
 ----
@@ -20,7 +20,7 @@ English: You appear to have unlocked something, but I don't have dialog for it. 
 
 English: Also...
 
-简体中文: 还有……
+简体中文: 另外……
 
 
 ----
@@ -91,7 +91,7 @@ English: [m:default][a:wave]ANNNYWAY![/a]
 
 English: What's this about you and me being pipe buddies?
 
-简体中文: 我跟你怎么成管子基友了？什么情况？
+简体中文: 我跟你怎么成管子搭子了？什么情况？
 
 
 `NPC_TINK_TINK_BEGIN_ACCEPTING_CATS_11`
@@ -360,7 +360,7 @@ English: Base stats are what your cats will pass down to their kittens, you know
 
 English: [m:pondering]Bonus stats are modifiers.  Kittens wont inherit these at all... they are just, you know...
 
-简体中文: [m:pondering]额外属性是调整因子，小猫崽子完全不会遗传……这些属性都是，就是……
+简体中文: [m:pondering]属性上那些加加减减的，都是后天的，小猫崽子不会遗传……那些加减号都是……
 
 
 `NPC_TINK_TINK_BASESTATS_9`
@@ -601,7 +601,7 @@ English: [m:happy]From here on out, you will instantly know if your cats are Gay
 
 English: [m:pondering]Pan, Demi, Poly, Andro, Auto, Feebis, Beepis, Gyne, Mono, Gray, Cetero, Multi or even Curious!
 
-简体中文: [m:pondering]泛性恋、半性恋、多性恋、男性恋、自性恋、菲比斯、比皮斯、女性恋、单性恋、灰色性向、超性恋、多元性向甚至是好奇！
+简体中文: [m:pondering]泛性恋、半性恋、多性恋、男性恋、自性恋、菲比斯、比皮斯、女性恋、单性恋、灰色性向、超性恋、多元性向，连还在探索的都看得出来！
 
 
 `NPC_TINK_TINK_SEXUALITY_7`
@@ -735,7 +735,7 @@ English: [m:default]Speaking of people I wish would...
 
 English: [m:veryangry]DIE OF A HEART ATTACK ON TOP OF THEIR WIFE!KILLING THEM BOTH!
 
-简体中文: [m:veryangry]心脏病发作，死的压在自己老婆身上！两个人一块去死！
+简体中文: [m:veryangry]心脏病发作，死的时候压在自己老婆身上！两个人一块去死！
 
 
 `NPC_TINK_TINK_RELATIONSHIPS_14`
@@ -777,7 +777,7 @@ English: [m:angry]GAWD!
 
 English: [m:shocked]Anyway, I gotta use the little girl's room...
 
-简体中文: [m:shocked]好了，我得去补个妆了……
+简体中文: [m:shocked]好了，人家得去补个妆了……
 
 
 `NPC_TINK_TINK_RELATIONSHIPS_20`
@@ -934,7 +934,7 @@ English: Fine! Take this 25 bucks! I WAS going to spend it on something nice for
 
 English: [m:sad]But I guess lingerie is off the table tonight...
 
-简体中文: [m:sad]晚上的内衣也不用想了……
+简体中文: [m:sad]晚上的情趣内衣也不用想了……
 
 
 `NPC_TINK_TINK_MAX2_6`
@@ -1062,7 +1062,7 @@ English: [m:angry]FINE! HERE! TAKE YOUR $25! BUT I'M WARNING YOU!
 
 English: [m:veryangry]YOUR TIME IS COMING! WATCH YOUR BACK!
 
-简体中文: [m:veryangry]你活不长了！给我小心点！
+简体中文: [m:veryangry]有你倒霉的时候！给我小心点儿！
 
 
 ----
@@ -1406,7 +1406,7 @@ English: [m:default]I did have some information for you, so lend me your ear.
 
 English: [m:angry]Oh it's you. Let's cut to it, I'm in a mood today...
 
-简体中文: [m:angry]哦，是你啊。我们开门见山，我今天心情不好……
+简体中文: [m:angry]哦，是你啊。我今天没心情绕弯子，我们有话直说……
 
 
 ----
@@ -1608,7 +1608,7 @@ English: [m:default]Rooms with Mutation[img:evolution] have a chance to mutate t
 
 English: [m:happy]Need an extra hand around the house? Maybe you can grow one!?
 
-简体中文: [m:happy]家里想再有个谁来搭把手？你自己说不定就能让猫长出来一只手？！
+简体中文: [m:happy]家里想再有个谁来搭把手？你自己说不定就能让猫长出手来？！
 
 
 ----
@@ -1659,7 +1659,7 @@ English: When you breed cats, their base stats are what their kittens can inheri
 
 English: [m:mocking]Ignore any bonus modifiers, base stats are the only stat that matters for breeding!
 
-简体中文: [m:mocking]额外的调整因子都不用看，培育只看基础属性！
+简体中文: [m:mocking]属性后面的加加减减都不用看，培育只需要看基础属性！
 
 
 ----
@@ -1688,7 +1688,7 @@ English: [m:veryhappy]Mages with Fighter abilities!Tanks with Thief movement!
 
 English: [m:scared]I realize how nerdy that just sounded...Sorry, my ex was a"dungeon master".
 
-简体中文: [m:scared]我刚才说的太专业了……对不起，因为我有个前任是“地下城主”。
+简体中文: [m:scared]我刚才说的太专业了……都怪我有个前任是“地下城主”。
 
 
 `NPC_TINK_TINK_TIPS_MULTICLASSING_5`
@@ -1817,7 +1817,7 @@ English: [m:paranoid]So I don't wanna like freak you out or whatever...
 
 English: But this big nude cat with multiple guns and an Austrian accent came by my place last night.
 
-简体中文: 我这边昨天夜里来了只猫，大块头，什么都没穿，扛着几把枪，说话有奥地利的口音。
+简体中文: 我这边昨天夜里来了只猫，大块头，什么都没穿，带着几把枪，说话有奥地利的口音。
 
 
 `NPC_TINK_TINK_TERMINATOR_3`
@@ -1838,7 +1838,7 @@ English: [m:questioning]Something something, terminate?
 
 English: [m:shocked]Then he just started pop locking.  Like busting out the robot right there in front of me.
 
-简体中文: [m:shocked]然后就跳起来机械锁舞了，当着我的面就跳起来了。
+简体中文: [m:shocked]然后就在我眼前跳起来机械舞了，动作一卡一卡的。
 
 
 `NPC_TINK_TINK_TERMINATOR_6`
@@ -1894,7 +1894,7 @@ English: [m:veryhappy]Homemaker by day, street walker by night!
 
 English: [m:happy]My double life would have so many twists and turns, your nipples would turn purple...
 
-简体中文: [m:happy]我的双面生活肯定天天狗血不断，跌宕起伏到你乳头发紫……
+简体中文: [m:happy]我的双面人生肯定天天狗血不断，跌宕起伏到听得你奶头都发紫……
 
 
 `NPC_TINK_TINK_TERMINATOR_14`

@@ -356,7 +356,7 @@ English: Magic Missile
 
 English: Shoot an infinite-range projectile that can't miss.[s:.7](This attack's damage scales with your [img:int])[/s]
 
-简体中文: 发射1个射程无限的投射物，不会落空。[s:.7]（这次攻击的伤害随你的[img:int]变化）[/s]
+简体中文: 发射1个范围无限的投射物，不会落空。[s:.7]（这次攻击的伤害随你的 [img:int]变化）[/s]
 
 
 ----
@@ -378,7 +378,7 @@ English: Grab a unit in front of you and slam it into the tile behind you.
 
 English: Grab a unit in front of you and slam it into the tile behind you, inflicting Bruise 3 and Immobile.
 
-简体中文: 抓住前方的1个单位，把它摔到身后的方格，施加【移动受限】和3层【瘀伤】。
+简体中文: 抓住前方的1个单位，把它摔到身后的方格，造成【移动受限】和3层【瘀伤】。
 
 
 ----

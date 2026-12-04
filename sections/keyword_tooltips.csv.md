@@ -64,7 +64,7 @@ English: This is the Alpha. Certain abilities care about this.
 
 English: No effects on its own. Only one unit can be The Alpha. Certain spells and abilities provide bonuses for The Alpha.
 
-简体中文: 本身没有效果。每个队伍只能有1个头猫。头猫有些法术和能力会获得加成。
+简体中文: 本身没有效果。头猫只能有1个。头猫有些法术和能力会获得加成。
 
 
 ----
@@ -203,7 +203,7 @@ English: Blessing of Peace
 
 English: Gain +{stacks} [img:divineshield] at the end of your turn. Lose this when you deal damage.
 
-简体中文: 在你的回合结束时[img:divineshield]+{stacks}。如果你造成伤害，那么失去这个效果。
+简体中文: 在你的回合结束时 [img:divineshield]+{stacks}。如果你造成伤害，那么失去这个效果。
 
 
 ----
@@ -211,7 +211,7 @@ English: Gain +{stacks} [img:divineshield] at the end of your turn. Lose this wh
 
 English: Gain [img:divineshield] at the end of your turn. Lose this when you deal damage.
 
-简体中文: 在你的回合结束时获得[img:divineshield]。如果你造成伤害，那么失去这个效果。
+简体中文: 在你的回合结束时获得 [img:divineshield]。如果你造成伤害，那么失去这个效果。
 
 
 ----
@@ -234,7 +234,7 @@ English: 30% miss chance for the next {stacks} turns.
 
 English: 30% miss chance for the next turn.
 
-简体中文: 下个回合落空几率增加30%。
+简体中文: 下个回合有30%的几率落空。
 
 
 ----
@@ -279,7 +279,7 @@ English: Bounty
 
 English: Takes 25% extra damage. If killed, gain {stacks} coins.
 
-简体中文: 所受伤害增加25%。如果被击杀，获得{stacks}块钱。
+简体中文: 所受伤害增加25%。击杀这个单位可以获得{stacks}块钱。
 
 
 ----
@@ -287,7 +287,7 @@ English: Takes 25% extra damage. If killed, gain {stacks} coins.
 
 English: Takes 25% extra damage. If killed, gain coins.
 
-简体中文: 所受伤害增加25%。如果被击杀，获得钱。
+简体中文: 所受伤害增加25%。击杀这个单位可以获得钱。
 
 
 ----
@@ -302,7 +302,7 @@ English: Brace
 
 English: Takes {stacks} less damage from all sources.
 
-简体中文: 不论所受伤害来自哪里，全部减少{stacks}。
+简体中文: 所受伤害不论来自哪里，全部减少{stacks}。
 
 
 ----
@@ -568,7 +568,7 @@ English: Constitution Up
 
 English: Constitution increased by {stacks}.Constitution affects max health and post-battle health regen.
 
-简体中文: 体质提升{stacks}。体质影响生命上限和生命在战场之外的自然恢复。
+简体中文: 体质提升{stacks}。体质影响生命上限，也影响生命在战斗结束之后的自然恢复。
 
 
 ----
@@ -583,7 +583,7 @@ English: Constitution Down
 
 English: Constitution decreased by {absstacks}.Constitution affects max health and post-battle health regen.
 
-简体中文: 体质下降{absstacks}。体质影响生命上限和生命在战场之外的自然恢复。
+简体中文: 体质下降{absstacks}。体质影响生命上限，也影响生命在战斗结束之后的自然恢复。
 
 
 ----
@@ -758,7 +758,7 @@ English: Health Regen (Diminishing)
 
 English: Regen {stacks} health at the end of its turn, then decreases Health Regen by 1.
 
-简体中文: 回合结束时，自然恢复{stacks}点生命，然后生命自然恢复幅度-1。
+简体中文: 自己的回合结束时，自然恢复{stacks}点生命，然后生命自然恢复幅度-1。
 
 
 ----
@@ -766,7 +766,7 @@ English: Regen {stacks} health at the end of its turn, then decreases Health Reg
 
 English: Regen health at the end of its turn, then decreases Health Regen by 1.
 
-简体中文: 回合结束时，恢复生命，然后生命自然恢复幅度-1。
+简体中文: 自己的回合结束时，恢复生命，然后生命自然恢复幅度-1。
 
 
 ----
@@ -781,7 +781,7 @@ English: Holy Shield
 
 English: Blocks an entire instance of incoming damage.
 
-简体中文: 完全挡住1段伤害，伤害来源不限。
+简体中文: 可以完全挡住1段伤害。
 
 
 ----
@@ -954,7 +954,7 @@ English: Exhaustion
 
 English: Takes {stacks} unblockable damage at the start of its turn, then increase Exhaustion by 1. Whenever it would gain mana or health, gain {stacks} less mana or health. Combat regen disabled. Cannot be removed. It's time to finish the fight.
 
-简体中文: 自己回合开始时受到挡不住的{stacks}点伤害，然后累瘫层数+1。每次魔能或生命增加时，增加幅度缩小{stacks}，战斗期间不能自然恢复。这个效果不能移除。该结束战斗了。
+简体中文: 自己的回合开始时，受到挡不住的{stacks}点伤害，然后【累瘫】层数+1。每次魔能或生命增加时，增加的幅度缩小都{stacks}，战斗结束时不能自然恢复。这个效果不能移除。该结束战斗了。
 
 
 ----
@@ -962,7 +962,7 @@ English: Takes {stacks} unblockable damage at the start of its turn, then increa
 
 English: Takes unblockable damage at the start of its turn, then increase Exhaustion by 1. Decreases mana and health gain. Combat regen disabled.
 
-简体中文: 自己回合开始时受到挡不住的伤害，然后累瘫层数+1。魔能和生命增加幅度缩小，战斗期间不能自然恢复。
+简体中文: 自己的回合开始时，受到挡不住的伤害，然后【累瘫】层数+1。魔能和生命的增加幅度缩小，战斗结束时不能自然恢复。
 
 
 ----
@@ -1407,7 +1407,7 @@ English: Drains {stacks} mana at the end of {applier's} turn and gives it to {ap
 
 English: Drains mana from the leeched unit at the end of your turn.
 
-简体中文: 你的回合结束时，从有水蛭的单位身上吸取魔能。
+简体中文: 你的回合结束时，从有【魔能水蛭】的单位身上吸取魔能。
 
 
 ----
@@ -1513,7 +1513,7 @@ English: Bonus Move
 
 English: An extra basic move that is saved across turns if unused.
 
-简体中文: 基础移动可以额外使用1次，这个次数可以保留到后面的回合。
+简体中文: 基础移动可以额外用1次，如果没有使用，这个次数可以保留到后面的回合。
 
 
 ----
@@ -1521,7 +1521,7 @@ English: An extra basic move that is saved across turns if unused.
 
 English: {stacks} extra basic moves that are saved across turns if unused.
 
-简体中文: 基础移动可以额外使用{stacks}次，这个次数可以保留到后面的回合。
+简体中文: 基础移动可以额外用{stacks}次，如果没有用完，次数可以保留到后面的回合。
 
 
 ----
@@ -1552,7 +1552,7 @@ English: One of your spells is disabled until {applier} dies.
 
 English: Disables a random spell until the applier is killed.
 
-简体中文: 只要施加这个效果的单位没死，你就会随机有法术不能施放。
+简体中文: 只要施加这个效果的单位没死，你就会随机有1个法术不能施放。
 
 
 ----
@@ -1560,7 +1560,7 @@ English: Disables a random spell until the applier is killed.
 
 English: Bonus Range
 
-简体中文: 距离加成
+简体中文: 范围加成
 
 
 `KEYWORD_BONUSRANGE_DESC`
@@ -1590,7 +1590,7 @@ English: Double Ranged Damage
 
 English: All ranged physical attacks and abilities deal double damage.
 
-简体中文: 远程的物理攻击和能力伤害全部增大1倍。
+简体中文: 所有远程的物理攻击和能力的伤害全部增大1倍。
 
 
 ----
@@ -1750,7 +1750,7 @@ English: Your weapon inflicts +{stacks} Poison.
 
 English: Your weapon inflicts Poison.
 
-简体中文: 你的武器会施加中毒。
+简体中文: 你的武器会施加【中毒】。
 
 
 ----
@@ -1758,14 +1758,14 @@ English: Your weapon inflicts Poison.
 
 English: Poisonous
 
-简体中文: 有毒
+简体中文: 带毒
 
 
 `KEYWORD_POISONOUS_DESC`
 
 English: Inflicts Poison {stacks} to units that contact you.
 
-简体中文: 接触到你的单位会获得{stacks}层【中毒】。
+简体中文: 单位接触你时，会获得{stacks}层【中毒】。
 
 
 ----
@@ -1773,7 +1773,7 @@ English: Inflicts Poison {stacks} to units that contact you.
 
 English: Inflicts Poison to units that contact you.
 
-简体中文: 接触到你的单位会获得【中毒】。
+简体中文: 单位接触你时，会获得【中毒】。
 
 
 ----
@@ -1843,7 +1843,7 @@ English: Bonus Attack
 
 English: {stacks} extra basic attacks that are saved across turns if unused.
 
-简体中文: 普通攻击可以额外使用{stacks}次，次数可以保留到后面的回合。
+简体中文: 普通攻击可以额外用{stacks}次。如果没有使用，次数可以保留到后面的回合。
 
 
 ----
@@ -1851,7 +1851,7 @@ English: {stacks} extra basic attacks that are saved across turns if unused.
 
 English: An extra basic attack that is saved across turns if unused.
 
-简体中文: 普通攻击可以额外使用1次，次数可以保留到后面的回合。
+简体中文: 普通攻击可以额外用1次。如果没有使用，次数可以保留到后面的回合。
 
 
 ----
@@ -2018,7 +2018,7 @@ English: Reflect
 
 English: Reflects the next {stacks} projectiles you are hit with back at the attacker.
 
-简体中文: 接下来击中你的{stacks}个投射物会被反弹回去。
+简体中文: 接下来击中你的{stacks}个投射物会反弹向攻击者。
 
 
 ----
@@ -2026,7 +2026,7 @@ English: Reflects the next {stacks} projectiles you are hit with back at the att
 
 English: Reflect the next projectile you're hit with back at the attacker.
 
-简体中文: 下一个击中你的投射物会被反弹回去。
+简体中文: 下一个击中你的投射物会反弹向攻击者。
 
 
 ----
@@ -2057,14 +2057,14 @@ English: Revives at the end of the round.
 
 English: Energized
 
-简体中文: 活力迸发
+简体中文: 充电了
 
 
 `KEYWORD_ENERGIZED_DESC`
 
 English: Takes an extra turn. Cannot be Energized again until after that turn ends.
 
-简体中文: 获得1个额外回合，那个回合结束之前不能再次活力迸发。
+简体中文: 获得1个额外回合，那个回合结束之前不能再次充电。
 
 
 ----
@@ -2079,7 +2079,7 @@ English: Rot
 
 English: Hatches a Fly at the end of its turn. Damage from worms and bugs always crits against this.
 
-简体中文: 自己回合结束时孵出1个苍蝇。肉虫和昆虫对存在这个减益的目标造成伤害时，一定暴击。
+简体中文: 自己回合结束时，孵出1个苍蝇。肉虫和昆虫对存在这个减益的目标造成伤害时，一定暴击。
 
 
 ----
@@ -2109,7 +2109,7 @@ English: Scrambled
 
 English: Abilities are scrambled, temporarily.
 
-简体中文: 能力暂时打乱。
+简体中文: 能力暂时会随机变成其他能力。
 
 
 ----
@@ -2216,7 +2216,7 @@ English: Slow
 
 English: Movement range is reduced to 2 for the next {stacks} turns. Takes its turn later.
 
-简体中文: 接下来{stacks}个回合，移动范围缩短到2。行动次序延后。
+简体中文: 接下来{stacks}个回合，移动范围缩小到2。回合延后。
 
 
 ----
@@ -2224,7 +2224,7 @@ English: Movement range is reduced to 2 for the next {stacks} turns. Takes its t
 
 English: Movement range is reduced to 2. Takes its turn later.
 
-简体中文: 移动范围缩短到2。回合延后。
+简体中文: 移动范围缩小到2。回合延后。
 
 
 ----
@@ -2239,7 +2239,7 @@ English: Soul Link
 
 English: Whenever a soul linked character loses health, all soul linked characters lose that health as well.
 
-简体中文: 只要存在【灵魂链接】的角色失去生命，所有存在【灵魂链接】的角色都会失去等量生命。
+简体中文: 每当存在【灵魂链接】的角色失去生命，所有存在【灵魂链接】的其他角色都会失去等量生命。
 
 
 ----
@@ -2452,7 +2452,7 @@ English: Tech
 
 English: Increases the quality of the next item you craft or the next familiar you spawn.Up to 3 Tech can be used at a time.
 
-简体中文: 你下一次制作的道具或召唤的跟班品质提升。一次最多可以使用3点【科技】。
+简体中文: 你下一次制作的物品或召唤的跟班品质提升。一次最多可以使用3点【科技】。
 
 
 ----
@@ -2505,7 +2505,7 @@ English: Initiative Up
 
 English: You take your turn earlier in the round.
 
-简体中文: 你在这一轮的回合提前。
+简体中文: 你在一轮之中的回合提前。
 
 
 ----
@@ -2520,7 +2520,7 @@ English: Initiative Down
 
 English: You take your turn later in the round.
 
-简体中文: 你在这一轮的回合延后。
+简体中文: 你在一轮之中的回合延后。
 
 
 ----
@@ -2688,7 +2688,7 @@ English: -2 [img:dex], -2 [img:str], -2 [img:spd]. Lasts 1 turn.
 
 English: -2 [img:dex], -2 [img:str], -2 [img:spd], temporarily.
 
-简体中文: 暂时[img:dex]-2、[img:str]-2、[img:spd]-2。
+简体中文: 暂时 [img:dex]-2、[img:str]-2、[img:spd]-2。
 
 
 ----

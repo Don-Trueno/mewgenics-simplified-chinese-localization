@@ -11,7 +11,7 @@ English: Self-Assured
 
 English: Gain a random stat up whenever you down a unit.
 
-简体中文: 你每次击倒1个单位时，随机有1项属性提升。
+简体中文: 你每次击倒1个单位时，随机有1项属性+1。
 
 
 `PASSIVE_SELFASSURED2_DESC`
@@ -33,14 +33,14 @@ English: Luck Drain
 
 English: Gain +1 [img:lck] whenever a unit is downed.
 
-简体中文: 每次有单位倒地，就[img:lck]+1。
+简体中文: 每次有单位倒地，就 [img:lck]+1。
 
 
 `PASSIVE_LUCKDRAIN2_DESC`
 
 English: Gain +1 [img:lck] whenever a unit is downed.Gain an extra +2 [img:lck] whenever YOU down a unit.
 
-简体中文: 每次有单位倒地，就[img:lck]+1。如果是你击倒的，那么[img:lck]额外+2。
+简体中文: 每次有单位倒地，就 [img:lck]+1。如果是你击倒的，那么 [img:lck]额外+2。
 
 
 ----
@@ -77,14 +77,14 @@ English: Worms
 
 English: 50% chance to spawn a maggot familiar when you end your turn.
 
-简体中文: 你的回合结束时，有50%的几率召唤1个蛆虫跟班。
+简体中文: 你的回合结束时，有50%的几率召唤1个蛆跟班。
 
 
 `PASSIVE_WORMS2_DESC`
 
 English: 50% chance to spawn a mutated maggot familiar when you end your turn.
 
-简体中文: 你的回合结束时，有50%的几率召唤1个突变的蛆虫跟班。
+简体中文: 你的回合结束时，有50%的几率召唤1个突变的蛆跟班。
 
 
 ----
@@ -231,14 +231,14 @@ English: Mange
 
 English: Inflict Poison 1 on units that contact you.
 
-简体中文: 接触到你的单位会获得1层【中毒】。
+简体中文: 单位接触你时，会获得1层【中毒】。
 
 
 `PASSIVE_MANGE2_DESC`
 
 English: Inflict 1 Poison, Bleed, Bruise, Weakness, and Leech on units that contact you.
 
-简体中文: 接触到你的单位会获得1层【中毒】、1层【出血】、1层【瘀伤】、1层【虚弱】、1层【水蛭】。
+简体中文: 单位接触你时，会获得1层【中毒】、1层【出血】、1层【瘀伤】、1层【虚弱】、1层【水蛭】。
 
 
 ----
@@ -253,14 +253,14 @@ English: E-Tank
 
 English: Start each battle with +20 unfilled max health.
 
-简体中文: 每场战斗开始时，生命上限+20（生命不补满）。
+简体中文: 每场战斗开始时，生命上限+20（当前生命不变）。
 
 
 `PASSIVE_ETANK2_DESC`
 
 English: Start each battle with +50 unfilled max health.
 
-简体中文: 每场战斗开始时，生命上限+50（生命不补满）。
+简体中文: 每场战斗开始时，生命上限+50（当前生命不变）。
 
 
 ----
@@ -275,14 +275,14 @@ English: Careful
 
 English: Damage you deal to other allies is reduced to 0.
 
-简体中文: 你对友方造成的伤害变成0。
+简体中文: 你对其他友方造成的伤害变成0。
 
 
 `PASSIVE_CAREFUL2_DESC`
 
 English: Damage you deal to other allies is reduced to 0. You cannot inflict debuffs on other allies.You are careful in many other ways too.
 
-简体中文: 你对友方造成的伤害变成0。你也不会对友方施加减益。而且你其他很多事情也都很小心。
+简体中文: 你对其他友方造成的伤害变成0。你也不会对友方施加减益。而且你其他很多事情也都很小心。
 
 
 ----
@@ -295,16 +295,16 @@ English: Dirty Claws
 
 `PASSIVE_DIRTYCLAWS_DESC`
 
-English: Your physical attacks on Poisoned or Bleeding enemies inflict +1 Poison and/or Bleed.
+English: Your physical attacks on Poisoned or Bleeding units inflict +1 Poison and/or Bleed.
 
-简体中文: 如果敌人已经【中毒】或者【出血】，你的物理攻击会令其【中毒】+1和/或【出血】+1。
+简体中文: 如果单位已经【中毒】或者【出血】，你的物理攻击会令其【中毒】+1和/或【出血】+1。
 
 
 `PASSIVE_DIRTYCLAWS2_DESC`
 
-English: Your basic attack inflicts Poison 1 and Bleed 1. Your physical attacks on Poisoned or Bleeding enemies inflict +1 Poison and/or Bleed.
+English: Your basic attack inflicts Poison 1 and Bleed 1. Your physical attacks on Poisoned or Bleeding units inflict +1 Poison and/or Bleed.
 
-简体中文: 你的普通攻击会施加1层【中毒】和1层【出血】。如果敌人已经【中毒】或者【出血】，你的物理攻击会令其【中毒】+1和/或【出血】+1。
+简体中文: 你的普通攻击会施加1层【中毒】和1层【出血】。如果单位已经【中毒】或者【出血】，你的物理攻击会令其【中毒】+1和/或【出血】+1。
 
 
 ----
@@ -312,7 +312,7 @@ English: Your basic attack inflicts Poison 1 and Bleed 1. Your physical attacks 
 
 English: Late Bloomer
 
-简体中文: 大器晚成
+简体中文: 大花晚开
 
 
 `PASSIVE_LATEBLOOMER_DESC`
@@ -502,7 +502,7 @@ English: +1 Magic Damage.
 
 English: +1 Magic Damage for every 3 [img:cha] you have.
 
-简体中文: 每有3点[img:cha]，魔法伤害就+1。
+简体中文: 每有3点 [img:cha]，魔法伤害就+1。
 
 
 ----
@@ -590,7 +590,7 @@ English: Small enemies won't attack you.
 
 English: Small enemies won't attack you.Inflict Fear 1 on units that contact or attack you.
 
-简体中文: 小型敌人不会攻击你。攻击或接触到你的单位会获得1层【害怕】。
+简体中文: 小型敌人不会攻击你。单位攻击或接触你时，会获得1层【害怕】。
 
 
 ----
@@ -627,14 +627,14 @@ English: Whipcracker
 
 English: When you damage an ally they gain +1 Damage.
 
-简体中文: 你伤害到友方时，友方伤害+1。
+简体中文: 你伤害到友方时，受到伤害的友方伤害+1。
 
 
 `PASSIVE_WHIPCRACKER2_DESC`
 
 English: When you damage an ally they gain +1 Damage and +1 [img:spd].
 
-简体中文: 你伤害到友方时，友方伤害+1，[img:spd]+1。
+简体中文: 你伤害到友方时，受到伤害的友方伤害+1，[img:spd]+1。
 
 
 ----
@@ -715,7 +715,7 @@ English: Patience
 
 English: If you end your turn without taking any actions, gain an extra turn at the end of the round. You don't regenerate mana on your main turn if you pass it.
 
-简体中文: 如果你不行动直接结束回合，那么可以在一轮结束时获得1个额外回合。如果你跳过原始回合，那么额外回合魔能不会自然恢复。
+简体中文: 如果你不行动直接结束回合，那么可以在一轮结束时获得1个额外回合。跳过的这个回合结束时，你的魔能不会自然恢复。
 
 
 `PASSIVE_PATIENCE2_DESC`
@@ -810,7 +810,7 @@ English: Actions with a once per battle restriction can be cast once per turn in
 
 English: Actions with a once per battle restriction can be cast once per turn instead.Actions with a once per turn restriction have a 50% chance to be castable again.
 
-简体中文: 如果一个行动原本每场战斗可以用1次，现在改为每个回合能用一次。如果一个行动原本每个回合只能用一次，现在有50%的几率再使用一次。
+简体中文: 如果一个行动原本每场战斗可以用1次，现在改为每个回合能用一次。如果一个行动原本每个回合可以用1次，现在有50%的几率再使用一次。
 
 
 ----
@@ -825,14 +825,14 @@ English: Death's Door
 
 English: While you're at 1 HP, your spells cost 1 mana, but can only be cast once per turn.
 
-简体中文: 你生命只剩1点时，你的所有法术耗费1点魔能，但每个回合只能施放1次。
+简体中文: 你生命只剩1点时，你的所有法术魔能耗费为1，但每个法术每回合只能施放1次。
 
 
 `PASSIVE_DEATHSDOOR2_DESC`
 
 English: While you're at 5 or fewer HP, your spells cost 1 mana, but can only be cast once per turn.
 
-简体中文: 你生命不多于5点时，你的所有法术耗费1点魔能，但每个回合只能施放1次。
+简体中文: 你生命不多于5点时，你的所有法术魔能耗费为1，但每个法术每回合只能施放1次。
 
 
 ----
@@ -891,14 +891,14 @@ English: Strength in Numbers
 
 English: Your familiars have +1 Damage for each other familiar you have.
 
-简体中文: 你每多1个跟班，你的跟班就伤害+1。
+简体中文: 你每有1个跟班，你的其他跟班就伤害+1。
 
 
 `PASSIVE_STRENGTHINNUMBERS2_DESC`
 
 English: You and your familiars have +1 Damage for each other familiar you have.
 
-简体中文: 你每多1个跟班，你和你的跟班就伤害+1。
+简体中文: 你每有1个跟班，你和你的其他跟班就伤害+1。
 
 
 ----
@@ -1265,14 +1265,14 @@ English: Zenkai Boost
 
 English: If you end battle with 1 HP, gain +1 to a random stat permanently and start the next battle at full HP with All Stats Up 3.
 
-简体中文: 如果你结束战斗时只有1点生命，那么随机1项属性永久+1，而且下一场战斗开始时，生命全满，同时所有属性提升3。
+简体中文: 如果你结束战斗时只有1点生命，那么随机1项属性永久+1，而且下一场战斗开始时，生命全满，同时所有属性+3。
 
 
 `PASSIVE_ZENKAIBOOST2_DESC`
 
 English: If you end battle with 1 HP, gain +1 to 3 random stats permanently and start the next battle at full HP with All Stats Up 3.
 
-简体中文: 如果你结束战斗时只有1点生命，那么随机3项属性永久+1，而且下一场战斗开始时，生命全满，同时所有属性提升3。
+简体中文: 如果你结束战斗时只有1点生命，那么属性随机永久提升3次，每次有1项+1，而且下一场战斗开始时，生命全满，同时所有属性+3。
 
 
 ----

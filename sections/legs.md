@@ -74,7 +74,7 @@ English: Your weapons have +1 Damage.
 
 English: Ice immunity.
 
-简体中文: 免疫冰冻。
+简体中文: 免疫冰霜。
 
 
 `MUTATION_LEGS_317_DESC`
@@ -102,7 +102,7 @@ English: 10% chance to gain a bonus attack each turn.
 
 English: Moving through water tiles costs 0 movement.
 
-简体中文: 走水方格不耗费移动次数。
+简体中文: 走水方格不耗费移动点数。
 
 
 `MUTATION_LEGS_325_DESC`
@@ -123,7 +123,7 @@ English: Your basic attack inflicts a random debuff.
 
 English: Gain 2 random stat ups and 1 random stat down at the end of each turn.
 
-简体中文: 每个回合结束时，随机有2项属性提升、1项属性降低。
+简体中文: 每个回合结束时，属性随机提升2次，每次有1项+1；同时随机1项属性-1。
 
 
 `MUTATION_LEGS_328_DESC`

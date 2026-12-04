@@ -55,14 +55,14 @@ English: Malaise
 
 English: Inflict Weakness on units in an area.
 
-简体中文: 对1片区域的单位施加【虚弱】。
+简体中文: 对1片区域的单位造成【虚弱】。
 
 
 `ABILITY_MALAISE2_DESC`
 
 English: Inflict Weakness and Poison on units in an area.
 
-简体中文: 对1片区域的单位施加【虚弱】和【中毒】。
+简体中文: 对1片区域的单位造成【虚弱】和【中毒】。
 
 
 ----
@@ -121,14 +121,14 @@ English: Convert
 
 English: Inflict Charm 2 on an adjacent unit.
 
-简体中文: 对前后左右相邻的1个单位施加2层【洗脑】。
+简体中文: 对前后左右相邻的1个单位造成2层【洗脑】。
 
 
 `ABILITY_CONVERT2_DESC`
 
 English: Inflict Charm 2 on an adjacent unit. Non-boss enemies with less than 25% health join your party.
 
-简体中文: 对前后左右相邻的1个单位施加2层【洗脑】。如果对方是生命少于25%的敌人，但不是头目，那么加入你的队伍。
+简体中文: 对前后左右相邻的1个单位造成2层【洗脑】。如果对方是生命少于25%的敌人，但不是头目，那么加入你的队伍。
 
 
 ----
@@ -187,14 +187,14 @@ English: Heretic Mark
 
 English: Inflict Ostracized 2 on a unit.
 
-简体中文: 对1个单位施加2层【孤立】。
+简体中文: 对1个单位造成2层【孤立】。
 
 
 `ABILITY_HERETICMARK2_DESC`
 
 English: Inflict Ostracized 4 on a unit.
 
-简体中文: 对1个单位施加4层【孤立】。
+简体中文: 对1个单位造成4层【孤立】。
 
 
 ----
@@ -238,7 +238,7 @@ English: Give a unit +10 [img:spd] until the end of its next turn.
 
 English: Give units in an area +10 [img:spd] until the end of their next turns.
 
-简体中文: 令1片区域的单位[img:spd]+10，持续到他们各自下个回合结束。
+简体中文: 令1片区域的单位[img:spd]+10，持续到它们各自下个回合结束。
 
 
 ----
@@ -326,7 +326,7 @@ English: Dash forward, heal a unit and give it a random stat up.
 
 English: Dash forward, heal a unit and give it 3 random stat ups.
 
-简体中文: 向前突进，治疗1个单位，同时令它的属性随机提升3次。
+简体中文: 向前突进，治疗1个单位，同时令它的属性随机提升3次，每次有1项+1。
 
 
 ----
@@ -451,14 +451,14 @@ English: Revive
 
 English: Revive a body to 50% HP and cure one of its injuries.
 
-简体中文: 令1具尸体以50%的生命复活，而且治好它1层伤残。
+简体中文: 令1具尸体以50%的生命复活，而且治好它1处伤残。
 
 
 `ABILITY_REVIVE2_DESC`
 
 English: Revive a body to 100% HP and cure one of its injuries. If it was an enemy, it gets charmed.
 
-简体中文: 令1具尸体以100%的生命复活，而且治好它1层伤残。它如果是敌人，会被【洗脑】。
+简体中文: 令1具尸体以100%的生命复活，而且治好它1处伤残。它如果是敌人，会被【洗脑】。
 
 
 ----
@@ -568,7 +568,7 @@ English: You and your allies move toward the nearest enemy.
 
 English: You and your allies move toward the nearest enemy and gain +1 [img:str].
 
-简体中文: 你和友方会朝距离最近的敌人移动，而且[img:str]+1。
+简体中文: 你和友方会朝距离最近的敌人移动，而且 [img:str]+1。
 
 
 ----
@@ -634,7 +634,7 @@ English: Give +2 Diminishing Health Regeneration and +1 to a random stat to an a
 
 English: Give +2 Diminishing Health Regeneration and +1 to 2 random stats to any unit.
 
-简体中文: 令场上任一单位获得2层递减的生命自然恢复，同时随机2项属性+1。
+简体中文: 令任一单位获得2层递减的生命自然恢复，同时随机提升2次属性，每次有1项+1。
 
 
 ----
@@ -649,14 +649,14 @@ English: An Eye for an Eye
 
 English: A melee attack that inflicts Blind 5 and Bleed 1.
 
-简体中文: 近身攻击，施加5层【瞎眼】和1层【出血】。
+简体中文: 近身攻击，造成5层【瞎眼】和1层【出血】。
 
 
 `ABILITY_EYEFORANEYE2_DESC`
 
 English: A melee attack that inflicts Blind 5, Bleed 1, and Madness 1.
 
-简体中文: 近身攻击，施加5层【瞎眼】、1层【出血】和1层【癫狂】。
+简体中文: 近身攻击，造成5层【瞎眼】、1层【出血】和1层【癫狂】。
 
 
 ----
@@ -671,14 +671,14 @@ English: Wrath of God
 
 English: Deal holy damage and inflict Blind to everything except for a safe circle around you. This vaporizes units it kills.
 
-简体中文: 对全场单位造成神圣伤害，而且令他们【瞎眼】，你周围安全圈内的单位除外。这个法术击杀的单位会汽化。
+简体中文: 对全场单位造成神圣伤害，而且令它们【瞎眼】，你周围安全圈内的单位除外。这个法术击杀的单位会汽化。
 
 
 `ABILITY_WRATHOFGOD2_DESC`
 
 English: Deal holy damage and inflict Blind to all enemies. This vaporizes units it kills.
 
-简体中文: 对你周围的敌人造成神圣伤害，而且令他们【瞎眼】。这个法术击杀的单位会被汽化。
+简体中文: 对所有敌人造成神圣伤害，而且令它们【瞎眼】。这个法术击杀的单位会被汽化。
 
 
 ----
@@ -700,7 +700,7 @@ English: Heal a unit and remove its debuffs. That unit gets +1 to a random stat 
 
 English: Heal or revive a unit and remove its debuffs. That unit gets +1 to 3 random stats and becomes the Alpha.If there is an Alpha, this spell has infinite range and must target it.
 
-简体中文: 治疗或复活1个单位，同时清除它的减益。这个单位随机3项属性+1，同时成为头猫。如果场上已有头猫，那么这个法术范围无限，必须以它为目标。
+简体中文: 治疗或复活1个单位，同时清除它的减益。这个单位属性随机提升3次，每次有1项+1，同时成为头猫。如果场上已有头猫，那么这个法术范围无限，必须以它为目标。
 
 
 ----
@@ -715,14 +715,14 @@ English: Divine Protection
 
 English: Give a unit +1 [img:divineshield] and +1 Kinetic Spikes. That unit becomes the Alpha.If there is an Alpha, this spell costs less and must target it.
 
-简体中文: 令1个单位[img:divineshield]+1、【动能尖刺】+1。这个单位成为头猫。如果场上已有头猫，这个法术耗费减少，而且必须以它为目标。
+简体中文: 令1个单位 [img:divineshield]+1、【动能尖刺】+1。这个单位成为头猫。如果场上已有头猫，这个法术耗费减少，而且必须以它为目标。
 
 
 `ABILITY_DIVINEPROTECTION2_DESC`
 
 English: Give a unit anywhere +1 [img:divineshield] and +2 Kinetic Spikes. That unit becomes the Alpha.If there is an Alpha, this spell costs less and must target it.
 
-简体中文: 令场上任意位置的1个单位[img:divineshield]+1、【动能尖刺】+2。这个单位成为头猫。如果场上已有头猫，那么这个法术耗费减少，而且必须以它为目标。
+简体中文: 令场上任意位置的1个单位 [img:divineshield]+1、【动能尖刺】+2。这个单位成为头猫。如果场上已有头猫，那么这个法术耗费减少，而且必须以它为目标。
 
 
 ----
@@ -788,7 +788,7 @@ English: Gain All Stats Up. This spell costs 1 mana less for each HP you healed 
 
 English: Gain All Stats Up and +1 [img:divineshield]. This spell costs 1 mana less for each HP you healed other units this turn.[s:.7](Castable once per turn.)[/s]
 
-简体中文: 所有属性提升，同时[img:divineshield]+1。自身这个回合已经给其他单位恢复了几点生命，这个法术的魔能耗费就减少几点。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: 所有属性提升，同时 [img:divineshield]+1。自身这个回合已经给其他单位恢复了几点生命，这个法术的魔能耗费就减少几点。[s:.7]（每个回合可以施放1次）[/s]
 
 
 ----
@@ -862,7 +862,7 @@ English: Revive a body to 1 HP.
 
 English: Revive a body to 1 HP. Give that unit +1 [img:divineshield] and All Stats Up.
 
-简体中文: 令1具尸体以1点生命复活。令它[img:divineshield]+1，同时所有属性提升。
+简体中文: 令1具尸体以1点生命复活。令它 [img:divineshield]+1，同时所有属性提升。
 
 
 ----
@@ -897,16 +897,16 @@ English: Pray
 
 `ABILITY_PRAY_DESC`
 
-English: Give another unit +5 [img:lck] until the end of its next turn.
+English: Give a unit +5 [img:lck] until the end of its next turn.
 
-简体中文: 令另外1个单位[img:lck]+5，效果持续到它下个回合结束。
+简体中文: 令1个单位 [img:lck]+5，效果持续到它下个回合结束。
 
 
 `ABILITY_PRAY2_DESC`
 
 English: Give allies +5 [img:lck] and enemies -5 [img:lck] until the end of their next turns, in an area.
 
-简体中文: 令1片区域的友方[img:lck]+5、敌人[img:lck]-5，效果持续到他们各自下个回合结束。
+简体中文: 令1片区域的友方 [img:lck]+5、敌人 [img:lck]-5，效果持续到它们各自下个回合结束。
 
 
 ----
@@ -965,14 +965,14 @@ English: Booster
 
 English: Heal an adjacent unit. Excess healing is converted to an equal amount of random stat ups.
 
-简体中文: 治疗前后左右相邻的1个单位。如果治疗效果有溢出，那么溢出了多少，属性就随机提升多少次。
+简体中文: 治疗前后左右相邻的1个单位。如果治疗效果有溢出，那么溢出了多少，属性就随机提升多少次，每次有1项+1。
 
 
 `ABILITY_BOOSTER2_DESC`
 
 English: Heal a unit at range. Excess healing is converted to an equal amount of random stat ups.
 
-简体中文: 远程治疗1个单位。如果治疗效果有溢出，那么溢出了多少，属性就随机提升多少次。
+简体中文: 远程治疗1个单位。如果治疗效果有溢出，那么溢出了多少，属性就随机提升多少次，每次有1项+1。
 
 
 ----
@@ -1009,14 +1009,14 @@ English: Blinding Lights
 
 English: Inflict Blind 1 on each unit in an area.
 
-简体中文: 对1片区域所有单位施加1层【瞎眼】。
+简体中文: 对1片区域所有单位造成1层【瞎眼】。
 
 
 `ABILITY_BLINDINGLIGHT2_DESC`
 
 English: Inflict Blind 2 on each unit in a larger area.
 
-简体中文: 对更大1片区域内的所有单位施加2层【瞎眼】。
+简体中文: 对更大1片区域内的所有单位造成2层【瞎眼】。
 
 
 ----
@@ -1031,14 +1031,14 @@ English: Circle of Protection
 
 English: Give +1 [img:divineshield] to each unit within 2 tiles of you.
 
-简体中文: 令你周围2格之内的每个单位[img:divineshield]+1。
+简体中文: 令你周围2格之内的每个单位 [img:divineshield]+1。
 
 
 `ABILITY_CIRCLEOFPROTECTION2_DESC`
 
 English: Give +1 [img:divineshield] and +1 Health Regeneration to each unit within 2 tiles of you.[s:.7](This spell costs less.)[/s]
 
-简体中文: 令你周围2格之内的每个单位[img:divineshield]+1、生命自然恢复+1。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 令你周围2格之内的每个单位 [img:divineshield]+1、生命自然恢复+1。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1104,7 +1104,7 @@ English: Force a nearby unit to move away from you.
 
 English: Force a nearby unit to move away from you. If it was an enemy, inflict Madness 1 and Confusion 1.
 
-简体中文: 强迫附近1个单位远离你。如果它是敌人，那么施加1层【癫狂】和1层【混乱】。
+简体中文: 强迫附近1个单位远离你。如果它是敌人，那么造成1层【癫狂】和1层【混乱】。
 
 
 ----

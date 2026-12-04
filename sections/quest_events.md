@@ -316,7 +316,7 @@ English: {Catname} lies sacrificed on top of the altar. The altar is pleased, bu
 
 English: {Catname} is dead.For a long moment no one moves or speaks...They made it all this way together, and now {catname} will not be returning home.
 
-简体中文: {Catname}死了。过了好长一段时间，猫猫们一动不动，一言不发……大家一路同甘共苦走了这么远，可{catname}再也回不了家了。
+简体中文: {Catname}死了。猫猫们一动不动，一言不发，就这样过了很长时间……大家一路同甘共苦走了这么远，可{catname}再也回不了家了。
 
 
 ----
@@ -676,7 +676,7 @@ English: Guts spilled out onto the ground, the corpse of The Fetal Creator lies 
 
 English: {catname} reaches down and rips apart the creator's body.Inside {he} finds a legendary item!
 
-简体中文: {catname}俯下身，一把扯开胎儿的尸体。然后{he}居然从里头发现了一件传说东西！
+简体中文: {catname}俯下身，一把扯开胎儿的尸体。然后{he}居然从里头发现了一件传说物品！
 
 
 ----

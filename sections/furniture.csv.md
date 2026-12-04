@@ -396,7 +396,7 @@ English: Cat Bed
 
 English: Cat Table A
 
-简体中文: 猫咪桌子 ·一
+简体中文: 猫咪桌子·一
 
 
 ----
@@ -436,7 +436,7 @@ English: Suspended Cat Shelf
 
 English: Cat Table B
 
-简体中文: 猫咪桌子 ·二
+简体中文: 猫咪桌子·二
 
 
 ----
@@ -444,7 +444,7 @@ English: Cat Table B
 
 English: Wooden Shelf A
 
-简体中文: 木头置物架 ·一
+简体中文: 木头置物架·一
 
 
 ----
@@ -516,7 +516,7 @@ English: Suspended Wooden Shelf
 
 English: Wooden Shelf B
 
-简体中文: 木头置物架 ·二
+简体中文: 木头置物架·二
 
 
 ----
@@ -780,7 +780,7 @@ English: Guts Table
 
 English: Guts Side Table A
 
-简体中文: 内脏边几 ·一
+简体中文: 内脏边几·一
 
 
 ----
@@ -796,7 +796,7 @@ English: Guts Sink
 
 English: Guts Side Table B
 
-简体中文: 内脏边几 ·二
+简体中文: 内脏边几·二
 
 
 ----
@@ -812,7 +812,7 @@ English: Guts Toilet
 
 English: Guts Lamp A
 
-简体中文: 内脏灯 ·一
+简体中文: 内脏灯·一
 
 
 ----
@@ -820,7 +820,7 @@ English: Guts Lamp A
 
 English: Guts Lamp B
 
-简体中文: 内脏灯 ·二
+简体中文: 内脏灯·二
 
 
 ----
@@ -852,7 +852,7 @@ English: Crystal Toilet
 
 English: Crystal Dresser A
 
-简体中文: 水晶斗柜 ·一
+简体中文: 水晶斗柜·一
 
 
 ----
@@ -884,7 +884,7 @@ English: Crystal Chandelier
 
 English: Crystal Dresser B
 
-简体中文: 水晶斗柜 ·二
+简体中文: 水晶斗柜·二
 
 
 ----
@@ -1020,7 +1020,7 @@ English: Monster Dresser
 
 English: Monster Table A
 
-简体中文: 怪物桌子 ·一
+简体中文: 怪物桌子·一
 
 
 ----
@@ -1028,7 +1028,7 @@ English: Monster Table A
 
 English: Suspended Monster Shelf A
 
-简体中文: 怪物悬空置物架 ·一
+简体中文: 怪物悬空置物架·一
 
 
 ----
@@ -1044,7 +1044,7 @@ English: Monster Side Table
 
 English: Suspended Monster Shelf B
 
-简体中文: 怪物悬空置物架 ·二
+简体中文: 怪物悬空置物架·二
 
 
 ----
@@ -1060,7 +1060,7 @@ English: Monster Chair
 
 English: Monster Table B
 
-简体中文: 怪物桌子 ·二
+简体中文: 怪物桌子·二
 
 
 ----
@@ -1132,7 +1132,7 @@ English: Angelic Toilet
 
 English: Angelic Table A
 
-简体中文: 天使桌子 ·一
+简体中文: 天使桌子·一
 
 
 ----
@@ -1140,7 +1140,7 @@ English: Angelic Table A
 
 English: Angelic Table B
 
-简体中文: 天使桌子 ·二
+简体中文: 天使桌子·二
 
 
 ----
@@ -1268,7 +1268,7 @@ English: Elegant Desk
 
 English: Elegant Dresser A
 
-简体中文: 典雅斗柜 ·一
+简体中文: 典雅斗柜·一
 
 
 ----
@@ -1276,7 +1276,7 @@ English: Elegant Dresser A
 
 English: Elegant Dresser B
 
-简体中文: 典雅斗柜 ·二
+简体中文: 典雅斗柜·二
 
 
 ----
@@ -1284,7 +1284,7 @@ English: Elegant Dresser B
 
 English: Elegant Side Table A
 
-简体中文: 典雅边几 ·一
+简体中文: 典雅边几·一
 
 
 ----
@@ -1292,7 +1292,7 @@ English: Elegant Side Table A
 
 English: Elegant Side Table B
 
-简体中文: 典雅边几 ·二
+简体中文: 典雅边几·二
 
 
 ----
@@ -1644,7 +1644,7 @@ English: 90s Stool
 
 English: Mushroom Table A
 
-简体中文: 蘑菇桌子 ·一
+简体中文: 蘑菇桌子·一
 
 
 ----
@@ -1652,7 +1652,7 @@ English: Mushroom Table A
 
 English: Mushroom Stool A
 
-简体中文: 蘑菇凳子 ·一
+简体中文: 蘑菇凳子·一
 
 
 ----
@@ -1660,7 +1660,7 @@ English: Mushroom Stool A
 
 English: Mushroom Stool B
 
-简体中文: 蘑菇凳子 ·二
+简体中文: 蘑菇凳子·二
 
 
 ----
@@ -1676,7 +1676,7 @@ English: Mushroom Chair
 
 English: Mushroom Table B
 
-简体中文: 蘑菇桌子 ·二
+简体中文: 蘑菇桌子·二
 
 
 ----
@@ -1700,7 +1700,7 @@ English: Mushroom Shelf
 
 English: Suspended Mushroom Shelf A
 
-简体中文: 蘑菇悬空置物架 ·一
+简体中文: 蘑菇悬空置物架·一
 
 
 ----
@@ -1708,7 +1708,7 @@ English: Suspended Mushroom Shelf A
 
 English: Suspended Mushroom Shelf B
 
-简体中文: 蘑菇悬空置物架 ·二
+简体中文: 蘑菇悬空置物架·二
 
 
 ----
@@ -1716,7 +1716,7 @@ English: Suspended Mushroom Shelf B
 
 English: Mushroom Stool C
 
-简体中文: 蘑菇凳子 ·三
+简体中文: 蘑菇凳子·三
 
 
 ----
@@ -1732,7 +1732,7 @@ English: Rustic Dresser
 
 English: Suspended Rustic Shelf A
 
-简体中文: 乡村风悬空置物架 ·一
+简体中文: 乡村风悬空置物架·一
 
 
 ----
@@ -1740,7 +1740,7 @@ English: Suspended Rustic Shelf A
 
 English: Suspended Rustic Shelf B
 
-简体中文: 乡村风悬空置物架 ·二
+简体中文: 乡村风悬空置物架·二
 
 
 ----
@@ -1812,7 +1812,7 @@ English: Cute Dresser
 
 English: Cute Side Table A
 
-简体中文: 可爱边几 ·一
+简体中文: 可爱边几·一
 
 
 ----
@@ -1876,7 +1876,7 @@ English: Cute Coffee Table
 
 English: Cute Side Table B
 
-简体中文: 可爱边几 ·二
+简体中文: 可爱边几·二
 
 
 ----
@@ -1932,7 +1932,7 @@ English: Lord Shiva Statue
 
 English: Laughing Buddha Statue
 
-简体中文: 弥勒佛像
+简体中文: 笑面佛像
 
 
 ----
@@ -2396,7 +2396,7 @@ English: Speaker
 
 English: Books A
 
-简体中文: 几本书 ·一
+简体中文: 几本书·一
 
 
 ----
@@ -2404,7 +2404,7 @@ English: Books A
 
 English: Books B
 
-简体中文: 几本书 ·二
+简体中文: 几本书·二
 
 
 ----
@@ -2412,7 +2412,7 @@ English: Books B
 
 English: Books C
 
-简体中文: 几本书 ·三
+简体中文: 几本书·三
 
 
 ----
@@ -2420,7 +2420,7 @@ English: Books C
 
 English: Books D
 
-简体中文: 几本书 ·四
+简体中文: 几本书·四
 
 
 ----
@@ -2604,7 +2604,7 @@ English: Toxic Waste
 
 English: Crate
 
-简体中文: 板条箱
+简体中文: 木箱
 
 
 ----
@@ -2628,7 +2628,7 @@ English: Cardboard Box
 
 English: Microwave A
 
-简体中文: 微波炉 ·一
+简体中文: 微波炉·一
 
 
 ----
@@ -2636,7 +2636,7 @@ English: Microwave A
 
 English: Microwave B
 
-简体中文: 微波炉 ·二
+简体中文: 微波炉·二
 
 
 ----
@@ -2644,7 +2644,7 @@ English: Microwave B
 
 English: Microwave C
 
-简体中文: 微波炉 ·三
+简体中文: 微波炉·三
 
 
 ----
@@ -2732,7 +2732,7 @@ English: Broken Jar
 
 English: Head In Jar A
 
-简体中文: 罐中的头 ·一
+简体中文: 罐中的头·一
 
 
 ----
@@ -2740,7 +2740,7 @@ English: Head In Jar A
 
 English: Head In Jar B
 
-简体中文: 罐中的头 ·二
+简体中文: 罐中的头·二
 
 
 ----
@@ -3060,7 +3060,7 @@ English: Filing Cabinet
 
 English: Cat Tree A
 
-简体中文: 猫爬架 ·一
+简体中文: 猫爬架·一
 
 
 ----
@@ -3068,7 +3068,7 @@ English: Cat Tree A
 
 English: Cat Tree B
 
-简体中文: 猫爬架 ·二
+简体中文: 猫爬架·二
 
 
 ----
@@ -3076,7 +3076,7 @@ English: Cat Tree B
 
 English: Cat Tree C
 
-简体中文: 猫爬架 ·三
+简体中文: 猫爬架·三
 
 
 ----
@@ -3204,7 +3204,7 @@ English: Framed Picasso
 
 English: Framed Keith Haring
 
-简体中文: 凯斯·哈林
+简体中文: 凯斯·哈林风格挂画
 
 
 ----
@@ -3372,7 +3372,7 @@ English: Tonetta Mask
 
 English: Hockey Mask
 
-简体中文: 曲棍球面罩
+简体中文: 冰球面罩
 
 
 ----
@@ -4580,7 +4580,7 @@ English: Ooze Canister
 
 English: Jar of Diseases
 
-简体中文: 一罐疾病
+简体中文: 一罐病菌
 
 
 ----

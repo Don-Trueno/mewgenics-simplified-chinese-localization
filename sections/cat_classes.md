@@ -161,7 +161,7 @@ English: Tinkerer
 
 English: A crafty inventor! Tinkerers are great at crafting temporary weapons and using all sorts of crazy gadgets!
 
-简体中文: 发明家，心灵手巧！工匠擅长做临时用的武器，还擅长用各种稀奇古怪的小玩意！
+简体中文: 发明家，心灵手巧！工匠擅长做临时用的武器，还擅长用各种稀奇古怪的装置！
 
 
 ----
@@ -174,9 +174,9 @@ English: Necromancer
 
 `CAT_CLASS_NECROMANCER_DESC`
 
-English: Rise from the dead! Necromancers are great at playing with corpses and leeching life from enemies!
+English: Rise from the dead! Necromancers are great at playing with corpses and leeching life from enemies! Necromancers also remain elligible for level up when downed!
 
-简体中文: 死了也能爬起来！死灵法师擅长操纵死尸，还能摄取敌人的生命！
+简体中文: 死了也能爬起来！死灵法师擅长操纵死尸，还能摄取敌人的生命！死灵法师就算倒地也可以升级！
 
 
 ----
@@ -206,4 +206,4 @@ English: Jester
 
 English: You can be anything! Jesters have no limits!
 
-简体中文: 你的潜力无限！小丑的职业没有限制！
+简体中文: 你的潜力无限！小丑没有限制！

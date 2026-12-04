@@ -1038,7 +1038,7 @@ English: Brain Missile
 
 English: Shoot an infinite-range projectile that can't miss.
 
-简体中文: 发射1发射程无限的投射物，不会落空。
+简体中文: 发射1发范围无限的投射物，不会落空。
 
 
 ----
@@ -1525,7 +1525,7 @@ English: Tumor Dash
 
 English: Spit Lava
 
-简体中文: 吐熔岩
+简体中文: 吐岩浆
 
 
 ----
@@ -1853,7 +1853,7 @@ English: Befehl
 
 English: Lasagnefloppen
 
-简体中文: 拉扎涅弗洛彭
+简体中文: 千层面扑砸
 
 
 ----

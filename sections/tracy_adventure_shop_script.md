@@ -4,7 +4,7 @@
 
 English: {name}.{desc}
 
-简体中文: {name}。{desc}
+简体中文: [s:.8]{name}。{desc}[/s]
 
 
 ----
@@ -73,7 +73,7 @@ English: Oh it's you again, hard to see down here...
 
 English: Wanna buy something? All proceeds go to exploited animals.
 
-简体中文: 买点什么？所有收益都会捐给受剥削的小动物。
+简体中文: 买点什么？本店所有收入都会用来帮助受剥削的动物。
 
 
 ----
@@ -210,7 +210,7 @@ English: Ga ga foof!?
 
 English: Oh my God! A friend!?
 
-简体中文: 我的上帝啊！朋友来了！？
+简体中文: 我的上帝啊！有朋友来了！？
 
 
 `NPC_TRACY_SHOP_WELCOME_THEEND_2`

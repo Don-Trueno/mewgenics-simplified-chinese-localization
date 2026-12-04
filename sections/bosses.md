@@ -270,7 +270,7 @@ English: Moon Hand
 
 English: Will grab units that end movement directly in front of it.Attack it to turn it away from you.Attacking it from behind will force it to dash attack or drop what its holding.
 
-简体中文: 会抓住停在自己正前方的单位。攻击这个单位，令它背对自己。如果身后受到攻击，会被迫突进攻击，或丢掉手里的东西。
+简体中文: 会抓住在自己正前方结束移动的单位。攻击这个单位，令它背对自己。如果身后受到攻击，会被迫突进攻击，或丢掉手里的东西。
 
 
 ----
@@ -639,7 +639,7 @@ English: Shes here to help, and trying her best!
 
 English: {organname}
 
-简体中文: {organname}
+简体中文: [f:NPCFont_OrganGrinder]{organname}[/f]
 
 
 ----

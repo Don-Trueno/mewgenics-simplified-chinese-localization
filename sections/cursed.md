@@ -11,7 +11,7 @@ English: Bird Poop
 
 English: +50% chance for an extra bird to spawn at the start of each battle.
 
-简体中文: 每场战斗开始时，额外出现1只鸟的几率+50%。
+简体中文: 每场战斗开始时，额外出现1个鸟的几率+50%。
 
 
 ----
@@ -26,7 +26,7 @@ English: Callus
 
 English: Permanently gain +2 [img:shield] each time you end a battle with 1 or more [img:shield].
 
-简体中文: 每场战斗结束时，如果你的[img:shield]不少于1，那么永久[img:shield]+2。
+简体中文: 每场战斗结束时，如果你的 [img:shield]不少于1，那么永久 [img:shield]+2。
 
 
 ----
@@ -114,9 +114,9 @@ English: Child's Skull
 
 `ITEM_CHILDSSKULL_DESC`
 
-English: Your basic attack is a weak tear shot. You can use your basic attack an extra time each turn.
+English: Your basic attack is a weak tear shot. You can use your basic attack 3 extra times each turn.
 
-简体中文: 你的普通攻击变成1滴很弱的眼泪。你每个回合可以额外使用1次普通攻击。
+简体中文: 你的普通攻击变成1滴很弱的眼泪。你每个回合可以额外使用3次普通攻击。
 
 
 ----
@@ -129,9 +129,9 @@ English: Cursed Hairball
 
 `ITEM_CURSEDHAIRBALL_DESC`
 
-English: Your basic attack inflicts Poison 2. Start each battle with Poison 3.
+English: Your basic attack inflicts Poison 2. Start each battle with Poison 1.
 
-简体中文: 你的普通攻击施加2层【中毒】。每场战斗开始时，自带3层【中毒】。
+简体中文: 你的普通攻击施加2层【中毒】。每场战斗开始时，自带1层【中毒】。
 
 
 ----

@@ -19,7 +19,7 @@ English: Imbues its owner with an extra turn and the power to Bite
 
 English: Brimstone Rune
 
-简体中文: 硫磺符文
+简体中文: 硫磺火符文
 
 
 `KEYWORD_TOR_FIRE_DESC`
@@ -71,4 +71,4 @@ English: Chaos Rune
 
 English: Imbues its owner with the ability to repel attackers.
 
-简体中文: 令主人能够挡开攻击者。
+简体中文: 有单位攻击主人时，主人可以把它弹开。

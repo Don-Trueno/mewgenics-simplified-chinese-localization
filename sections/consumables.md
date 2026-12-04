@@ -454,7 +454,7 @@ English: Use: Make your weapon unbreakable for the rest of the adventure.
 
 English: Missing Nipple
 
-简体中文: 奶头
+简体中文: 少了的奶头
 
 
 `ITEM_MISSINGNIPPLE_DESC`

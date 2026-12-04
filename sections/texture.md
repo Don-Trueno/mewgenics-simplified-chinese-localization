@@ -18,7 +18,7 @@ English: +1 Health and Mana Regeneration while wet.
 
 English: Start each battle with a random stat up.
 
-简体中文: 每场战斗开始时，随机1项属性提升。
+简体中文: 每场战斗开始时，随机1项属性+1。
 
 
 `MUTATION_TEXTURE_304_DESC`

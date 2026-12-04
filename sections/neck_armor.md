@@ -268,7 +268,7 @@ English: Ethereal Rings
 
 English: Kinetic Spikes 3. Emit 3 Sparkles when you use your basic attack.
 
-简体中文: 3点【动能尖刺】。你使用普通攻击时会放出3道【闪光】。
+简体中文: 3点【动能尖刺】。你使用普通攻击时，会放出3道【闪光】。
 
 
 ----
@@ -298,7 +298,7 @@ English: Fanny Pack
 
 English: Spawn 1-2 extra pickups at the start of each battle.After you collect your 3rd pickup, you can move an extra time each turn.
 
-简体中文: 每场战斗开始时，额外生成1-2个可以捡起的物品。你捡起了3个物品之后，每个回合获得1次奖励移动。
+简体中文: 每场战斗开始时，额外生成1-2个可以捡起的物品。你捡起了3个物品之后，每个回合可以额外移动1次。
 
 
 ----
@@ -388,7 +388,7 @@ English: Gobbler
 
 English: Units that contact you are knocked back 2 tiles.
 
-简体中文: 单位接触你时会被击退2格。
+简体中文: 单位接触你时，会被击退2格。
 
 
 ----
@@ -403,7 +403,7 @@ English: Healing Gauze
 
 English: You have +3 Health Regen as long as you have [img:shield].
 
-简体中文: 只要你还有[img:shield]，生命自然恢复+3。
+简体中文: 只要你还有 [img:shield]，生命自然恢复+3。
 
 
 ----
@@ -494,7 +494,7 @@ English: Mark IV
 
 English: After every fourth spell you cast, gain +2 [img:int].
 
-简体中文: 你每施法4次，就[img:int]+2。
+简体中文: 你每施法4次，就 [img:int]+2。
 
 
 ----
@@ -644,7 +644,7 @@ English: Pyrophina's Toenail
 
 English: Fire Immunity.
 
-简体中文: 免疫火烧。
+简体中文: 免疫火焰。
 
 
 ----
@@ -727,7 +727,7 @@ English: Scarf
 
 English: Ice immunity.
 
-简体中文: 免疫冰冻。
+简体中文: 免疫冰霜。
 
 
 ----
@@ -846,7 +846,7 @@ English: Steven's Gobbler
 
 English: Units that contact you get knocked back. Knockback you deal is increased by 10 and inflicts Bruise 1.
 
-简体中文: 单位接触你时会被击退。你造成的击退+10，同时施加1层【瘀伤】。
+简体中文: 单位接触你时，会被击退。你造成的击退+10，同时施加1层【瘀伤】。
 
 
 ----
@@ -951,7 +951,7 @@ English: Two of Spades
 
 English: Double cast spells that cost 1 or 2 mana.
 
-简体中文: 耗费1点或2点的法术会二次施放。
+简体中文: 耗费1点或2点魔能的法术会施放2次。
 
 
 ----
@@ -995,7 +995,7 @@ English: Knockback immunity.
 ----
 `ARMOR_ZODIACSPONCHO_NAME`
 
-English: Zodiacs Poncho
+English: Zodiac's Poncho
 
 简体中文: 黄道十二宫的斗篷
 

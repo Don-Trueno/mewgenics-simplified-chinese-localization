@@ -4,7 +4,7 @@
 
 English: {name}.{desc}
 
-简体中文: {name}。{desc}
+简体中文: [s:.8]{name}。{desc}[/s]
 
 
 ----
@@ -44,7 +44,7 @@ English: Hehehe hope that helps.
 
 English: You appear to have unlocked something, but I don't have dialog for it. Congrats. Also fix this.
 
-简体中文: 你好像解锁什么了，可我没有对应的台词。恭喜了，另外处理一下这个。
+简体中文: 你好像解锁什么了，但我没有对应的台词。恭喜了，另外处理一下这个。
 
 
 ----
@@ -115,7 +115,7 @@ English: [m:spacedout][a:wave]. . .[/a]
 
 English: [m:shocked]"{organname}?" [m:happy]Wow, I like that name. [m:veryhappy]Actually I think that's my name too!
 
-简体中文: [m:shocked]“[f:NPCFont_OrganGrinder]{organname}[/f]?”[m:happy]嚯，这个名字不错。[m:veryhappy]我可能也是叫这个！
+简体中文: [m:shocked]“[f:NPCFont_OrganGrinder]{organname}[/f]？”[m:happy]嚯，这个名字不错。[m:veryhappy]我可能也是叫这个！
 
 
 `NPC_ORGANGRINDER_ORGAN_INTRO_11`
@@ -157,7 +157,7 @@ English: [m:default]Oh, well thanks for jogging the ol' rot factory up there.
 
 English: Anyway, if you notice anyone following you around grinding their teeth, it's just me.
 
-简体中文: 不说那些了，回头要是看见后边跟了个咬牙切齿的人，放心，那就是我。
+简体中文: 对了，回头要是发现身后跟了个人，还把牙齿咬得咯吱吱响，放心，那人是我。
 
 
 `NPC_ORGANGRINDER_ORGAN_INTRO_17`
@@ -336,14 +336,14 @@ English: [m:pondering]You look so damn familiar... maybe it's the hair? I knew s
 
 English: [m:shocked]No wait, you are the cat lady? The one who keeps leaving me all those limp tasties!
 
-简体中文: [m:shocked]不对，等等，你是那个猫女士？以前是不是经常给我留那些面乎乎的好吃的？
+简体中文: [m:shocked]不对，等等，你是养了一群猫的那个女人？以前是不是经常给我留那些软塌塌的好吃的？
 
 
 `NPC_ORGANGRINDER_ORGAN_UNLOCK_4`
 
 English: [m:happy]Hey! I was just talking to someone who looked like you! Weird...
 
-简体中文: [m:happy]诶！我刚才见了个人，跟你长得一模一样！真是怪了……
+简体中文: [m:happy]诶！我刚才看见个人，跟你长得一模一样！真是怪了……
 
 
 `NPC_ORGANGRINDER_ORGAN_UNLOCK_5`
@@ -357,7 +357,7 @@ English: [m:spacedout][a:wave]. . .[/a]
 
 English: [m:winking]The more corpses I collect, the juicier I become!
 
-简体中文: [m:winking]我捡的死猫越多，就越有料！
+简体中文: [m:winking]我捡的死猫越多，我的汁水就越多！
 
 
 `NPC_ORGANGRINDER_ORGAN_UNLOCK_7`
@@ -400,7 +400,7 @@ English: [m:default]As long as {organname} is staying damp with ichor, I can be 
 
 English: [m:questioning]I'm like the tin man from that movie The Wizard! But instead of oil i need plasma... to play video games!!
 
-简体中文: [m:questioning]我跟《奥兹巫师》的铁皮人一样！但他需要的是油，我需要液……晶屏幕打游戏！！
+简体中文: [m:questioning]我跟《奥兹巫师》的铁皮人一样！但他缺的是油，我缺的是液……晶屏幕打游戏！！
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE1_4`
@@ -464,7 +464,7 @@ English: [m:winking]A LOT!
 
 English: [m:pondering]Maybe next time when my lips aren't so scabby we can do a french kiss?... it's just an idea.
 
-简体中文: [m:pondering]要不等我嘴上没这么多痂了，我们下次试一试法式湿吻？……我就随便一说。
+简体中文: [m:pondering]要不等我嘴上没这么多痂了，我们下次试一试舌吻？……我就随便一说。
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE2_5`
@@ -713,7 +713,7 @@ English: [m:paranoid]I see someone digging up my grave! He looked just like me!
 
 English: [m:scared]A baby! A baby boy that was 2 babies in one!
 
-简体中文: [m:scared]有个婴儿！是个男孩儿，身体里塞了两个婴儿！
+简体中文: [m:scared]有个婴儿！是个男孩儿，是两个小孩长在一起了！
 
 
 `NPC_ORGANGRINDER_ORGAN_UPGRADE6_7`
@@ -886,7 +886,7 @@ English: [m:winking]It's a needle full of hair! But its not just any hair... It'
 
 English: [m:happy]Shove that inside something and call me in the morning!
 
-简体中文: [m:happy]找个什么地方把它塞进去，早上再打给我！
+简体中文: [m:happy]找个什么地方扎一针，明天早上再联系我！
 
 
 `NPC_ORGANGRINDER_ORGAN_MAX4_4`
@@ -1029,7 +1029,7 @@ English: [m:veryangry]Why would you do that!?!
 
 English: [m:angry]Do you have any clue how many corpses I had to eviscerate to build that wall of flesh?
 
-简体中文: [m:angry]知道我为了垒那面血肉之墙剖了多少尸体吗？！
+简体中文: [m:angry]知道我为了垒那面血肉墙剖了多少尸体吗？！
 
 
 `NPC_ORGANGRINDER_ORGAN_THROBBINGDOMAIN_INTRO_4`
@@ -1184,28 +1184,28 @@ English: [m:happy]2. Punches.
 
 English: [m:pondering][s:.8]3. Lasers.[/s]
 
-简体中文: [m:pondering][s:.8][f:NPCFont_OrganGrinder]3.[/f]  激光。[/s]
+简体中文: [m:pondering][s:.8][f:NPCFont_OrganGrinder]3.[/f]激光。[/s]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_10`
 
 English: [m:confused][s:.6]3. Hot fudge.[/s]
 
-简体中文: [m:confused][s:.6][f:NPCFont_OrganGrinder]3.[/f] 热咖喱酱。[/s]
+简体中文: [m:confused][s:.6][f:NPCFont_OrganGrinder]3.[/f]热咖喱酱。[/s]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_11`
 
 English: [s:.5][a:wave]3. Long walks on the beach.[/s][/a]
 
-简体中文: [s:.5][a:wave][f:NPCFont_OrganGrinder]3.[/f] 海边漫步。[/s][/a]
+简体中文: [s:.5][a:wave][f:NPCFont_OrganGrinder]3.[/f]海边漫步。[/s][/a]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_12`
 
 English: [m:bored][a:wave][s:.4]3. Blondes.[/s][/a]
 
-简体中文: [m:bored][a:wave][s:.4][f:NPCFont_OrganGrinder]3.[/f] 金发妞。[/s][/a]
+简体中文: [m:bored][a:wave][s:.4][f:NPCFont_OrganGrinder]3.[/f]金发妞。[/s][/a]
 
 
 `NPC_ORGANGRINDER_ORGAN_TINA3_13`

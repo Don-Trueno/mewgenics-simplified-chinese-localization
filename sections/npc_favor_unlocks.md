@@ -164,7 +164,7 @@ English: Stock a random rare item for cheap.
 
 English: Recovers more stuff from lost runs.
 
-简体中文: 冒险失败时，能留住更多东西。
+简体中文: 冒险失败时，能帮你找回更多东西。
 
 
 ----

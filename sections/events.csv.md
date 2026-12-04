@@ -1444,7 +1444,7 @@ English: {catname} discovers the scary looking eyes were just large coins, glint
 
 English: The cats look directly at the eyes, no one wanting to move first. Their eyes begin to water in pain as they resist the urge to blink.No one says anything but together the cats all turn and run in terror!
 
-简体中文: 猫咪们直直看着那些“眼珠子”，谁也不敢先动，强忍着不眨眼，眼睛疼得直流泪。谁也没说什么，但几只不约而同转身就跑，一个个都吓得不轻
+简体中文: 猫咪们直直看着那些“眼珠子”，谁也不敢先动，强忍着不眨眼，眼睛疼得直流泪。谁也没说什么，但几只不约而同转身就跑，一个个都吓得不轻。
 
 
 ----
@@ -2244,7 +2244,7 @@ English: Butch Tutorial
 
 English: Butch blocks your path!Should you use brawn [img:str]or brains [img:int] to get past him?Check your statsto see the odds of success!
 
-简体中文: 布奇拦在了你面前！你是该用蛮力[img:str]硬闯，还是用脑子[img:int]想办法过去？先看一眼自己的属性，心里有点数再下手！
+简体中文: 布奇拦在了你面前！你是该用蛮力 [img:str]硬闯，还是用脑子 [img:int]想办法过去？先看一眼自己的属性，心里有点数再下手！
 
 
 ----
@@ -2276,7 +2276,7 @@ English: {catname}'s punch misses completely, smashing hard into the ground![i]"
 
 English: {catname} points cleverly behind Butch, distracting him.[i]"Well hello mr. fancy pants! You're lucky your [img:int] is so high or you'd be chewin' rocks!"[/i]
 
-简体中文: {catname}机灵地指了指布奇身后，转移了他的注意。“小家伙挺聪明啊！要不是你[img:int]这么高，现在就让你在地上数牙了！”
+简体中文: {catname}机灵地指了指布奇身后，转移了他的注意。“小家伙挺聪明啊！要不是你 [img:int]这么高，现在就让你在地上数牙了！”
 
 
 ----
@@ -2668,7 +2668,7 @@ English: [i]"Uh, here. Take this... You deserve it!"[/i]
 
 English: {catname} gets a random stat down… Temporarily.
 
-简体中文: {catname}有一项属性被削弱了……只是暂时的。
+简体中文: {catname}随机有一项属性变弱了……只是暂时的。
 
 
 ----
@@ -2684,7 +2684,7 @@ English: [i]"Thank you for your donation."[/i]
 
 English: {catname} gets a random stat up… Temporarily.
 
-简体中文: {catname}有一项属性变强了……只是暂时的。
+简体中文: {catname}随机有一项属性变强了……只是暂时的。
 
 
 ----
@@ -2780,7 +2780,7 @@ English: [i]"Uh… Here. Have these!"[/i]
 
 English: [i]"Uh… Here. Have these."[/i]
 
-简体中文: “呃……来，这几个给你！”
+简体中文: “呃……来，这几个给你。”
 
 
 ----
@@ -3612,7 +3612,7 @@ English: Swarms of small insects darken the sky, latching onto and infesting eve
 
 English: Hot lava flows from a huge mound not far away! Molten debris flies through the air and dark clouds billow forth from the Earth's maw!
 
-简体中文: 不远处，一座巨大的土包涌出了熔岩！灼热的岩浆四处飞溅，大地张开巨大的裂口，冒出了滚滚的黑烟！
+简体中文: 不远处，一座巨大的土包涌出了岩浆！灼热的岩浆四处飞溅，大地张开巨大的裂口，冒出了滚滚的黑烟！
 
 
 ----
@@ -4772,7 +4772,7 @@ English: {catname} takes a large bite of the feces.{His} insides begin to gurgle
 
 English: {catname} eagerly gobbles down large bites of the poop.{His} insides swell and groan as {his} stomach reacts to the foul meal!
 
-简体中文: {catname}迫不及待地大口大口吃着大便。{His}的胃开始有了反应，肚子搅动、胀了起来！
+简体中文: {catname}迫不及待地大口大口吃着大便。{His}胃里开始有了反应，肚子搅动、胀了起来！
 
 
 ----
@@ -5244,7 +5244,7 @@ English: Strength beyond your wildest dreams
 
 English: {catname} feels {his} body swell as {he} grows larger and larger... So big {he} can barely move!
 
-简体中文: {catname}感觉身体开始膨胀，大了一圈一圈……大到{he}都快动不了了！
+简体中文: {catname}感觉身体开始膨胀，大了一圈又一圈……大到{he}都快动不了了！
 
 
 ----
@@ -5252,7 +5252,7 @@ English: {catname} feels {his} body swell as {he} grows larger and larger... So 
 
 English: {catname} feels their body swell as they grow larger and larger... So big they can barely move!
 
-简体中文: {catname}感觉身体开始膨胀，大了一圈一圈……大到彵都快动不了了！
+简体中文: {catname}感觉身体开始膨胀，大了一圈又一圈……大到彵都快动不了了！
 
 
 ----
@@ -5268,7 +5268,7 @@ English: Enhanced genes to become the perfect cat
 
 English: {catname} feels {his} skin and organs begin to boil as {his} dna is scrambles into horrific concoctions!
 
-简体中文: {catname}感觉自己的皮肤和内脏像沸水一样滚了起来，{his}的基因被重新组装成了一副可怕的样子！
+简体中文: {catname}感觉自己的皮肤和内脏像沸水一样滚了起来，{his}基因被重新组装成了一副可怕的样子！
 
 
 ----
@@ -5916,7 +5916,7 @@ English: {catname} pulls the flowers apart, ripping up the roots. A strange bulb
 
 English: When the delicate petals are bruised and cut, a powerful fragrance fills {his} lungs.{catname} blinks, then stumbles back as a wave of drowsiness overtakes {him}...
 
-简体中文: 娇嫩的花瓣被撕得粉碎，浓郁的香气灌进了{his}的肺。{catname}眨了眨眼，只觉得困意像浪一样涌了上来，一个趔趄仰了过去……
+简体中文: 娇嫩的花瓣被撕得粉碎，浓郁的香气灌进了{his}肺里。{catname}眨了眨眼，只觉得困意像浪一样涌了上来，一个趔趄仰了过去……
 
 
 ----
@@ -5924,7 +5924,7 @@ English: When the delicate petals are bruised and cut, a powerful fragrance fill
 
 English: As {catname} lashes out at the plant, it strikes back!A thorny stem wraps around {his} outstretched arm and {he} jumps back, howling in pain.
 
-简体中文: {catname}朝那株怪花扑了过去，结果它竟然还手！带刺的花茎缠上{his}的胳膊，扎得猫惨叫一声猛地跳开了。
+简体中文: {catname}朝那株怪花扑了过去，结果它竟然还手！带刺的花茎缠上{his}胳膊，扎得猫惨叫一声猛地跳开了。
 
 
 ----
@@ -6380,7 +6380,7 @@ English: {catname} discovers a basket of fruit. The warm smell of fresh citrus a
 
 English: Warm juice from the fruit runs down {catname}'s chin as {he} devours the delicious fruit.
 
-简体中文: {catname}大口大口啃着美味的水果，温热的汁水留着满下巴都是。
+简体中文: {catname}大口大口啃着美味的水果，温热的汁水流得满下巴都是。
 
 
 ----
@@ -6388,7 +6388,7 @@ English: Warm juice from the fruit runs down {catname}'s chin as {he} devours th
 
 English: Warm juice from the fruit runs down {catname}'s chin as they devour the delicious fruit.
 
-简体中文: {catname}大口大口啃着美味的水果，温热的汁水留着满下巴都是。
+简体中文: {catname}大口大口啃着美味的水果，温热的汁水流得满下巴都是。
 
 
 ----
@@ -6484,7 +6484,7 @@ English: As {catname} was examining the fruit, {he} was not paying attention to 
 
 English: {catname} picks up one of the strange fruits, and it rots in {his} paws!{catname} jumps back in fear as the whole basket begins to rapidly decompose!
 
-简体中文: {catname}拿起了一颗奇怪的水果，结果它直接烂在在爪子里了！整篮水果也开始飞快腐烂，吓得{catname}猛地跳开了！
+简体中文: {catname}拿起了一颗奇怪的水果，结果它直接烂在爪子上了！整篮水果也开始飞快腐烂，吓得{catname}猛地跳开了！
 
 
 ----
@@ -6604,7 +6604,7 @@ English: {catname} stares at the ghastly head...They blink and shudder. How long
 
 English: {catname} walks around the strange husk but doesn't see anything worth taking.
 
-简体中文: {catname}绕着那快古怪的皮转了一圈，没看到什么值得拿走的东西。
+简体中文: {catname}绕着那块古怪的皮转了一圈，没看到什么值得拿走的东西。
 
 
 ----
@@ -6692,7 +6692,7 @@ English: {catname} pops off the lid and downs the strange liquid.They feel their
 
 English: {catname} takes a gulp of the liquid and immediately begins convulsing as poison ravages {his} body.
 
-简体中文: {catname}猛灌了一大口，然后立刻开始抽搐，毒素疯狂破坏{his}的身体。
+简体中文: {catname}猛灌了一大口，然后立刻开始抽搐，毒素疯狂破坏{his}身体。
 
 
 ----
@@ -6900,7 +6900,7 @@ English: {catname} chews on the tall grass. Delicious! They devour the tasty gre
 
 English: As {he} carefully chews the tender blades, the grass begins spreading around {him}, engulfing the party in fragrant flowers!
 
-简体中文: {he}细细嚼着嫩草，草丛开始向四面蔓延，让所有猫置身于芬芳的花海，！
+简体中文: {he}细细嚼着嫩草，草丛开始向四面蔓延，让所有猫置身于芬芳的花海！
 
 
 ----
@@ -7124,7 +7124,7 @@ English: {catname} pops open the can and gulps down the thick liquid within.{His
 
 English: {catname} pauses briefly after opening the can before tossing it down.{His} senses feel dulled as the warm liquid begins to foam in {his} mouth. {catname} lets out a loud burp.
 
-简体中文: {catname}打开易拉罐后停了一下，接着仰头把里面的东西灌了下去。{His}的感觉渐渐发钝，温热的液体在{his}嘴里开始出现泡沫。{catname}打了个响嗝。
+简体中文: {catname}打开易拉罐后停了一下，接着仰头把里面的东西灌了下去。{His}感觉渐渐迟钝，温热的液体在{his}嘴里开始出现泡沫。{catname}打了个响嗝。
 
 
 ----
@@ -7716,7 +7716,7 @@ English: After close inspection, the locket appears to be useless. {catname} tos
 
 English: As {catname} inspects the locket, a small shard of the metal breaks off into the flesh of {his} paw!{catname} tries to pull it out but it is stuck fast.
 
-简体中文: {catname}来回观察吊坠，一小片金属扎进了{his}的爪子！{catname}想把它抠出来，可是卡得死死的，怎么都抠不出来。
+简体中文: {catname}来回观察吊坠，一小片金属扎进了{his}爪子！{catname}想把它抠出来，可是卡得死死的，怎么都抠不出来。
 
 
 ----
@@ -7748,7 +7748,7 @@ English: {catname} finds a strange egg. It is larger than any normal egg {he} ha
 
 English: {catname} finds a strange egg. It is larger than any normal egg they have seen before.It appears to be quivering slightly, although that might be an illusion.
 
-简体中文: {catname}发现了一颗奇怪的蛋，比彵没见过这么大的蛋。那颗蛋好像在微微发颤，不过也可能是彵眼花了。
+简体中文: {catname}发现了一颗奇怪的蛋，彵没见过这么大的蛋。那颗蛋好像在微微发颤，不过也可能是彵眼花了。
 
 
 ----
@@ -7996,7 +7996,7 @@ English: {catname} pops the lid off and a cloud of magic dust sprays up at {his}
 
 English: {catname} opens the bottle and finds a strange looking pill inside.Without hesitating {he} swallows it. {catname} feels an odd sensation...{catname} got two random bad statuses!
 
-简体中文: {catname}打开瓶子，里面是一颗药，看着很奇怪。{he}想都没想就吞了下去。{catname}身上有种奇怪的感觉……{catname}获得了两个负面状态！
+简体中文: {catname}打开瓶子，里面是一颗药，看着很奇怪。{he}想都没想就吞了下去。{catname}身上有种奇怪的感觉……{catname}随机获得了两个负面状态！
 
 
 ----
@@ -8276,7 +8276,7 @@ English: {catname} finds a metal grate. Could it lead to somewhere else?
 
 English: {catname} breaks the hatch open, and sneaks inside... {catname} leads the cats through a secret entrance to the next area, giving them the element of surprise!
 
-简体中文: {catname}砸开格栅，悄悄进去了……{catname}领着其他猫，钻过暗道，没想到进了下一个区域！
+简体中文: {catname}砸开格栅，悄悄进去了……{catname}领着其他猫，钻进暗道，得到了偷袭的机会！
 
 
 ----
@@ -8380,7 +8380,7 @@ English: {catname} punches the screen, smashing the fragile glass.{He} winces as
 
 English: {catname} punches the screen, smashing the fragile glass.They wince as the glass scratches them, but manages to pull out a sharp chunk of the display.
 
-简体中文: {catname}抬爪砸向屏幕，砸碎了玻璃。彵划得龇牙咧嘴，但还是从屏幕上抠下了一块锋利的碎玻璃。
+简体中文: {catname}抬爪砸向屏幕，砸碎了玻璃。彵被划得龇牙咧嘴，但还是从屏幕上抠下了一块锋利的碎玻璃。
 
 
 ----
@@ -8652,7 +8652,7 @@ English: {catname} makes some chirping sounds deep in {his} throat, and the bird
 
 English: Attempting to charm the little bird, {catname} holds out a few coins in his paw.The bird snatches them away before {he} can react!
 
-简体中文: {catname}想哄住小鸟，伸出爪子，爪上有几块钱。可鸟儿一下子就把钱叼走了，{he}都没反应过来，！
+简体中文: {catname}想哄住小鸟，伸出爪子，爪上有几块钱。可鸟儿一下子就把钱叼走了，{he}都没反应过来！
 
 
 ----
@@ -8676,7 +8676,7 @@ English: It may look cute and fluffy but {catname} knows birds can be a pain so 
 
 English: Wall of cats
 
-简体中文: 猫尸墙
+简体中文: 猫墙
 
 
 ----
@@ -9596,7 +9596,7 @@ English: {catname} deftly cuts the wire in front of {him}, clearing a path forwa
 
 English: {catname} tries to cut through the sharp wires, but gets tangled in the wire as it digs into {his} skin!
 
-简体中文: {catname}想划开锋利的铁丝，却被缠住了，铁丝勒进了{his}的肉！
+简体中文: {catname}想划开锋利的铁丝，却被缠住了，铁丝勒进了{his}肉！
 
 
 ----
@@ -9620,7 +9620,7 @@ English: {catname} tries to squeeze through the sharp barbed wire. {He} squirms 
 
 English: {catname} tries to squeeze through the sharp barbed wire. They squirm their way through, although not unscathed.
 
-简体中文: {catname}想从带刺的铁丝间隙钻过去，费劲扭着身子才挤了进去，但身上没少挂彩
+简体中文: {catname}想从带刺的铁丝间隙钻过去，费劲扭着身子才挤了进去，但身上没少挂彩。
 
 
 ----
@@ -10012,7 +10012,7 @@ English: {catname} carefully moves around the trap. They discover a chain tied t
 
 English: {catname} skirts around the trap, and finds a release button on the other side!
 
-简体中文: {catname}绕开捕兽夹，发现另外一头有个施放按钮！
+简体中文: {catname}绕开捕兽夹，发现另外一头有个解除按钮！
 
 
 ----
@@ -10100,7 +10100,7 @@ English: [i]"Most impressive...You have my... blessing!"[/i]{catname} does not f
 
 English: [b]"HA HA HA."[/b]Why did we do that exactly?
 
-简体中文: “哈，哈，哈。”我们为什么这样来着？
+简体中文: [b]“哈，哈，哈。”[/b]我们为什么这样来着？
 
 
 ----
@@ -10524,7 +10524,7 @@ English: Enter the hole
 
 English: Throw in a random item
 
-简体中文: 随便丢件东西下去
+简体中文: 随机丢一件东西下去
 
 
 ----
@@ -12324,7 +12324,7 @@ English: {catname} successfully runs away from the giant shark!
 
 English: {catname} runs past the shark and finds {himself} overlooking the next battle, giving the party the opportunity to ambush!
 
-简体中文: {catname}从鲨鱼旁边溜过去，正好瞧见了下一场战斗的场面，给了队伍发起伏击的机会！
+简体中文: {catname}从鲨鱼旁边跑了过去，刚好发现了个好地方，能够看清下一场战斗的位置，让队伍有了先下手的机会！
 
 
 ----
@@ -14084,7 +14084,7 @@ English: {catname} scrambles down the crater wall into the darkness below...
 
 English: As {catname} descends into the crater, {he} is attacked by a giant Amoeba and a swarm of its babies!
 
-简体中文: {catname}正往坑里下，冷不防被一只巨型变形虫和一群幼虫们围攻了！
+简体中文: {catname}正往坑里下，冷不防被一只巨型变形虫和一群小变形虫围攻了！
 
 
 ----
@@ -14396,7 +14396,7 @@ English: {catname} yanks down the lever...A purple cloud of toxic smoke streams 
 
 English: Frozen Humanoid
 
-简体中文: 冰封的人形
+简体中文: 冰封的类人
 
 
 ----
@@ -14668,7 +14668,7 @@ English: {catname} enters the cave.{He} follows the cave downwards, squeezing th
 
 English: {catname} hears a familiar voice echoing through the cave as {he} enters, a calming influence as {he} navigates deeper into the cave...
 
-简体中文: {catname}刚一进去，就听见洞里回荡着一个熟悉的声音。听着这声音，{he}莫名安下心来，继续往洞走去……
+简体中文: {catname}刚一进去，就听见洞里回荡着一个熟悉的声音。听着这声音，{he}莫名安下心来，继续往洞里走去……
 
 
 ----
@@ -15868,7 +15868,7 @@ English: Donate
 
 English: [i]"You don't even have enough for that!Nona says it's mean to get my hopes up."[/i]
 
-简体中文: “你都没多少钱给我！阿婆说，这样骗人可不好。”
+简体中文: “你钱都没带够！阿婆说，这样骗人可不好。”
 
 
 ----
@@ -16036,7 +16036,7 @@ English: {catname} twists the lid of the jar off and tips it over, spilling the 
 
 English: It's a squirrel!
 
-简体中文: 是只松鼠！
+简体中文: 是个松鼠！
 
 
 ----
@@ -16044,7 +16044,7 @@ English: It's a squirrel!
 
 English: It's a crow!
 
-简体中文: 是只乌鸦！
+简体中文: 是个乌鸦！
 
 
 ----
@@ -16052,7 +16052,7 @@ English: It's a crow!
 
 English: It's a snake!
 
-简体中文: 是条蛇！
+简体中文: 是个蛇！
 
 
 ----
@@ -16060,7 +16060,7 @@ English: It's a snake!
 
 English: It's a turtle!
 
-简体中文: 是只乌龟！
+简体中文: 是个乌龟！
 
 
 ----
@@ -16068,7 +16068,7 @@ English: It's a turtle!
 
 English: It's a toad!
 
-简体中文: 是只蟾蜍！
+简体中文: 是个蛤蟆！
 
 
 ----
@@ -16076,7 +16076,7 @@ English: It's a toad!
 
 English: It's a caterpillar!
 
-简体中文: 是条毛毛虫！
+简体中文: 是个毛毛虫！
 
 
 ----
@@ -16148,7 +16148,7 @@ English: Steven Fetus
 
 English: A small fetus floats before {catname} with an inquisitive look on its face.Its inky black figure feels familiar somehow, but {catname} can't remember why.
 
-简体中文: 一个小胚胎飘在{catname}眼前，一脸好奇。{catname}觉得那黑乎乎的身影莫名亲切，却想不明白为什么。
+简体中文: 一个小胚胎飘在{catname}眼前，一脸好奇。{catname}觉得那黑乎乎的身影莫名眼熟，却想不起来在哪里见过。
 
 
 ----
@@ -16668,7 +16668,7 @@ English: {catname} strikes down the weak stray in a few swift blows...Strange an
 
 English: The stray puts up little fight and crumples to the ground dead.Looking down at the corpse, {catname} has a brief moment of recognition, then {his} eyes glaze over.{catname} has killed their own great grandfather! {He} feels {his} existence fading...
 
-简体中文: 那只流浪猫几乎没怎么反抗，就软倒在地上断了气。{catname}低头看着尸体，突然认出了那是谁，{his}眼神瞬间呆滞。{catname}竟然杀了自己的老祖宗！{He}感觉自己正在一点点消失……
+简体中文: 那只流浪猫几乎没怎么反抗，就软倒在地上断了气。{catname}低头看着尸体，突然认出了那是谁，{his}眼神瞬间呆滞。{catname}竟然杀了自己的曾祖父！{He}感觉自己正在一点点消失……
 
 
 ----
@@ -16676,7 +16676,7 @@ English: The stray puts up little fight and crumples to the ground dead.Looking 
 
 English: The stray puts up little fight and crumples to the ground dead.Looking down at the corpse, {catname} has a brief moment of recognition, then their eyes glaze over.{catname} has killed their own great grandfather! They feel their existence fading...
 
-简体中文: 那只流浪猫几乎没怎么反抗，就软倒在地上断了气。{catname}低头看着尸体，突然认出了那是谁，彵的眼神瞬间呆滞。{catname}竟然杀了自己的老祖宗！彵感觉自己正在一点点消失……
+简体中文: 那只流浪猫几乎没怎么反抗，就软倒在地上断了气。{catname}低头看着尸体，突然认出了那是谁，彵的眼神瞬间呆滞。{catname}竟然杀了自己的曾祖父！彵感觉自己正在一点点消失……
 
 
 ----
@@ -16868,7 +16868,7 @@ English: An alarm siren blares as the doors to the chamber slam shut.{catname} f
 
 English: Mysterious Machine
 
-简体中文: 神秘机器
+简体中文: 神秘的机器
 
 
 ----
@@ -16964,7 +16964,7 @@ English: Print
 
 English: Mysterious Machine is working good
 
-简体中文: 神秘机器运转正常
+简体中文: 神秘的机器运转正常
 
 
 ----
@@ -17004,7 +17004,7 @@ English: The strange machine starts spitting out sheet after sheet of paper, eac
 
 English: Mysterious Machine is working bad
 
-简体中文: 神秘机器运转异常
+简体中文: 神秘的机器运转异常
 
 
 ----

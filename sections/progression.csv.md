@@ -348,7 +348,7 @@ English: Mages can now learn "Hyper Beam"!
 
 English: Clerics can now learn "Ethereal"
 
-简体中文: 牧师可以学“灵体”了！
+简体中文: 牧师可以学“虚灵”了！
 
 
 ----
@@ -668,7 +668,7 @@ English: All cats can now learn "Fighter's Soul"!
 
 English: All cats can now learn "Hunter's Soul"!
 
-简体中文: 所有猫都能学”猎手之魂“了！
+简体中文: 所有猫都能学“猎手之魂”了！
 
 
 ----
@@ -1108,7 +1108,7 @@ English: The C-800 seeks you!
 
 English: The C-1000 is on the prowl!
 
-简体中文: C-1000在行动！
+简体中文: C-1000正在搜寻目标！
 
 
 ----
@@ -1116,7 +1116,7 @@ English: The C-1000 is on the prowl!
 
 English: The C-1000 is on the prowl!
 
-简体中文: C-1000在行动！
+简体中文: C-1000正在搜寻目标！
 
 
 ----

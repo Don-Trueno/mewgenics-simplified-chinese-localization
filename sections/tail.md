@@ -109,7 +109,7 @@ English: Bleed 1. Bleed Thorns 2.
 
 English: Gain +1 [img:spd] each turn.
 
-简体中文: 每个回合[img:spd]+1。
+简体中文: 每个回合 [img:spd]+1。
 
 
 `MUTATION_TAIL_323_DESC`

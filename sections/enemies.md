@@ -169,7 +169,7 @@ English: Tiny Tumor
 
 English: Its melee attack causes cats it hits to lose 1 [img:con] permanently and has a chance to give them cancer.
 
-简体中文: 近身攻击打中的猫永久[img:con]-1，而且有一定几率令它得癌症。
+简体中文: 近身攻击打中的猫永久 [img:con]-1，而且有一定几率令它得癌症。
 
 
 ----
@@ -524,7 +524,7 @@ English: Daddy Shark
 
 English: Will instantly kill anything it can reach!Takes bonus turns for each bleeding unit.Focuses on bleeding units.
 
-简体中文: 它不论能接触到什么，都会立刻杀死！场上每有1个单位【出血】，就会获得奖励回合。专门攻击【出血】的单位。
+简体中文: 它只要接触到了一个单位，就会立刻杀死！场上每有1个单位【出血】，它就获得1个奖励回合。优先攻击【出血】的单位。
 
 
 ----
@@ -539,7 +539,7 @@ English: Baby Shark
 
 English: Its bite inflicts Bleed but does no damage.Takes bonus turns for each bleeding unit.Focuses on bleeding units.
 
-简体中文: 它会施加【出血】，但不造成伤害。场上每有1个单位【出血】，就会获得奖励回合。专门攻击【出血】的单位。
+简体中文: 它会施加【出血】，但不造成伤害。场上每有1个单位【出血】，它就会1个获得奖励回合。优先攻击【出血】的单位。
 
 
 ----
@@ -554,7 +554,7 @@ English: Ten Tickles
 
 English: Can attack any tile adjacent to water.Teleports through water tiles.
 
-简体中文: 可以攻击跟水前后左右相邻的任意方格。能在水方格之间传送。
+简体中文: 可以攻击跟水前后左右相邻的任一方格。能在水方格之间传送。
 
 
 ----
@@ -659,7 +659,7 @@ English: Mega Fetus
 
 English: Performs a spin attack.Will try to counterattack with its left arm when hit.
 
-简体中文: 会进行旋转攻击。被命中时，会用左手反击。
+简体中文: 会进行旋转攻击。被命中时，会用左臂反击。
 
 
 ----
@@ -899,7 +899,7 @@ English: Baby Deathworm
 
 English: Dash attacks units that end their movement in line with it.Can't dash backwards!
 
-简体中文: 如果有单位停在它所在的直线上，它会突进攻击。不能倒退突进！
+简体中文: 如果有单位在它所在的直线上结束移动，它会突进攻击。不能倒退突进！
 
 
 ----
@@ -914,7 +914,7 @@ English: Death Worm
 
 English: Digs underground after its dash attack.Will eat any unit that ends movement on top of it while it's underground.
 
-简体中文: 突进攻击之后会钻到地下。它在地下时，单位只要停在它的正上方，就会被吃掉。
+简体中文: 突进攻击之后会钻到地下。它在地下时，只要有单位在它的正上方结束移动，就会被吃掉。
 
 
 ----
@@ -982,7 +982,7 @@ English: Cultist Mutant
 
 English: Does a wide melee attack that knocks units into the air.Spawns a Tumor when it dies.Brace 2.
 
-简体中文: 会用近身范围攻击把单位打到空中。死亡时会生成1个肿瘤。2层【招架】。
+简体中文: 会用近身横扫攻击把单位打到空中。死亡时会生成1个肿瘤。2层【招架】。
 
 
 ----
@@ -1042,7 +1042,7 @@ English: Love Bot
 
 English: Heals and gives +1 [img:spd] to its allies. Its heal can grant an extra turn if healed over max.
 
-简体中文: 会治疗友方，同时令友方[img:spd]+1。它的治疗如果令目标生命超过上限，那么令目标获得1个额外回合。
+简体中文: 会治疗友方，同时令友方 [img:spd]+1。它的治疗如果令目标生命超过上限，那么令目标获得1个额外回合。
 
 
 ----
@@ -1087,7 +1087,7 @@ English: Carnibulb
 
 English: Will instantly kill anything it can reach.Has +1 movement range for each Sprout.Summons a Sprout at the end of its turn.
 
-简体中文: 它不论能接触到什么，都会立刻杀死。场上有几棵嫩芽，它的移动范围就加几。它在回合结束时，召唤1棵嫩芽。
+简体中文: 它只要接触到了一个单位，就会立刻杀死。场上有几棵嫩芽，它的移动范围就加几。它在回合结束时，召唤1棵嫩芽。
 
 
 ----
@@ -1266,7 +1266,7 @@ English: Hot Poker
 
 English: Has 2 melee attacks, one with Immobilize, the other with Burn that knocks a unit in the direction it's facing.Can give its allies extra turns.Immune to Fire.
 
-简体中文: 有2种近身攻击：一种带【移动受限】，另一种带【灼烧】，还能把单位朝它自己面朝的方向推开。能令友方获得额外回合。免疫火焰。
+简体中文: 有2种近身攻击：一种带【限制移动】，另一种带【灼烧】，还能把单位朝它自己面朝的方向推开。能令友方获得额外回合。免疫火焰。
 
 
 ----
@@ -1281,7 +1281,7 @@ English: Whisperer
 
 English: Its ranged attack inflicts Bruise and -2 [img:spd] to enemies, and Brace and +2 [img:spd] to allies.Its melee attack inflicts Charm.
 
-简体中文: 远程攻击会施加【瘀伤】，令敌人[img:spd]-2，令友方获得【招架】和[img:spd]+2。近身攻击会施加【洗脑】。
+简体中文: 远程攻击会施加【瘀伤】，令敌人 [img:spd]-2，令友方获得【招架】和 [img:spd]+2。近身攻击会施加【洗脑】。
 
 
 ----
@@ -1311,7 +1311,7 @@ English: Brute
 
 English: Throws rocks that have a chance inflict Stun when at range.Will uppercut units above 50% health.Will instantly kill units below 50% health.Immune to Fire.
 
-简体中文: 会扔石头，如果是远距离命中，那么有一定几率施加【眩晕】。会对生命高于50%的单位使用上勾拳。会秒杀生命低于50%的单位。免疫火焰。
+简体中文: 距离较远时会扔石头，命中后有一定几率施加【眩晕】。会对生命高于50%的单位使用上勾拳。会秒杀生命低于50%的单位。免疫火焰。
 
 
 ----
@@ -1401,7 +1401,7 @@ English: Saucie
 
 English: Fires energy shots in an X shape.Can inflict Marked on enemies or gain [img:divineshield].Explodes when killed.
 
-简体中文: 会以叉形发射能量。能对敌人施加【标记】，或获得[img:divineshield]。被击杀时会爆炸。
+简体中文: 会以叉形发射能量。能对敌人施加【标记】，或获得 [img:divineshield]。被击杀时会爆炸。
 
 
 ----
@@ -1416,7 +1416,7 @@ English: Megasaucer
 
 English: Performs a random action on its turn.Has a dash attack that inflicts Stun.Has a charge up laser attack that instakills.Has the ability to summon B-Probers.Explodes when killed.
 
-简体中文: 每个回合随机行动1次。有突进攻击，会施加【眩晕】。有【蓄能】激光，会秒杀目标。能召唤小绿人。被击杀时会爆炸。
+简体中文: 每个回合随机行动1次。有突进攻击，会施加【眩晕】。发动激光攻击之前需要准备，激光可以秒杀目标。能召唤小绿人。被击杀时会爆炸。
 
 
 ----
@@ -1431,7 +1431,7 @@ English: Y-Blaster
 
 English: Shoots at units that cross its path.Gains +1 Damage at the end of its turn.Moves away when in danger.
 
-简体中文: 如果有单位从它前后左右走过，它会射击。它在回合结束时，伤害+1。陷入危险时会拉开距离。
+简体中文: 它会朝经过的单位射击。它在回合结束时，伤害+1。陷入危险时会拉开距离。
 
 
 ----
@@ -1619,7 +1619,7 @@ English: Mega Mutant
 
 English: Melee attacks adjacent units with Knockback 10 at the start of its turn.Performs a straight, long-range quake attack.Can grab and instakill units if it can reach them.Gains +99 Brace until its next turn when damaged.
 
-简体中文: 它在回合开始时，会对前后左右相邻的单位进行带10点击退的近身攻击。会进行1次远距离直线震荡攻击。只要是够得到的单位，就会抓住秒杀。受到伤害后，在它下个回合开始之前，招架+99。
+简体中文: 它在回合开始时，会对前后左右相邻的单位进行带10格击退的近身攻击。会进行1次远距离直线震荡攻击。只要是够得到的单位，就会抓住秒杀。受到伤害后，在它下个回合开始之前，【招架】+99。
 
 
 ----
@@ -1738,7 +1738,7 @@ English: Caveman Chief
 
 English: Its melee attack inflicts Stun.Goes for killing blows against enemies with 10 or fewer HP.Buffs its humanoid allies.Hates Cats!
 
-简体中文: 近身攻击会施加【眩晕】。攻击生命不多于10的敌人时，会下死手。会强化人形友方。讨厌猫！
+简体中文: 近身攻击会施加【眩晕】。攻击生命不多于10的敌人时，会下死手。会强化类人友方。讨厌猫！
 
 
 ----
@@ -1798,7 +1798,7 @@ English: Bunga's Champion
 
 English: One of Lord Bunga's top guys!
 
-简体中文: 邦加大人的强力干将！
+简体中文: 邦加领主的强力干将！
 
 
 ----
@@ -1903,7 +1903,7 @@ English: Überman
 
 English: Melee attacker with Knockback.Reflects projectiles. Units that contact it get knocked back.Trample.
 
-简体中文: 近身攻击单位，能够击退。可以反弹投射物。不论是谁，接触到它都会被击退。横冲直撞。
+简体中文: 近身攻击单位，能够击退。可以反弹投射物。不论是谁，接触到它都会被击退。【横冲直撞】。
 
 
 ----
@@ -2197,7 +2197,7 @@ English: Slag
 
 English: Does a ranged area attack. Spawns Edemas when damaged by a melee attack and Fly Swarms when damaged by a ranged attack.
 
-简体中文: 会进行远程区域攻击。被近身攻击命中时，会生成水肿；被远程攻击命中时，会产生一群苍蝇。
+简体中文: 会进行远程区域攻击。被近身攻击伤害时，会生成水肿；被远程攻击伤害时，会产生一群苍蝇。
 
 
 ----
@@ -2221,7 +2221,7 @@ English: Führerfötus
 
 English: Has a multi-hit melee attack. Follows orders.
 
-简体中文: 多段近身攻击。遵从命令。
+简体中文: 有多段近身攻击。遵从命令。
 
 
 ----
@@ -2251,7 +2251,7 @@ English: Husk
 
 English: Has a multi-hit melee attack. Turns into an Edema when killed.
 
-简体中文: 多段近身攻击。被击杀时会变成水肿。
+简体中文: 有多段近身攻击。被击杀时会变成水肿。
 
 
 ----
@@ -2326,7 +2326,7 @@ English: Throbbing Servant
 
 English: Ranged attacker that has a chance to destroy equipment and attach a parasite. Spawns Maggots.
 
-简体中文: 远程攻击单位，有一定几率摧毁装备，同时附上寄生体。会产生蛆。
+简体中文: 远程攻击单位，有一定几率摧毁装备，同时附上寄生虫。会产生蛆。
 
 
 ----
@@ -2386,7 +2386,7 @@ English: Tracy
 
 English: Performs a spin attack.Will try to counterattack with her left arm when hit.
 
-简体中文: 会进行旋转攻击。被命中时，会用左手反击。
+简体中文: 会进行旋转攻击。被命中时，会用左臂反击。
 
 
 ----
@@ -2432,7 +2432,7 @@ English: Cherubim
 
 English: Gives its allies [img:divineshield].Primes an area attack when damaged.Immune to Holy. Gains All Stats Up when struck with Holy Element.
 
-简体中文: 令友方获得[img:divineshield]。受到伤害时会准备区域攻击。免疫神圣元素。被神圣元素命中时，所有属性提升。
+简体中文: 令友方获得 [img:divineshield]。受到伤害时会准备区域攻击。免疫神圣元素。被神圣元素命中时，所有属性提升。
 
 
 ----
@@ -2477,4 +2477,4 @@ English: Gatekeeper
 
 English: Goes after the cat with the lowest max health.Sucks the soul out of its target, instantly killing it and permanently lowering their [img:con] by 2.Summons Skeletons.Undead.
 
-简体中文: 会追赶生命上限最低的猫。会吸走目标的灵魂，直接秒杀，同时令其永久[img:con]-2。会召唤骷髅。亡灵。
+简体中文: 会追赶生命上限最低的猫。会吸走目标的灵魂，直接秒杀，同时令其永久 [img:con]-2。会召唤骷髅。亡灵。

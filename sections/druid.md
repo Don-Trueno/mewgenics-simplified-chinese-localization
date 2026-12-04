@@ -187,7 +187,7 @@ English: Summon a squirrel.
 
 English: Summon a squirrel to any tile.
 
-简体中文: 在场上任意方格召唤1个松鼠。
+简体中文: 在场上任一方格召唤1个松鼠。
 
 
 ----
@@ -231,7 +231,7 @@ English: Summon a turtle.
 
 English: Summon a turtle to any tile in range 6.
 
-简体中文: 在方圆6格之内任意方格召唤1个乌龟。
+简体中文: 在方圆6格之内任一方格召唤1个乌龟。
 
 
 ----
@@ -275,7 +275,7 @@ English: Summon a bear.
 
 English: Summon a furious bear!(It has Fury Swipes.)
 
-简体中文: 召唤1个暴怒的熊！（它会【乱抓】。）
+简体中文: 召唤1个暴怒的熊！（它会【疯狂乱抓】。）
 
 
 ----
@@ -444,14 +444,14 @@ English: Protection
 
 English: Give a familiar +1 [img:divineshield].
 
-简体中文: 令1个跟班[img:divineshield]+1。
+简体中文: 令1个跟班 [img:divineshield]+1。
 
 
 `ABILITY_PROTECTION2_DESC`
 
 English: Give familiars in a large area +1 [img:divineshield].
 
-简体中文: 令1大片区域的跟班[img:divineshield]+1。
+简体中文: 令1大片区域的跟班 [img:divineshield]+1。
 
 
 ----
@@ -488,14 +488,14 @@ English: Safety Dance
 
 English: Give all allies +1 [img:shield].
 
-简体中文: 令所有友方[img:shield]+1。
+简体中文: 令所有友方 [img:shield]+1。
 
 
 `ABILITY_SAFETYDANCE2_DESC`
 
 English: Give all allies +2 [img:shield].
 
-简体中文: 令所有友方[img:shield]+2。
+简体中文: 令所有友方 [img:shield]+2。
 
 
 ----
@@ -561,7 +561,7 @@ English: A 2-hit melee attack.
 
 English: A 2-hit melee attack that inflicts bleed.
 
-简体中文: 2段近身攻击，会施加【出血】。
+简体中文: 2段近身攻击，会造成【出血】。
 
 
 ----
@@ -583,7 +583,7 @@ English: Jump on a unit, damaging and displacing it.
 
 English: Jump on a unit, damaging, displacing and inflicting Bleed 1 to it.
 
-简体中文: 扑向1个单位，造成伤害，同时把它挤开，施加1层【出血】。
+简体中文: 扑向1个单位，造成伤害，同时把它挤开，造成1层【出血】。
 
 
 ----
@@ -701,7 +701,7 @@ English: Head Bash
 
 English: Dash forward one tile, then attack. This attack deals Knockback and has a chance to inflict Stun.
 
-简体中文: 向前突进1格，然后攻击。这次攻击可以击退，而且有几率施加【眩晕】。
+简体中文: 向前突进1格，然后攻击。这次攻击可以击退，而且有几率造成【眩晕】。
 
 
 ----
@@ -738,7 +738,7 @@ English: Sleep Powder
 
 English: Inflict Sleep on a unit.
 
-简体中文: 对1个单位施加【睡着】。
+简体中文: 对1个单位造成【睡着】。
 
 
 ----
@@ -775,14 +775,14 @@ English: Inspirational Song
 
 English: Heal all allies and give them +1 Temporary Damage.
 
-简体中文: 治疗所有友方，同时令他们【临时伤害】+1。
+简体中文: 治疗所有友方，同时令它们【临时伤害】+1。
 
 
 `ABILITY_INSPIRATIONALSONG2_DESC`
 
 English: Heal all allies and give them +2 Temporary Damage.
 
-简体中文: 治疗所有友方，同时令他们【临时伤害】+2。
+简体中文: 治疗所有友方，同时令它们【临时伤害】+2。
 
 
 ----
@@ -797,14 +797,14 @@ English: Death Metal
 
 English: A song that explodes a random enemy. If this hits a boss, it instead inflicts Fear.
 
-简体中文: 唱一首歌，随机引爆1个敌人。如果目标是头目，那么改为对它施加【害怕】。
+简体中文: 唱一首歌，随机引爆1个敌人。如果目标是头目，那么改为对它造成【害怕】。
 
 
 `ABILITY_DEATHMETAL2_DESC`
 
 English: A song that explodes a random enemy. If this hits a boss, it instead inflicts Fear. Inflict Madness on each other enemy.
 
-简体中文: 唱一首歌，随机引爆1个敌人。如果目标是头目，那么改为对它施加【害怕】。对其他所有敌人施加【癫狂】。
+简体中文: 唱一首歌，随机引爆1个敌人。如果目标是头目，那么改为对它造成【害怕】。对其他所有敌人造成【癫狂】。
 
 
 ----
@@ -819,14 +819,14 @@ English: Cha Cha Slide
 
 English: Deal 10 Knockback to all units in a random direction. Allies are immune to Thorns, tile and Knockback damage during this effect.
 
-简体中文: 随机把所有单位朝1个方向击退10格。友方在此期间免疫【尖刺】伤害、方格伤害和击退伤害。
+简体中文: 把所有单位分别朝随机方向击退10格。友方在此期间免疫【尖刺】伤害、方格伤害和击退伤害。
 
 
 `ABILITY_CHACHASLIDE2_DESC`
 
 English: Deal 10 Knockback to all units in a random direction. Allies gain +3 temporary Thorns and are immune to Thorns, tile and Knockback damage during this effect.
 
-简体中文: 随机把所有单位朝1个方向击退10格。友方临时【尖刺】+3，同时免疫【尖刺】伤害、方格伤害和击退伤害。
+简体中文: 把所有单位分别朝随机方向击退10格。友方临时【尖刺】+3，在这个效果生效期间，免疫【尖刺】伤害、方格伤害和击退伤害。
 
 
 ----
@@ -841,14 +841,14 @@ English: Bestow Wisdom
 
 English: Give +1 [img:int] to a unit.
 
-简体中文: 令1个单位[img:int]+1。
+简体中文: 令1个单位 [img:int]+1。
 
 
 `ABILITY_BESTOWWISDOM2_DESC`
 
 English: Give +1 [img:int] and +2 mana to a unit.
 
-简体中文: 令1个单位[img:int]+1、魔能+2。
+简体中文: 令1个单位 [img:int]+1、魔能+2。
 
 
 ----
@@ -944,14 +944,14 @@ English: We Will Rock You
 
 English: Inflict Petrify on a familiar and give it +6 [img:shield].
 
-简体中文: 对1个跟班施加【石化】，同时令它[img:shield]+6。
+简体中文: 对1个跟班造成【石化】，同时令它 [img:shield]+6。
 
 
 `ABILITY_WEWILLROCKYOU2_DESC`
 
 English: Inflict Petrify on a familiar and give it +6 [img:shield] and +2 Thorns.
 
-简体中文: 对1个跟班施加【石化】，同时令它[img:shield]+6、【尖刺】+2。
+简体中文: 对1个跟班造成【石化】，同时令它 [img:shield]+6、【尖刺】+2。
 
 
 ----
@@ -1091,14 +1091,14 @@ English: Control Air
 
 English: Blow a unit ten tiles away from you. This doesn't deal Knockback damage.
 
-简体中文: 把1个单位吹到10格之外的地方。这个法术不造成击退伤害。
+简体中文: 把1个单位向远离你的方向吹退10格。这个法术不造成击退伤害。
 
 
 `ABILITY_CONTROLAIR2_DESC`
 
 English: Blow a unit ten tiles away from you. This doesn't deal Knockback damage.[s:.7](This spell costs less and has infinite range.)[/s]
 
-简体中文: 把1个单位吹到10格之外的地方。这个法术不造成击退伤害。[s:.7]（这个法术耗费减少，范围无限）[/s]
+简体中文: 把1个单位向远离你的方向吹退10格。这个法术不造成击退伤害。[s:.7]（这个法术耗费减少，范围无限）[/s]
 
 
 ----
@@ -1128,7 +1128,7 @@ English: Feral Attack
 
 English: A melee attack.[s:.7](This spell costs 0 mana. Castable once per turn.)[/s]
 
-简体中文: 近身攻击。[s:.7]（这个法术耗费0魔能。每个回合可以施放1次）[/s]
+简体中文: 近身攻击。[s:.7]（这个法术耗费0点魔能。每个回合可以施放1次）[/s]
 
 
 ----
@@ -1143,14 +1143,14 @@ English: Entangle
 
 English: Entangle units in an area.
 
-简体中文: 纠缠1片区域的单位。
+简体中文: 缠住1片区域的单位。
 
 
 `ABILITY_ENTANGLE2_DESC`
 
 English: Entangle units in an area and spawn bramble tiles.
 
-简体中文: 纠缠1片区域的单位，同时生成灌木方格。
+简体中文: 缠住1片区域的单位，同时生成灌木方格。
 
 
 ----
@@ -1165,14 +1165,14 @@ English: Lullaby
 
 English: Inflicts Sleep on units in an area.
 
-简体中文: 对1片区域的单位施加【睡着】。
+简体中文: 对1片区域的单位造成【睡着】。
 
 
 `ABILITY_LULLABY2_DESC`
 
 English: Inflicts Sleep on units in an area.[s:.7](This spell costs less and has increased range.)[/s]
 
-简体中文: 对1片区域的单位施加【睡着】。[s:.7]（这个法术耗费减少，而且范围扩大。）[/s]
+简体中文: 对1片区域的单位造成【睡着】。[s:.7]（这个法术耗费减少，而且范围扩大。）[/s]
 
 
 ----
@@ -1194,7 +1194,7 @@ English: Each familiar gains All Stats Up 2 and heals to full.[s:.7](Castable on
 
 English: Each familiar gains All Stats Up 2 and heals to full.[s:.7](This spell costs 0 mana. Castable once per battle.)[/s]
 
-简体中文: 每个跟班所有属性提升2，同时生命回满。[s:.7]（这个法术耗费0魔能。每场战斗可以施放1次）[/s]
+简体中文: 每个跟班所有属性提升2，同时生命回满。[s:.7]（这个法术耗费0点魔能。每场战斗可以施放1次）[/s]
 
 
 ----
@@ -1209,14 +1209,14 @@ English: Cheerlead
 
 English: Make a target unit The Alpha.PASSIVE: The first spell the Alpha casts each turn is cast twice.
 
-简体中文: 令1个目标单位变成头猫。被动：头猫每个回合第一次施放法术会施放两次。
+简体中文: 令1个目标单位变成头猫。被动：头猫每个回合第一次施放法术会施放2次。
 
 
 `ABILITY_CHEERLEAD2_DESC`
 
 English: Make a target unit The Alpha.PASSIVE: The first spell the Alpha casts each turn is cast twice.[s:.7](This spell costs less.)[/s]
 
-简体中文: 令1个目标单位成为头猫。被动：头猫每个回合第一次施放法术会施放两次。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 令1个目标单位成为头猫。被动：头猫每个回合第一次施放法术会施放2次。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1415,7 +1415,7 @@ English: Antler Swipe
 
 English: Toss a unit up to four tiles away. Inflict Bruise on it and any unit it lands on.
 
-简体中文: 把1个单位掀飞，最远飞4格。对它和它砸到的单位施加【瘀伤】。
+简体中文: 把1个单位掀飞，最远飞4格。对它和它砸到的单位造成【瘀伤】。
 
 
 `ABILITY_ANTLERSWIPE2_DESC`
@@ -1503,14 +1503,14 @@ English: Tease
 
 English: Inflict Madness 1 on a unit.
 
-简体中文: 对1个单位施加1层【癫狂】。
+简体中文: 对1个单位造成1层【癫狂】。
 
 
 `ABILITY_TEASE2_DESC`
 
 English: Inflict Madness 1 on a unit. It immediately attacks a unit if it can.
 
-简体中文: 对1个单位施加1层【癫狂】。如果它能攻击，那么立刻攻击1个单位。
+简体中文: 对1个单位造成1层【癫狂】。如果它能攻击，那么立刻攻击1个单位。
 
 
 ----

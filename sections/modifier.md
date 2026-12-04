@@ -9,9 +9,9 @@ English: {str_aux_active_name} Syringe
 
 `ITEM_LEARNABILITY_DESC`
 
-English: Use to immediately teach a cat the active ability: {str_aux_active_name}{str_aux_active_desc}
+English: Use to immediately teach a cat the active ability: {str_aux_active_name}
 
-简体中文: 可以用来立刻教会猫咪这个主动能力：{str_aux_active_name}{str_aux_active_desc}
+简体中文: 可以用来立刻教会猫咪主动能力“{str_aux_active_name}”
 
 
 ----
@@ -24,9 +24,9 @@ English: {str_aux_passive_name} Syringe
 
 `ITEM_LEARNDISORDER_DESC`
 
-English: Use to immediately give a cat the disorder: {str_aux_passive_name}{str_aux_passive_desc}
+English: Use to immediately give a cat the disorder: {str_aux_passive_name}
 
-简体中文: 可以用来让猫咪立刻获得这个毛病：{str_aux_passive_name}{str_aux_passive_desc}
+简体中文: 可以用来让猫咪立刻获得这个毛病“{str_aux_passive_name}”
 
 
 ----
@@ -39,9 +39,9 @@ English: {str_aux_passive_name} Syringe
 
 `ITEM_LEARNPASSIVE_DESC`
 
-English: Use to immediately teach a cat the passive ability: {str_aux_passive_name}{str_aux_passive_desc}
+English: Use to immediately teach a cat the passive ability: {str_aux_passive_name}
 
-简体中文: 可以用来立刻教会猫咪这个被动能力：{str_aux_passive_name}{str_aux_passive_desc}
+简体中文: 可以用来立刻教会猫咪这个被动能力“{str_aux_passive_name}”
 
 
 ----

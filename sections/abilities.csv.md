@@ -62,7 +62,7 @@ English: Gain +1 temporary Brace until your next turn.
 
 English: Gain +1 temporary Brace and +1 temporary Thorns until your next turn.
 
-简体中文: 你下个回合之前，临时【招架】+1，临时【尖刺】+1。
+简体中文: 你下个回合之前，临时【招架】+1、临时【尖刺】+1。
 
 
 ----
@@ -128,7 +128,7 @@ English: Gain +1 [img:str].
 
 English: Gain +1 [img:str].Bonus Passive: Your basic attack inflicts Bleed.
 
-简体中文: [img:str]+1。奖励被动：你的普通攻击会施加【出血】。
+简体中文: [img:str]+1。奖励被动：你的普通攻击会造成【出血】。
 
 
 ----
@@ -495,7 +495,7 @@ English: Smack
 
 English: A weak melee attack.
 
-简体中文: 较弱的近身攻击。
+简体中文: 近身攻击，威力较小。
 
 
 `ABILITY_SMACK2_DESC`
@@ -546,7 +546,7 @@ English: Pull a unit towards you.
 
 English: Pull a unit towards you. Deal 1 damage and inflict 1 Bleed on them.
 
-简体中文: 把1个单位拉到自己身边。造成1点伤害，同时施加1层【出血】。
+简体中文: 把1个单位拉到自己身边。造成1点伤害，同时造成1层【出血】。
 
 
 ----
@@ -605,14 +605,14 @@ English: Confusion
 
 English: Inflict Confusion 2 on a unit.
 
-简体中文: 对1个单位施加2层【混乱】。
+简体中文: 对1个单位造成2层【混乱】。
 
 
 `ABILITY_CONFUSION2_DESC`
 
 English: Inflict Confusion 4 on units in an area.
 
-简体中文: 对1片区域的单位施加4层【混乱】。
+简体中文: 对1片区域的单位造成4层【混乱】。
 
 
 ----
@@ -722,7 +722,7 @@ English: Spawn a poop on an adjacent tile.
 
 English: Spawn a poop on an adjacent tile. Inflict Poison 3 and a 15% chance to Stun if you poop on a unit.
 
-简体中文: 在前后左右相邻的1个方格生成一坨屎。如果拉在单位身上，那么施加3层【中毒】，同时有15%的几率造成【眩晕】。
+简体中文: 在前后左右相邻的1个方格生成一坨屎。如果拉在单位身上，那么造成3层【中毒】，同时有15%的几率造成【眩晕】。
 
 
 ----
@@ -744,7 +744,7 @@ English: Heal yourself or another unit within four tiles 1 HP.
 
 English: Heal yourself or another unit 1 HP. 50% chance to also give +1 [img:con].
 
-简体中文: 令自己或另外1个单位恢复1点生命。有50%的几率令这个单位[img:con]+1。
+简体中文: 令自己或另外1个单位恢复1点生命。有50%的几率令这个单位 [img:con]+1。
 
 
 ----
@@ -788,7 +788,7 @@ English: Gain +20% dodge chance, +4 [img:spd], and -2 Damage.[s:.7](Castable onc
 
 English: Gain +20% dodge chance, +4 [img:spd], and -2 Damage.[s:.7](This spell costs 0 mana. Castable once per battle.)[/s]
 
-简体中文: 闪避几率+20%，[img:spd]+4，伤害-2。[s:.7]（这个法术耗费0魔能。每场战斗可以施放1次）[/s]
+简体中文: 闪避几率+20%，[img:spd]+4，伤害-2。[s:.7]（这个法术耗费0点魔能。每场战斗可以施放1次）[/s]
 
 
 ----
@@ -847,14 +847,14 @@ English: Copycat
 
 English: This spell is a copy of the most recent spell an allied cat cast.
 
-简体中文: 这个法术会复制友方猫咪施放的前一个法术。
+简体中文: 这个法术会变成友方猫咪施放的前一个法术。
 
 
 `ABILITY_COPYCAT2_DESC`
 
 English: This spell is an upgraded copy of the most recent spell an allied cat cast.
 
-简体中文: 这个法术会复制友方猫咪最近的前一个法术，而且是强化版本。
+简体中文: 这个法术会变成友方猫咪最近的前一个法术，而且是强化版本。
 
 
 ----
@@ -942,7 +942,7 @@ English: Dig to any open tile.[s:.7](Castable once per battle.)[/s]
 
 English: Dig to any open tile.[s:.7](Castable once per battle. This spell costs 0 mana.)[/s]
 
-简体中文: 挖地移动到场上任一空方格。[s:.7]（每场战斗可以施放1次。这个法术耗费0魔能）[/s]
+简体中文: 挖地移动到场上任一空方格。[s:.7]（每场战斗可以施放1次。这个法术耗费0点魔能）[/s]
 
 
 ----
@@ -964,7 +964,7 @@ English: Fire a magical blast.[s:.7](Castable once per battle.)[/s]
 
 English: Fire a magical blast.[s:.7](This spell costs 0 mana. Castable once per battle.)[/s]
 
-简体中文: 发射1次魔法冲击。[s:.7]（这个法术耗费0魔能。每场战斗可以施放1次）[/s]
+简体中文: 发射1次魔法冲击。[s:.7]（这个法术耗费0点魔能。每场战斗可以施放1次）[/s]
 
 
 ----
@@ -986,7 +986,7 @@ English: Chuck a rock at a unit, inflicting Stun on that unit.[s:.7](Castable on
 
 English: Chuck a rock at a unit, inflicting Stun on that unit.[s:.7](This spell costs 0 mana. Castable once per battle.)[/s]
 
-简体中文: 朝1个单位扔石头，令它【眩晕】。[s:.7]（这个法术耗费0魔能。每场战斗可以施放1次）[/s]
+简体中文: 朝1个单位扔石头，令它【眩晕】。[s:.7]（这个法术耗费0点魔能。每场战斗可以施放1次）[/s]
 
 
 ----
@@ -1008,7 +1008,7 @@ English: Refresh your basic attack, movement, weapon, and trinket action.[s:.7](
 
 English: Refresh your basic attack, movement, weapon, and trinket action.[s:.7](This spell costs 0 mana. Castable once per battle.)[/s]
 
-简体中文: 刷新自己的普通攻击、移动、武器和小玩意儿行动。[s:.7]（这个法术耗费0魔能。每场战斗可以施放1次）[/s]
+简体中文: 刷新自己的普通攻击、移动、武器和小玩意儿行动。[s:.7]（这个法术耗费0点魔能。每场战斗可以施放1次）[/s]
 
 
 ----
@@ -1118,7 +1118,7 @@ English: Knock back all adjacent units.
 
 English: Knock back all adjacent units 3 tiles and inflict Poison 1.
 
-简体中文: 击退前后左右相邻的所有单位3格，同时施加1层【中毒】。
+简体中文: 击退前后左右相邻的所有单位3格，同时造成1层【中毒】。
 
 
 ----
@@ -1155,14 +1155,14 @@ English: Burgeoning Barrier
 
 English: Gain {v0} [img:shield]. Increase this spell's [img:shield] by 2 at the end of each turn.[s:.7](Castable once per battle.)[/s]
 
-简体中文: [img:shield]+{v0}。每个回合结束时，这个法术的[img:shield]+2。[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: [img:shield]+{v0}。每个回合结束时，这个法术的 [img:shield]+2。[s:.7]（每场战斗可以施放1次）[/s]
 
 
 `ABILITY_BURGEONINGBARRIER2_DESC`
 
 English: Gain {v0} [img:shield]. Increase this spell's [img:shield] by 3 at the end of each turn.[s:.7](Castable once per battle.)[/s]
 
-简体中文: [img:shield]+{v0}。每个回合结束时，这个法术的[img:shield]+3。[s:.7]（每场战斗可以施放1次）[/s]
+简体中文: [img:shield]+{v0}。每个回合结束时，这个法术的 [img:shield]+3。[s:.7]（每场战斗可以施放1次）[/s]
 
 
 ----
@@ -1206,7 +1206,7 @@ English: Spray a unit with water, cleansing its debuffs and making a puddle.[s:.
 
 English: Spray a unit with water, cleansing its debuffs and making a puddle.[s:.7](This spell costs 0 mana. Castable once per battle.)[/s]
 
-简体中文: 用水喷1个单位，清除它的减益，留下1片水洼。[s:.7]（这个法术耗费0魔能。每场战斗可以施放1次）[/s]
+简体中文: 用水喷1个单位，清除它的减益，留下1片水洼。[s:.7]（这个法术耗费0点魔能。每场战斗可以施放1次）[/s]
 
 
 ----
@@ -1214,7 +1214,7 @@ English: Spray a unit with water, cleansing its debuffs and making a puddle.[s:.
 
 English: Proliferate
 
-简体中文: 倍增
+简体中文: 增殖
 
 
 `ABILITY_PROLIFERATE_DESC`
@@ -1228,7 +1228,7 @@ English: Double a unit's Poison, Bleed, and Burn.[s:.7](Castable once per battle
 
 English: Double a unit's Poison, Bleed, and Burn.[s:.7](This spell costs 0 mana. Castable once per battle.)[/s]
 
-简体中文: 令1个单位【中毒】、【出血】、【灼烧】的层数增加1倍。[s:.7]（这个法术耗费0魔能。每场战斗可以施放1次）[/s]
+简体中文: 令1个单位【中毒】、【出血】、【灼烧】的层数增加1倍。[s:.7]（这个法术耗费0点魔能。每场战斗可以施放1次）[/s]
 
 
 ----
@@ -1250,7 +1250,7 @@ English: Trigger the Poison, Bleed, and Burn effects on a unit.
 
 English: Trigger the Poison, Bleed, and Burn effects on a unit. If that unit isn't Poisoned, Bleeding, or Burning, they gain 1 of each.
 
-简体中文: 触发1个单位的【中毒】、【出血】和【灼烧】效果。如果该单位三种状态都没有，则各获得1层。
+简体中文: 触发1个单位的【中毒】、【出血】和【灼烧】效果。如果这个单位没有【中毒】、【出血】或【灼烧】，就获得1层。
 
 
 ----
@@ -1309,14 +1309,14 @@ English: Invert
 
 English: Swap your highest and lowest stats.[s:.7](Ties are chosen at random)[/s]
 
-简体中文: 自身最强和最弱的属性数值对调。[s:.7]（如果数值相同，就随机选择）[/s]
+简体中文: 自身最强和最弱的属性数值对调。[s:.7]（如果最高或最低的属性不止一个，就随机选择）[/s]
 
 
 `ABILITY_INVERT2_DESC`
 
 English: Swap a unit's highest and lowest stats.[s:.7](Ties are chosen at random)[/s]
 
-简体中文: 令1个单位最强和最弱的属性数值对调。[s:.7]（如果数值相同，就随机选择）[/s]
+简体中文: 令1个单位最强和最弱的属性数值对调。[s:.7]（如果最高或最低的属性不止一个，就随机选择）[/s]
 
 
 ----
@@ -1324,7 +1324,7 @@ English: Swap a unit's highest and lowest stats.[s:.7](Ties are chosen at random
 
 English: Russian Shorthair Roulette
 
-简体中文: 俄罗斯短尾轮盘
+简体中文: 俄罗斯短毛轮盘
 
 
 `ABILITY_RUSSIANSHORTHAIRROULETTE_DESC`
@@ -1382,7 +1382,7 @@ English: Exchange your movement action for an additional basic attack, and vice 
 
 English: Exchange your movement action for an additional basic attack, and vice versa.[s:.7](This spell costs 0 mana the first time you cast it each turn.)[/s]
 
-简体中文: 将移动行动换成额外的普通攻击，或将普通攻击换成额外的移动行动。[s:.7]（每个回合第一次施放时，这个法术耗费0魔能）[/s]
+简体中文: 将移动行动换成额外的普通攻击，或将普通攻击换成额外的移动行动。[s:.7]（每个回合第一次施放时，这个法术耗费0点魔能）[/s]
 
 
 ----
@@ -1507,14 +1507,14 @@ English: Shrug It Off
 
 English: Heal yourself HP equal to half your [img:str], rounded up.
 
-简体中文: 恢复生命，恢复数值等于自身[img:str]的一半（向上取整）。
+简体中文: 恢复生命，恢复数值等于自身 [img:str]的一半（向上取整）。
 
 
 `ABILITY_SHRUGITOFF2_DESC`
 
 English: Heal yourself HP equal to half your [img:str], rounded up.[s:.7](This spell costs less.)[/s]
 
-简体中文: 恢复生命，恢复数值等于自身[img:str]的一半（向上取整）。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 恢复生命，恢复数值等于自身 [img:str]的一半（向上取整）。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1529,14 +1529,14 @@ English: Barf Ball
 
 English: A ranged attack that deals damage equal to half your [img:con], rounded up.
 
-简体中文: 远程攻击，伤害等于自身[img:con]的一半（向上取整）。
+简体中文: 远程攻击，伤害等于自身 [img:con]的一半（向上取整）。
 
 
 `ABILITY_BARFBALL2_DESC`
 
 English: A ranged attack that deals damage equal to half your [img:con], rounded up.[s:.7](This spell costs less.)[/s]
 
-简体中文: 远程攻击，伤害等于自身[img:con]的一半（向上取整）。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 远程攻击，伤害等于自身 [img:con]的一半（向上取整）。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1551,14 +1551,14 @@ English: Dexterous Hit
 
 English: A melee attack that deals damage equal to half your [img:dex], rounded up.
 
-简体中文: 近身攻击，伤害等于自身[img:dex]的一半（向上取整）。
+简体中文: 近身攻击，伤害等于自身 [img:dex]的一半（向上取整）。
 
 
 `ABILITY_DEXTEROUSHIT2_DESC`
 
 English: A melee attack that deals damage equal to half your [img:dex], rounded up.[s:.7](This spell costs less.)[/s]
 
-简体中文: 近身攻击，伤害等于自身[img:dex]的一半（向上取整）。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 近身攻击，伤害等于自身 [img:dex]的一半（向上取整）。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1571,9 +1571,9 @@ English: Randomize
 
 `ABILITY_RANDOMIZE_DESC`
 
-English: Spawn a random tile anywhere.
+English: Spawn a random tile in range 5.
 
-简体中文: 在场上任一位置随机生成1种方格。
+简体中文: 在方圆5格之内随机生成1种方格。
 
 
 `ABILITY_RANDOMIZE2_DESC`
@@ -1661,7 +1661,7 @@ English: Path of the Fighter
 
 English: Your [img:int] becomes 0 until the end of the battle, then this spell becomes a random Fighter spell permanently.
 
-简体中文: 战斗结束前，你的[img:int]变为0；随后这个法术会随机变成战士的法术，永久改变。
+简体中文: 战斗结束前，你的 [img:int]变为0，然后这个法术随机变成战士的法术，永久改变。
 
 
 `ABILITY_PATHOFTHEFIGHTER2_DESC`
@@ -1844,7 +1844,7 @@ English: Destroy a corpse, then this spell becomes a random Necromancer spell pe
 
 English: Transform this spell into a random Necromancer spell permanently.
 
-简体中文: 把这个法术随机变成死灵法师的一个法术，永久改变。
+简体中文: 把这个法术随机变成死灵法师某个法术的强化版本，永久改变。
 
 
 ----
@@ -1881,14 +1881,14 @@ English: Path of the Jester
 
 English: Gain 10 random stat ups and 5 random stat downs, then transform this spell into a random class spell permanently.
 
-简体中文: 属性随机提升10次，随机降低5次，然后这个法术随机变成某个职业的法术，永久改变。
+简体中文: 属性随机提升10次，每次有1项+1，随机降低5次，每次有1项-1，然后这个法术随机变成某个职业的法术，永久改变。
 
 
 `ABILITY_PATHOFTHEJESTER2_DESC`
 
 English: Gain 10 random stat ups, then transform this spell into a random upgraded class spell permanently.
 
-简体中文: 属性随机提升10次，然后这个法术随机变成某个职业的强化版本法术，永久改变。
+简体中文: 属性随机提升10次，每次有1项+1，然后这个法术随机变成某个职业的强化版本法术，永久改变。
 
 
 ----
@@ -2189,14 +2189,14 @@ English: BBQ
 
 English: Spawn a cooked meat pickup.
 
-简体中文: 生成1个可以捡起的熟肉。
+简体中文: 生成1份可以捡起的熟肉。
 
 
 `ABILITY_BBQ2_DESC`
 
 English: Spawn a big cooked meat pickup.
 
-简体中文: 生成1个可以捡起的大份熟肉。
+简体中文: 生成1份可以捡起的大份熟肉。
 
 
 ----
@@ -2240,7 +2240,7 @@ English: Blow units in a cone back 1 tile.
 
 English: Blow units in a larger cone back 1 tile.
 
-简体中文: 把更大1片扇形区域内的单位吹退1格。
+简体中文: 把更大1片扇形区域的单位吹退1格。
 
 
 ----
@@ -2255,14 +2255,14 @@ English: Toast
 
 English: Inflict Burn 1 on an adjacent unit.
 
-简体中文: 对前后左右相邻的1个单位施加1层【灼烧】。
+简体中文: 对前后左右相邻的1个单位造成1层【灼烧】。
 
 
 `ABILITY_TOAST2_DESC`
 
 English: Inflict Burn 1 on a unit in range 5.
 
-简体中文: 对方圆5格之内的1个单位施加1层【灼烧】。
+简体中文: 对方圆5格之内的1个单位造成1层【灼烧】。
 
 
 ----
@@ -2321,14 +2321,14 @@ English: Sunburn
 
 English: Inflicts Burn 1 and Blind 1 at infinite range.
 
-简体中文: 施加1层【灼烧】和1层【瞎眼】，范围无限。
+简体中文: 造成1层【灼烧】和1层【瞎眼】，范围无限。
 
 
 `ABILITY_SUNBURN2_DESC`
 
 English: Inflict Burn 1 and Blind 1 in an area at infinite range.
 
-简体中文: 对1片区域施加1层【灼烧】和1层【瞎眼】，范围无限。
+简体中文: 对1片区域造成1层【灼烧】和1层【瞎眼】，范围无限。
 
 
 ----
@@ -2343,14 +2343,14 @@ English: Cold Shoulder
 
 English: Deal 1 ice damage and inflict Slow 1 at infinite range.
 
-简体中文: 造成1点冰冻伤害，施加1层【迟缓】，范围无限。
+简体中文: 造成1点冰系伤害，造成1层【迟缓】，范围无限。
 
 
 `ABILITY_COLDSHOULDER2_DESC`
 
 English: Deal 1 ice damage and inflict Slow 1 at infinite range.[s:.7](This spell costs less.)[/s]
 
-简体中文: 造成1点冰冻伤害，施加1层【迟缓】，范围无限。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 造成1点冰系伤害，造成1层【迟缓】，范围无限。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -2387,14 +2387,14 @@ English: Forbidden Fart
 
 English: Damage, Inflict Poison 4 and Knock Up nearby units.There will be permanent consequences for casting this spell…[s:.7](Castable once per turn.)[/s]
 
-简体中文: 对附近的单位造成伤害，施加4层【中毒】，把他们崩飞。施放这个法术会造成永久的后果……[s:.7]（每个回合可以施放1次）[/s]
+简体中文: 对附近的单位造成伤害，造成4层【中毒】，把他们崩飞。施放这个法术会造成永久的后果……[s:.7]（每个回合可以施放1次）[/s]
 
 
 `ABILITY_FORRBIDDENFART2_DESC`
 
 English: Damage, Inflict Poison 6 and Knock Up nearby units in a larger area.There will be permanent consequences for casting this spell…[s:.7](Castable once per turn.)[/s]
 
-简体中文: 对附近更大一片区域的单位造成伤害，施加6层【中毒】，把他们崩飞。施放这个法术会造成永久的后果……[s:.7]（每个回合可以施放1次）[/s]
+简体中文: 对附近更大一片区域的单位造成伤害，造成6层【中毒】，把他们崩飞。施放这个法术会造成永久的后果……[s:.7]（每个回合可以施放1次）[/s]
 
 
 ----

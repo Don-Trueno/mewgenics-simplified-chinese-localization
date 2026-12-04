@@ -272,7 +272,7 @@ English: Gas Can
 
 English: Poop
 
-简体中文: 便便
+简体中文: 㞎㞎
 
 
 ----
@@ -363,7 +363,7 @@ English: Harpoon Trap
 
 English: Harpoons units that end movement in front of it.
 
-简体中文: 会叉住停在正前方的单位。
+简体中文: 会叉住在正前方结束移动的单位。
 
 
 ----
@@ -569,7 +569,7 @@ English: Something is moving inside...
 
 English: Spear
 
-简体中文: 标枪
+简体中文: 长矛
 
 
 `OBJECT_GROUNDEDSPEAR_DESC`
@@ -653,7 +653,7 @@ English: Mini Volcano
 
 English: Spawns lava rocks when attacked.
 
-简体中文: 受到攻击时会产生熔岩石头。
+简体中文: 受到攻击时会产生岩浆石头。
 
 
 ----

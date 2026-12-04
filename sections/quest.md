@@ -191,7 +191,7 @@ English: Nuke
 
 English: Take it to The Infinite and wait for the signal from Dr. Beanies to set it off.+2 Brace. If this cat dies, it explodes and damages everything for 50.Bonus Ability: Trigger the Nuke.
 
-简体中文: 把它带到无限世界，等待比尼斯博士的信号引爆。【招架】+2。如果这个猫死了，那么它会爆炸，同时对全场造成50点伤害。奖励能力：引爆核弹。
+简体中文: 把它带到无限世界，等待比尼斯博士的信号引爆。【招架】+2。如果这个猫死了，那么核弹会爆炸，对全场造成50点伤害。奖励能力：引爆核弹。
 
 
 ----
@@ -274,7 +274,7 @@ English: Paper Bag
 
 English: Your [img:cha] is equal to your highest other stat.
 
-简体中文: 你[img:cha]的数值等于其他属性最高的那一项。
+简体中文: 你 [img:cha]的数值等于其他属性最高的那一项。
 
 
 ----
@@ -424,7 +424,7 @@ English: Black Shard
 
 English: Use: Absorb a unit with {aux} or less health to power this item up.Transforms after 20 absorptions.[s:.7](Saves its power across multiple runs.)[/s][s:.7](Usable once per battle.)[/s]
 
-简体中文: 使用：吸收生命不高于{aux}的1个单位，来给这个物品【蓄能】。吸收20次后会变形。[s:.7]（它的能量不会因为冒险结束而消失）[/s][s:.7]（每场战斗可以用1次）[/s]
+简体中文: 使用：吸收生命不高于{aux}的1个单位，来给这个物品积蓄能量。吸收20次后会变形。[s:.7]（它的能量不会因为冒险结束而消失）[/s][s:.7]（每场战斗可以用1次）[/s]
 
 
 ----
@@ -454,7 +454,7 @@ English: Bubbles
 
 English: Use: Throw a bubble with Wind and Water Element that inflicts Confusion.
 
-简体中文: 使用：投掷一个带风系和水元素的泡泡，对目标施加【混乱】。
+简体中文: 使用：投掷一个带风元素和水元素的泡泡，对目标施加【混乱】。
 
 
 ----
@@ -687,7 +687,7 @@ English: Side Quest Item. Use: Melee Attack with damage = charges ({aux}). Perma
 
 English: Nuclear Knife (Glowing)
 
-简体中文: 核能小刀（发光）
+简体中文: 核能匕首（发光）
 
 
 `ITEM_NUCLEARKNIFE_GLOWING_DESC`
@@ -807,7 +807,7 @@ English: Signal Amplifier
 
 English: Place it on a floating head inside The Rift.Spawn a random robot miniboss with Madness at the end of the first round.Use: Energize all robots and give yourself All Stats Up.
 
-简体中文: 把它放到裂隙里面一个浮空的头上。第一轮结束时，随机生成1个【癫狂】的机器人小头目。使用：给所有机器人供能，同时令你所有属性提升。
+简体中文: 把它放到裂隙里面一个浮空的头上。第一轮结束时，随机生成1个【癫狂】的机器人小头目。使用：给所有机器人充电，同时令你所有属性提升。
 
 
 ----
@@ -882,7 +882,7 @@ English: Throbbing Gristle
 
 English: Take it to the Wall of Flesh in the Caves.All units die when they get downed.Use: A melee attack that turns things it kills into Meat.
 
-简体中文: 把它带到山洞的血肉之墙。所有单位倒地就会死亡。使用：近身攻击，被它击杀的东西会变成肉。
+简体中文: 把它带到山洞的血肉墙。所有单位倒地就会死亡。使用：近身攻击，被它击杀的东西会变成肉。
 
 
 ----

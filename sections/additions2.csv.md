@@ -115,7 +115,7 @@ English: Enter Shop
 
 English: [i]"Here, have some food."[/i]
 
-简体中文: <b>“来，吃点儿东西。”</b>
+简体中文: [b]“来，吃点儿东西。”[/b]
 
 
 ----
@@ -435,7 +435,7 @@ English: Third Paw
 
 English: The machine injects the clone for a final time...A third paw grows out of its head, giving it bleed and counter attacks!
 
-简体中文: 机器给克隆体打了最后一针……它的头上长出了一只爪子，获得了出血和反击！
+简体中文: 机器给克隆体打了最后一针……它的头上长出了一只爪子，可以反击和造成出血！
 
 
 ----

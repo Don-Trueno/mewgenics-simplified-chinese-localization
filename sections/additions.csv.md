@@ -91,7 +91,7 @@ English: Mouse
 
 English: Mouse Wheel
 
-简体中文: 鼠标滑轮
+简体中文: 鼠标滚轮
 
 
 ----
@@ -99,7 +99,7 @@ English: Mouse Wheel
 
 English: Mouse Wheel
 
-简体中文: 鼠标滑轮
+简体中文: 鼠标滚轮
 
 
 ----
@@ -435,7 +435,7 @@ English: Targeting Empty Tiles Requires Double Click
 
 English: Targeting Empty Tiles Requires Double Press
 
-简体中文: 选中空白方格需要连按
+简体中文: 选中空白方格需要连按两次
 
 
 ----
@@ -1173,7 +1173,7 @@ English: Explosive Shot
 
 English: Lob a puke projectile that does splash damage to neighboring units.
 
-简体中文: 抛射，吐出一团东西，对前后左右相邻的单位造成溅射伤害。
+简体中文: 抛射，吐出一团东西，对落点前后左右相邻的单位造成溅射伤害。
 
 
 ----
@@ -1203,7 +1203,7 @@ English: Uppercut
 
 English: Punch a unit, knocking it back 3 tiles and inflicting Bruise.[s:.7](Castable once per turn.)[/s]
 
-简体中文: 拳打1个单位，把对方击退3格，同时造成瘀伤。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: 拳打1个单位，把对方击退3格，同时造成【瘀伤】。[s:.7]（每个回合可以施放1次）[/s]
 
 
 ----
@@ -1227,7 +1227,7 @@ English: Invulnerable.
 
 English: Gains an extra attack per turn each time it takes damage.Gains Speed at the end of its turn.
 
-简体中文: 每受到一次伤害，一回合内的攻击次数就会+1。它的回合结束时，速度+1。
+简体中文: 每受到一次伤害，每回合的攻击次数就会+1。它的回合结束时，速度+1。
 
 
 ----
@@ -1257,7 +1257,7 @@ English: Unstable DNA
 
 English: Use: Gain 6 random stat ups and 3 random stat downs, then gain 3 Mutations at the end of combat.
 
-简体中文: 使用：属性随机提升6次，随机降低3次，然后在战斗结束时获得3项突变。
+简体中文: 使用：属性随机提升6次，每次有1项+1，随机降低3次，每次有1项-1，然后在战斗结束时获得3项突变。
 
 
 ----
@@ -1272,7 +1272,7 @@ English: Red Pill
 
 English: Use: 50% chance to get Chungus (+4 [img:con]), otherwise take 8 damage.
 
-简体中文: 使用：有50%的几率获得大春哥（[img:con]+4），不然就受到8点伤害。
+简体中文: 使用：有50%的几率获得大春哥（ [img:con]+4），不然就受到8点伤害。
 
 
 ----

@@ -55,14 +55,14 @@ English: Fire Punch
 
 English: A melee attack that inflicts Burn 3.
 
-简体中文: 近身攻击，施加3层【灼烧】。
+简体中文: 近身攻击，造成3层【灼烧】。
 
 
 `ABILITY_FIREPUNCH2_DESC`
 
 English: A melee attack that inflicts more Burn the more [img:str] you have.
 
-简体中文: 近身攻击，你的[img:str]越高，施加的【灼烧】越多。
+简体中文: 近身攻击，你的 [img:str]越高，造成的【灼烧】越多。
 
 
 ----
@@ -77,14 +77,14 @@ English: Ice Punch
 
 English: A melee attack that inflicts Freeze.
 
-简体中文: 近身攻击，施加【冻住】。
+简体中文: 近身攻击，造成【冻住】。
 
 
 `ABILITY_ICEPUNCH2_DESC`
 
 English: A much stronger melee attack that inflicts Freeze.
 
-简体中文: 近身攻击，威力增强，施加【冻住】。
+简体中文: 近身攻击，威力增强，造成【冻住】。
 
 
 ----
@@ -99,14 +99,14 @@ English: Thunder Punch
 
 English: A melee attack that has a 25% chance to inflict Stun.
 
-简体中文: 近身攻击，有25%的几率施加【眩晕】。
+简体中文: 近身攻击，有25%的几率造成【眩晕】。
 
 
 `ABILITY_THUNDERPUNCH2_DESC`
 
 English: A melee attack that inflicts Stun.
 
-简体中文: 近身攻击，施加【眩晕】。
+简体中文: 近身攻击，造成【眩晕】。
 
 
 ----
@@ -150,7 +150,7 @@ English: An attack that hits a half circle around you.
 
 English: An attack that hits a half circle around you and inflicts Bruise.
 
-简体中文: 攻击你周围的半圆区域，同时施加【瘀伤】。
+简体中文: 攻击你周围的半圆区域，同时造成【瘀伤】。
 
 
 ----
@@ -165,14 +165,14 @@ English: Leap
 
 English: Jump to an open tile within range, then inflict Bruise on all adjacent units.
 
-简体中文: 跳到范围之内的一个空格，然后对前后左右相邻的所有单位施加【瘀伤】。
+简体中文: 跳到范围之内的一个空格，然后对前后左右相邻的所有单位造成【瘀伤】。
 
 
 `ABILITY_LEAP2_DESC`
 
 English: Jump to an open tile within range, then damage and inflict Bruise on all adjacent units.
 
-简体中文: 跳到范围之内的一个空格，然后伤害前后左右相邻的所有单位，而且施加【瘀伤】。
+简体中文: 跳到范围之内的一个空格，然后伤害前后左右相邻的所有单位，而且造成【瘀伤】。
 
 
 ----
@@ -282,14 +282,14 @@ English: Nip
 
 English: Inflict Bruise on a unit.
 
-简体中文: 对1个单位施加【瘀伤】。
+简体中文: 对1个单位造成【瘀伤】。
 
 
 `ABILITY_NIP2_DESC`
 
 English: Deal 1 damage and inflict Bruise on a unit.
 
-简体中文: 对1个单位造成1点伤害、施加【瘀伤】。
+简体中文: 对1个单位造成1点伤害、造成【瘀伤】。
 
 
 ----
@@ -370,14 +370,14 @@ English: Enrage
 
 English: Give a unit +4 [img:str] and Confusion 2.
 
-简体中文: 令1个单位[img:str]+4、获得2层【混乱】。
+简体中文: 令1个单位 [img:str]+4、获得2层【混乱】。
 
 
 `ABILITY_ENRAGE2_DESC`
 
 English: Give a unit on any tile +4 [img:str] and Confusion 2.
 
-简体中文: 令场上任一方格的1个单位[img:str]+4、获得2层【混乱】。
+简体中文: 令场上任一方格的1个单位 [img:str]+4、获得2层【混乱】。
 
 
 ----
@@ -443,7 +443,7 @@ English: Your movement range is doubled until the end of the turn.
 
 English: Your movement range is doubled and you get +4 [img:str] until the end of the turn.
 
-简体中文: 这个回合结束之前，你的移动范围扩大1倍，同时[img:str]+4。
+简体中文: 这个回合结束之前，你的移动范围扩大1倍，同时 [img:str]+4。
 
 
 ----
@@ -546,7 +546,7 @@ English: Berserker Dash
 
 English: A short range dash attack.
 
-简体中文: 突进攻击，距离较短。
+简体中文: 突进攻击，范围较小。
 
 
 `ABILITY_BERSERKERDASH2_DESC`
@@ -605,14 +605,14 @@ English: Stoopzerk
 
 English: Your [img:int] becomes 0. You can attack an extra time each turn for the rest of the battle.This ability becomes MORE ANGRIER!!!
 
-简体中文: 你的[img:int]变成0。本场战斗期间，你每个回合可以额外攻击1次。这个法术变成【更更加生气！！！】。
+简体中文: 你的 [img:int]变成0。本场战斗期间，你每个回合可以额外攻击1次。这个法术变成【更更加生气！！！】。
 
 
 `ABILITY_STOOPZERK2_DESC`
 
 English: Your [img:int] becomes 0. You can attack an extra time each turn for the rest of the battle.This ability becomes MORE ANGRIER!!!+
 
-简体中文: 你的[img:int]变成0。本场战斗期间，你每个回合可以额外攻击1次。这个法术变成【更更加生气！！！+】。
+简体中文: 你的 [img:int]变成0。本场战斗期间，你每个回合可以额外攻击1次。这个法术变成【更更加生气！！！+】。
 
 
 ----
@@ -634,7 +634,7 @@ English: Lose all of your mana and gain that much [img:str] until the end of the
 
 English: Lose all of your mana and gain that much [img:str], [img:dex], and [img:spd] until the end of the turn.
 
-简体中文: 失去所有魔能。失去多少魔能，这个回合结束之前，[img:str]、[img:dex]和[img:spd]就提升多少。
+简体中文: 失去所有魔能。失去多少魔能，这个回合结束之前，[img:str]、[img:dex]和 [img:spd]就提升多少。
 
 
 ----
@@ -649,14 +649,14 @@ English: Sleeper Hold
 
 English: Inflict Sleep on an adjacent unit.
 
-简体中文: 对前后左右相邻的1个单位施加【睡着】。
+简体中文: 对前后左右相邻的1个单位造成【睡着】。
 
 
 `ABILITY_SLEEPERHOLD2_DESC`
 
 English: Inflict Sleep and Bruise on an adjacent unit.
 
-简体中文: 对前后左右相邻的1个单位施加【睡着】和【瘀伤】。
+简体中文: 对前后左右相邻的1个单位造成【睡着】和【瘀伤】。
 
 
 ----
@@ -671,14 +671,14 @@ English: Grapple
 
 English: Immobilize an adjacent unit for as long as you remain adjacent.
 
-简体中文: 只要你还在某个单位前后左右相邻的方格，就令这个单位【移动受限】。
+简体中文: 令前后左右相邻的1个单位【移动受限】，效果持续到你们不再相邻。
 
 
 `ABILITY_GRAPPLE2_DESC`
 
 English: Immobilize an adjacent unit for as long as you remain adjacent.[s:.7](This spell costs less.)[/s]
 
-简体中文: 只要你还在某个单位前后左右相邻的方格，就令这个单位【移动受限】。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 令前后左右相邻的1个单位【移动受限】，效果持续到你们不再相邻。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -693,14 +693,14 @@ English: Think Too Hard
 
 English: Take damage equal to your [img:int].The next spell you cast this turn is free.
 
-简体中文: 你有多少[img:int]，就受到多少伤害。你这个回合下一次施放法术免费。
+简体中文: 你有多少 [img:int]，就受到多少伤害。你这个回合下一次施放法术免费。
 
 
 `ABILITY_THINKTOOHARD2_DESC`
 
 English: Take damage equal to your [img:int], then your [img:int] becomes 0.The next spell you cast this turn is free.
 
-简体中文: 你有多少[img:int]，就受到多少伤害，然后你的[img:int]变成0。你这个回合下一次施放法术免费。
+简体中文: 你有多少 [img:int]，就受到多少伤害，然后你的 [img:int]变成0。你这个回合下一次施放法术免费。
 
 
 ----
@@ -781,7 +781,7 @@ English: Drop to 1 HP.Damage you deal to bleeding units has Lifesteal.This spell
 
 English: Drop to 1 HP.Damage you deal to bleeding units has Lifesteal.This spell becomes Lacerate+.[s:.7](This spell costs 0 mana.)[/s]
 
-简体中文: 生命降到1点。你对【出血】单位造成的伤害会【吸血】。这个法术变成【撕裂+】。[s:.7]（这个法术耗费0魔能。）[/s]
+简体中文: 生命降到1点。你对【出血】单位造成的伤害会【吸血】。这个法术变成【撕裂+】。[s:.7]（这个法术耗费0点魔能。）[/s]
 
 
 ----
@@ -796,14 +796,14 @@ English: Lacerate
 
 English: A melee attack that inflicts Bleed 2.
 
-简体中文: 近身攻击，施加2层【出血】。
+简体中文: 近身攻击，造成2层【出血】。
 
 
 `ABILITY_LACERATE2_DESC`
 
 English: A stronger melee attack that inflicts Bleed 2.
 
-简体中文: 近身攻击，威力增强，施加2层【出血】。
+简体中文: 近身攻击，威力增强，造成2层【出血】。
 
 
 ----
@@ -862,14 +862,14 @@ English: Meteor Slam
 
 English: Jump up to 2 tiles.Damage, knockback, and inflict Burn 3 on the unit you land on and all adjacent units.[s:.7](Adjacent units take half damage.)[/s]
 
-简体中文: 跳跃，最远2格。对砸到的单位和前后左右相邻的所有单位造成伤害、击退，同时施加3层【灼烧】。[s:.7]（前后左右相邻的单位只受到一半的伤害。）[/s]
+简体中文: 跳跃，最远2格。对砸到的单位和前后左右相邻的所有单位造成伤害、击退，同时造成3层【灼烧】。[s:.7]（前后左右相邻的单位只受到一半的伤害。）[/s]
 
 
 `ABILITY_METEORSLAM2_DESC`
 
 English: Jump up to 5 tiles.Damage, knockback, and inflict Burn 3 on the unit you land on and all adjacent units.
 
-简体中文: 跳跃，最远5格。对砸到的单位和前后左右相邻的所有单位造成伤害、击退，同时施加3层【灼烧】。
+简体中文: 跳跃，最远5格。对砸到的单位和前后左右相邻的所有单位造成伤害、击退，同时造成3层【灼烧】。
 
 
 ----
@@ -891,7 +891,7 @@ English: A melee attack that deals 8 damage.[s:.7](This spell's damage is reduce
 
 English: A melee attack that deals 8 damage and inflicts Bruise.[s:.7](This spell's damage is reduced by 1 and mana cost is reduced by 2 each time it's cast.)[/s]
 
-简体中文: 近身攻击，造成8点伤害，同时施加【瘀伤】。[s:.7]（这个法术每次施放，伤害-1、魔能耗费-2。）[/s]
+简体中文: 近身攻击，造成8点伤害，同时造成【瘀伤】。[s:.7]（这个法术每次施放，伤害-1、魔能耗费-2。）[/s]
 
 
 ----
@@ -928,14 +928,14 @@ English: One-Two Punch
 
 English: A melee attack that hits twice. Each punch inflicts Bruise 1.
 
-简体中文: 近身攻击，连打两拳！每拳都会施加1层【瘀伤】。
+简体中文: 近身攻击，连打两拳！每拳都会造成1层【瘀伤】。
 
 
 `ABILITY_ONETWOPUNCH2_DESC`
 
 English: A melee attack that hits thrice! Each punch inflicts Bruise 1.
 
-简体中文: 近身攻击，连打三拳！每拳都会施加1层【瘀伤】。
+简体中文: 近身攻击，连打三拳！每拳都会造成1层【瘀伤】。
 
 
 ----
@@ -972,14 +972,14 @@ English: Flex Off
 
 English: You and each allied cat gain +2 [img:shield] and knockback adjacent units 2 tiles.
 
-简体中文: 你和友方所有猫[img:shield]+2，同时把前后左右相邻的单位击退2格。
+简体中文: 你和友方所有猫 [img:shield]+2，同时把前后左右相邻的单位击退2格。
 
 
 `ABILITY_FLEXOFF2_DESC`
 
 English: You and each allied cat gain +2 [img:shield], +2 temporary Brace, and knockback adjacent units 2 tiles.
 
-简体中文: 你和友方所有猫[img:shield]+2、临时【招架】+2，同时把前后左右相邻的单位击退2格。
+简体中文: 你和友方所有猫 [img:shield]+2、临时【招架】+2，同时把前后左右相邻的单位击退2格。
 
 
 ----
@@ -1038,14 +1038,14 @@ English: Breaking Point
 
 English: Deal damage, knockback, and knockback damage equal to your [img:str].Reduce this spell's mana cost by 1 each time you take damage.[s:.7](Castable once per turn.)[/s]
 
-简体中文: 造成伤害、击退和击退伤害，你[img:str]的数值是多少，这次法术的伤害、击退和击退伤害就是多少。每当你受到伤害，这个法术的魔能耗费就-1。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: 造成伤害和击退，这次法术的伤害、击退距离和击退伤害数值等于你的 [img:str]。每当你受到伤害，这个法术的魔能耗费就-1。[s:.7]（每个回合可以施放1次）[/s]
 
 
 `ABILITY_BREAKINGPOINT2_DESC`
 
 English: Deal damage, knockback, and knockback damage equal to your [img:str].Reduce this spell's mana cost by 2 each time you take damage.[s:.7](Castable once per turn.)[/s]
 
-简体中文: 造成伤害、击退和击退伤害，你[img:str]的数值是多少，这次法术的伤害、击退和击退伤害就是多少。每当你受到伤害，这个法术的魔能耗费就-2。[s:.7]（每个回合可以施放1次）[/s]
+简体中文: 造成伤害和击退，这次法术的伤害、击退距离和击退伤害数值等于你的 [img:str]。每当你受到伤害，这个法术的魔能耗费就-2。[s:.7]（每个回合可以施放1次）[/s]
 
 
 ----
@@ -1060,14 +1060,14 @@ English: Assert Dominance
 
 English: A weak melee attack. If this kills anything, you become the Alpha. If you are the Alpha, this spell deals 5 additional damage and inflicts Bruise.
 
-简体中文: 近身攻击，威力较小。如果击杀目标，那么你成为“头猫”。如果你已经是头猫，那么这个法术造成5点额外伤害，同时施加【瘀伤】。
+简体中文: 近身攻击，威力较小。如果击杀目标，那么你成为“头猫”。如果你已经是头猫，那么这个法术造成5点额外伤害，同时造成【瘀伤】。
 
 
 `ABILITY_ASSERTDOMINANCE2_DESC`
 
 English: A weak melee attack. If this kills anything, you become the Alpha and gain +2 [img:str]. If you are the Alpha, this spell deals 5 additional damage and inflicts Bruise.
 
-简体中文: 近身攻击，威力较小。如果击杀目标，那么你成为“头猫”，同时[img:str]+2。如果你已经是头猫，那么这个法术造成5点额外伤害，同时施加【瘀伤】。
+简体中文: 近身攻击，威力较小。如果击杀目标，那么你成为“头猫”，同时 [img:str]+2。如果你已经是头猫，那么这个法术造成5点额外伤害，同时造成【瘀伤】。
 
 
 ----
@@ -1111,7 +1111,7 @@ English: The next time an enemy moves through an adjacent tile, cancel its movem
 
 English: The next time an enemy moves through an adjacent tile, cancel its movement and attack it.Bonus Passive: While it's not your turn, your basic attack inflicts Bruise 2.
 
-简体中文: 下一次有敌人经过你前后左右相邻的方格时，打断它的移动，同时发动攻击。奖励被动：不是你的回合期间，你的普通攻击会施加2层【瘀伤】。
+简体中文: 下一次有敌人经过你前后左右相邻的方格时，打断它的移动，同时发动攻击。奖励被动：在你的回合之外，你的普通攻击会造成2层【瘀伤】。
 
 
 ----
@@ -1146,16 +1146,16 @@ English: Hurl
 
 `ABILITY_HURL_DESC`
 
-English: Toss an adjacent unit at a random unit.
+English: Toss an adjacent unit at a random enemy.
 
-简体中文: 把前后左右相邻的1个单位随机砸向1个单位。
+简体中文: 把前后左右相邻的1个单位随机砸向1个敌人。
 
 
 `ABILITY_HURL2_DESC`
 
-English: Toss an adjacent unit at a random unit.[s:.7](This spell costs less.)[/s]
+English: Toss an adjacent unit at a random enemy.[s:.7](This spell costs less.)[/s]
 
-简体中文: 把前后左右相邻的1个单位随机砸向1个单位。[s:.7]（这个法术耗费减少）[/s]
+简体中文: 把前后左右相邻的1个单位随机砸向1个敌人。[s:.7]（这个法术耗费减少）[/s]
 
 
 ----
@@ -1192,14 +1192,14 @@ English: Paw Breaker
 
 English: A huge punch that breaks your paw... (You get -1 [img:str] permanently.)
 
-简体中文: 一记巨拳。会把你的爪子打坏……（你[img:str]永久-1。）
+简体中文: 一记巨拳。会把你的爪子打坏……（你 [img:str]永久-1。）
 
 
 `ABILITY_PAWBREAKER2_DESC`
 
 English: A huge punch that inflicts Bruise and Stun, and breaks your paw... (You get -1 [img:str] permanently.)
 
-简体中文: 一记巨拳，施加【瘀伤】和【眩晕】。会把你的爪子打坏……（你[img:str]永久-1。）
+简体中文: 一记巨拳，造成【瘀伤】和【眩晕】。会把你的爪子打坏……（你 [img:str]永久-1。）
 
 
 ----

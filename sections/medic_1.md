@@ -77,14 +77,14 @@ English: Blessed
 
 English: Gain +1 to 2 random stats at the start of each turn.
 
-简体中文: 每个回合开始时，随机2项属性分别+1。
+简体中文: 每个回合开始时，属性随机提升2次，每次有1项+1。
 
 
 `PASSIVE_BLESSED2_DESC`
 
 English: +3 Health Regeneration Gain +1 to 3 random stats at the start of each turn.
 
-简体中文: 生命自然恢复+3。每个回合开始时，随机3项属性分别+1。
+简体中文: 生命自然恢复+3。每个回合开始时，属性随机提升3次，每次有1项+1。
 
 
 ----
@@ -370,7 +370,7 @@ English: Holy-element spells deal double damage to enemies instead of healing an
 
 English: Holy-element spells deal triple damage to enemies instead of healing and inflict Burn 3. This blessing is lost when you kill a unit.
 
-简体中文: 神圣系法术不再治疗，而是对敌人造成三倍伤害、施加3层【灼烧】。你击杀单位时会失去这个福佑。
+简体中文: 神圣系法术不会治疗敌人，而是对敌人造成三倍伤害、施加3层【灼烧】。你击杀单位时会失去这个福佑。
 
 
 ----
@@ -385,14 +385,14 @@ English: Alms for the Poor
 
 English: When you gain coins, all allies heal +1 HP and gain +1 [img:lck].
 
-简体中文: 你获得钱时，所有友方恢复1点生命，而且[img:lck]+1。
+简体中文: 你获得钱时，所有友方恢复1点生命，而且 [img:lck]+1。
 
 
 `PASSIVE_ALMSFORTHEPOOR2_DESC`
 
 English: When you gain coins, you gain +1 [img:divineshield] and all allies heal HP and gain [img:lck] equal to the number of coins gained.
 
-简体中文: 你获得钱时，你自己[img:divineshield]+1，同时所有友方恢复生命、[img:lck]提升，幅度都等于本次所获钱的数量。
+简体中文: 你获得钱时，你自己 [img:divineshield]+1，同时所有友方恢复生命、[img:lck]提升，幅度都等于本次所获钱的数量。
 
 
 ----
@@ -524,7 +524,7 @@ English: When you end your turn, you and all allies heal 2 HP and gain 2 mana. T
 
 English: When you end your turn, you and all allies heal 3 HP, gain 3 mana and gain +1 to 3 random stats. This blessing is lost when you cast a spell.
 
-简体中文: 你的回合结束时，你和所有友方恢复3点生命和3点魔能，随机3项属性+1。你施放法术会失去这个福佑。
+简体中文: 你的回合结束时，你和所有友方恢复3点生命和3点魔能，属性随机提升3次，每次有1项+1。你施放法术会失去这个福佑。
 
 
 ----

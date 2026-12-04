@@ -11,7 +11,7 @@ English: The Child's Flame
 
 English: Counts down every time it gets hit. At 0, unleash the holy beams.
 
-简体中文: 每次受到攻击，倒数一次。倒数归零时，放出圣光束。
+简体中文: 每次被击中，倒数一次。倒数归零时，放出圣光束。
 
 
 ----
@@ -26,7 +26,7 @@ English: The Child's Flame
 
 English: Counts down every time it gets hit. At 0, releases a pulse.
 
-简体中文: 每次受到攻击，倒数一次。倒数归零时，放出脉冲。
+简体中文: 每次被击中，倒数一次。倒数归零时，放出脉冲。
 
 
 ----
@@ -41,4 +41,4 @@ English: The Child's Flame
 
 English: Counts down every time it gets hit. At 0, unleash a wrath of holy light.
 
-简体中文: 每次受到攻击，倒数一次。倒数归零时，放出圣光之怒。
+简体中文: 每次被击中，倒数一次。倒数归零时，放出圣光之怒。

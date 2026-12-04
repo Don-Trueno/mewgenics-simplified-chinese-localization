@@ -99,14 +99,14 @@ English: Brick Skin
 
 English: Any [img:shield] you gain is increased by 2.
 
-简体中文: 每当你获得[img:shield]，[img:shield]额外+2。
+简体中文: 每当你获得 [img:shield]， 额外获得2点。
 
 
 `PASSIVE_BRICKSKIN2_DESC`
 
 English: Any [img:shield] you gain is increased by 2.
 
-简体中文: 每当你获得[img:shield]，[img:shield]额外+2。
+简体中文: 每当你获得 [img:shield]， 额外获得2点。
 
 
 ----
@@ -121,14 +121,14 @@ English: Jagged Edges
 
 English: When you lose [img:shield], gain +1 Thorns.
 
-简体中文: 你失去[img:shield]时，【尖刺】+1。
+简体中文: 你失去 [img:shield]时，【尖刺】+1。
 
 
 `PASSIVE_JAGGEDEDGE2_DESC`
 
 English: When you lose [img:shield], gain that many Thorns.
 
-简体中文: 你失去[img:shield]时，失去多少，就获得多少【尖刺】。
+简体中文: 你失去 [img:shield]时，失去多少，就获得多少【尖刺】。
 
 
 ----
@@ -231,14 +231,14 @@ English: Spread the Pain
 
 English: Deal 2 extra damage the first time you damage each unit each turn.
 
-简体中文: 每个回合对1个单位第一次造成伤害时，伤害额外+2。
+简体中文: 每个回合对各个单位第一次造成伤害时，伤害额外+2。
 
 
 `PASSIVE_SPREADTHEPAIN2_DESC`
 
 English: Deal 2 extra damage with 100% crit chance the first time you damage each unit each turn.
 
-简体中文: 每个回合对1个单位第一次造成伤害时，伤害额外+2，而且暴击几率100%。
+简体中文: 每个回合对各个单位第一次造成伤害时，伤害额外+2，而且暴击几率100%。
 
 
 ----
@@ -253,14 +253,14 @@ English: Harden
 
 English: When you gain [img:shield], also gain temporary Brace 1.
 
-简体中文: 你获得[img:shield]时，同时获得1层临时【招架】。
+简体中文: 你获得 [img:shield]时，同时获得1层临时【招架】。
 
 
 `PASSIVE_HARDEN2_DESC`
 
 English: When you gain [img:shield], also gain temporary Brace 1.Gain +1 [img:shield] when you hit a unit with your basic attack.
 
-简体中文: 你获得[img:shield]时，同时获得1层临时【招架】。你的普通攻击命中单位时，[img:shield]+1。
+简体中文: 你获得 [img:shield]时，同时获得1层临时【招架】。你的普通攻击命中单位时， [img:shield]+1。
 
 
 ----
@@ -304,7 +304,7 @@ English: Your melee attacks and abilities blow wind through the tiles they hit.
 
 English: Your melee attacks and abilities blow wind through the tiles they hit in a large cone.
 
-简体中文: 你的近身攻击和能力会掀起一阵风，刮过命中的大片扇形区域。
+简体中文: 你的近身攻击和能力会掀起一阵风，吹过命中的方格，波及大片扇形区域。
 
 
 ----
@@ -319,14 +319,14 @@ English: Energy Fists
 
 English: Emit a Sparkle when you use your basic attack.
 
-简体中文: 你使用普通攻击时，会发出1道【闪光】。
+简体中文: 你使用普通攻击时，会放出1道【闪光】。
 
 
 `PASSIVE_ENERGYFISTS2_DESC`
 
 English: Emit two Sparkles when you use your basic attack.
 
-简体中文: 你使用普通攻击时，会发出2道【闪光】。
+简体中文: 你使用普通攻击时，会放出2道【闪光】。
 
 
 ----
@@ -334,7 +334,7 @@ English: Emit two Sparkles when you use your basic attack.
 
 English: Unstoppable!
 
-简体中文: 势不可挡！
+简体中文: 势不可当！
 
 
 `PASSIVE_UNSTOPPABLE_DESC`
@@ -363,14 +363,14 @@ English: Unburdened Motion
 
 English: +1 [img:spd] and +10% dodge chance for each empty armor slot. If all of your armor slots are empty, you can use your movement action an extra time.
 
-简体中文: 每有1个防具栏位空着，就[img:spd]+1，闪避几率+10%。如果所有防具栏位都空着，那么你就可以额外移动1次。
+简体中文: 每有1个防具栏位空着，就 [img:spd]+1，闪避几率+10%。如果所有防具栏位都空着，那么你就可以额外移动1次。
 
 
 `PASSIVE_UNBURDENEDMOTION2_DESC`
 
 English: +2 [img:spd] and +15% dodge chance for each empty armor slot. If all of your armor slots are empty, you gain flying and can use your movement action an extra time.
 
-简体中文: 每有1个防具栏位空着，就[img:spd]+2，闪避几率+15%。如果所有防具栏位都空着，那么你会飞行，而且可以额外移动1次。
+简体中文: 每有1个防具栏位空着，就 [img:spd]+2，闪避几率+15%。如果所有防具栏位都空着，那么你会飞行，而且可以额外移动1次。
 
 
 ----
@@ -407,14 +407,14 @@ English: Unburdened Thoughts
 
 English: +1 [img:int] and +1 [img:cha] for each empty armor slot. If all of your armor slots are empty, your spells cost 1 less mana.
 
-简体中文: 每有1个防具栏位空着，就[img:int]+1，[img:cha]+1。如果所有防具栏位都空着，那么你法术的魔能耗费-1。
+简体中文: 每有1个防具栏位空着，就 [img:int]+1，[img:cha]+1。如果所有防具栏位都空着，那么你法术的魔能耗费-1。
 
 
 `PASSIVE_UNBURDENEDTHOUGHTS2_DESC`
 
 English: +1 [img:int], +1 [img:cha], and +1 Kinetic Spikes for each empty armor slot. If all of your armor slots are empty, you have +2 Magic Damage and your spells cost 1 less mana.
 
-简体中文: 每有1个防具栏位空着，就[img:int]+1，[img:cha]+1，【动能尖刺】+1。如果所有防具栏位都空着，那么你的魔法伤害+2，法术的魔能耗费-1。
+简体中文: 每有1个防具栏位空着，就 [img:int]+1，[img:cha]+1，【动能尖刺】+1。如果所有防具栏位都空着，那么你的魔法伤害+2，法术的魔能耗费-1。
 
 
 ----
@@ -436,7 +436,7 @@ English: When you end your movement, automatically use your basic attack if an e
 
 English: When you end your movement, automatically use your basic attack if an enemy is in range. You can move an extra time each turn.
 
-简体中文: 你结束移动时，如果范围内有敌人，会自动进行1次普通攻击。每个回合获得1次奖励移动。
+简体中文: 你结束移动时，如果范围内有敌人，会自动进行1次普通攻击。每个回合可以额外移动1次。
 
 
 ----
