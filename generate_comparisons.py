@@ -1,6 +1,5 @@
 import csv
 import re
-from typing import List, Dict
 from pathlib import Path
 
 P = Path(__file__).parent
@@ -59,7 +58,7 @@ def item_group(key: str) -> str:
     return normalized
 
 
-def parse_csv_rows(path: Path) -> List[Dict]:
+def parse_csv_rows(path: Path) -> list[dict]:
     text = parse_encoding(path)
     rows = list(csv.reader(text.splitlines()))
     if not rows:
@@ -115,7 +114,7 @@ def parse_csv_rows(path: Path) -> List[Dict]:
     return sections
 
 
-def render_single_entry(entry: Dict[str, str]):
+def render_single_entry(entry: dict[str, str]):
     key = entry["key"]
     en = entry["en"]
     zh = entry["zh"]
@@ -126,7 +125,7 @@ English: {en or '—'}\n
     ]
 
 
-def render_section(section_title_text:str, entries: List[Dict[str,str]]):
+def render_section(section_title_text:str, entries: list[dict[str,str]]):
     lines = [f"# {section_title_text}", ""]
     last_group = None
 

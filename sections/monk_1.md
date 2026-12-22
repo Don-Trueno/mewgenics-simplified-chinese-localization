@@ -390,9 +390,9 @@ English: +10% critical hit chance and +25% critical hit damage for each empty ar
 
 `PASSIVE_UNBURDENEDSTRIKES2_DESC`
 
-English: +10% critical hit chance and +25% critical hit damage for each empty armor slot. If all of your armor slots are empty your critical hits inflict bruise, and counter-attack whenever you get hit.
+English: +10% critical hit chance and +40% critical hit damage for each empty armor slot. If all of your armor slots are empty your critical hits inflict bruise, and counter-attack whenever you get hit.
 
-简体中文: 每有1个防具栏位空着，就暴击几率+10%，暴击伤害+25%。如果完全没有装备防具，那么你的暴击会施加【瘀伤】，而且你只要被打到就会反击。
+简体中文: 每有1个防具栏位空着，就暴击几率+10%，暴击伤害+40%。如果完全没有装备防具，那么你的暴击会施加【瘀伤】，而且你只要被打到就会反击。
 
 
 ----

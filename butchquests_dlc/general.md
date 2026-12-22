@@ -351,7 +351,7 @@ English: Apple Cider Vinegar & Honey
 
 English: Use to immediately remove one disorder on a cat.
 
-简体中文: 猫咪用了之后，立刻治好一项目毛病。
+简体中文: 猫咪用了之后，立刻治好一项毛病。
 
 
 ----
@@ -980,9 +980,9 @@ English: Stray Bladder
 
 `ITEM_STRAYBLADDER_DESC`
 
-English: Use: Infinite ranged attack that deals 1 damage.
+English: Use: Infinite ranged attack that deals 1 damage and inflicts Poison 1.
 
-简体中文: 使用：远程攻击，范围无限，造成1点伤害。
+简体中文: 使用：远程攻击，范围无限，造成1点伤害，施加1层【中毒】。
 
 
 ----
@@ -3734,9 +3734,9 @@ English: [m:default]Just so you know, I don't approve of the removal of parasite
 ----
 `NPC_TRACY_SHOP_WELCOME_VET_E_1`
 
-English: [m:shocked]Oh quick, let's buy some factory made creams and lotions to fill our loved ones with carcinogens and make [m:angry]the mega corporations stranglehold on society that much stronger!
+English: [m:shocked]Oh quick, let's buy some factory made creams and lotions [m:angry] to fill our loved ones with carcinogens and make the mega corporations stranglehold on society that much stronger!
 
-简体中文: [m:shocked]哦，快去买点工厂生产的药膏和乳液，给咱们的宝贝灌一肚子致癌物，好让[m:angry]那些大公司把整个社会的脖子掐得再紧一点！
+简体中文: [m:shocked]哦，快去买点工厂生产的药膏和乳液，给[m:angry]咱们的宝贝灌一肚子致癌物，好让那些大公司把整个社会的脖子掐得再紧一点！
 
 
 `NPC_TRACY_SHOP_WELCOME_VET_E_2`
@@ -3856,3 +3856,35 @@ English: Cat Bomb
 English: Butch Job
 
 简体中文: 布奇的活儿
+
+
+----
+`ERRORMESSAGE_OUTDATED_SAVE_NOOPTION`
+
+English: This save file was last saved with a more recent version of the game ({version_file}) and cannot be loaded on this version ({version_current}).
+
+简体中文: 这个存档文件来自游戏更新的版本（{version_file})，这个版本加载不了。
+
+
+----
+`FURNITURE_NAME_SPECIAL_BULLDOZER`
+
+English: Bulldozer
+
+简体中文: 推土机
+
+
+----
+`FURNITURE_DESC_SPECIAL_BULLDOZER`
+
+English: At the end of the day, destroy one random piece of basic furniture in this room to gain +100 [img:appeal] tonight.
+
+简体中文: 一天结束时，随机摧毁所在房间的一件普通家具，[img:appeal]当晚会因此+100。
+
+
+----
+`POPUP_TRY_ABANDON_BUTCHJOB`
+
+English: Are you sure you want to abandon this Butch Job? It will count as a loss and end your streak.
+
+简体中文: 布奇这次交给你的活儿确定要放弃？放弃的话，就等于失败了，连胜也会断了。

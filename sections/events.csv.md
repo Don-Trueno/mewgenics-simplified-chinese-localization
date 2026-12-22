@@ -9632,6 +9632,14 @@ English: {catname} sneaks through the barbed wire. {He} doesn't think anyone wou
 
 
 ----
+`EVENT_BARBEDWIREFENCE_REW6_N`
+
+English: {catname} sneaks through the barbed wire. They don't think anyone would expect an attack from this direction!
+
+简体中文: {catname}悄悄钻进了铁丝间隙。彵觉得对手肯定料不到这个方向会有敌人！
+
+
+----
 `EVENT_BARBEDWIREFENCE_REW7`
 
 English: {catname} attempts to push {his} way through the sharp wires, but gets cut over and over again!

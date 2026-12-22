@@ -412,9 +412,9 @@ English: Deal 1 damage to a unit within five tiles. If this kills it, gain 5 man
 
 `ABILITY_SOULREAP2_DESC`
 
-English: Deal 1 damage to any unit. If this kills it, gain 5 mana.
+English: Deal 1 damage to any unit. If this kills it, gain 5 mana and All Stats Up.
 
-简体中文: 对场上任一单位造成1点伤害。如果击杀了它，那么获得5点魔能。
+简体中文: 对场上任一单位造成1点伤害。如果击杀了它，那么获得5点魔能，而且所有属性提升。
 
 
 ----
@@ -1573,7 +1573,7 @@ English: Randomize
 
 English: Spawn a random tile in range 5.
 
-简体中文: 在方圆5格之内随机生成1种方格。
+简体中文: 在场上任一位置随机生成1种方格。
 
 
 `ABILITY_RANDOMIZE2_DESC`

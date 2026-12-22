@@ -1206,14 +1206,14 @@ English: [a:shake]*flies buzzing*[/a]
 
 English: [a:shake]*squeching and gurgling*[/a]
 
-简体中文: [a:shake]*吱嘎、咕噜*[/a]
+简体中文: [a:shake]*吱嘎、咕噜*[/s]
 
 
 `BOSS_GUILLOTINA_3_QUOTE_3`
 
 English: [a:shake]*stomach growling*[/a]
 
-简体中文: [a:shake]*肚子震天响*[/a]
+简体中文: [a:shake]*肚子震天响*[/s]
 
 
 ----
@@ -1259,7 +1259,7 @@ English: [a:shake]GRUMBLE GRUMBLE![/a]
 
 English: [a:shake]GRUNT, SNORT[/s]
 
-简体中文: [a:shake]咕哝，哼哧[/a]
+简体中文: [a:shake]咕哝，哼哧[/s]
 
 
 ----
